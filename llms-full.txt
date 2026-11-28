@@ -171,6 +171,114 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### Square Pharmaceuticals PLC: Company Profile, Top Products and IQVIA Rank
+URL: https://sayedulabrar.site/blog/square-pharmaceuticals-company-profile-bangladesh/ · Language: English · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
+Summary: Company profile of Square Pharmaceuticals PLC, Bangladesh: board, head office, plants, and an interactive explorer of its top brands by quarter and therapeutic class (IQVIA, MAT Sep 2026: Tk 7,056 crore, #1).
+
+By Sayedul Abrar, pharmacist · Published 29 November 2026
+
+The short answer: Square Pharmaceuticals PLC is the largest pharmaceutical company in Bangladesh by IQVIA sales: about Tk 7,056 crore in the 12 months to September 2026, around 16.8% of the Tk 42,024 crore market, ranked #1. This profile covers who runs it, where it operates and what it sells, with an interactive product explorer.
+
+### 1. Company profile
+
+SQUARE Pharmaceuticals PLC is the flagship company of the SQUARE Group. Its annual report carries the line “Since 1958”, and it describes the company as the largest pharmaceutical company in the country. The company states that it has held a strong leadership position in the industry since 1985. Its shares are listed on the Dhaka and Chittagong stock exchanges, and its financial year ends on 30 June.
+
+| Founded | 1958 (as stated in the Annual Report 2024-25)
+
+| Head office | SQUARE Centre, 48 Mohakhali Commercial Area, Dhaka 1212
+
+| Business segments (as listed by the company) | Human pharmaceuticals; AgroVet; Herbal and Ayurvedic; API (active pharmaceutical ingredients); PET bottle unit; subsidiary SQUARE Lifesciences Ltd.; subsidiary SQUARE Pharmaceuticals Kenya EPZ Ltd.
+
+| Exports | Reported at about 42 countries by a third-party financial data site; check the latest Annual Report for the current figure
+
+| Product Management Department (PMD) | Not published by the company. Internal structure is not public information.
+
+### 2. Leadership
+
+From the company’s 2025-26 financial statements and news coverage of its December 2025 AGM (annual general meeting):
+
+- Chairman: Samuel S. Chowdhury
+- Vice-Chairman: Ratna Patra
+- Managing Director: Tapan Chowdhury (the AGM notice listed his re-appointment as an agenda item)
+- Directors reported at the AGM: Anjan Chowdhury, Kazi Iqbal Harun, and independent director Muhammadul Haque
+
+Board composition can change at each AGM. Check the latest Annual Report before quoting names in an interview or a formal document.
+
+### 3. Head office and plants
+
+The head office is at SQUARE Centre, Mohakhali, Dhaka. For manufacturing sites, public sources list slightly different sets, so treat this as “as reported” rather than a verified plant list:
+
+- The company website lists a Dhaka unit and a Pabna unit (formulation), with the API, herbal and Ayurvedic, AgroVet and PET bottle units under Pabna.
+- A 2025 brokerage research note lists manufacturing at Kaliakoir (Gazipur), Pabna and Gopalganj.
+- The company’s 2021-22 Directors’ Report refers to its Kaliakoir, Gazipur factory premises.
+
+To verify: the exact number of plants and their current status. The latest Annual Report is the best primary source.
+
+### 4. Square in IQVIA numbers
+
+#1company rank, Q3-2026 and MAT Sep 2026
+Tk 7,056 Cr12 months to Sep 2026 (about 16.8% share)
+Tk 1,636 CrQ3-2026 (about 15.2% share)
+~ +10%MAT growth (the market grew about 12%)
+
+Square sells over 600 brands in the IQVIA data. Its sales are spread widely: no single brand makes up more than about 3.5% of the company’s total in the 12 months to September 2026.
+
+### 5. Product explorer
+
+Choose a period, a top-N list or a class. The tiles show Square’s sales, the total market, Square’s share and its company rank for the period you selected.
+
+Period
+
+Show
+
+Class
+
+Square top 10 brands, MAT Sep 2026 (Tk crore) |
+| # | Brand | Class | Tk Cr | % of Square
+| 1 | Seclo | Gastro (acid & GI) | 244.2 | 3.5%
+| 2 | Cef-3 | Antibiotics & anti-infectives | 230.0 | 3.3%
+| 3 | Nexum | Gastro (acid & GI) | 220.5 | 3.1%
+| 4 | Rosuva | Cardio & lipids | 190.9 | 2.7%
+| 5 | FEXO | Allergy & respiratory | 170.8 | 2.4%
+| 6 | Comet | Diabetes | 132.1 | 1.9%
+| 7 | Cefotil Plus | Antibiotics & anti-infectives | 122.4 | 1.7%
+| 8 | Moxaclav | Antibiotics & anti-infectives | 113.9 | 1.6%
+| 9 | Neuro-B | Vitamins, minerals & supplements | 106.5 | 1.5%
+| 10 | Ceevit | Vitamins, minerals & supplements | 102.1 | 1.4%
+
+Swipe the list left or right on a phone to change the period. Values are Tk crore (1 crore = 10 million). *Q4-25 and Q1-26 are derived from IQVIA MAT and YTD files (see “About the data”). Rank = position among all brands in Bangladesh for that period.
+
+About the class view: IQVIA files do not carry a therapeutic class. I assigned classes myself from each brand’s molecule, and about 58% of Square’s MAT sales could be classified this way. The rest sits in “Other / not classified”. Treat the class view as indicative, not official.
+
+### 6. Quick facts for job preparation
+
+- Founded 1958; flagship of the SQUARE Group; head office at Mohakhali, Dhaka.
+- #1 pharmaceutical company in Bangladesh by IQVIA sales (16.8% share, MAT Sep 2026).
+- Chairman Samuel S. Chowdhury; Managing Director Tapan Chowdhury.
+- Financial year ends 30 June; listed on DSE and CSE.
+- Portfolio spans many classes, including antibiotics, gastro, diabetes, cardiovascular and vitamins, plus AgroVet, herbal and API businesses.
+- Exports to many countries and a subsidiary in Kenya (EPZ).
+
+### About the data
+
+Sales figures are from IQVIA Bangladesh pharmaceutical market data (value in Tk crore). Q2-26 and Q3-26 are direct quarterly figures. Q1-26 is derived (YTD June minus Q2) and Q4-25 is derived (MAT September minus YTD September). Market totals are the IQVIA totals for the same periods. Square’s totals are the sum of its listed brands and can differ from IQVIA’s company table by about Tk 1 crore because of rounding. Brand ranks are positions among all brands in that period. IQVIA data is used under the author’s own licence; this article shows summary figures only.
+
+Disclosure: I work at Opsonin Pharma Ltd., a company that competes with Square in some segments. This profile is educational. It reports facts and data, and makes no claim that one company’s products are better than another’s. Not medical advice.
+
+### Sources
+
+- SQUARE Pharmaceuticals PLC, Annual Report 2024-25 and Annual Report 2023-24
+- SQUARE Pharmaceuticals PLC, quarterly financial statements FY2025-26 and AGM notice (Nov 2025)
+- SQUARE Pharma company website (facilities, product pages)
+- The Financial Express, AGM report (Dec 2025) and annual sales conference report (Jan 2026)
+- The Daily Star, interview with the Managing Director on expansion
+- BRAC EPL Stock Brokerage, Equity Note, FY2025 annual results
+- stockanalysis.com, company description (export countries)
+- IQVIA Bangladesh market data, to Sep 2026
+
+
+---
+
 ### ওষুধ কখন কাজ শুরু করে, কখন থামে? অনসেট, পিক ও ডিউরেশন
 URL: https://sayedulabrar.site/blog/onset-peak-duration-of-drug-action-bangla/ · Language: Bangla · Published: 2026-11-28T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ওষুধ কাজ করতে কতক্ষণ লাগে? অনসেট, পিক ও ডিউরেশন সহজ ভাষায়, থেরাপিউটিক উইন্ডো, আর ধীরে কাজ করলে কেন ডোজ দ্বিগুণ করবেন না।
