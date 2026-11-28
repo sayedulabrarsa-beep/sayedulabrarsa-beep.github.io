@@ -54,15 +54,15 @@
   row.classList.add('st-live');
   var A,W,lo,paused=false,userPause=false,idle=0,vis=true,raf=0,last=0,drag=null,speed=0.035;
   function measure(){var f=items[0],cs=getComputedStyle(row);A=f.offsetLeft;W=row.children[items.length*2].offsetLeft-f.offsetLeft;lo=A-parseFloat(cs.paddingLeft||0)}
-  function norm(){var s=row.scrollLeft;if(s>=lo+W)row.scrollLeft=s-W;else if(s<lo)row.scrollLeft=s+W}
+  var touching=false,lastScroll=0,mine=-1;function norm(){if(touching||performance.now()-lastScroll<220)return;var s=row.scrollLeft;if(s>=lo+W){row.scrollLeft=s-W;mine=row.scrollLeft}else if(s<lo){row.scrollLeft=s+W;mine=row.scrollLeft}}
   function start(){measure();row.scrollLeft=lo}
   var hold=function(ms){idle=performance.now()+(ms||2600)};
   /* sub-pixel drift: scrollLeft rounds on some browsers, so accumulate */
   var acc=0;function tick(t){raf=requestAnimationFrame(tick);var dt=Math.min(40,t-(last||t));last=t;var v=document.querySelector('.sv.on');
-    if(!reduce&&!userPause&&!drag&&vis&&!v&&t>idle&&!document.hidden){acc+=speed*dt;if(acc>=1){var n=Math.floor(acc);row.scrollLeft+=n;acc-=n}}norm()}
+    if(!reduce&&!userPause&&!drag&&!touching&&vis&&!v&&t>idle&&!document.hidden){acc+=speed*dt;if(acc>=1){var n=Math.floor(acc);row.scrollLeft+=n;mine=row.scrollLeft;acc-=n}}norm()}
   ['pointerenter','focusin'].forEach(function(e){row.addEventListener(e,function(ev){if(ev.type==='pointerenter'&&ev.pointerType!=='mouse')return;hold(1e9)})});
   ['pointerleave','focusout'].forEach(function(e){row.addEventListener(e,function(ev){if(ev.type==='pointerleave'&&ev.pointerType!=='mouse')return;hold(1200)})});
-  row.addEventListener('touchstart',function(){hold(3500)},{passive:true});row.addEventListener('touchmove',function(){hold(3500)},{passive:true});
+  row.addEventListener('touchstart',function(){touching=true;acc=0;hold(1e9)},{passive:true});row.addEventListener('touchmove',function(){hold(1e9)},{passive:true});['touchend','touchcancel'].forEach(function(n){row.addEventListener(n,function(){touching=false;hold(3500)},{passive:true})});row.addEventListener('scroll',function(){if(row.scrollLeft!==mine)lastScroll=performance.now();if(touching||performance.now()-lastScroll<220)idle=Math.max(idle,performance.now()+1800)},{passive:true});
   row.addEventListener('wheel',function(){hold(3000)},{passive:true});
   row.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){hold(4000)}});
   /* mouse drag to scroll */
