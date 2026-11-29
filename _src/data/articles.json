@@ -205,5 +205,14 @@
     "desc_en": "Leadership, plants, IQVIA rank and an interactive top-brand explorer.",
     "desc_bn": "Leadership, plants, IQVIA rank and an interactive top-brand explorer.",
     "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp"
+  },
+  "bioequivalence-studies-how-generic-medicines-compared": {
+    "tag_en": "Research & Clinical Science",
+    "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+    "title_en": "Bioequivalence Studies: How Are Generic Medicines Compared?",
+    "title_bn": "বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?",
+    "desc_en": "A practical explanation of test-versus-reference studies, AUC, Cmax, crossover design, the 80–125% confidence-interval rule and Bangladesh DGDA context.",
+    "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
+    "img": "/assets/img/blog/bioequivalence/bioequivalence-cover.svg"
   }
 }
