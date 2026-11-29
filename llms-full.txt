@@ -239,7 +239,7 @@ To verify: the exact number of plants and their current status. The latest Annua
 
 Tap a location to see what the sources say about it:
 
-Tap a marker. Positions are approximate and only show relative direction. No site photos are shown here because I have not used any image I do not have the right to publish.
+Tap a marker. Positions are approximate and only show relative direction. The small drawings are generic illustrations, not photos of Square’s buildings.
 
 ### 4. Square in IQVIA numbers
 
@@ -258,11 +258,13 @@ Compare
 
 ### 5. Product explorer
 
-Choose a period, a top-N list or a class. The tiles show Square’s sales, the total market, Square’s share and its company rank for the period you selected.
+Pick a quarter, then a basis (the quarter alone, or the 12-month MAT), then a view: top brands or therapeutic classes. The tiles show Square’s sales, the total market, Square’s share and its company rank for your selection.
 
-Period
+Quarter
 
-Show
+Basis
+
+View
 
 Class
 
@@ -279,7 +281,7 @@ Square top 10 brands, MAT Sep 2026 (Tk crore) |
 | 9 | Neuro-B | Vitamins, minerals & supplements | 106.5 | 1.5%
 | 10 | Ceevit | Vitamins, minerals & supplements | 102.1 | 1.4%
 
-Swipe the list left or right on a phone to change the period. Values are Tk crore (1 crore = 10 million). *Q4-25 and Q1-26 are derived from IQVIA MAT and YTD files (see “About the data”). Rank = position among all brands in Bangladesh for that period.
+Swipe the list left or right on a phone to change the quarter. Values are Tk crore (1 crore = 10 million). Q4 (2025) and Q1 (2026) are derived from IQVIA MAT and YTD files; MAT is available for Q2 and Q3 only (see “About the data”). Brand rank = position among all brands in Bangladesh for that period.
 
 About the class view: IQVIA files do not carry a therapeutic class. I assigned classes myself from each brand’s molecule, and about 58% of Square’s MAT sales could be classified this way. The rest sits in “Other / not classified”. Treat the class view as indicative, not official.
 
