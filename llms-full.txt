@@ -202,6 +202,29 @@ From the company’s 2025-26 financial statements and news coverage of its Decem
 - Managing Director: Tapan Chowdhury (the AGM notice listed his re-appointment as an agenda item)
 - Directors reported at the AGM: Anjan Chowdhury, Kazi Iqbal Harun, and independent director Muhammadul Haque
 
+SCSamuel S. ChowdhuryChairman
+Chairs the board and presided over the 59th AGM (Dec 2025). Chairman of the SQUARE Group, per company-linked news coverage.
+
+RPRatna PatraVice-Chairman
+Listed as Vice-Chairman on the company’s FY2025-26 financial statements.
+
+TCTapan ChowdhuryManaging Director
+Signs the financial statements as Managing Director; addressed the annual sales conference (Jan 2026). Re-appointment was on the Dec 2025 AGM agenda.
+
+ACAnjan ChowdhuryDirector
+Listed as a director in the Dec 2025 AGM report.
+
+KHKazi Iqbal HarunDirector
+Listed as a director in the Dec 2025 AGM report.
+
+MHMuhammadul HaqueIndependent Director
+Listed as an independent director in the Dec 2025 AGM report.
+
+MZMuhammad Zahangir AlamChief Financial Officer
+Signs the financial statements as CFO; a news report of the Jan 2026 conference describes him as Executive Director, Finance & Strategy.
+
+Tap a card for the source note. Initials replace photos on purpose. Roles are as reported in the sources listed below and may have changed.
+
 Board composition can change at each AGM. Check the latest Annual Report before quoting names in an interview or a formal document.
 
 ### 3. Head office and plants
@@ -214,6 +237,10 @@ The head office is at SQUARE Centre, Mohakhali, Dhaka. For manufacturing sites, 
 
 To verify: the exact number of plants and their current status. The latest Annual Report is the best primary source.
 
+Tap a location to see what the sources say about it:
+
+Tap a marker. Positions are approximate and only show relative direction. No site photos are shown here because I have not used any image I do not have the right to publish.
+
 ### 4. Square in IQVIA numbers
 
 #1company rank, Q3-2026 and MAT Sep 2026
@@ -222,6 +249,12 @@ Tk 1,636 CrQ3-2026 (about 15.2% share)
 ~ +10%MAT growth (the market grew about 12%)
 
 Square sells over 600 brands in the IQVIA data. Its sales are spread widely: no single brand makes up more than about 3.5% of the company’s total in the 12 months to September 2026.
+
+#### Square against the other large companies
+
+Compare
+
+12 months to Sep 2026, IQVIA company totals. Company names as shown in the IQVIA manufacturer table.
 
 ### 5. Product explorer
 
@@ -258,6 +291,23 @@ About the class view: IQVIA files do not carry a therapeutic class. I assigned c
 - Financial year ends 30 June; listed on DSE and CSE.
 - Portfolio spans many classes, including antibiotics, gastro, diabetes, cardiovascular and vitamins, plus AgroVet, herbal and API businesses.
 - Exports to many countries and a subsidiary in Kenya (EPZ).
+
+### Frequently asked questions
+
+Who is the Managing Director of Square Pharmaceuticals?
+Tapan Chowdhury, according to the company’s FY2025-26 financial statements and the Dec 2025 AGM notice. Check the latest Annual Report for changes.
+
+Where is the Square Pharmaceuticals head office?
+SQUARE Centre, 48 Mohakhali Commercial Area, Dhaka 1212.
+
+How many plants does Square have?
+Public sources differ: the company website lists Dhaka and Pabna units, while a 2025 brokerage note lists Kaliakoir, Pabna and Gopalganj. Verify with the latest Annual Report.
+
+Is Square the largest pharma company in Bangladesh?
+By IQVIA sales value it ranked #1 in the 12 months to September 2026, with about 16.8% of the market, ahead of Incepta (about 12.7%).
+
+Which is Square’s biggest brand?
+By IQVIA value for the 12 months to Sep 2026, Seclo (omeprazole) led, at about Tk 244 crore, followed by Cef-3 and Nexum. Use the explorer above to change the period.
 
 ### About the data
 
