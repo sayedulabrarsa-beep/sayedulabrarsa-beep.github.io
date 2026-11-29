@@ -13,6 +13,19 @@
   "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp"
  },
  {
+  "slug": "bioequivalence-studies-how-generic-medicines-compared",
+  "date": "2026-11-29",
+  "tag_en": "Research & Clinical Science",
+  "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+  "title_en": "Bioequivalence Studies: How Are Generic Medicines Compared?",
+  "title_bn": "বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?",
+  "desc_en": "A practical explanation of test-versus-reference studies, AUC, Cmax, crossover design, the 80–125% confidence-interval rule and Bangladesh DGDA context.",
+  "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
+  "url_en": "/blog/bioequivalence-studies-how-generic-medicines-compared/",
+  "url_bn": "/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/",
+  "img": "/assets/img/blog/bioequivalence/bioequivalence-cover.svg"
+ },
+ {
   "slug": "pharmaceutical-regulatory-inspections-what-inspectors-check",
   "date": "2026-11-28",
   "tag_en": "Pharmaceutical Regulation",
@@ -23,7 +36,7 @@
   "desc_bn": "ঝুঁকিভিত্তিক পরিদর্শন, DGDA-এর ক্ষমতা, নমুনা সংগ্রহ, finding ও CAPA সহজ ভাষায় জানুন।",
   "url_en": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/",
   "url_bn": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check-bangla/",
-  "img": "/assets/img/blog/regulatory-inspections/ri-card.webp"
+  "img": "/assets/img/blog/regulatory-inspections/inspection-cover-w750.webp"
  },
  {
   "slug": "out-of-specification-oos-results-pharma-investigation",

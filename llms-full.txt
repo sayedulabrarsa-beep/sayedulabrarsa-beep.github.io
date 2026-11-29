@@ -331,6 +331,300 @@ Disclosure: I work at Opsonin Pharma Ltd., a company that competes with Square i
 
 ---
 
+### বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?
+URL: https://sayedulabrar.site/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/ · Language: Bangla · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
+Summary: Bioequivalence study, AUC, Cmax, ৮০–১২৫% confidence interval, crossover design, biowaiver এবং বাংলাদেশের DGDA নির্দেশনা সহজ ভাষায় জানুন.
+
+Englishবাংলা
+
+লেখক: সায়েদুল আবরার · ফার্মাসিস্ট · প্রকাশিত ২৯ নভেম্বর ২০২৬ · পড়তে প্রায় ৯ মিনিট
+
+একটি generic medicine-এ reference product-এর মতো active ingredient ও strength থাকতে পারে, কিন্তু formulation-এর কারণে ওষুধ ছাড়ার ও শোষণের ধরন ভিন্ন হতে পারে। Test product শরীরে পর্যাপ্তভাবে তুলনীয় exposure তৈরি করে কি না, তা যাচাই করে bioequivalence (BE) study।
+
+সংক্ষেপে: BE study-তে test product-কে regulator-স্বীকৃত reference product-এর সঙ্গে তুলনা করা হয়। Standard oral study-তে AUC ও Cmax সাধারণ measure; ফল statistical পদ্ধতিতে মূল্যায়ন করা হয়। এটি regulatory assessment-কে সহায়তা করে, কিন্তু quality, GMP বা stability requirement-এর বিকল্প নয়।
+
+### ১. Bioequivalence বলতে কী বোঝায়?
+
+Bioequivalence-এ test product (T) ও reference product (R) থেকে ওষুধ শরীরে প্রবেশের হার ও পরিমাণ তুলনা করা হয়। সাধারণত একই molar dose নিয়ন্ত্রিত শর্তে দেওয়া হয় এবং systemic medicine-এর ক্ষেত্রে plasma concentration মাপা হয়। Reference product হতে হবে সংশ্লিষ্ট regulator-এর কাছে গ্রহণযোগ্য; যেকোনো জনপ্রিয় brand নয়। WHO prequalification guidance-এ innovator product পাওয়া গেলে সেটিকে comparator হিসেবে অগ্রাধিকার দেওয়া হয়। [৫]
+চারটি কাছাকাছি পরিভাষার পার্থক্য |
+| পরিভাষা | অর্থ
+
+| Pharmaceutical equivalence | একই active substance, strength, dosage form ও route; তবে রং, চেহারা বা কিছু excipient ভিন্ন হতে পারে।
+
+| Bioavailability | Active substance কত দ্রুত ও কত পরিমাণে site of action বা systemic circulation-এ পৌঁছায়।
+
+| Bioequivalence | Test product-এর exposure measure reference product-এর তুলনায় গ্রহণযোগ্য কি না, তার মূল্যায়ন।
+
+| Therapeutic equivalence | অনুমোদিতভাবে ব্যবহার করলে clinical effect ও safety তুলনীয় হবে কি না—এটি আরও বিস্তৃত regulatory conclusion; quality-ও জরুরি।
+
+অতএব BE মানে দুই পণ্যের চেহারা বা inactive ingredient এক—এমন নয়। এটি শরীরে ওষুধের exposure তুলনা করে।
+
+### ২. Bioequivalence study কেন দরকার?
+
+Formulation ও manufacturing process disintegration, dissolution এবং absorption-কে প্রভাবিত করতে পারে। Assay-তে active ingredient ঠিক থাকলেও শরীরে performance তুলনীয় কি না, তা দেখাতে অতিরিক্ত প্রমাণ লাগতে পারে।
+
+অনেক generic medicine-এর ক্ষেত্রে BE study reference product-এর clinical evidence-কে test product-এর সঙ্গে যুক্ত করতে সাহায্য করে; প্রতিটি formulation-এর জন্য বড় clinical outcome programme পুনরায় করার প্রয়োজন কমায়। কিছু formulation বা process change-এর পরও BE evidence লাগতে পারে। তবে GMP, stability, impurity control বা batch-release testing-এর বিকল্প নয়।
+
+### ৩. AUC, Cmax ও Tmax কী মাপে?
+
+- AUC: concentration–time curve-এর নিচের ক্ষেত্রফল; মোট systemic exposure-এর ধারণা দেয়।
+- Cmax: মাপা সর্বোচ্চ concentration; peak exposure বোঝায়।
+- Tmax: peak-এ পৌঁছানোর সময়; দ্রুত onset গুরুত্বপূর্ণ হলে সহায়ক measure হতে পারে।
+
+অনেক immediate-release oral product-এর standard study-তে AUC ও Cmax প্রধান parameter; নির্দিষ্ট ওষুধ অনুযায়ী endpoint বদলাতে পারে। [২]
+
+### ৪. একটি সাধারণ study কীভাবে করা হয়?
+
+অনেক immediate-release oral medicine-এর প্রচলিত নকশা হলো randomized, single-dose, two-period, two-sequence crossover study। একদল প্রথমে test পরে reference (TR) পায়; অন্যদল reference পরে test (RT) পায়। একই অংশগ্রহণকারী দুই period-এ দুই পণ্যই গ্রহণ করেন, তাই নিজের সঙ্গে তুলনা করা যায়।
+
+Washout প্রথম dose-এর প্রভাব পরের period-এ যাওয়া কমায়। DGDA-এর প্রকাশিত GCP guideline-এ সাধারণভাবে অন্তত পাঁচটি elimination half-life-এর কথা বলা হয়েছে; তবে ওষুধ, metabolite ও pre-dose level বিবেচনা করে protocol নির্ধারণ করতে হয়। [১] [২]
+
+Fasting বা fed condition পণ্য ও guideline অনুযায়ী নির্ধারিত হয়; সব ক্ষেত্রে দুটোই লাগে না। নির্দিষ্ট সময়ে blood sample নিয়ে validated bioanalytical method-এ concentration মাপা হয়। নিরাপদ হলে সুস্থ প্রাপ্তবয়স্ক ব্যবহার করা হয়; ঝুঁকি থাকলে রোগী বা অন্য উপযুক্ত জনগোষ্ঠী লাগতে পারে। Ethics review, informed consent ও medical supervision জরুরি। [৭]
+
+### ৫. ৮০–১২৫% সীমার অর্থ কী?
+
+প্রচলিত assessment-এ log-transformed data থেকে test/reference geometric mean ratio এবং তার ৯০% confidence interval নির্ণয় করা হয়। অনেক standard immediate-release oral study-তে AUC ও Cmax-এর পুরো interval ৮০.০০–১২৫.০০% সীমার মধ্যে থাকতে হয়। শুধু point estimate সীমার মধ্যে থাকলেই যথেষ্ট নয়। [১] [২]
+
+এটি dose allowance নয়: ৮০–১২৫% মানে প্রতিটি ট্যাবলেটে labelled ingredient-এর ৮০–১২৫% থাকতে পারে—এমন নয়। এটি exposure ratio-এর statistical interval।
+
+এই সীমা সব dosage form-এর universal rule নয়। ICH M13A systemic circulation-এর জন্য immediate-release solid oral product নিয়ে। Narrow therapeutic index, highly variable, modified-release, locally acting, inhaled, topical বা complex product-এর আলাদা product-specific approach লাগতে পারে। [২] [৬]
+
+### ৬. কখন in-vivo study মওকুফ হতে পারে?
+
+Biowaiver হলো নির্দিষ্ট product category-তে অন্য প্রমাণ যথেষ্ট হওয়ায় regulator-এর in-vivo BE study না চাওয়ার সিদ্ধান্ত। BCS-based approach-এ কিছু immediate-release oral product solubility, permeability, dissolution এবং formulation/excipient-এর শর্ত পূরণ করলে বিবেচিত হতে পারে। WHO-এর ২০২৪ guideline eligible BCS category ও শর্ত বর্ণনা করে; যথেষ্ট প্রমাণ আছে কি না regulator সিদ্ধান্ত নেয়। [৪]
+
+এতে pharmaceutical quality, GMP, dissolution, stability বা documentation-এর requirement বাদ যায় না।
+
+### ৭. বাংলাদেশে DGDA-এর প্রেক্ষাপট
+
+DGDA-এর প্রকাশিত Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02 (কার্যকর ডিসেম্বর ২০২৩), Annexure 3-এ BE study-এর requirement রয়েছে। এতে protocol ও ethics review, clinical unit/CRO approval pathway এবং test ও reference product-এর supporting information বর্ণিত হয়েছে। [১]
+
+Application information-এর মধ্যে reference product, test product-এর certificate of analysis, GMP ও stability document, excipient এবং safety overview থাকতে পারে। বিদেশ থেকে product বা comparator আনলে import permission প্রাসঙ্গিক হতে পারে। Sponsor-কে study শুরুর আগে সর্বশেষ DGDA checklist ও approval নিশ্চিত করতে হবে। WHO, ICH বা US FDA guidance technical reference—স্বয়ংক্রিয়ভাবে বাংলাদেশের আইন নয়।
+
+### ৮. BE result কী জানায়?
+
+সফল study পরীক্ষিত পণ্য ও শর্তে তুলনীয় exposure সমর্থন করে। এটি দুই পণ্যের inactive ingredient, চেহারা বা প্রতিটি রোগীর প্রতিক্রিয়া এক—এমন প্রমাণ নয়; সাধারণত এটি বড় clinical outcome trial-ও নয়।
+
+GMP, batch testing, stability, labelling এবং বাজার-পরবর্তী safety monitoring জরুরি থাকে। আরও জানতে পড়ুন Bioavailability, Generic Name vs Brand Name এবং Pharmacovigilance।
+
+#### মূল কথা
+
+- BE-তে test product-কে regulator-স্বীকৃত reference-এর সঙ্গে তুলনা করা হয়।
+- Standard oral study-তে AUC ও Cmax সাধারণ measure।
+- ৮০–১২৫% হলো exposure ratio-এর পুরো ৯০% confidence interval-এর সীমা, tablet content নয়।
+- Design ও acceptance criteria ওষুধভেদে বদলাতে পারে।
+- যোগ্য পণ্যের ক্ষেত্রে regulator biowaiver গ্রহণ করতে পারে।
+- BE কখনোই GMP, stability বা quality control-এর বিকল্প নয়।
+
+### সাধারণ প্রশ্ন
+
+#### Bioequivalence কি bioavailability-এরই আরেক নাম?
+
+না। Bioavailability ওষুধের exposure বোঝায়; bioequivalence test product-এর exposure-কে reference product-এর সঙ্গে তুলনা করে।
+
+#### ৮০–১২৫% বলতে কী বোঝায়?
+
+প্রচলিত study-তে test/reference geometric mean ratio-এর পুরো ৯০% confidence interval নির্ধারিত সীমার মধ্যে থাকতে হয়।
+
+#### Crossover design কেন ব্যবহার করা হয়?
+
+একই অংশগ্রহণকারী আলাদা period-এ দুই পণ্যই গ্রহণ করেন, ফলে একই ব্যক্তির মধ্যে তুলনা করা যায়।
+
+#### সব study কি সুস্থ স্বেচ্ছাসেবীর ওপর হয়?
+
+ঝুঁকি গ্রহণযোগ্য হলে হয়; ঝুঁকি বা পণ্যের বৈশিষ্ট্য অনুযায়ী রোগী বা অন্য উপযুক্ত জনগোষ্ঠী লাগতে পারে।
+
+#### প্রতিটি generic-এর জন্য কি in-vivo study দরকার?
+
+না। নির্দিষ্ট শর্ত পূরণ করলে কিছু পণ্য biowaiver-এর জন্য বিবেচিত হতে পারে; regulator সিদ্ধান্ত নেয়।
+
+#### সব ক্ষেত্রে fasting ও fed—দুই study লাগে?
+
+না। পণ্য, labelling, নিরাপত্তা ও প্রযোজ্য guideline অনুযায়ী condition নির্ধারিত হয়।
+
+#### Study সফল হলে কি দুই পণ্য সম্পূর্ণ একই প্রমাণিত হয়?
+
+না। এটি পরীক্ষিত শর্তে তুলনীয় exposure সমর্থন করে; GMP, stability ও অন্যান্য quality requirement-এর বিকল্প নয়।
+
+### তথ্যসূত্র
+
+- DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF।
+
+- ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline।
+
+- WHO. TRS 1052, Annex 8: Multisource products and interchangeability (2024). WHO publication।
+
+- WHO. TRS 1052, Annex 7: BCS-based biowaivers (2024). WHO publication।
+
+- WHO Prequalification Team. Bioequivalence and comparator guidance. Guidance page।
+
+- US FDA. Pharmacokinetic Bioequivalence Studies for ANDA Submissions, final guidance (May 2026; US-specific). FDA guidance।
+
+- WHO. TRS 1060, Annex 6: Bioanalytical method validation and study sample analysis (2025). WHO guideline।
+
+বৈজ্ঞানিক ও নিয়ন্ত্রক তথ্যসূত্র ২৯ নভেম্বর ২০২৬ তারিখে যাচাই করা হয়েছে। নির্দিষ্ট পণ্য ও দেশের জন্য সর্বশেষ guideline অনুসরণ করুন।
+শিক্ষামূলক সতর্কতা: এটি সাধারণ pharmaceutical education; আইনি মতামত, regulatory submission checklist বা প্রেসক্রিপশনের ওষুধ পরিবর্তনের পরামর্শ নয়।
+
+### লেখক পরিচিতি
+
+সায়েদুল আবরার বাংলাদেশের একজন ফার্মাসিস্ট ও pharmaceutical product professional; তিনি ওষুধ, pharmacology ও pharmaceutical quality নিয়ে লেখেন।লেখকের প্রোফাইল
+
+### সম্পর্কিত লেখা
+
+- Bioavailability
+- Generic Name vs Brand Name
+- Clinical Trial Phases Explained
+
+---
+
+### Bioequivalence Studies: How Are Generic Medicines Compared?
+URL: https://sayedulabrar.site/blog/bioequivalence-studies-how-generic-medicines-compared/ · Language: English · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
+Summary: Learn how bioequivalence studies compare generic medicines using AUC, Cmax, crossover design, the 80–125% confidence interval, biowaivers and Bangladesh DGDA guidance.
+
+Englishবাংলা
+
+By Sayedul Abrar · Pharmacist · Published 29 November 2026 · 9 min read
+
+A generic medicine can contain the same active ingredient and strength as a reference product, yet its formulation may affect how the drug is released and absorbed. A bioequivalence (BE) study checks whether the test product delivers a sufficiently similar level of drug exposure.
+
+In brief: A BE study compares a test product with a regulator-accepted reference product. AUC and Cmax are common measures in standard oral studies; the results are assessed statistically. Bioequivalence supports a regulatory decision but does not replace quality, GMP or stability requirements.
+
+### 1. What does bioequivalence mean?
+
+Bioequivalence compares the rate and extent of absorption from a test product (T) and a reference product (R), given at the same molar dose under controlled conditions. For many systemic medicines, drug concentrations are measured in plasma. The reference must be accepted under the relevant regulator's rules; it is not simply any popular brand. WHO prequalification guidance generally favours the innovator product when it is available. [5]
+Four terms with different meanings |
+| Term | Meaning
+
+| Pharmaceutical equivalence | Same active substance, strength, dosage form and route, with applicable quality standards; appearance or some excipients may differ.
+
+| Bioavailability | The rate and extent at which an active substance becomes available at its site of action or reaches systemic circulation.
+
+| Bioequivalence | Evidence that the test product's relevant exposure measures are sufficiently close to those of the reference product.
+
+| Therapeutic equivalence | A broader regulatory conclusion about expected clinical effect and safety when products are used as labelled; quality and other requirements also matter.
+
+BE does not mean that two products look alike or have identical inactive ingredients. It answers a narrower question: is drug exposure from the test formulation comparable to the reference?
+
+### 2. Why are studies needed?
+
+Formulation ingredients and manufacturing processes can affect disintegration, dissolution and absorption. A product may meet its assay specification yet still need evidence that its in-vivo performance is comparable to the reference.
+
+For many generic medicines, BE helps bridge the clinical evidence for the reference product to the test product without repeating a large clinical-outcome programme for every formulation. It may also support certain formulation or process changes. It never replaces GMP, stability, impurity control or batch-release testing.
+
+### 3. What do AUC, Cmax and Tmax measure?
+
+- AUC: area under the concentration–time curve; an estimate of total systemic exposure.
+
+- Cmax: the highest measured concentration; a measure of peak exposure.
+
+- Tmax: the time at which the peak occurs; often supportive, but relevant when early exposure matters.
+
+For many immediate-release oral products, AUC and Cmax are the main pharmacokinetic parameters. The endpoints and sampling schedule must still fit the medicine. [2]
+
+### 4. How is a typical study designed?
+
+A common design for an immediate-release oral medicine is a randomized, single-dose, two-period, two-sequence crossover study. One group receives test then reference (TR); another receives reference then test (RT). Each participant receives both products in separate periods, enabling a within-person comparison.
+
+A washout prevents the first dose from materially affecting the next period. DGDA's published GCP guideline describes at least five elimination half-lives as a general approach, but the protocol must consider the drug, metabolites and pre-dose levels. Long half-life medicines may need another design. [1] [2]
+
+Fasting and/or fed conditions depend on the product, labelling, safety and guidance; both are not automatically required. Timed blood samples are analysed with a validated bioanalytical method. Healthy adults are common when ethically acceptable; patients may be needed when exposure in healthy volunteers would be unsafe. Ethics review, informed consent and medical oversight are essential. [7]
+
+### 5. What does the 80–125% interval mean?
+
+In a conventional assessment, log-transformed pharmacokinetic data are used to estimate the test/reference geometric mean ratio and its 90% confidence interval. For many standard immediate-release oral studies, the entire interval for AUC and Cmax must lie within 80.00–125.00%. The point estimate alone is not enough. [1] [2]
+
+Not a dose allowance: 80–125% does not mean that each tablet may contain 80–125% of its labelled ingredient or that a generic dose can be 20% lower. It is a statistical interval for the exposure ratio.
+
+It is not a universal rule for every dosage form. ICH M13A covers immediate-release solid oral products for systemic circulation. Narrow therapeutic index medicines, highly variable drugs, modified-release, locally acting, inhaled, topical and complex products may need other product-specific approaches. [2] [6]
+
+### 6. When can an in-vivo study be waived?
+
+A biowaiver is a regulator-accepted decision that other evidence is sufficient for a defined product category. Under a BCS-based approach, certain immediate-release oral products may qualify when solubility, permeability, dissolution and formulation/excipient criteria are met. WHO's 2024 guidance describes eligible BCS categories and conditions; the regulator decides whether the evidence is adequate. [4]
+
+It does not waive pharmaceutical quality, GMP, dissolution, stability or documentation requirements.
+
+### 7. Bangladesh DGDA context
+
+DGDA's public Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02 (effective December 2023), includes BE requirements in Annexure 3. It describes protocol and ethics review, the clinical unit/CRO approval pathway and supporting information for test and reference products. [1]
+
+The application information includes reference-product details, test-product certificate of analysis, GMP and stability documents, excipient information and a safety overview; import permission may be relevant for products sourced abroad. Sponsors should check the latest DGDA checklist and obtain required approvals before starting. WHO, ICH and US FDA guidance are technical references, not automatically Bangladesh law.
+
+### 8. What can a BE result tell you?
+
+A passing study supports comparable exposure for the specific products and conditions tested. It does not prove identical excipients, appearance or response in every patient, and it is not usually a large clinical-outcome trial.
+
+GMP, batch testing, stability, labelling and post-marketing safety monitoring remain essential. For more context, read Bioavailability, Generic Name vs Brand Name and Pharmacovigilance.
+
+#### Key takeaways
+
+- BE compares a test product with an accepted reference.
+- AUC and Cmax are common primary measures in standard oral studies.
+- 80–125% applies to the full 90% confidence interval for exposure—not tablet content.
+- Design, study conditions and acceptance criteria depend on the medicine.
+- Biowaivers are possible only for eligible products accepted by the regulator.
+- BE complements; it does not replace GMP, stability or quality control.
+
+### Frequently asked questions
+
+#### Is bioequivalence the same as bioavailability?
+
+No. Bioavailability describes drug exposure; bioequivalence compares a test product's exposure with that of a reference product.
+
+#### What does 80–125% mean?
+
+The full 90% confidence interval for the test/reference geometric mean ratio of the relevant measures must fit within the prespecified limits in a conventional study.
+
+#### Why use a crossover design?
+
+The same participant receives both products in separate periods, allowing a within-person comparison.
+
+#### Are healthy volunteers always used?
+
+They are common when ethically acceptable; patients or another justified population may be needed when risk or product characteristics require it.
+
+#### Does every generic need an in-vivo study?
+
+No. Some products may qualify for a defined biowaiver if the regulator accepts the supporting evidence.
+
+#### Are fasting and fed studies both required?
+
+Not always; the required condition depends on the product, its labelling, safety and regulatory guidance.
+
+#### Does a passing study prove two products are identical?
+
+No. It supports comparable exposure under the tested conditions and does not replace GMP, stability or other quality requirements.
+
+### References and further reading
+
+- DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF.
+
+- ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline.
+
+- WHO. TRS 1052, Annex 8: Multisource products and interchangeability (2024). WHO publication.
+
+- WHO. TRS 1052, Annex 7: BCS-based biowaivers (2024). WHO publication.
+
+- WHO Prequalification Team. Bioequivalence and comparator guidance. Guidance page.
+
+- US FDA. Pharmacokinetic Bioequivalence Studies for ANDA Submissions, final guidance (May 2026; US-specific). FDA guidance.
+
+- WHO. TRS 1060, Annex 6: Bioanalytical method validation and study sample analysis (2025). WHO guideline.
+
+Scientific and regulatory references checked on 29 November 2026. Always verify the current guidance for the product and jurisdiction.
+Educational disclaimer: This article is general pharmaceutical education, not legal advice, a regulatory submission checklist or advice to switch a prescribed medicine.
+
+### About the author
+
+Sayedul Abrar is a pharmacist and pharmaceutical product professional in Bangladesh who writes about medicines, pharmacology and pharmaceutical quality.Read author profile
+
+### Related reading
+
+- Bioavailability
+- Generic Name vs Brand Name
+- Clinical Trial Phases Explained
+
+---
+
 ### ওষুধ কখন কাজ শুরু করে, কখন থামে? অনসেট, পিক ও ডিউরেশন
 URL: https://sayedulabrar.site/blog/onset-peak-duration-of-drug-action-bangla/ · Language: Bangla · Published: 2026-11-28T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ওষুধ কাজ করতে কতক্ষণ লাগে? অনসেট, পিক ও ডিউরেশন সহজ ভাষায়, থেরাপিউটিক উইন্ডো, আর ধীরে কাজ করলে কেন ডোজ দ্বিগুণ করবেন না।
