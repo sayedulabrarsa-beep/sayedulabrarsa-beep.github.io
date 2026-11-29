@@ -13,6 +13,19 @@
   "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp"
  },
  {
+  "slug": "how-to-read-medical-research-paper",
+  "date": "2026-11-29",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "How to Read a Medical Research Paper: A Practical Beginner’s Guide",
+  "title_bn": "মেডিকেল রিসার্চ পেপার কীভাবে পড়বেন? নতুনদের জন্য ব্যবহারিক গাইড",
+  "desc_en": "Learn how to read a medical research paper step by step: study design, methods, results,…",
+  "desc_bn": "মেডিকেল রিসার্চ পেপার পড়ার ব্যবহারিক গাইড: study design, methods, results, confidence…",
+  "url_en": "/blog/how-to-read-medical-research-paper/",
+  "url_bn": "/blog/how-to-read-medical-research-paper-bangla/",
+  "img": "/assets/img/blog/read-medical-research/research-paper-cover-en.svg"
+ },
+ {
   "slug": "bioequivalence-studies-how-generic-medicines-compared",
   "date": "2026-11-29",
   "tag_en": "Research & Clinical Science",
