@@ -214,5 +214,14 @@
     "desc_en": "A practical explanation of test-versus-reference studies, AUC, Cmax, crossover design, the 80–125% confidence-interval rule and Bangladesh DGDA context.",
     "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
     "img": "/assets/img/blog/bioequivalence/bioequivalence-cover.svg"
+  },
+  "how-to-read-medical-research-paper": {
+    "tag_en": "Research & Clinical Science",
+    "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+    "title_en": "How to Read a Medical Research Paper: A Practical Beginner’s Guide",
+    "title_bn": "মেডিকেল রিসার্চ পেপার কীভাবে পড়বেন? নতুনদের জন্য ব্যবহারিক গাইড",
+    "desc_en": "A practical guide to study design, methods, results, bias and evidence quality.",
+    "desc_bn": "Study design, methods, ফলাফল, bias ও evidence quality বুঝে medical research paper পড়ার সহজ গাইড।",
+    "img": "/assets/img/blog/read-medical-research/research-paper-cover-en.svg"
   }
 }
