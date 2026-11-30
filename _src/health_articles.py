@@ -31,7 +31,8 @@ STYLE = ('<style id="ht-article-style">.article-content .faq details{border:1px 
          '.article-content .steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:#174f52;color:#fff;font-weight:700;display:grid;place-items:center}'
          '.article-content .references li{margin:6px 0}'
          'html[data-theme="dark"] .article-content .story,html[data-theme="dark"] .article-content .doctor-box{background:#1d2a2d;color:#e8efec}'
-         'html[data-theme="dark"] .article-content .doctor-box h2{color:#f0a37c}</style>')
+         'html[data-theme="dark"] .article-content .doctor-box h2{color:#f0a37c}</style>'
+         '<script>addEventListener("DOMContentLoaded",function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll(".ht-anim video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true})})</script>')
 
 
 def txt(h):
@@ -66,11 +67,18 @@ def fig(a, key, bn, hero=False):
 
 
 def illus_fig(a, it, bn):
-    _, f, w, h, alt, alt_bn, cap, cap_bn = it
-    src = f'/assets/img/health/{a["slug"]}/{f}.webp?v=1'
+    _, f, w, h, alt, alt_bn, cap, cap_bn = it[:8]
+    poster = it[8] if len(it) > 8 else None
+    d = f'/assets/img/health/{a["slug"]}/'
+    a_txt = esc(alt_bn if bn else alt)
+    if poster:  # short silent looping video, plays like a GIF; pauses for reduced-motion users
+        return (f'<figure class="hero-visual ht-anim"><video src="{d}{f}.mp4?v=1" poster="{d}{poster}.webp?v=1" width="{w}" height="{h}" '
+                f'autoplay muted loop playsinline preload="metadata" aria-label="{a_txt}" style="width:100%;height:auto;border-radius:16px;display:block"></video>'
+                f'<figcaption class="caption">{cap_bn if bn else cap}</figcaption></figure>')
+    src = f'{d}{f}.webp?v=1'
     tip = "বড় করে দেখতে ছবিতে চাপুন।" if bn else "Tap the image to view it full size."
     return (f'<figure class="hero-visual"><a href="{src}" target="_blank" rel="noopener" aria-label="{esc(tip)}">'
-            f'<img src="{src}" alt="{esc(alt_bn if bn else alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
+            f'<img src="{src}" alt="{a_txt}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
             f'<figcaption class="caption">{cap_bn if bn else cap} {tip}</figcaption></figure>')
 
 
@@ -139,7 +147,7 @@ def build(a, L, all_articles):
     main_html = body(a, L)
     imgs = [cover, f'{base}{a["img"]["takeaways"]["file"]}{"-bn" if bn else ""}.webp']
     from health_illus import ILLUS
-    imgs += [f'{base}{it[1]}.webp' for it in ILLUS.get(slug, [])]
+    imgs += [f'{base}{it[8] if len(it) > 8 else it[1]}.webp' for it in ILLUS.get(slug, [])]
     blog = {"@context": "https://schema.org", "@type": "BlogPosting", "@id": full + "#article", "headline": c["short"], "alternativeHeadline": c["h1"],
             "description": c["desc"], "inLanguage": "bn-BD" if bn else "en-BD", "articleSection": "Health Tips", "datePublished": a["date"], "dateModified": a["date"],
             "image": imgs, "thumbnailUrl": cover,
