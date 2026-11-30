@@ -1,4 +1,13 @@
 {
+  "dgda-bioequivalence-notice-2026-explained": {
+      "tag_en": "Regulatory News",
+      "tag_bn": "নিয়ন্ত্রক সংবাদ",
+      "title_en": "DGDA Bioequivalence Notice 2026: What It Says and What Comes Next",
+      "title_bn": "DGDA-র নতুন বিজ্ঞপ্তি: বায়োইকুইভ্যালেন্স স্টাডি এখন বাধ্যতামূলক—কী বলা হয়েছে, সামনে কী?",
+      "desc_en": "DGDA’s 29 Nov 2026 notice makes BE study reports mandatory for new molecules and generic products. What it requires, what it leaves open and what may come next.",
+      "desc_bn": "২৯ নভেম্বর ২০২৬-এর DGDA বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study report বাধ্যতামূলক। কী বলা হয়েছে, কী বাকি, সামনে কী হতে পারে।",
+      "img": "/assets/img/blog/dgda-be-notice/dn-card.webp"
+  },
   "drug-vs-medicine": {
     "tag_en": "Pharmacy basics",
     "tag_bn": "ফার্মেসি বেসিক",
