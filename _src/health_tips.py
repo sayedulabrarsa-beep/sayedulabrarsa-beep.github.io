@@ -100,6 +100,7 @@ def main():
     n = len(cards)
     ht = re.sub(r"<!--HT-CARDS-->.*?<!--/HT-CARDS-->", lambda m: "<!--HT-CARDS-->" + "".join(cards) + "<!--/HT-CARDS-->", ht, flags=re.S)
     ht = re.sub(r"(<!--HT-N-->)\d+(<!--/HT-N-->)", lambda m: m.group(1) + str(n) + m.group(2), ht)
+    ht = re.sub(r"(<!--HT-N2-->)\d+(<!--/HT-N2-->)", lambda m: m.group(1) + str(n) + m.group(2), ht)
 
     def fix_ld(m):
         if '"ItemList"' not in m.group(2):

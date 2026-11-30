@@ -150,7 +150,7 @@ def build(a, L, all_articles):
     head = head.replace("</head>", STYLE + "</head>", 1)
     sw = ('<nav class="lang-switch" aria-label="Language">'
           f'<a{"" if bn else " class=\"active\""} href="{en_url}" lang="en">English</a><a{" class=\"active\"" if bn else ""} href="{bn_url}" lang="bn">বাংলা</a></nav>')
-    by = (f'লিখেছেন <a href="/about/" rel="author">Sayedul Abrar</a>, ফার্মাসিস্ট · প্রকাশিত <time datetime="{a["date"]}">{date_txt}</time>' if bn else
+    by = (f'লিখেছেন <a href="/about/" rel="author">সাইয়্যেদুল আবরার</a>, ফার্মাসিস্ট · প্রকাশিত <time datetime="{a["date"]}">{date_txt}</time>' if bn else
           f'By <a href="/about/" rel="author">Sayedul Abrar</a>, pharmacist · Published <time datetime="{a["date"]}">{date_txt}</time>')
     mins = str(a["mins"]).translate(BN_DIGITS) if bn else str(a["mins"])
     eyebrow = f'HEALTH TIPS · {c["tag"]} · {mins} {"মিনিটে পড়ুন" if bn else "MIN READ"}'
