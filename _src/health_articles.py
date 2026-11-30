@@ -64,7 +64,7 @@ def ol_steps(items):
 
 def fig(a, key, bn, hero=False):
     img = a["img"][key]
-    src = f'/assets/img/health/{a["slug"]}/{img["file"]}{"-bn" if bn else ""}.webp?v=1'
+    src = f'/assets/img/health/{a["slug"]}/{img["file"]}{"-bn" if bn else ""}.webp?v={img.get("v", 1)}'
     alt = img["alt_bn" if bn else "alt"]
     cap = img["cap_bn" if bn else "cap"]
     load = 'fetchpriority="high"' if hero else 'loading="lazy"'
