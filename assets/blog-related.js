@@ -17,7 +17,7 @@
     card.insertBefore(img,card.firstChild);
   });
   if(document.querySelector('.ae-band'))return;
-  var V='ae12-20261123';
+  var V='ae13-20261130';
   if(!document.querySelector('link[data-ae-style]')){
     var l=document.createElement('link');l.rel='stylesheet';l.href='/assets/article-end.css?v='+V;
     l.setAttribute('data-ae-style','');document.head.appendChild(l);
@@ -72,21 +72,71 @@
   var slug=location.pathname.replace(/\/$/,'').split('/').filter(Boolean).pop()||'';
   slug=slug.replace(/-bangla$/,'');
   var A0=A;
+  function rail(track,inner){
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pos=1,last=0,hover=false,focus=false,down=false,drag=false,sx=0,sl=0,userAt=-1e9,setAt=0;
+    function half(){var g=parseFloat(getComputedStyle(inner).columnGap)||0;return (inner.scrollWidth+g)/2}
+    function wrapPos(){var h=half();if(h<=track.clientWidth)return;
+      if(track.scrollLeft>=h){track.scrollLeft-=h}else if(track.scrollLeft<1){track.scrollLeft+=h}}
+    track.scrollLeft=1;
+    track.addEventListener('scroll',function(){
+      if(Math.abs(track.scrollLeft-setAt)>2)userAt=performance.now();
+      wrapPos();
+    },{passive:true});
+    track.addEventListener('mouseenter',function(){hover=true});
+    track.addEventListener('mouseleave',function(){hover=false});
+    track.addEventListener('focusin',function(){focus=true});
+    track.addEventListener('focusout',function(){focus=false});
+    track.addEventListener('touchstart',function(){down=true;userAt=performance.now()},{passive:true});
+    ['touchend','touchcancel'].forEach(function(n){track.addEventListener(n,function(){down=false;userAt=performance.now()},{passive:true})});
+    /* mouse / pen: drag to move */
+    track.addEventListener('pointerdown',function(e){
+      if(e.pointerType==='touch'||e.button!==0)return;
+      down=true;drag=false;sx=e.clientX;sl=track.scrollLeft;
+    });
+    window.addEventListener('pointermove',function(e){
+      if(!down||e.pointerType==='touch')return;
+      var dx=e.clientX-sx;
+      if(!drag&&Math.abs(dx)>5){drag=true;track.classList.add('ae-drag')}
+      if(drag){track.scrollLeft=sl-dx;userAt=performance.now();if(track.scrollLeft>=half()-1||track.scrollLeft<1){wrapPos();sx=e.clientX;sl=track.scrollLeft}}
+    });
+    window.addEventListener('pointerup',function(e){
+      if(e.pointerType==='touch')return;
+      if(down){down=false;userAt=performance.now();setTimeout(function(){drag=false;track.classList.remove('ae-drag')},0)}
+    });
+    track.addEventListener('click',function(e){if(drag){e.preventDefault();e.stopPropagation()}},true);
+    track.addEventListener('dragstart',function(e){e.preventDefault()});
+    if(reduce)return;
+    function step(t){
+      var dt=last?Math.min(t-last,60):0;last=t;
+      var paused=hover||focus||down||document.hidden||(t-userAt<1600);
+      if(paused){pos=track.scrollLeft}
+      else{pos+=dt*0.03;track.scrollLeft=pos;setAt=track.scrollLeft;
+        var h=half();if(h>track.clientWidth&&pos>=h){pos-=h;track.scrollLeft=pos;setAt=track.scrollLeft}}
+      requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
   function start(LIST){
   var A={},ORDER=[];
   if(LIST&&LIST.length){
-    LIST.forEach(function(x){A[x.slug]=[x.tag_en,x.tag_bn,x.title_en,x.title_bn,x.desc_en,x.desc_bn,x.url_en,x.url_bn,x.img];ORDER.push(x.slug)});
+    LIST.forEach(function(x){A[x.slug]=[x.tag_en,x.tag_bn,x.title_en,x.title_bn,x.desc_en,x.desc_bn,x.url_en,x.url_bn,x.img,x.img_bn||''];ORDER.push(x.slug)});
   }else{A=A0;ORDER=Object.keys(A0)}
   if(!A[slug]||document.querySelector('.ae-band'))return;
   /* Section 1 "Related articles": up to 5 hand-picked / same-topic / newest articles (static grid).
      Section 2 "Continue with these articles": every other article, moving slowly right to left. */
+  /* Health Tips articles only suggest Health Tips; Pharma Blog articles only suggest Pharma Blog. */
+  function isHT(k){return A[k]&&A[k][0]==='Health Tips'}
+  var HT=isHT(slug);
+  ORDER=ORDER.filter(function(k){return isHT(k)===HT});
   var me=A[slug],rel=[];
-  function add(k){if(k!==slug&&A[k]&&rel.indexOf(k)<0&&rel.length<5)rel.push(k)}
+  function add(k){if(k!==slug&&A[k]&&isHT(k)===HT&&rel.indexOf(k)<0&&rel.length<5)rel.push(k)}
   (R[slug]||[]).forEach(add);
   ORDER.forEach(function(k){if(A[k][0]===me[0])add(k)});
   ORDER.forEach(add);
   var more=ORDER.filter(function(k){return k!==slug&&k!=='how-do-medicines-work-in-the-body'&&rel.indexOf(k)<0});
   if(more.length<4)more=ORDER.filter(function(k){return k!==slug});
+  if(more.length<2)more=ORDER.filter(function(k){return k!==slug});
   var paneBn=document.getElementById('pane-bn');
   var htmlBn=document.documentElement.lang==='bn';
   function isBn(){return paneBn?!paneBn.hidden:htmlBn}
@@ -100,7 +150,7 @@
   var eyebrow=el('p','ae-eyebrow');
   var h2=el('h2','ae-title');h2.id='ae-title';
   head.append(eyebrow,h2);
-  var all=el('a','ae-all');all.href='/blog/';
+  var all=el('a','ae-all');all.href=HT?'/health-tips/':'/blog/';
   head.appendChild(all);
   var cards=[];
   function card(k,box,clone){
@@ -108,7 +158,7 @@
     var c=el('a','ae-card');
     if(clone){c.setAttribute('aria-hidden','true');c.tabIndex=-1}
     var fig=el('span','ae-fig');
-    var im=el('img');im.src=a[8];im.loading='lazy';im.decoding='async';im.width=750;im.height=422;im.alt=a[2];im.addEventListener('error',function(){if(!im.dataset.fallbackTried){im.dataset.fallbackTried='1';im.src=im.src.replace(/-w750(?=\\.(?:webp|jpg)$)/,'');}}, {once:true});
+    var im=el('img');im.src=a[8];im.loading='lazy';im.decoding='async';im.width=750;im.height=422;im.alt=a[2];im.draggable=false;im.addEventListener('error',function(){if(!im.dataset.fallbackTried){im.dataset.fallbackTried='1';im.src=im.src.replace(/-w750(?=\\.(?:webp|jpg)$)/,'');}}, {once:true});
     fig.appendChild(im);
     var tag=el('small'),t=el('strong'),d=el('em'),go=el('b','ae-go');
     var body=el('span','ae-body');body.append(tag,t,d,go);
@@ -120,19 +170,14 @@
   var head2=el('div','ae-head ae-head2');
   var eyebrow2=el('p','ae-eyebrow'),h2b=el('h2','ae-title ae-title2');h2b.id='ae-title2';
   head2.append(eyebrow2,h2b);
-  var track=el('div','ae-track ae-mq');
+  /* "Continue with these articles": a rail that drifts right to left and can be dragged or swiped by hand. */
+  var track=el('div','ae-rail');
   track.setAttribute('aria-labelledby','ae-title2');
-  var inner=el('div','ae-mq-in');track.appendChild(inner);
-  /* Keep the original animated horizontal article rail; duplicate cards for a seamless loop. */
+  var inner=el('div','ae-rail-in');track.appendChild(inner);
   more.forEach(function(k){card(k,inner)});
-  track.classList.add('ae-run');
-  track.style.setProperty('--ae-dur',Math.max(42,more.length*6)+'s');
   track.setAttribute('tabindex','0');
   track.setAttribute('role','region');
-  track.setAttribute('aria-label','More articles. Swipe or scroll horizontally to browse.');
-  /* Do not intercept card clicks: native anchor navigation must always work. */
-  track.addEventListener('touchstart',function(){track.classList.add('ae-hold');},{passive:true});
-  ['touchend','touchcancel'].forEach(function(n){track.addEventListener(n,function(){setTimeout(function(){track.classList.remove('ae-hold');},1200);},{passive:true});});
+  track.setAttribute('aria-label','More articles. Drag or swipe to browse.');
   wrap.append(head,grid,head2,track);
 
   /* the plain-HTML link list is for search engines and no-JS readers; the band replaces it */
@@ -164,11 +209,12 @@
     h2.textContent=bn?'সম্পর্কিত আর্টিকেল':'Related articles';
     eyebrow2.textContent=bn?'পরবর্তী পাঠ':'KEEP LEARNING';
     h2b.textContent=bn?'এবার এগুলোও পড়ুন':'Continue with these articles';
-    all.textContent=bn?'সব আর্টিকেল ↗':'All articles ↗';
+    all.textContent=HT?(bn?'সব স্বাস্থ্য টিপস ↗':'All health tips ↗'):(bn?'সব আর্টিকেল ↗':'All articles ↗');
     cards.forEach(function(x){
       var a=x.a;
       x.c.href=bn?a[7]:a[6];
       x.im.alt=bn?a[3]:a[2];
+      var src=(bn&&a[9])?a[9]:a[8];if(x.im.getAttribute('src')!==src)x.im.src=src;
       x.tag.textContent=bn?a[1]:a[0];
       x.t.textContent=bn?a[3]:a[2];
       x.d.textContent=bn?a[5]:a[4];
@@ -196,6 +242,7 @@
     clone.querySelectorAll('a,button,[tabindex]').forEach(function(el){el.tabIndex=-1});
     inner.appendChild(clone);
   });
+  rail(track,inner);
   var foot=document.querySelector('body > footer');if(foot)document.body.insertBefore(band,foot);else document.body.appendChild(band);
   if(paneBn&&window.MutationObserver){
     new MutationObserver(render).observe(paneBn,{attributes:true,attributeFilter:['hidden']});

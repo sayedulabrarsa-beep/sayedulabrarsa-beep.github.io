@@ -162,7 +162,7 @@ def build(a, L, all_articles):
     out = head + main + tail
     for part in (head, tail):
         assert TPL not in part, "template slug leaked: " + part[part.index(TPL)-200:part.index(TPL)+50]
-    out = re.sub(r"/assets/blog-related\.js\?v=[^\"]*", "/assets/blog-related.js?v=ae12-20261123", out)
+    out = re.sub(r"/assets/blog-related\.js\?v=[^\"]*", "/assets/blog-related.js?v=ae13-20261130", out)
     dd = R / "blog" / (slug + ("-bangla" if bn else "")); dd.mkdir(exist_ok=True)
     (dd / "index.html").write_text(out, encoding="utf-8")
     return blog["wordCount"]

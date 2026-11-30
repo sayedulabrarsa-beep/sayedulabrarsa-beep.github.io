@@ -11,7 +11,7 @@ Run from anywhere: python3 _src/article_index.py   (safe to re-run)
 """
 import html, json, pathlib, re
 
-RELATED_V = "ae12-20261123"  # keep in sync with assets/blog-related.js
+RELATED_V = "ae13-20261130"  # keep in sync with assets/blog-related.js
 
 R = pathlib.Path(__file__).resolve().parent.parent
 CUR = json.loads((R / "_src/data/articles.json").read_text(encoding="utf-8"))
@@ -91,6 +91,7 @@ for d in sorted((R / "blog").iterdir()):
         "url_en": f"/blog/{slug}/",
         "url_bn": f"/blog/{slug}-bangla/" if bn_s else (f"/blog/{slug}/#bn" if 'id="pane-bn"' in s else f"/blog/{slug}/"),
         "img": c.get("img") or local_img(meta(s, "og:image")),
+        "img_bn": (local_img(meta(bn_s, "og:image")) if bn_s else "") if slug in HT else "",
     })
 
 arts.sort(key=lambda a: (a["date"], a["slug"]), reverse=True)

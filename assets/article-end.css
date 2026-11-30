@@ -129,3 +129,27 @@ main .author-card{display:flex;align-items:center;gap:16px}
 main .author-card>div{min-width:0;flex:1}
 main .author-card .author-avatar{display:block;flex:0 0 76px;width:76px;height:76px;max-width:76px;border-radius:50%;object-fit:cover}
 @media(max-width:600px){main .author-card{gap:12px}main .author-card .author-avatar{flex-basis:60px;width:60px;height:60px;max-width:60px}}
+
+/* ae13 — "Continue with these articles" rail: drifts right to left, drag or swipe by hand, compact cards */
+.ae-rail{display:block;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin:0 -8px;padding:4px 8px 14px;cursor:grab;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-behavior:auto}
+.ae-rail::-webkit-scrollbar{display:none;width:0;height:0}
+.ae-rail.ae-drag{cursor:grabbing;user-select:none;-webkit-user-select:none}
+.ae-rail.ae-drag .ae-card{pointer-events:none}
+.ae-rail-in{display:flex;gap:14px;width:max-content}
+.ae-rail .ae-card{flex:0 0 220px;width:220px;border-radius:14px;box-shadow:0 6px 16px rgba(90,70,30,.10)}
+.ae-rail .ae-card:hover,.ae-rail .ae-card:focus-visible{transform:translateY(-3px)}
+.ae-rail .ae-fig{aspect-ratio:16/9}
+.ae-rail .ae-body{padding:10px 12px 12px;gap:4px}
+.ae-rail .ae-body small{font-size:9.5px;letter-spacing:.1em}
+.ae-rail .ae-body strong{font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ae-rail .ae-body em{font-size:12px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ae-rail .ae-go{font-size:12.5px;margin-top:auto}
+@media(max-width:700px){
+ .ae-rail{margin:0 -16px;padding:4px 16px 12px}
+ .ae-rail-in{gap:12px}
+ .ae-rail .ae-card{flex:0 0 calc((100vw - 44px)/2);width:calc((100vw - 44px)/2)}
+ .ae-rail .ae-body{padding:8px 10px 10px;gap:3px}
+ .ae-rail .ae-body strong{font-size:13px}
+ .ae-rail .ae-body em{display:none}
+ .ae-rail .ae-go{font-size:12px}
+}

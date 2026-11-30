@@ -10,7 +10,8 @@
   "desc_bn": "সহজ ভাষায় শীতে ত্বকের যত্ন: শুষ্ক ত্বক, ফাটা ঠোঁট ও গোড়ালি, খোসপাঁচড়া আর শুষ্কতার চুলকানির…",
   "url_en": "/blog/winter-dry-skin-cracked-lips-scabies/",
   "url_bn": "/blog/winter-dry-skin-cracked-lips-scabies-bangla/",
-  "img": "/assets/img/health/winter-dry-skin-cracked-lips-scabies/winter-dry-skin-cracked-lips-scabies-social.jpg"
+  "img": "/assets/img/health/winter-dry-skin-cracked-lips-scabies/winter-dry-skin-cracked-lips-scabies-social.jpg",
+  "img_bn": "/assets/img/health/winter-dry-skin-cracked-lips-scabies/winter-dry-skin-cracked-lips-scabies-social-bn.jpg"
  },
  {
   "slug": "relative-risk-vs-absolute-risk",
@@ -23,7 +24,8 @@
   "desc_bn": "Relative risk, absolute risk reduction ও NNT কীভাবে গবেষণার ফল বোঝায়—সহজ উদাহরণ ও সাধারণ ভুলসহ জানুন।",
   "url_en": "/blog/relative-risk-vs-absolute-risk/",
   "url_bn": "/blog/relative-risk-vs-absolute-risk-bangla/",
-  "img": "/assets/img/blog/relative-absolute-risk/rr-card.webp"
+  "img": "/assets/img/blog/relative-absolute-risk/rr-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "nipah-virus-raw-date-palm-sap-khejur-rosh",
@@ -36,7 +38,8 @@
   "desc_bn": "প্রতি শীতে কাঁচা খেজুরের রস কেন বাংলাদেশে নিপাহ ভাইরাস ছড়াতে পারে, লক্ষণগুলো কী, মানুষ থেকে…",
   "url_en": "/blog/nipah-virus-raw-date-palm-sap-khejur-rosh/",
   "url_bn": "/blog/nipah-virus-raw-date-palm-sap-khejur-rosh-bangla/",
-  "img": "/assets/img/health/nipah-virus-raw-date-palm-sap-khejur-rosh/nipah-virus-raw-date-palm-sap-khejur-rosh-social.jpg"
+  "img": "/assets/img/health/nipah-virus-raw-date-palm-sap-khejur-rosh/nipah-virus-raw-date-palm-sap-khejur-rosh-social.jpg",
+  "img_bn": "/assets/img/health/nipah-virus-raw-date-palm-sap-khejur-rosh/nipah-virus-raw-date-palm-sap-khejur-rosh-social-bn.jpg"
  },
  {
   "slug": "measles-symptoms-mr-vaccine-bangladesh",
@@ -49,7 +52,8 @@
   "desc_bn": "সহজ ভাষায় হাম: শুরুর লক্ষণ, র‍্যাশ, কীভাবে ছড়ায়, বাড়িতে যত্ন, খাবার নিয়ে ভুল ধারণা,…",
   "url_en": "/blog/measles-symptoms-mr-vaccine-bangladesh/",
   "url_bn": "/blog/measles-symptoms-mr-vaccine-bangladesh-bangla/",
-  "img": "/assets/img/health/measles-symptoms-mr-vaccine-bangladesh/measles-symptoms-mr-vaccine-bangladesh-social.jpg"
+  "img": "/assets/img/health/measles-symptoms-mr-vaccine-bangladesh/measles-symptoms-mr-vaccine-bangladesh-social.jpg",
+  "img_bn": "/assets/img/health/measles-symptoms-mr-vaccine-bangladesh/measles-symptoms-mr-vaccine-bangladesh-social-bn.jpg"
  },
  {
   "slug": "how-to-make-and-give-ors-correctly",
@@ -62,7 +66,8 @@
   "desc_bn": "ওরস্যালাইন সঠিকভাবে বানানোর নিয়ম: পানির সঠিক মাপ, সাধারণ ভুল, প্রতিবার পাতলা পায়খানার পর শিশু…",
   "url_en": "/blog/how-to-make-and-give-ors-correctly/",
   "url_bn": "/blog/how-to-make-and-give-ors-correctly-bangla/",
-  "img": "/assets/img/health/how-to-make-and-give-ors-correctly/how-to-make-and-give-ors-correctly-social.jpg"
+  "img": "/assets/img/health/how-to-make-and-give-ors-correctly/how-to-make-and-give-ors-correctly-social.jpg",
+  "img_bn": "/assets/img/health/how-to-make-and-give-ors-correctly/how-to-make-and-give-ors-correctly-social-bn.jpg"
  },
  {
   "slug": "high-blood-pressure-in-simple-words",
@@ -75,7 +80,8 @@
   "desc_bn": "সহজ ভাষায় উচ্চ রক্তচাপ: ১২০/৮০ ও ১৪০/৯০ মানে কী, কেন লক্ষণ থাকে না, সঠিকভাবে মাপার নিয়ম, লবণ…",
   "url_en": "/blog/high-blood-pressure-in-simple-words/",
   "url_bn": "/blog/high-blood-pressure-in-simple-words-bangla/",
-  "img": "/assets/img/health/high-blood-pressure-in-simple-words/high-blood-pressure-in-simple-words-social.jpg"
+  "img": "/assets/img/health/high-blood-pressure-in-simple-words/high-blood-pressure-in-simple-words-social.jpg",
+  "img_bn": "/assets/img/health/high-blood-pressure-in-simple-words/high-blood-pressure-in-simple-words-social-bn.jpg"
  },
  {
   "slug": "food-poisoning-what-to-do-at-home",
@@ -88,7 +94,8 @@
   "desc_bn": "সহজ ভাষায় ফুড পয়জনিং: সাধারণ লক্ষণ, ওরস্যালাইন ও তরল, কী খাবেন, কোন ওষুধ এড়াবেন, বিপদচিহ্ন…",
   "url_en": "/blog/food-poisoning-what-to-do-at-home/",
   "url_bn": "/blog/food-poisoning-what-to-do-at-home-bangla/",
-  "img": "/assets/img/health/food-poisoning-what-to-do-at-home/food-poisoning-what-to-do-at-home-social.jpg"
+  "img": "/assets/img/health/food-poisoning-what-to-do-at-home/food-poisoning-what-to-do-at-home-social.jpg",
+  "img_bn": "/assets/img/health/food-poisoning-what-to-do-at-home/food-poisoning-what-to-do-at-home-social-bn.jpg"
  },
  {
   "slug": "early-signs-of-diabetes",
@@ -101,7 +108,8 @@
   "desc_bn": "সহজ ভাষায় ডায়াবেটিসের প্রাথমিক লক্ষণ: তৃষ্ণা, ঘন ঘন প্রস্রাব, ক্লান্তি, ঘা দেরিতে শুকানো, কার…",
   "url_en": "/blog/early-signs-of-diabetes/",
   "url_bn": "/blog/early-signs-of-diabetes-bangla/",
-  "img": "/assets/img/health/early-signs-of-diabetes/early-signs-of-diabetes-social.jpg"
+  "img": "/assets/img/health/early-signs-of-diabetes/early-signs-of-diabetes-social.jpg",
+  "img_bn": "/assets/img/health/early-signs-of-diabetes/early-signs-of-diabetes-social-bn.jpg"
  },
  {
   "slug": "different-types-of-medicine-dosage-forms",
@@ -114,7 +122,8 @@
   "desc_bn": "ট্যাবলেট, ক্যাপসুল, সিরাপ, ক্রিম, ইনহেলার ও ইনজেকশন: ওষুধের ডোজেজ ফর্ম কী, কেন আলাদা, আর কখন…",
   "url_en": "/blog/different-types-of-medicine-dosage-forms/",
   "url_bn": "/blog/different-types-of-medicine-dosage-forms-bangla/",
-  "img": "/assets/img/blog/dosage-forms/dosage-forms-social-en.jpg"
+  "img": "/assets/img/blog/dosage-forms/dosage-forms-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "dengue-danger-signs-when-to-go-to-hospital",
@@ -127,7 +136,8 @@
   "desc_bn": "সহজ ভাষায় ডেঙ্গু: লক্ষণ, কোন বিপদচিহ্নে হাসপাতালে যাবেন, বাড়িতে নিরাপদ যত্ন, কোন জ্বরের ওষুধ…",
   "url_en": "/blog/dengue-danger-signs-when-to-go-to-hospital/",
   "url_bn": "/blog/dengue-danger-signs-when-to-go-to-hospital-bangla/",
-  "img": "/assets/img/health/dengue-danger-signs-when-to-go-to-hospital/dengue-danger-signs-when-to-go-to-hospital-social.jpg"
+  "img": "/assets/img/health/dengue-danger-signs-when-to-go-to-hospital/dengue-danger-signs-when-to-go-to-hospital-social.jpg",
+  "img_bn": "/assets/img/health/dengue-danger-signs-when-to-go-to-hospital/dengue-danger-signs-when-to-go-to-hospital-social-bn.jpg"
  },
  {
   "slug": "child-cold-or-pneumonia-danger-signs",
@@ -140,7 +150,8 @@
   "desc_bn": "শিশুর সাধারণ সর্দি আর নিউমোনিয়ার পার্থক্য: শ্বাস গোনা, বুক দেবে যাওয়া ও বিপদচিহ্ন চেনা,…",
   "url_en": "/blog/child-cold-or-pneumonia-danger-signs/",
   "url_bn": "/blog/child-cold-or-pneumonia-danger-signs-bangla/",
-  "img": "/assets/img/health/child-cold-or-pneumonia-danger-signs/child-cold-or-pneumonia-danger-signs-social.jpg"
+  "img": "/assets/img/health/child-cold-or-pneumonia-danger-signs/child-cold-or-pneumonia-danger-signs-social.jpg",
+  "img_bn": "/assets/img/health/child-cold-or-pneumonia-danger-signs/child-cold-or-pneumonia-danger-signs-social-bn.jpg"
  },
  {
   "slug": "air-pollution-protect-your-lungs",
@@ -153,7 +164,8 @@
   "desc_bn": "ঢাকা ও অন্য শহরে ধুলা ও বায়ুদূষণ থেকে ফুসফুস বাঁচানোর উপায়: AQI কীভাবে পড়বেন, কোন মাস্ক কাজ…",
   "url_en": "/blog/air-pollution-protect-your-lungs/",
   "url_bn": "/blog/air-pollution-protect-your-lungs-bangla/",
-  "img": "/assets/img/health/air-pollution-protect-your-lungs/air-pollution-protect-your-lungs-social.jpg"
+  "img": "/assets/img/health/air-pollution-protect-your-lungs/air-pollution-protect-your-lungs-social.jpg",
+  "img_bn": "/assets/img/health/air-pollution-protect-your-lungs/air-pollution-protect-your-lungs-social-bn.jpg"
  },
  {
   "slug": "square-pharmaceuticals-company-profile-bangladesh",
@@ -166,7 +178,8 @@
   "desc_bn": "Leadership, plants, IQVIA rank and an interactive top-brand explorer.",
   "url_en": "/blog/square-pharmaceuticals-company-profile-bangladesh/",
   "url_bn": "/blog/square-pharmaceuticals-company-profile-bangladesh/",
-  "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp"
+  "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp",
+  "img_bn": ""
  },
  {
   "slug": "how-to-read-medical-research-paper",
@@ -179,7 +192,8 @@
   "desc_bn": "Study design, methods, ফলাফল, bias ও evidence quality বুঝে medical research paper পড়ার সহজ গাইড।",
   "url_en": "/blog/how-to-read-medical-research-paper/",
   "url_bn": "/blog/how-to-read-medical-research-paper-bangla/",
-  "img": "/assets/img/blog/read-medical-research/rp-card.webp"
+  "img": "/assets/img/blog/read-medical-research/rp-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "bioequivalence-studies-how-generic-medicines-compared",
@@ -192,7 +206,8 @@
   "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
   "url_en": "/blog/bioequivalence-studies-how-generic-medicines-compared/",
   "url_bn": "/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/",
-  "img": "/assets/img/blog/bioequivalence/bq-card.webp"
+  "img": "/assets/img/blog/bioequivalence/bq-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "pharmaceutical-regulatory-inspections-what-inspectors-check",
@@ -205,7 +220,8 @@
   "desc_bn": "ঝুঁকিভিত্তিক পরিদর্শন, DGDA-এর ক্ষমতা, নমুনা সংগ্রহ, finding ও CAPA সহজ ভাষায় জানুন।",
   "url_en": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/",
   "url_bn": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check-bangla/",
-  "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp"
+  "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "out-of-specification-oos-results-pharma-investigation",
@@ -218,7 +234,8 @@
   "desc_bn": "Suspected ও confirmed OOS ফল, ল্যাব ও উৎপাদন তদন্ত, retesting, resampling এবং ব্যাচের সিদ্ধান্ত সহজভাবে জানুন।",
   "url_en": "/blog/out-of-specification-oos-results-pharma-investigation/",
   "url_bn": "/blog/out-of-specification-oos-results-pharma-investigation-bangla/",
-  "img": "/assets/img/blog/oos-investigation/oos-card.webp"
+  "img": "/assets/img/blog/oos-investigation/oos-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "onset-peak-duration-of-drug-action",
@@ -231,7 +248,8 @@
   "desc_bn": "ওষুধ কাজ করতে কতক্ষণ লাগে? অনসেট, পিক ও ডিউরেশন সহজ ভাষায়, থেরাপিউটিক উইন্ডো, আর ধীরে কাজ করলে…",
   "url_en": "/blog/onset-peak-duration-of-drug-action/",
   "url_bn": "/blog/onset-peak-duration-of-drug-action-bangla/",
-  "img": "/assets/img/blog/onset-peak-duration/onset-peak-duration-social-en.jpg"
+  "img": "/assets/img/blog/onset-peak-duration/onset-peak-duration-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "how-medicines-work-in-the-body-series",
@@ -244,7 +262,8 @@
   "desc_bn": "শরীরে ওষুধ কীভাবে কাজ করে, ৭ পর্বের সহজ গাইড: শোষণ, বণ্টন, বিপাক, নিঃসরণ, হাফ-লাইফ,…",
   "url_en": "/blog/how-medicines-work-in-the-body-series/",
   "url_bn": "/blog/how-medicines-work-in-the-body-series-bangla/",
-  "img": "/assets/img/blog/how-medicines-work-series/how-medicines-work-series-social-en.jpg"
+  "img": "/assets/img/blog/how-medicines-work-series/how-medicines-work-series-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "pharmaceutical-cold-chain-medicines-storage-transport",
@@ -257,7 +276,8 @@
   "desc_bn": "তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ, পর্যবেক্ষণ ও পরিবহন করা হয় এবং temperature excursion হলে কীভাবে মূল্যায়ন করা হয় জানুন।",
   "url_en": "/blog/pharmaceutical-cold-chain-medicines-storage-transport/",
   "url_bn": "/blog/pharmaceutical-cold-chain-medicines-storage-transport-bangla/",
-  "img": "/assets/img/blog/cold-chain/cold-chain-card.webp"
+  "img": "/assets/img/blog/cold-chain/cold-chain-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "prescription-vs-otc-medicines-bangladesh",
@@ -270,7 +290,8 @@
   "desc_bn": "বাংলাদেশে Rx ও OTC ওষুধের পার্থক্য: সরকারি OTC তালিকা, কেন অ্যান্টিবায়োটিকে প্রেসক্রিপশন লাগে,…",
   "url_en": "/blog/prescription-vs-otc-medicines-bangladesh/",
   "url_bn": "/blog/prescription-vs-otc-medicines-bangladesh-bangla/",
-  "img": "/assets/img/blog/prescription-vs-otc/prescription-vs-otc-social-en.jpg"
+  "img": "/assets/img/blog/prescription-vs-otc/prescription-vs-otc-social-en.jpg",
+  "img_bn": "/assets/img/blog/prescription-vs-otc/prescription-vs-otc-social-bn.jpg"
  },
  {
   "slug": "pharmacogenetics-how-genes-affect-medicine-response",
@@ -283,7 +304,8 @@
   "desc_bn": "জিনের ভিন্নতা কীভাবে ওষুধের বিপাক, কার্যকারিতা ও পার্শ্বপ্রতিক্রিয়ার ঝুঁকিতে প্রভাব ফেলতে…",
   "url_en": "/blog/pharmacogenetics-how-genes-affect-medicine-response/",
   "url_bn": "/blog/pharmacogenetics-how-genes-affect-medicine-response-bangla/",
-  "img": "/assets/img/blog/pharmacogenetics/pharmacogenetics-social-en.jpg"
+  "img": "/assets/img/blog/pharmacogenetics/pharmacogenetics-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "pharmaceutical-marketing-strategy-bangladesh",
@@ -296,7 +318,8 @@
   "desc_bn": "বাজার বিশ্লেষণ, segmentation, positioning, নৈতিক যোগাযোগ ও ফলাফল পরিমাপের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-marketing-strategy-bangladesh/",
   "url_bn": "/blog/pharmaceutical-marketing-strategy-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp"
+  "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "clinical-trial-phases-explained",
@@ -309,7 +332,8 @@
   "desc_bn": "Phase I–IV, ঐচ্ছিক Phase 0, অংশগ্রহণকারীর সুরক্ষা ও বাজার-পরবর্তী পর্যবেক্ষণ সহজ ভাষায় জানুন।",
   "url_en": "/blog/clinical-trial-phases-explained/",
   "url_bn": "/blog/clinical-trial-phases-explained-bangla/",
-  "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp"
+  "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "bioavailability-explained",
@@ -322,7 +346,8 @@
   "desc_bn": "বায়োঅ্যাভেইলেবিলিটি সহজ ভাষায়: কেন IV-তে ১০০%, মুখে খেলে কী কারণে কমে, AUC দিয়ে কীভাবে মাপা…",
   "url_en": "/blog/bioavailability-explained/",
   "url_bn": "/blog/bioavailability-explained-bangla/",
-  "img": "/assets/img/blog/bioavailability/bioavailability-social-en.jpg"
+  "img": "/assets/img/blog/bioavailability/bioavailability-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "ppi-acid-medicine-market-bangladesh",
@@ -335,7 +360,8 @@
   "desc_bn": "বছরে প্রায় ৪,৯৮৩ কোটি টাকার অ্যাসিড কমানোর ওষুধ (PPI) বিক্রি হয় বাংলাদেশে।",
   "url_en": "/blog/ppi-acid-medicine-market-bangladesh/",
   "url_bn": "/blog/ppi-acid-medicine-market-bangladesh-bangla/",
-  "img": "/assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-en-card-w750.webp"
+  "img": "/assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-en-card-w750.webp",
+  "img_bn": ""
  },
  {
   "slug": "pharmaceutical-product-management-bangladesh",
@@ -348,7 +374,8 @@
   "desc_bn": "বাজার বিশ্লেষণ, ব্র্যান্ড কৌশল, নৈতিক চিকিৎসক-যোগাযোগ ও KPI-সহ প্রোডাক্ট ম্যানেজমেন্টের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-product-management-bangladesh/",
   "url_bn": "/blog/pharmaceutical-product-management-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp"
+  "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "biosimilars-explained",
@@ -361,7 +388,8 @@
   "desc_bn": "বায়োসিমিলার কী, কীভাবে তৈরি ও পরীক্ষা করা হয়, জেনেরিক ওষুধের সঙ্গে পার্থক্য এবং বাংলাদেশে…",
   "url_en": "/blog/biosimilars-explained/",
   "url_bn": "/blog/biosimilars-explained-bangla/",
-  "img": "/assets/img/blog/biosimilars/biosimilars-social-en.jpg"
+  "img": "/assets/img/blog/biosimilars/biosimilars-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "pharmacovigilance-medicine-safety-monitoring",
@@ -374,7 +402,8 @@
   "desc_bn": "ADR রিপোর্টিং, safety signal, বাজার-পরবর্তী পর্যবেক্ষণ এবং DGDA-এর জাতীয় ব্যবস্থায় ওষুধের নিরাপত্তা পর্যবেক্ষণ জানুন।",
   "url_en": "/blog/pharmacovigilance-medicine-safety-monitoring/",
   "url_bn": "/blog/pharmacovigilance-medicine-safety-monitoring-bangla/",
-  "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp"
+  "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp",
+  "img_bn": ""
  },
  {
   "slug": "drug-half-life-explained",
@@ -387,7 +416,8 @@
   "desc_bn": "ওষুধের হাফ-লাইফ সহজ ভাষায়: এর অর্থ, ৪–৫ হাফ-লাইফের নিয়ম, স্টেডি স্টেট ও কী এটি বদলায়।",
   "url_en": "/blog/drug-half-life-explained/",
   "url_bn": "/blog/drug-half-life-explained-bangla/",
-  "img": "/assets/img/blog/drug-half-life/drug-half-life-social-en.jpg"
+  "img": "/assets/img/blog/drug-half-life/drug-half-life-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "medicine-stability-testing-how-shelf-life-is-established",
@@ -400,7 +430,8 @@
   "desc_bn": "Long-term, accelerated ও ongoing stability study-এর মাধ্যমে ওষুধের মান, packaging, storage এবং…",
   "url_en": "/blog/medicine-stability-testing-how-shelf-life-is-established/",
   "url_bn": "/blog/medicine-stability-testing-how-shelf-life-is-established-bangla/",
-  "img": "/assets/img/blog/stability/stability-social-en.jpg"
+  "img": "/assets/img/blog/stability/stability-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "quality-assurance-vs-quality-control",
@@ -413,7 +444,8 @@
   "desc_bn": "QA ও QC-এর পার্থক্য সহজ বাংলায়: কোয়ালিটি অ্যাসিউরেন্স প্রতিরোধ করে, কোয়ালিটি কন্ট্রোল…",
   "url_en": "/blog/quality-assurance-vs-quality-control/",
   "url_bn": "/blog/quality-assurance-vs-quality-control-bangla/",
-  "img": "/assets/img/blog/qaqc/qaqc-social-en.jpg"
+  "img": "/assets/img/blog/qaqc/qaqc-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "drug-excretion-how-medicines-leave-the-body",
@@ -426,7 +458,8 @@
   "desc_bn": "কিডনি, প্রস্রাব, পিত্ত ও clearance—শরীর থেকে ওষুধ কীভাবে বের হয় এবং কিডনির কার্যক্ষমতা কেন…",
   "url_en": "/blog/drug-excretion-how-medicines-leave-the-body/",
   "url_bn": "/blog/drug-excretion-how-medicines-leave-the-body-bangla/",
-  "img": "/assets/img/blog/excretion/excretion-social-en.jpg"
+  "img": "/assets/img/blog/excretion/excretion-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "good-manufacturing-practices-gmp-pharmaceutical-quality",
@@ -439,7 +472,8 @@
   "desc_bn": "ওষুধশিল্পে GMP কী? কর্মী, কারখানা, যন্ত্রপাতি, নথিপত্র, validation, CAPA এবং বাংলাদেশের DGDA-এর…",
   "url_en": "/blog/good-manufacturing-practices-gmp-pharmaceutical-quality/",
   "url_bn": "/blog/good-manufacturing-practices-gmp-pharmaceutical-quality-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-social-en.jpg"
+  "img": "/assets/img/blog/gmp/gmp-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "drug-metabolism-how-the-body-processes-medicines",
@@ -452,7 +486,8 @@
   "desc_bn": "ওষুধের বিপাক কীভাবে হয় জানুন—যকৃত, CYP enzyme, Phase I ও Phase II reaction, first-pass…",
   "url_en": "/blog/drug-metabolism-how-the-body-processes-medicines/",
   "url_bn": "/blog/drug-metabolism-how-the-body-processes-medicines-bangla/",
-  "img": "/assets/img/blog/drug-metabolism/drug-metabolism-social-en.jpg"
+  "img": "/assets/img/blog/drug-metabolism/drug-metabolism-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "active-pharmaceutical-ingredient-api-from-raw-material-to-medicine",
@@ -465,7 +500,8 @@
   "desc_bn": "API কীভাবে তৈরি, বিশুদ্ধ ও পরীক্ষা করা হয়—ICH Q7, WHO, FDA ও বাংলাদেশের প্রেক্ষাপটে সহজভাবে জানুন।",
   "url_en": "/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine/",
   "url_bn": "/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine-bangla/",
-  "img": "/assets/img/blog/api/api-social-en.jpg"
+  "img": "/assets/img/blog/api/api-social-en.jpg",
+  "img_bn": ""
  },
  {
   "slug": "drug-distribution-how-medicines-reach-their-target",
@@ -478,7 +514,8 @@
   "desc_bn": "রক্তে প্রবেশের পর ওষুধ কীভাবে বিভিন্ন অঙ্গ ও টিস্যুতে পৌঁছায়, রক্তপ্রবাহ, tissue barrier ও protein binding কীভাবে বণ্টনকে প্রভাবিত করে জানুন।",
   "url_en": "/blog/drug-distribution-how-medicines-reach-their-target/",
   "url_bn": "/blog/drug-distribution-how-medicines-reach-their-target-bangla/",
-  "img": "/assets/img/blog/drug-distribution/drug-distribution-cover-cinematic.webp"
+  "img": "/assets/img/blog/drug-distribution/drug-distribution-cover-cinematic.webp",
+  "img_bn": ""
  },
  {
   "slug": "why-complete-antibiotic-course-antibiotic-resistance",
@@ -491,7 +528,8 @@
   "desc_bn": "কোর্স শেষ করা, রেজিস্ট্যান্স, ডোজ মিস ও বাকি ওষুধ।",
   "url_en": "/blog/why-complete-antibiotic-course-antibiotic-resistance/",
   "url_bn": "/blog/why-complete-antibiotic-course-antibiotic-resistance-bangla/",
-  "img": "/assets/img/blog/antibiotic-course/why-complete-antibiotic-course-cover-16x9-thumb.webp"
+  "img": "/assets/img/blog/antibiotic-course/why-complete-antibiotic-course-cover-16x9-thumb.webp",
+  "img_bn": "/assets/img/blog/antibiotic-course/why-complete-antibiotic-course-cover-16x9-bn.webp"
  },
  {
   "slug": "drug-absorption-how-medicine-enters-bloodstream",
@@ -504,7 +542,8 @@
   "desc_bn": "ট্যাবলেট থেকে রক্তপ্রবাহে ওষুধের যাত্রা সহজভাবে জানুন।",
   "url_en": "/blog/drug-absorption-how-medicine-enters-bloodstream/",
   "url_bn": "/blog/drug-absorption-how-medicine-enters-bloodstream-bangla/",
-  "img": "/assets/img/blog/drug-absorption/drug-absorption-cover-cinematic-thumb.webp"
+  "img": "/assets/img/blog/drug-absorption/drug-absorption-cover-cinematic-thumb.webp",
+  "img_bn": ""
  },
  {
   "slug": "how-do-medicines-work-in-the-body",
@@ -517,7 +556,8 @@
   "desc_bn": "ওষুধ কীভাবে receptor ও শরীরের অন্যান্য লক্ষ্যবস্তুর সঙ্গে কাজ করে বুঝুন।",
   "url_en": "/blog/how-do-medicines-work-in-the-body/",
   "url_bn": "/blog/how-do-medicines-work-in-the-body-bangla/",
-  "img": "/assets/img/blog/how-medicines-work/how-do-medicines-work-inside-the-human-body-cover.webp"
+  "img": "/assets/img/blog/how-medicines-work/how-do-medicines-work-inside-the-human-body-cover.webp",
+  "img_bn": ""
  },
  {
   "slug": "what-is-the-pharmaceutical-industry",
@@ -530,7 +570,8 @@
   "desc_bn": "ওষুধ কীভাবে তৈরি হয়ে রোগীর কাছে পৌঁছায়।",
   "url_en": "/blog/what-is-the-pharmaceutical-industry/",
   "url_bn": "/blog/what-is-the-pharmaceutical-industry-bangla/",
-  "img": "/assets/img/blog/pharma-industry/pharma-industry-cover-thumb.webp"
+  "img": "/assets/img/blog/pharma-industry/pharma-industry-cover-thumb.webp",
+  "img_bn": ""
  },
  {
   "slug": "when-to-take-ppi-before-meals",
@@ -543,7 +584,8 @@
   "desc_bn": "সময়, সাধারণ ভুল ও ডোজ মিস হলে করণীয়।",
   "url_en": "/blog/when-to-take-ppi-before-meals/",
   "url_bn": "/blog/when-to-take-ppi-before-meals-bangla/",
-  "img": "/assets/img/blog/ppi-tablets/when-to-take-ppi-before-meals-thumbnail-16x9-thumb.webp"
+  "img": "/assets/img/blog/ppi-tablets/when-to-take-ppi-before-meals-thumbnail-16x9-thumb.webp",
+  "img_bn": "/assets/img/blog/when-to-take-ppi-before-meals-social.jpg"
  },
  {
   "slug": "iron-deficiency-vs-anemia",
@@ -556,7 +598,8 @@
   "desc_bn": "দুটি কি একই? সহজ ব্যাখ্যা।",
   "url_en": "/blog/iron-deficiency-vs-anemia/",
   "url_bn": "/blog/iron-deficiency-vs-anemia-bangla/",
-  "img": "/assets/img/blog/iron-deficiency/iron-deficiency-vs-anemia-are-they-the-same-thumbnail-16x9-thumb.webp"
+  "img": "/assets/img/blog/iron-deficiency/iron-deficiency-vs-anemia-are-they-the-same-thumbnail-16x9-thumb.webp",
+  "img_bn": "/assets/img/blog/iron-deficiency-vs-anemia-social.jpg"
  },
  {
   "slug": "how-to-take-iron-tablets-properly",
@@ -569,7 +612,8 @@
   "desc_bn": "সময়, খাবার ও ইন্টারঅ্যাকশনের বিষয়।",
   "url_en": "/blog/how-to-take-iron-tablets-properly/",
   "url_bn": "/blog/how-to-take-iron-tablets-properly-bangla/",
-  "img": "/assets/img/blog/iron-tablets/how-to-take-iron-tablets-properly-timing-food-interactions-thumbnail-16x9-thumb.webp"
+  "img": "/assets/img/blog/iron-tablets/how-to-take-iron-tablets-properly-timing-food-interactions-thumbnail-16x9-thumb.webp",
+  "img_bn": "/assets/img/blog/how-to-take-iron-tablets-properly-social.jpg"
  },
  {
   "slug": "glucosamine-alzheimers-nature-metabolism-study",
@@ -582,7 +626,8 @@
   "desc_bn": "গবেষণার দাবি সতর্কভাবে পড়ার উপায়।",
   "url_en": "/blog/glucosamine-alzheimers-nature-metabolism-study/",
   "url_bn": "/blog/glucosamine-alzheimers-nature-metabolism-study-bangla/",
-  "img": "/assets/img/blog/glucosamine/glucosamine-and-alzheimers-nature-metabolism-study-cover.webp"
+  "img": "/assets/img/blog/glucosamine/glucosamine-and-alzheimers-nature-metabolism-study-cover.webp",
+  "img_bn": ""
  },
  {
   "slug": "heartburn-vs-acid-reflux-vs-gerd",
@@ -595,7 +640,8 @@
   "desc_bn": "এই সাধারণ অবস্থাগুলোর পার্থক্য কী।",
   "url_en": "/blog/heartburn-vs-acid-reflux-vs-gerd/",
   "url_bn": "/blog/heartburn-vs-acid-reflux-vs-gerd-bangla/",
-  "img": "/assets/img/blog/reflux/reflux-card.webp"
+  "img": "/assets/img/blog/reflux/reflux-card.webp",
+  "img_bn": "/assets/img/blog/reflux/reflux-social-bn.jpg"
  },
  {
   "slug": "expiry-date-vs-manufacturing-date-medicine",
@@ -608,7 +654,8 @@
   "desc_bn": "ওষুধের প্যাকের তারিখগুলো কীভাবে পড়বেন।",
   "url_en": "/blog/expiry-date-vs-manufacturing-date-medicine/",
   "url_bn": "/blog/expiry-date-vs-manufacturing-date-medicine-bangla/",
-  "img": "/assets/img/blog/expiry/expiry-social-en.jpg"
+  "img": "/assets/img/blog/expiry/expiry-social-en.jpg",
+  "img_bn": "/assets/img/blog/expiry/expiry-social-bn.jpg"
  },
  {
   "slug": "generic-name-vs-brand-name",
@@ -621,7 +668,8 @@
   "desc_bn": "ওষুধের প্যাকে উপাদানের নাম কোথায় পাবেন।",
   "url_en": "/blog/generic-name-vs-brand-name/",
   "url_bn": "/blog/generic-name-vs-brand-name-bangla/",
-  "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-cover-thumb.webp"
+  "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-cover-thumb.webp",
+  "img_bn": "/assets/img/blog/generic-brand/generic-vs-brand-name-social-bn.jpg"
  },
  {
   "slug": "drug-vs-medicine",
@@ -634,6 +682,7 @@
   "desc_bn": "ফার্মেসিতে শব্দ দুটির আসল অর্থ কী।",
   "url_en": "/blog/drug-vs-medicine/",
   "url_bn": "/blog/drug-vs-medicine-bangla/",
-  "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-card.webp"
+  "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-card.webp",
+  "img_bn": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-social-bn.jpg"
  }
 ]
