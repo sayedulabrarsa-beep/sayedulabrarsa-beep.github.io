@@ -31,8 +31,16 @@ STYLE = ('<style id="ht-article-style">.article-content .faq details{border:1px 
          '.article-content .steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:#174f52;color:#fff;font-weight:700;display:grid;place-items:center}'
          '.article-content .references li{margin:6px 0}'
          'html[data-theme="dark"] .article-content .story,html[data-theme="dark"] .article-content .doctor-box{background:#1d2a2d;color:#e8efec}'
-         'html[data-theme="dark"] .article-content .doctor-box h2{color:#f0a37c}</style>'
-         '<script>addEventListener("DOMContentLoaded",function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll(".ht-anim video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true})})</script>')
+         'html[data-theme="dark"] .article-content .doctor-box h2{color:#f0a37c}'
+         '.ht-player{position:relative;border-radius:16px;overflow:hidden;cursor:pointer;background:#f7f1e6}'
+         '.ht-player video{width:100%;height:auto;display:block}'
+         '.ht-play{position:absolute;inset:0;width:100%;border:0;background:rgba(23,79,82,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;color:#fff;font:600 15px/1.2 Poppins,"Hind Siliguri",sans-serif;transition:opacity .25s}'
+         '.ht-play span{width:74px;height:74px;border-radius:50%;background:#e98250;box-shadow:0 6px 22px rgba(0,0,0,.25);position:relative;animation:htpulse 1.8s ease-in-out infinite}'
+         '.ht-play span:after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}'
+         '.ht-play em{font-style:normal;background:rgba(23,79,82,.88);padding:6px 12px;border-radius:999px}'
+         '.ht-anim.playing .ht-play{opacity:0}@keyframes htpulse{50%{transform:scale(1.08)}}@media (prefers-reduced-motion:reduce){.ht-play span{animation:none}}'
+         '.ht-credit{display:block;margin-top:4px;font-size:.92em;opacity:.85}.ht-credit a{color:inherit}</style>'
+         '<script>addEventListener("DOMContentLoaded",function(){document.querySelectorAll(".ht-anim").forEach(function(f){var v=f.querySelector("video");f.querySelector(".ht-player").addEventListener("click",function(){if(v.paused){v.play();f.classList.add("playing")}else{v.pause();f.classList.remove("playing")}})})})</script>')
 
 
 def txt(h):
@@ -71,15 +79,19 @@ def illus_fig(a, it, bn):
     poster = it[8] if len(it) > 8 else None
     d = f'/assets/img/health/{a["slug"]}/'
     a_txt = esc(alt_bn if bn else alt)
-    if poster:  # short silent looping video, plays like a GIF; pauses for reduced-motion users
-        return (f'<figure class="hero-visual ht-anim"><video src="{d}{f}.mp4?v=1" poster="{d}{poster}.webp?v=1" width="{w}" height="{h}" '
-                f'autoplay muted loop playsinline preload="metadata" aria-label="{a_txt}" style="width:100%;height:auto;border-radius:16px;display:block"></video>'
-                f'<figcaption class="caption">{cap_bn if bn else cap}</figcaption></figure>')
-    src = f'{d}{f}.webp?v=1'
+    credit = ('<span class="ht-credit">ছবি: <a href="/about/" rel="author">সাইয়্যেদুল আবরার</a> · <a href="/">sayedulabrar.site</a></span>' if bn else
+              '<span class="ht-credit">Illustration: <a href="/about/" rel="author">Sayedul Abrar</a> · <a href="/">sayedulabrar.site</a></span>')
+    if poster:  # thumbnail first; tap to play or pause the short silent loop
+        lbl = "ভিডিও চালাতে চাপুন" if bn else "Tap to play the animation"
+        return (f'<figure class="hero-visual ht-anim"><div class="ht-player">'
+                f'<video src="{d}{f}.mp4?v=2" poster="{d}{poster}.webp?v=2" width="{w}" height="{h}" muted loop playsinline preload="none" aria-label="{a_txt}"></video>'
+                f'<button type="button" class="ht-play" aria-label="{esc(lbl)}"><span aria-hidden="true"></span><em>{lbl}</em></button></div>'
+                f'<figcaption class="caption">{cap_bn if bn else cap} {credit}</figcaption></figure>')
+    src = f'{d}{f}.webp?v=2'
     tip = "বড় করে দেখতে ছবিতে চাপুন।" if bn else "Tap the image to view it full size."
     return (f'<figure class="hero-visual"><a href="{src}" target="_blank" rel="noopener" aria-label="{esc(tip)}">'
             f'<img src="{src}" alt="{a_txt}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
-            f'<figcaption class="caption">{cap_bn if bn else cap} {tip}</figcaption></figure>')
+            f'<figcaption class="caption">{cap_bn if bn else cap} {tip} {credit}</figcaption></figure>')
 
 
 def body(a, L):

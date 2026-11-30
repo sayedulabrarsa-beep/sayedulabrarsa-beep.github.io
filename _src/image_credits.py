@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 R = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sayedulabrar.site"
 PERSON = {"@type": "Person", "name": "Sayedul Abrar", "url": SITE + "/about/"}
-OWN = re.compile(r"^/assets/img/(blog/|mirinja-valley/|chapainawabganj/|personal-moments/)")
+OWN = re.compile(r"^/assets/img/(blog/|mirinja-valley/|chapainawabganj/|health/|personal-moments/)")
 SKIP = re.compile(r"(logo|favicon|badge|/icons/|-w\d+\.)", re.I)
 NAME = re.compile(r"(Sayedul Abrar|সাইয়্যেদুল আবরার|সাইদুল আব্রার|সাইয়েদুল আবরার)")
 BLOCK = re.compile(r'<script type="application/ld\+json" id="image-credits">.*?</script>', re.S)
