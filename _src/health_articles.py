@@ -136,8 +136,9 @@ def build(a, L, all_articles):
     head, tail = tpl[:i0], tpl[z:]
     author = re.search(r'<section class="author-card".*?</section>', tpl, re.S).group(0)
     base = f'{B}/assets/img/health/{slug}/'
-    cover = f'{base}{a["img"]["cover"]["file"]}{"-bn" if bn else ""}.webp'
-    social = f'{base}{slug}-social{"-bn" if bn else ""}.jpg'
+    _cv = "?v=2" if a["img"]["cover"].get("photo") else ""
+    cover = f'{base}{a["img"]["cover"]["file"]}{"-bn" if bn else ""}.webp{_cv}'
+    social = f'{base}{slug}-social{"-bn" if bn else ""}.jpg{_cv}'
     head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(c['title'])} | Sayedul Abrar</title>", head, count=1, flags=re.S)
 
     def meta(attr, name, val):

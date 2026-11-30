@@ -87,9 +87,10 @@ ARTICLES = [
 "about": "Dehydration", "related": ["food-poisoning-what-to-do-at-home", "dengue-danger-signs-when-to-go-to-hospital", "measles-symptoms-mr-vaccine-bangladesh"],
 "img": {
  "cover": {"file": "how-to-make-ors-cover",
-   "alt": "Health Tips cover in warm cream with a glass icon and the title: How to make and give ORS (oral saline) the right way. By Sayedul Abrar, Pharmacist.",
+   "photo": "ors-cover.png", "photo_x": "62%", "v": 2,
+   "alt": "Health Tips cover: an illustration of a mother emptying an ORS packet into a measuring jug of clean water, with the title: How to make and give ORS (oral saline) the right way. By Sayedul Abrar, Pharmacist.",
    "cap": "One packet, the exact amount of clean water written on it, nothing else added.",
-   "alt_bn": "হালকা ক্রিম রঙের হেলথ টিপস কভার, গ্লাসের আইকন ও শিরোনাম: ওরস্যালাইন ঠিকভাবে বানানো ও খাওয়ানোর নিয়ম। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
+   "alt_bn": "হেলথ টিপস কভার: মা মাপের জগে বিশুদ্ধ পানিতে ওরস্যালাইনের প্যাকেট ঢালছেন, এমন ছবি ও শিরোনাম: ওরস্যালাইন ঠিকভাবে বানানো ও খাওয়ানোর নিয়ম। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
    "cap_bn": "এক প্যাকেট, প্যাকেটে লেখা মাপের পরিষ্কার পানি, আর কিছু মেশাবেন না।"},
  "takeaways": {"file": "ors-key-takeaways",
    "alt": "ORS key takeaways card: wash your hands first; mix one whole packet in exactly the water amount on the packet, usually half a litre; add no extra sugar or salt; give small sips often and after every loose stool; throw away mixed ORS after the time on the packet.",

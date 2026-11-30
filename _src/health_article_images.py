@@ -8,6 +8,7 @@ HS_DIR (npm pack @fontsource/hind-siliguri). Run: python3 _src/health_article_im
 import asyncio, io, os, pathlib, sys
 from PIL import Image
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+R = pathlib.Path(__file__).resolve().parent.parent
 from health_articles import load_all, R
 
 HS_DIR = os.environ.get("HS_DIR", "/home/claude/fonts/package/files")
@@ -53,6 +54,18 @@ def cover_html(a, L, w, h):
     title = c["cover_title"]
     sub = c["cover_sub"]
     fs = (132 if bn else 112) * sc * a.get("cover_scale", 1) * (0.9 if w < 1600 else 1)
+    photo = a["img"]["cover"].get("photo")  # Abrar's illustration instead of the line icon
+    tw = 930
+    if photo:
+        fs *= (0.84 if w >= 1600 else 0.76); tw = 800
+        import base64, io as _io
+        from PIL import Image as _I
+        _b = _io.BytesIO(); _I.open(R / "_src/health_photo_src" / photo).convert("RGB").save(_b, "JPEG", quality=90)
+        _u = "data:image/jpeg;base64," + base64.b64encode(_b.getvalue()).decode()
+        _cr = "ছবি: সাইয়্যেদুল আবরার · sayedulabrar.site" if bn else "Illustration: Sayedul Abrar · sayedulabrar.site"
+        art = (f'<div class="ph"><img src="{_u}"><span class="phc">{_cr}</span></div>')
+    else:
+        art = f'<div class="ic"><svg viewBox="0 0 24 24">{icon}</svg></div>'
     return f"""<html><head><style>{css(bn)}
 .card{{width:{w}px;height:{h}px;background:{bg};color:{fg};padding:{70*sc}px {84*sc}px}}
 .blob{{position:absolute;right:{-120*sc}px;top:{-120*sc}px;width:{760*sc}px;height:{760*sc}px;border-radius:50%;background:{soft};opacity:.16}}
@@ -60,11 +73,14 @@ def cover_html(a, L, w, h):
 .ic{{position:absolute;right:{120*sc}px;top:{150*sc}px;width:{420*sc}px;height:{420*sc}px}}
 .ic svg{{width:100%;height:100%;fill:none;stroke:{acc};stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}}
 .kick{{font-weight:700;letter-spacing:{0 if bn else 4*sc}px;font-size:{(36 if bn else 30)*sc}px;color:{acc}}}
-h1{{font-weight:800;font-size:{fs}px;line-height:{1.22 if bn else 1.02};max-width:{930*sc}px;margin-top:{18*sc}px}}
+h1{{font-weight:800;font-size:{fs}px;line-height:{1.22 if bn else 1.02};max-width:{tw*sc}px;margin-top:{18*sc}px}}
+.ph{{position:absolute;right:{70*sc}px;top:{70*sc}px;bottom:{70*sc}px;width:{640*sc}px;border-radius:{36*sc}px;overflow:hidden;box-shadow:0 {18*sc}px {50*sc}px rgba(23,79,82,.28);border:{8*sc}px solid #fff}}
+.phc{{position:absolute;left:0;right:0;bottom:0;padding:{10*sc}px {16*sc}px;background:rgba(23,79,82,.88);color:#F7F1E6;font-size:{(22 if bn else 18)*sc}px;font-weight:600;text-align:center}}
+.ph img{{width:100%;height:100%;object-fit:cover;object-position:{a['img']['cover'].get('photo_x','60%')} 50%}}
 h1 .a{{color:{acc}}} h1 .b{{color:{soft if a['pal'] in ('teal','char','steel') else '#526D82'}}}
-.sub{{font-size:{(46 if bn else 38)*sc}px;font-weight:500;max-width:{930*sc}px;opacity:.92;margin-top:{22*sc}px;line-height:1.35}}
+.sub{{font-size:{(46 if bn else 38)*sc*(0.86 if photo else 1)}px;font-weight:500;max-width:{tw*sc}px;opacity:.92;margin-top:{22*sc}px;line-height:1.35}}
 .by{{display:inline-flex;align-self:flex-start;gap:{12*sc}px;align-items:center;background:{acc};color:#1b2326;font-weight:700;font-size:{(32 if bn else 28)*sc}px;padding:{12*sc}px {26*sc}px;border-radius:{40*sc}px}}
-</style></head><body><div class="card"><div class="blob"></div><div class="blob2"></div><div class="ic"><svg viewBox="0 0 24 24">{icon}</svg></div>
+</style></head><body><div class="card"><div class="blob"></div><div class="blob2"></div>{art}
 <div><p class="kick">{kick}</p><h1>{title}</h1><p class="sub">{sub}</p></div><p class="by">{by}</p></div></body></html>"""
 
 def take_html(a, L):
