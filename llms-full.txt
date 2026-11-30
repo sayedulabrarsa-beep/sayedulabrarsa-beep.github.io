@@ -2680,6 +2680,7 @@ DGDA-র ২০২৪ নির্দেশিকার Annex 5-এ ৩৯টি
 - নিজে থেকে অ্যান্টিবায়োটিক বেছে নেবেন না। প্যাকের সতর্কবার্তা মেনে রেজিস্টার্ড চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।
 - দ্বিগুণ ডোজ এড়াতে লেবেল পড়ুন ও সক্রিয় উপাদান মিলিয়ে নিন।
 - শিশু, গর্ভাবস্থা বা অন্য ওষুধ চললে বিশেষ করে ফার্মাসিস্টকে জিজ্ঞেস করুন।
+আরও জানুন: অ্যালার্জির ওষুধের উদাহরণ: ফেক্সোফেনাডিন · মন্টেলুকাস্ট ও তার বক্সড সতর্কতা
 
 ### সাধারণ প্রশ্ন
 
@@ -2759,6 +2760,7 @@ DGDA's 2024 guideline Annex 5 lists 39 OTC entries; medicines outside the applic
 - Do not self-select antibiotics. Follow the pack warning and seek advice from a registered physician or pharmacist.
 - Read the label and check the active ingredient to avoid double dosing.
 - Ask the pharmacist, especially for children, pregnancy or when you take other medicines.
+Read next: Allergy medicine example: fexofenadine · Montelukast and its boxed warning
 
 ### Frequently asked questions
 
@@ -7839,6 +7841,8 @@ GERD — বারবার ফিরে আসা অবস্থা: রিফ
 | সবার ট্রিগার খাবার একই। | না। ট্রিগার মানুষভেদে আলাদা।
 | রিফ্লাক্স শুধু পাকস্থলীকে প্রভাবিত করে। | না। এতে কাশি, গলা বসা ও গিলতে সমস্যা হতে পারে।
 
+আরও জানুন: ওমেপ্রাজল কিসের ওষুধ? খাওয়ার নিয়ম ও ঝুঁকি
+
 ### সাধারণ প্রশ্ন ও উত্তর
 
 বুক জ্বালাপোড়া আর অ্যাসিড রিফ্লাক্সের পার্থক্য কী?
@@ -8091,6 +8095,8 @@ Try again
 | If I take an acid medicine, I can eat and lie down whenever I like. | No. Habits still matter. Medicines are a doctor's decision.
 | Everyone has the same trigger foods. | No. Triggers differ from person to person.
 | Reflux only affects the stomach. | No. It can be associated with cough, hoarse voice and swallowing trouble.
+
+Read next: Omeprazole: what it treats and how to take it
 
 ### Frequently asked questions
 
@@ -8434,6 +8440,8 @@ MedlinePlus lists these reasons to call a doctor if you are using non-prescripti
 ### Pregnancy, breastfeeding, older adults, kidney or liver problems
 
 The picture above is a general summary, and the details differ by medicine, so here is what the sources actually say. For omeprazole, the NHS says you can usually take it in pregnancy and while breastfeeding, but to check with a pharmacist or doctor first. For rabeprazole, the FDA label says there are no available human data in pregnant women and that lactation studies have not been conducted, so ask your doctor before using it. The same label reports no overall safety or effectiveness differences in older adults and no dose adjustment for mild to moderate liver impairment. The NHS notes that omeprazole may not be suitable if you have a kidney or liver condition. In every one of these situations, ask your doctor or pharmacist first.
+
+Read next: Omeprazole: uses, side effects and long-term risks
 
 ### Frequently asked questions
 
@@ -9841,6 +9849,7 @@ Educational content only; it does not replace individual medical advice. Example
 এটি শুধুমাত্র শিক্ষামূলক তথ্য; ব্যক্তিগত চিকিৎসা পরামর্শের বিকল্প নয়। উদাহরণগুলো বোঝানোর জন্য দেওয়া এবং দেশভেদে ভিন্ন হতে পারে। ওষুধ বদলানোর আগে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
 
 আরও জানুন: জেনেরিক নামের পেছনের সক্রিয় উপাদান: API কী?
+আরও জানুন: উদাহরণ: সেটিরিজিন, এক জেনেরিক নামের অনেক ব্র্যান্ড · ওমেপ্রাজল কিসের ওষুধ? খাওয়ার নিয়ম ও ঝুঁকি
 
 ### সাইয়্যেদুল আবরার
 
@@ -10077,6 +10086,7 @@ A) Assume they are identicalক) ধরে নেব দুটি একইB) Ch
 | A brand name tells you what is inside.ব্র্যান্ড নাম দেখে ভেতরের উপাদান বোঝা যায়। | No. Check the generic name to identify the ingredient.না। উপাদান চিহ্নিত করতে জেনেরিক নাম দেখুন।
 
 Read next: The active ingredient behind a generic name: what is an API?
+Read next: Example: cetirizine, one generic name behind many brands · Example: omeprazole
 
 ### Frequently asked questionsসাধারণ জিজ্ঞাসা
 
