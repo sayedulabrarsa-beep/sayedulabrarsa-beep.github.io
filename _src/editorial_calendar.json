@@ -40,15 +40,15 @@
     {
       "date": "2026-11-28",
       "time": "20:00",
-      "slug": "onset-peak-duration-of-drug-action",
-      "title": "Onset, Peak and Duration",
+      "slug": "how-medicines-work-in-the-body-series",
+      "title": "Series hub: How Medicines Work in the Body",
       "status": "scheduled"
     },
     {
       "date": "2026-11-28",
       "time": "20:00",
-      "slug": "how-medicines-work-in-the-body-series",
-      "title": "Series hub: How Medicines Work in the Body",
+      "slug": "onset-peak-duration-of-drug-action",
+      "title": "Onset, Peak and Duration",
       "status": "scheduled"
     },
     {
@@ -98,6 +98,34 @@
       "time": "20:00",
       "slug": "how-to-read-a-medicine-label",
       "title": "How to Read a Medicine Label",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:00",
+      "slug": "cetirizine-uses-side-effects-how-to-take",
+      "title": "Cetirizine: Uses, How to Take It and Side Effects",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:00",
+      "slug": "fexofenadine-uses-side-effects-how-to-take",
+      "title": "Fexofenadine: Uses, How to Take It and Side Effects",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "20:00",
+      "slug": "montelukast-uses-side-effects-warning",
+      "title": "Montelukast: Uses, Side Effects and the Mood Warning",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "20:00",
+      "slug": "omeprazole-uses-side-effects-how-to-take",
+      "title": "Omeprazole: Uses, How to Take It and Long-Term Risks",
       "status": "scheduled"
     }
   ]
