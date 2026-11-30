@@ -53,6 +53,7 @@ def is_article(s):
     return "<article" in s and 'content="noindex' not in s
 
 
+HT = set(json.loads((R / "_src/data/health_tips.json").read_text(encoding="utf-8")).get("slugs", [])) if (R / "_src/data/health_tips.json").is_file() else set()
 arts = []
 for d in sorted((R / "blog").iterdir()):
     f = d / "index.html"
@@ -81,8 +82,8 @@ for d in sorted((R / "blog").iterdir()):
     arts.append({
         "slug": slug,
         "date": date,
-        "tag_en": c.get("tag_en", "Pharma Blog"),
-        "tag_bn": c.get("tag_bn", "ফার্মা ব্লগ"),
+        "tag_en": "Health Tips" if slug in HT else c.get("tag_en", "Pharma Blog"),
+        "tag_bn": "স্বাস্থ্য টিপস" if slug in HT else c.get("tag_bn", "ফার্মা ব্লগ"),
         "title_en": t_en,
         "title_bn": t_bn or t_en,
         "desc_en": c.get("desc_en") or short(meta(s, "description")),
@@ -103,8 +104,12 @@ for a in arts:
             continue
         s = o = path.read_text(encoding="utf-8")
         s = re.sub(re.escape(START) + ".*?" + re.escape(END), "", s, flags=re.S)
-        others = [x for x in arts if x["slug"] != a["slug"]][:3]
-        head = "ফার্মা ব্লগ থেকে আরও পড়ুন" if lang == "bn" else "More from the Pharma Blog"
+        ht = a["slug"] in HT
+        others = [x for x in arts if x["slug"] != a["slug"] and (x["slug"] in HT) == ht][:3]
+        if ht:
+            head = "আরও স্বাস্থ্য টিপস" if lang == "bn" else "More Health Tips"
+        else:
+            head = "ফার্মা ব্লগ থেকে আরও পড়ুন" if lang == "bn" else "More from the Pharma Blog"
         items = "".join(
             f'<li><a href="{html.escape(x["url_" + lang])}">{html.escape(x["title_" + lang])}</a></li>' for x in others
         )
