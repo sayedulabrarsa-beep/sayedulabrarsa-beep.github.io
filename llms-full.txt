@@ -2079,6 +2079,234 @@ Educational disclaimer: This article is for general awareness and is not persona
 
 ---
 
+### DGDA বায়োইকুইভ্যালেন্স বিজ্ঞপ্তি ২০২৬: কী বলা হয়েছে, সামনে কী?
+URL: https://sayedulabrar.site/blog/dgda-bioequivalence-notice-2026-explained-bangla/ · Language: Bangla · Published: 2026-11-30 · Author: Sayedul Abrar, pharmacist
+Summary: ২৯ নভেম্বর ২০২৬-এর DGDA বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study report বাধ্যতামূলক। কী বলা হয়েছে, কী বাকি, সামনে কী হতে পারে।
+
+Englishবাংলা
+
+লেখক: সায়েদুল আবরার · ফার্মাসিস্ট · প্রকাশিত ৩০ নভেম্বর ২০২৬ · পড়তে প্রায় ৬ মিনিট
+
+২৯ নভেম্বর ২০২৬ তারিখে ঔষধ প্রশাসন অধিদপ্তর (DGDA) দেশের সব লাইসেন্সপ্রাপ্ত ওষুধ উৎপাদনকারী প্রতিষ্ঠানকে একটি বিজ্ঞপ্তি দিয়েছে: নতুন molecule নিবন্ধন এবং জেনেরিক (multisource) পণ্যের ক্ষেত্রে bioequivalence (BE) study-র তথ্য ও প্রতিবেদন এখন বাধ্যতামূলক। বিজ্ঞপ্তিতে কী বলা হয়েছে, কী বলা হয়নি এবং সামনে কী হতে পারে, এই লেখায় সহজ ভাষায় তা বলা হলো।
+
+সংক্ষেপে: বিজ্ঞপ্তি প্রকাশের তারিখ থেকে কার্যকর। নতুন molecule-এর আবেদনে DGDA-অনুমোদিত CRO-র করা পূর্ণ BE প্রতিবেদন লাগবে, WHO-এর মানদণ্ড অনুযায়ী। জেনেরিক পণ্য, বিশেষ করে oral solid, modified-release, oral suspension, patch ও implant, WHO TRS 1003 Annex 6 ও TRS 1052 Annex 7 অনুসরণ করবে; অন্য ক্যাটাগরিতেও BE আবশ্যক। বাজারে থাকা পণ্যের সময়সীমা বলা হয়নি।
+
+### ১. DGDA কী ঘোষণা করেছে?
+
+বিজ্ঞপ্তিটির তারিখ ২৯ নভেম্বর ২০২৬; এটি DGDA-র মহাপরিচালকের পক্ষ থেকে দেওয়া। এর প্রাপক সব লাইসেন্সপ্রাপ্ত ওষুধ উৎপাদনকারী প্রতিষ্ঠান। এতে ঔষধ ও কসমেটিকস আইন, ২০২৩-এর ধারা ২২(১০)-এর কথা বলা হয়েছে, যার আওতায় ওষুধ নিবন্ধন বা বাজারজাতকরণের সময় লাইসেন্সিং কর্তৃপক্ষ clinical trial বা bioequivalence (BE) study-র তথ্য ও প্রতিবেদন চাইতে পারে। বিজ্ঞপ্তিতে এই জমা দেওয়া বাধ্যতামূলক করা হয়েছে।
+বিজ্ঞপ্তি অনুযায়ী উদ্দেশ্য হলো এই বিধানের বাস্তবায়ন এবং দেশে উৎপাদিত ওষুধের মান, নিরাপত্তা ও কার্যকারিতা নিশ্চিত করা। প্রকাশের তারিখ থেকেই নির্দেশনা মানতে হবে।
+সূত্র সম্পর্কে: লেখাটি লেখকের কাছে পাঠানো বিজ্ঞপ্তির একটি কপির ওপর ভিত্তি করে। DGDA-র নিজস্ব ওয়েবসাইটে আমি এখনো এটি যাচাই করিনি। কাজে লাগানোর আগে DGDA বা আপনার regulatory affairs টিমের কাছ থেকে মূল কপি দেখে নিন।
+
+### ২. কোম্পানিকে কী করতে হবে?
+
+বিজ্ঞপ্তিতে দুটি নির্দেশনা আছে: বিজ্ঞপ্তির দুটি নির্দেশনা |
+| ক্ষেত্র | বিজ্ঞপ্তিতে যা বলা হয়েছে
+| নতুন molecule নিবন্ধন | নতুন molecule নিবন্ধনের প্রতিটি আবেদনের সঙ্গে পূর্ণ BE study প্রতিবেদন দিতে হবে। স্টাডিটি করতে হবে DGDA-অনুমোদিত CRO (contract research organisation) দিয়ে, WHO-এর মানদণ্ড অনুযায়ী।
+| জেনেরিক ও ডোজ ফর্ম | সব multisource (জেনেরিক) পণ্যকে WHO TRS 1003 Annex 6 ও TRS 1052 Annex 7 নির্দেশিকা মানতে হবে; বিশেষভাবে উল্লেখ আছে immediate-release solid oral, modified-release oral, oral suspension, transdermal patch ও implant। বিজ্ঞপ্তিতে আরও বলা হয়েছে, অন্য সব ক্যাটাগরির ক্ষেত্রেও BE study আবশ্যক।
+বিজ্ঞপ্তিতে WHO নথিগুলো নম্বর ধরে উল্লেখ আছে। কারিগরি শর্তের জন্য এই সারসংক্ষেপ নয়, ওই নির্দেশিকা ও DGDA-র নিজস্ব clinical trial guideline পড়ুন। [2]
+
+### ৩. সহজ ভাষায়
+
+- একই উপাদান থাকলেই যথেষ্ট প্রমাণ নয়। দুটি ট্যাবলেটে একই active ingredient ও strength থাকতে পারে, তবু formulation আলাদা হলে ওষুধ ছাড়ার ও শোষণের ধরন আলাদা হতে পারে।
+- BE study এটাই পরীক্ষা করে। স্বেচ্ছাসেবকরা test ও reference পণ্য নেন, রক্তে ওষুধের মাত্রা মাপা হয়, তারপর ফল পরিসংখ্যানগতভাবে তুলনা করা হয়।
+- বিজ্ঞপ্তিটি এই প্রমাণ বাধ্যতামূলক করেছে নতুন molecule ও জেনেরিক পণ্যের জন্য; আগে এটি ছিল নিয়ন্ত্রকের কেস-বাই-কেস চাওয়ার ওপর নির্ভরশীল।
+- এটি মান ব্যবস্থার বিকল্প নয়। GMP, batch testing ও stability data আগের মতোই প্রযোজ্য।
+পেছনের বিজ্ঞান জানতে পড়ুন বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?
+
+### ৪. বিজ্ঞপ্তিতে কী নেই?
+
+এক পাতার বিজ্ঞপ্তি সব প্রশ্নের উত্তর দিতে পারে না। আমি যে কপিটি দেখেছি, তাতে নিচের বিষয়গুলো বলা নেই:
+- বিদ্যমান পণ্য। যেসব পণ্য ইতিমধ্যে নিবন্ধিত ও বাজারে আছে, তাদের জন্য কোনো transition period বা সময়সীমা উল্লেখ নেই।
+- অনুমোদিত CRO। DGDA-অনুমোদিত CRO বা clinical unit-এর কোনো তালিকা সংযুক্ত নেই। DGDA-র প্রকাশিত GCP নির্দেশিকায় অনুমোদনের পথ বর্ণিত আছে, কিন্তু বিজ্ঞপ্তিতে কোনো নাম নেই।
+- ছাড়। Biowaiver-এর কথা নেই। তবে বিজ্ঞপ্তিতে WHO TRS 1052 Annex 7 উল্লেখ আছে, যা BCS-ভিত্তিক biowaiver-এর WHO নির্দেশিকা; তাই কিছু পণ্যে waiver প্রাসঙ্গিক থাকতে পারে, কিন্তু DGDA তা বলেনি।
+- নতুন molecule-এর শব্দচয়ন। ওষুধ নিয়ন্ত্রণ কর্তৃপক্ষ “অনুমোদিত” অংশটি একাধিকভাবে পড়া যায়। কোন আবেদন এর আওতায় পড়ে, DGDA-কে জিজ্ঞেস করুন।
+- বাস্তবায়ন কীভাবে হবে: কোন ডোজ ফর্ম আগে, প্রতিবেদন কীভাবে মূল্যায়ন হবে এবং চলমান আবেদনের কী হবে।
+
+### ৫. সামনে কী হতে পারে?
+
+নিচের কিছুই ঘোষিত নয়। এগুলো নজর রাখার মতো সম্ভাবনা; যেখানে আমি অনুমান করছি, সেখানে তা বলেছি।
+- DGDA-র স্পষ্টীকরণ। ওপরের খোলা প্রশ্নগুলো মেটাতে পরবর্তী পরিপত্র, FAQ বা শিল্প সংগঠনের সঙ্গে সভা স্বাভাবিক পথ হতে পারে। এটি হবে কি না বা কবে, জানা নেই।
+- CRO ও ল্যাবের অনুমোদন। স্টাডি যেহেতু DGDA-অনুমোদিত CRO-কে করতে হবে, অনুমোদিত তালিকা ও প্রতিটি CRO-র সক্ষমতার পরিধি খুব গুরুত্বপূর্ণ হবে।
+- কোম্পানির পরিকল্পনা (আমার অনুমান)। উৎপাদনকারীরা ডোজ ফর্ম, বিক্রির পরিমাণ ও রপ্তানি পরিকল্পনা ধরে পণ্যের অগ্রাধিকার ঠিক করতে পারে এবং নিবন্ধনের জন্য বেশি সময় ও খরচ ধরতে পারে।
+- দক্ষ জনবলের চাহিদা (আমার অনুমান)। Clinical pharmacokinetics, bioanalytical method ও validation, biostatistics, regulatory affairs, QA ও QC-তে কাজ বাড়ার সম্ভাবনা আছে।
+- সক্ষমতা। সব পণ্যের জন্য দেশে যথেষ্ট অনুমোদিত CRO ও bioanalytical সক্ষমতা আছে কি না, এটি খোলা প্রশ্ন। আমার কাছে যাচাই করা সংখ্যা নেই, তাই কোনো সংখ্যা উল্লেখ করছি না।
+
+### ৬. রোগী ও ফার্মাসিস্টদের জন্য এর অর্থ কী?
+
+এটি একটি নিয়ন্ত্রক পদক্ষেপ। কোনো ওষুধ ফেরত নেওয়া হয়নি, আর এর অর্থ এই নয় যে এখন বাজারে থাকা ওষুধ অনিরাপদ বা অকার্যকর।
+এই বিজ্ঞপ্তির কারণে রোগীদের চিকিৎসকের দেওয়া ওষুধ বন্ধ বা বদলানো উচিত নয়। উদ্বেগ থাকলে চিকিৎসক বা ফার্মাসিস্টকে জিজ্ঞেস করুন। সময়ের সঙ্গে আরও BE প্রমাণ জেনেরিক পণ্যে আস্থা বাড়াতে পারে, তবে BE study মানের একটি অংশ, এককভাবে কোনো নিশ্চয়তা নয়।
+
+#### মূল কথা
+
+- বিজ্ঞপ্তির তারিখ ২৯ নভেম্বর ২০২৬, প্রকাশের তারিখ থেকে কার্যকর।
+- নতুন molecule-এর আবেদনে DGDA-অনুমোদিত CRO-র পূর্ণ BE প্রতিবেদন লাগবে, WHO-এর মানদণ্ডে।
+- জেনেরিক (multisource) পণ্য WHO TRS 1003 Annex 6 ও TRS 1052 Annex 7 মানবে; অন্য ক্যাটাগরিতেও BE আবশ্যক।
+- বিদ্যমান পণ্যের সময়সীমা, অনুমোদিত CRO ও ছাড়ের কথা বলা নেই।
+- ফার্মেসিতে আজ কিছু বদলায়নি, আর BE স্টাডি GMP বা মান নিয়ন্ত্রণের বিকল্প নয়।
+
+### প্রশ্নোত্তর
+
+#### বিজ্ঞপ্তি কি সঙ্গে সঙ্গে কার্যকর?
+
+বিজ্ঞপ্তিতে বলা আছে প্রকাশের তারিখ থেকে নির্দেশনা মানতে হবে। ইতিমধ্যে নিবন্ধিত পণ্যের জন্য আলাদা transition period বলা নেই।
+
+#### এতে কোন মানদণ্ডের কথা আছে?
+
+WHO TRS 1003 Annex 6 ও WHO TRS 1052 Annex 7। কারিগরি শর্তের জন্য WHO নথিগুলো পড়ুন।
+
+#### প্রতিটি জেনেরিকের কি এখন BE study লাগবে?
+
+বিজ্ঞপ্তিতে বলা আছে সব multisource (জেনেরিক) পণ্য ও অন্য ক্যাটাগরির জন্যও BE আবশ্যক। ছাড়ের কথা নেই, তাই সঠিক পরিধি DGDA-র কাছ থেকে নিশ্চিত করুন।
+
+#### এর মানে কি বর্তমান জেনেরিক ওষুধ অনিরাপদ?
+
+না। বিজ্ঞপ্তিটি ভবিষ্যতের নিয়ন্ত্রক প্রমাণ নিয়ে; এতে কোনো ওষুধকে অনিরাপদ বলা হয়নি।
+
+#### BE কি GMP বা মান পরীক্ষার বিকল্প?
+
+না। GMP, পণ্যের মান পরীক্ষা ও stability study আলাদা প্রয়োজন।
+
+#### আমি কি আমার ওষুধ বন্ধ বা বদলাব?
+
+না। এই বিজ্ঞপ্তির কারণে চিকিৎসকের দেওয়া ওষুধ বদলাবেন না। প্রশ্ন থাকলে চিকিৎসক বা ফার্মাসিস্টের সঙ্গে কথা বলুন।
+
+### তথ্যসূত্র ও আরও পড়া
+
+- DGDA Bangladesh. Bioequivalence (BE) study সংক্রান্ত বিজ্ঞপ্তি, তারিখ ২৯ নভেম্বর ২০২৬। লেখকের কাছে পাঠানো কপি; মূল কপি DGDA থেকে যাচাই করা বাকি।
+
+- DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF.
+
+- WHO. TRS 1052, Annex 7: BCS-based biowaivers (2024). WHO publication.
+
+- ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline.
+
+বিজ্ঞপ্তির বিবরণ ৩০ নভেম্বর ২০২৬ তারিখে লেখকের কাছে পাঠানো কপি থেকে নেওয়া। মূল কপি ও DGDA-র পরবর্তী স্পষ্টীকরণ যাচাই করুন।
+শিক্ষামূলক বিজ্ঞপ্তি: এই লেখা সহজ ভাষার সারসংক্ষেপ; এটি আইনি বা নিয়ন্ত্রক পরামর্শ নয় এবং কোনো ওষুধ বদলানোর পরামর্শও নয়। মূল বিজ্ঞপ্তি দেখুন এবং আপনার regulatory affairs টিমের সঙ্গে কথা বলুন।
+
+### লেখক পরিচিতি
+
+সায়েদুল আবরার বাংলাদেশের একজন ফার্মাসিস্ট ও pharmaceutical product professional; তিনি ওষুধ, pharmacology ও pharmaceutical quality নিয়ে লেখেন।লেখকের প্রোফাইল
+
+
+---
+
+### DGDA Bioequivalence Notice 2026: What It Says and What Comes Next
+URL: https://sayedulabrar.site/blog/dgda-bioequivalence-notice-2026-explained/ · Language: English · Published: 2026-11-30 · Author: Sayedul Abrar, pharmacist
+Summary: DGDA’s 29 Nov 2026 notice makes BE study reports mandatory for new molecules and generic products. What it requires, what it leaves open and what may come next.
+
+Englishবাংলা
+
+By Sayedul Abrar · Pharmacist · Published 30 November 2026 · 6 min read
+
+On 29 November 2026 the Directorate General of Drug Administration (DGDA) issued a notice to all licensed pharmaceutical manufacturers in Bangladesh: bioequivalence (BE) study information and reports are now mandatory for new molecule registration and for generic (multisource) products. This article explains what the notice says in plain words, what it leaves open and what may come next.
+
+In brief: The notice applies from its date of publication. New molecule applications need a full BE report from a DGDA-approved CRO, to WHO standards. Generic products, especially oral solids, modified-release products, oral suspensions, patches and implants, follow WHO TRS 1003 Annex 6 and TRS 1052 Annex 7, and BE is required for the other categories too. Deadlines for products already on the market are not stated.
+
+### 1. What did DGDA announce?
+
+The notice is dated 29 November 2026 and was issued by the Director General of DGDA. It is addressed to all licensed pharmaceutical manufacturers and cites the licensing authority’s power, under Section 22(10) of the Drug and Cosmetics Act, 2023, to require clinical trial or bioequivalence (BE) study information and reports when a drug is registered or marketed. The notice makes that submission mandatory.
+It says the aim is to implement the provision and to ensure the quality, safety and efficacy of medicines made in the country, and that manufacturers must follow its directions from the date of the notice.
+About the source: This article is based on a copy of the notice shared with the author. I have not yet confirmed it on DGDA’s own website. Please check the original with DGDA or your regulatory affairs team before acting on it.
+
+### 2. What must companies do?
+
+The notice sets out two directions: The two directions in the notice |
+| Case | What the notice says
+| New molecule registration | Every application for registering a new molecule must come with a full BE study report. The study must be run by a CRO (contract research organisation) approved by DGDA, to WHO standards.
+| Generic and dosage forms | All multisource (generic) pharmaceutical products must follow the WHO TRS 1003 Annex 6 and TRS 1052 Annex 7 guidelines, with special mention of immediate-release solid oral products, modified-release oral products, oral suspensions, transdermal patches and implants. The notice adds that BE studies are required for all other categories as well.
+The notice names the WHO documents by number. For the technical requirements, read those guidelines and DGDA’s own clinical trial guideline, not this summary. [2]
+
+### 3. In simple words
+
+- Same ingredient is not enough proof. Two tablets can contain the same active ingredient and strength, yet release and absorb the drug differently because of their formulation.
+- A BE study tests that. Volunteers take the test product and the reference product, blood levels are measured, and the results are compared statistically.
+- The notice makes the evidence compulsory for new molecules and for generic products, instead of leaving it to the regulator’s case-by-case request.
+- It does not replace quality systems. GMP, batch testing and stability data still apply.
+For the science behind it, see Bioequivalence Studies: How Are Generic Medicines Compared?
+
+### 4. What does the notice not say?
+
+A one-page notice cannot answer everything. These points are not stated in the copy I saw:
+- Existing products. No transition period or deadline is mentioned for products that are already registered and on the market.
+- Approved CROs. No list of DGDA-approved CROs or clinical units is attached. DGDA’s published GCP guideline describes an approval pathway, but the notice itself names none.
+- Exemptions. Biowaivers are not mentioned. The notice cites WHO TRS 1052 Annex 7, which is the WHO guidance on BCS-based biowaivers, so waivers may remain relevant for some products, but DGDA has not said so.
+- The new-molecule wording. The sentence about drugs “approved” by the drug regulator can be read in more than one way. Ask DGDA which applications it covers.
+- How it will be rolled out: which dosage forms go first, how reports are reviewed, and what happens to pending applications.
+
+### 5. What may come next?
+
+Nothing below has been announced. These are reasonable things to watch for, and where I am inferring, I say so.
+- Clarification from DGDA. A follow-up circular, FAQ or meeting with industry bodies would be a natural way to settle the open points above. Whether and when this happens is not known.
+- CRO and laboratory approvals. Because studies must be run by DGDA-approved CROs, the approved list and each CRO’s scope will matter a great deal.
+- Company planning (my inference). Manufacturers may prioritise products by dosage form, volume and export plans, and may budget more time and cost for registrations.
+- Demand for skills (my inference). Clinical pharmacokinetics, bioanalytical methods and validation, biostatistics, regulatory affairs, QA and QC are likely to see more work.
+- Capacity. Whether the country has enough approved CROs and bioanalytical capacity for all products is an open question. I do not have verified figures, so I am not quoting any.
+
+### 6. What does it mean for patients and pharmacists?
+
+The notice is a regulatory step. It does not recall any medicine and does not mean that medicines on the shelf today are unsafe or ineffective.
+Patients should not stop or switch a prescribed medicine because of this notice. Ask the prescriber or pharmacist if you have a concern. Over time, more BE evidence may support confidence in generic products, but a BE study is one part of quality, not a guarantee on its own.
+
+#### Key takeaways
+
+- The notice is dated 29 November 2026 and applies from its date of publication.
+- New molecule applications need a full BE report from a DGDA-approved CRO, to WHO standards.
+- Generic (multisource) products follow WHO TRS 1003 Annex 6 and TRS 1052 Annex 7, and BE is required for other categories too.
+- Deadlines for existing products, approved CROs and any exemptions are not stated.
+- Nothing changes at the pharmacy today, and BE does not replace GMP or quality control.
+
+### Frequently asked questions
+
+#### Is the notice effective immediately?
+
+It says companies must follow its directions from the date of the notice. It does not state a separate transition period for products already registered.
+
+#### Which standards does it refer to?
+
+WHO TRS 1003 Annex 6 and WHO TRS 1052 Annex 7. Read the WHO documents for the technical requirements.
+
+#### Does every generic now need a BE study?
+
+The notice says BE is required for all multisource (generic) products and for other categories as well. It does not mention exemptions, so confirm the exact scope with DGDA.
+
+#### Does this mean current generics are unsafe?
+
+No. The notice is about regulatory evidence going forward and does not say any medicine is unsafe.
+
+#### Does BE replace GMP or quality testing?
+
+No. GMP, product quality testing and stability studies are separate requirements.
+
+#### Should I stop or change my medicine?
+
+No. Do not change a prescribed medicine because of this notice. Speak with your prescriber or pharmacist if you have questions.
+
+### References and further reading
+
+- DGDA Bangladesh. Notice on bioequivalence (BE) study requirements, dated 29 November 2026. Copy shared with the author; original to be verified with DGDA.
+
+- DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF.
+
+- WHO. TRS 1052, Annex 7: BCS-based biowaivers (2024). WHO publication.
+
+- ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline.
+
+Notice details were read from a copy shared with the author on 30 November 2026. Verify the original and any later DGDA clarification.
+Educational disclaimer: This article is a plain-language summary, not legal or regulatory advice and not advice to change any prescribed medicine. Check the original notice and consult your regulatory affairs team.
+
+### About the author
+
+Sayedul Abrar is a pharmacist and pharmaceutical product professional in Bangladesh who writes about medicines, pharmacology and pharmaceutical quality.Read author profile
+
+### Related reading
+
+- Bioequivalence Studies: How Are Generic Medicines Compared?
+- Bioavailability
+- Generic Name vs Brand Name
+- Good Manufacturing Practices (GMP)
+
+---
+
 ### ডেঙ্গুর বিপদচিহ্ন: কখন হাসপাতালে যাবেন
 URL: https://sayedulabrar.site/blog/dengue-danger-signs-when-to-go-to-hospital-bangla/ · Language: Bangla · Published: 2026-11-30 · Author: Sayedul Abrar, pharmacist
 Summary: সহজ ভাষায় ডেঙ্গু: লক্ষণ, কোন বিপদচিহ্নে হাসপাতালে যাবেন, বাড়িতে নিরাপদ যত্ন, কোন জ্বরের ওষুধ এড়াবেন, আর বাড়িতে এডিস মশা ঠেকানোর উপায়।
@@ -3287,6 +3515,8 @@ Biowaiver হলো নির্দিষ্ট product category-তে অন�
 
 ### ৭. বাংলাদেশে DGDA-এর প্রেক্ষাপট
 
+আপডেট, ৩০ নভেম্বর ২০২৬: DGDA একটি বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study বাধ্যতামূলক করেছে। পড়ুন বিজ্ঞপ্তিতে কী আছে ও সামনে কী হতে পারে।
+
 DGDA-এর প্রকাশিত Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02 (কার্যকর ডিসেম্বর ২০২৩), Annexure 3-এ BE study-এর requirement রয়েছে। এতে protocol ও ethics review, clinical unit/CRO approval pathway এবং test ও reference product-এর supporting information বর্ণিত হয়েছে। [১]
 
 Application information-এর মধ্যে reference product, test product-এর certificate of analysis, GMP ও stability document, excipient এবং safety overview থাকতে পারে। বিদেশ থেকে product বা comparator আনলে import permission প্রাসঙ্গিক হতে পারে। Sponsor-কে study শুরুর আগে সর্বশেষ DGDA checklist ও approval নিশ্চিত করতে হবে। WHO, ICH বা US FDA guidance technical reference—স্বয়ংক্রিয়ভাবে বাংলাদেশের আইন নয়।
@@ -3434,6 +3664,8 @@ A biowaiver is a regulator-accepted decision that other evidence is sufficient f
 It does not waive pharmaceutical quality, GMP, dissolution, stability or documentation requirements.
 
 ### 7. Bangladesh DGDA context
+
+Update, 30 November 2026: DGDA has issued a notice making BE studies mandatory for new molecules and generic products. Read what the notice says and what may come next.
 
 DGDA's public Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02 (effective December 2023), includes BE requirements in Annexure 3. It describes protocol and ethics review, the clinical unit/CRO approval pathway and supporting information for test and reference products. [1]
 
