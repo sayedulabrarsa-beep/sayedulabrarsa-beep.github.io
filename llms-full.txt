@@ -271,6 +271,14 @@ Effect estimate-এর confidence interval (CI) দেখুন। Ratio measure
 - Confidence interval, study limitation, harms এবং অংশগ্রহণকারীদের বৈশিষ্ট্য দেখে ফলের অর্থ বুঝুন।
 Study design, methods, bias ও applicability কীভাবে যাচাই করবেন জানতে পড়ুন Medical Research Paper পড়ার ব্যবহারিক গাইড।
 
+### ৯. মূল কথা
+
+- Risk হলো নির্দিষ্ট সময়ে ঘটনাটি ঘটা মানুষের সংখ্যাকে ঝুঁকিতে থাকা মানুষের সংখ্যা দিয়ে ভাগ করা।
+- Absolute risk পার্থক্যের আকার দেখায়; relative risk দেখায় আনুপাতিক পরিবর্তন।
+- শুরুর ঝুঁকি আলাদা হলে একই relative reduction-এর absolute উপকার অনেক আলাদা হতে পারে।
+- Absolute risk reduction হলো দুই ঝুঁকির পার্থক্য; NNT হলো সেই পার্থক্য (অনুপাত হিসেবে) দিয়ে ১-কে ভাগ।
+- ফলাফল বিশ্বাস করার আগে outcome, comparator, শুরুর ঝুঁকি, সময়কাল ও confidence interval দেখে নিন।
+
 ### সাধারণ প্রশ্ন
 
 #### Relative risk ও absolute risk-এর পার্থক্য কী?
@@ -423,6 +431,14 @@ Check the confidence interval (CI) around the effect estimate. For a ratio measu
 - Find the absolute risk in each group, the risk difference and, where appropriate, the NNT.
 - Read the confidence intervals, study limitations, harms and population before deciding what the result means.
 For a broader approach to evaluating study design, methods, bias and applicability, read the beginner’s guide to reading a medical research paper.
+
+### 9. Key takeaways
+
+- Risk is the number of people with the event divided by the number at risk, over a stated period.
+- Absolute risk shows the size of a difference; relative risk shows proportional change.
+- The same relative reduction can mean very different absolute benefits when the baseline risk differs.
+- Absolute risk reduction is the difference between the two risks; NNT is 1 divided by that difference (as a proportion).
+- Before trusting a result, check the outcome, comparator, baseline risk, time period and confidence interval.
 
 ### Frequently asked questions
 
