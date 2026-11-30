@@ -2,12 +2,12 @@
  {
   "slug": "relative-risk-vs-absolute-risk",
   "date": "2026-11-30",
-  "tag_en": "Pharma Blog",
-  "tag_bn": "ফার্মা ব্লগ",
+  "tag_en": "Research & Clinical Science",
+  "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
   "title_en": "Relative Risk vs Absolute Risk: Understanding Medical Study Results",
   "title_bn": "রিলেটিভ রিস্ক বনাম অ্যাবসোলিউট রিস্ক: গবেষণার ফলাফল কীভাবে বুঝবেন?",
-  "desc_en": "Understand relative risk, absolute risk reduction, risk ratios and NNT with simple examples.",
-  "desc_bn": "Relative risk, absolute risk reduction, risk ratio ও NNT সহজ উদাহরণে বুঝুন—কেন baseline risk,…",
+  "desc_en": "Learn how relative risk, absolute risk reduction and NNT describe a study’s results, with simple examples and common interpretation mistakes.",
+  "desc_bn": "Relative risk, absolute risk reduction ও NNT কীভাবে গবেষণার ফল বোঝায়—সহজ উদাহরণ ও সাধারণ ভুলসহ জানুন।",
   "url_en": "/blog/relative-risk-vs-absolute-risk/",
   "url_bn": "/blog/relative-risk-vs-absolute-risk-bangla/",
   "img": "/assets/img/blog/relative-absolute-risk/risk-comparison-en.svg"
