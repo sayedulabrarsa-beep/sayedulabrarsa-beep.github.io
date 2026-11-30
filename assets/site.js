@@ -326,6 +326,9 @@
   (function(){
     function sect(p){p=p.replace(/\/+$/,'')||'/';if(p==='/')return '/';var seg='/'+p.split('/')[1];if(seg==='/brands')return '/portfolio';return seg}
     var cur=sect(location.pathname);
+    /* Health Tips articles live under /blog/ but belong to their own section: trust the build-time marker */
+    var built=document.querySelector('header .menu a[aria-current="page"]');
+    if(built&&cur==='/blog'){try{var bs=sect(new URL(built.getAttribute('href'),location.origin).pathname);if(bs==='/health-tips')cur=bs}catch(e){}}
     function apply(){
       document.querySelectorAll('header .menu a, .site-nav-overlay a, .site-nav-links a').forEach(function(a){
         var h;try{h=new URL(a.getAttribute('href'),location.origin).pathname}catch(e){return}

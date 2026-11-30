@@ -35,6 +35,7 @@ jobs:
       - run: pip install pillow cairosvg
       - run: python3 _src/blog_stacks.py
       - run: python3 _src/seo_feeds.py   # RSS feed, llms.txt article list, Blog schema
+      - run: python3 _src/home_health.py # homepage Health Tips strip
       - run: python3 _src/health_tips.py # everyday articles listed on /health-tips/, not the Pharma Blog
       - run: python3 _src/article_index.py   # all-articles list for the 'You can also read' band + crawlable links
       - run: python3 _src/llms_full.py   # full-text article collection for AI assistants

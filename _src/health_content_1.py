@@ -6,7 +6,7 @@ ARTICLES = [
 "slug": "dengue-danger-signs-when-to-go-to-hospital", "date": D, "mins": 7, "pal": "teal", "pal2": "char", "icon": "thermo",
 "about": "Dengue", "related": ["how-to-make-and-give-ors-correctly", "food-poisoning-what-to-do-at-home", "child-cold-or-pneumonia-danger-signs"],
 "img": {
- "cover": {"file": "dengue-danger-signs-cover", "v": 2,
+ "cover": {"file": "dengue-danger-signs-cover", "v": 3,
    "alt": "Illustration of a worried family caring for a boy with dengue: circles show a headache, a rash and vomiting, and an arrow leads to a hospital with an ambulance. By Sayedul Abrar.",
    "cap": "Most dengue fever gets better at home, but some signs mean you must go to hospital.",
    "alt_bn": "ডেঙ্গুতে আক্রান্ত ছেলের যত্নে উদ্বিগ্ন পরিবারের ছবি: গোল ঘরে মাথাব্যথা, র‍্যাশ ও বমি এবং তীর চিহ্ন হাসপাতাল ও অ্যাম্বুলেন্সের দিকে। সাইয়্যেদুল আবরার।",
@@ -88,7 +88,7 @@ ARTICLES = [
 "slug": "child-cold-or-pneumonia-danger-signs", "date": D, "mins": 7, "pal": "sage", "pal2": "teal", "icon": "lungs",
 "about": "Pneumonia", "related": ["measles-symptoms-mr-vaccine-bangladesh", "air-pollution-protect-your-lungs", "why-complete-antibiotic-course-antibiotic-resistance"],
 "img": {
- "cover": {"file": "child-cold-or-pneumonia-cover", "v": 2,
+ "cover": {"file": "child-cold-or-pneumonia-cover", "v": 3,
    "alt": "Illustration of a mother checking her tired son who is breathing hard, timing his breaths with a clock, holding him close and taking him to a clinic where a doctor waits. By Sayedul Abrar.",
    "cap": "Most colds get better on their own. Fast breathing and chest pulling in are warning signs.",
    "alt_bn": "শ্বাসকষ্টে থাকা ক্লান্ত ছেলেকে দেখছেন মা, ঘড়ি ধরে শ্বাস গুনছেন, কোলে জড়িয়ে ধরছেন এবং ডাক্তারের অপেক্ষায় থাকা ক্লিনিকে নিয়ে যাচ্ছেন। সাইয়্যেদুল আবরার।",

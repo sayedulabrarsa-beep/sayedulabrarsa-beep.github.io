@@ -37,6 +37,7 @@ jobs:
           python3 _src/blog_stacks.py
           python3 _src/seo_feeds.py
           python3 _src/health_tips.py
+          python3 _src/home_health.py
           python3 _src/article_index.py
           python3 _src/logo_everywhere.py
           python3 _src/llms_full.py
