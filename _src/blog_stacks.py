@@ -86,6 +86,8 @@ _cur = json.load(open(R/"_src/data/blog_stacks.json", encoding="utf-8"))
 _auto = discover({a["slug"] for a in _cur})
 for a in _auto: print("auto-added:", a["slug"], a["date"], len(a["slides"]), "slides")
 data = sorted(_cur + _auto, key=lambda a: a["date"], reverse=True)
+_ht = set(json.load(open(R/"_src/data/health_tips.json", encoding="utf-8"))["slugs"])  # Health Tips articles are not Pharma Blog features
+data = [a for a in data if a["slug"] not in _ht]
 for a in data:
     assert (R/a["image"].lstrip("/")).exists(), a["image"]
     assert (R/"blog"/a["slug"]/"index.html").exists(), a["slug"]

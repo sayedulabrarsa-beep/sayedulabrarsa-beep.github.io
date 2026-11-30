@@ -1,0 +1,20 @@
+{
+  "note": "Articles for general readers. They keep their /blog/ URLs but are listed on /health-tips/ and removed from the Pharma Blog lists (grid, ring, board, library, Blog schema, homepage Pharma Blog strip). Run python3 _src/health_tips.py after editing. Articles that are still noindex are skipped until they are released.",
+  "slugs": [
+    "iron-deficiency-vs-anemia",
+    "heartburn-vs-acid-reflux-vs-gerd",
+    "why-complete-antibiotic-course-antibiotic-resistance",
+    "how-to-take-iron-tablets-properly",
+    "when-to-take-ppi-before-meals",
+    "paracetamol-safety-and-proper-use",
+    "prescription-vs-otc-medicines-bangladesh",
+    "expiry-date-vs-manufacturing-date-medicine",
+    "generic-name-vs-brand-name",
+    "drug-vs-medicine",
+    "how-to-read-a-medicine-label",
+    "cetirizine-uses-side-effects-how-to-take",
+    "fexofenadine-uses-side-effects-how-to-take",
+    "montelukast-uses-side-effects-warning",
+    "omeprazole-uses-side-effects-how-to-take"
+  ]
+}
