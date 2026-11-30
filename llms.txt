@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [রিলেটিভ রিস্ক বনাম অ্যাবসোলিউট রিস্ক: গবেষণার ফলাফল কীভাবে বুঝবেন?](https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk-bangla/): বাংলা, 2026-11-30. Relative risk, absolute risk reduction, risk ratio ও NNT সহজ উদাহরণে বুঝুন—কেন baseline risk, সময়সীমা ও confidence interval গুরুত্বপূর্ণ।
+- [Relative Risk vs Absolute Risk: Understanding Medical Study Results](https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk/): English, 2026-11-30. Understand relative risk, absolute risk reduction, risk ratios and NNT with simple examples. Learn why baseline risk and follow-up time matter.
 - [Square Pharmaceuticals PLC: Company Profile, Top Products and IQVIA Rank](https://sayedulabrar.site/blog/square-pharmaceuticals-company-profile-bangladesh/): English, 2026-11-29. Company profile of Square Pharmaceuticals PLC, Bangladesh: board, head office, plants, and an interactive explorer of its top brands by quarter and therapeutic class (IQVIA, MAT Sep 2026: Tk 7,056 crore, #1).
 - [মেডিকেল রিসার্চ পেপার কীভাবে পড়বেন? নতুনদের জন্য ব্যবহারিক গাইড](https://sayedulabrar.site/blog/how-to-read-medical-research-paper-bangla/): বাংলা, 2026-11-29. মেডিকেল রিসার্চ পেপার পড়ার ব্যবহারিক গাইড: study design, methods, results, confidence interval, bias, সীমাবদ্ধতা ও প্রযোজ্যতা সহজ ভাষায় জানুন।
 - [How to Read a Medical Research Paper: A Practical Beginner’s Guide](https://sayedulabrar.site/blog/how-to-read-medical-research-paper/): English, 2026-11-29. Learn how to read a medical research paper step by step: study design, methods, results, confidence intervals, bias, limitations and applicability.

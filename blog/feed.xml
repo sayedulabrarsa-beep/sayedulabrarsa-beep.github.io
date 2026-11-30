@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>রিলেটিভ রিস্ক বনাম অ্যাবসোলিউট রিস্ক: গবেষণার ফলাফল কীভাবে বুঝবেন?</title>
+      <link>https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk-bangla/</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>Relative risk, absolute risk reduction, risk ratio ও NNT সহজ উদাহরণে বুঝুন—কেন baseline risk, সময়সীমা ও confidence interval গুরুত্বপূর্ণ।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/relative-absolute-risk/risk-comparison-bn.svg" type="image/svg+xml" length="5034"/>
+    </item>
+    <item>
+      <title>Relative Risk vs Absolute Risk: Understanding Medical Study Results</title>
+      <link>https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/relative-risk-vs-absolute-risk/</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Understand relative risk, absolute risk reduction, risk ratios and NNT with simple examples. Learn why baseline risk and follow-up time matter.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/relative-absolute-risk/risk-comparison-en.svg" type="image/svg+xml" length="4174"/>
+    </item>
     <item>
       <title>Square Pharmaceuticals PLC: Company Profile, Top Products and IQVIA Rank</title>
       <link>https://sayedulabrar.site/blog/square-pharmaceuticals-company-profile-bangladesh/</link>
