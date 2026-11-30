@@ -28,7 +28,7 @@ for i,pos in lst:
     if not os.path.exists(bk): shutil.copy(path,bk)
     im=Image.open(bk).convert('RGBA');W,H=im.size
     pl=Image.open('/tmp/pill_%s.png'%('bn' if 'bn' in os.path.basename(i).lower().replace('benefit','') and i.endswith('-bn.webp') else 'en')).convert('RGBA')
-    s=W/1600*0.5;pl=pl.resize((int(pl.width*s),int(pl.height*s)),Image.LANCZOS)
+    s=W/1600*float(os.environ.get('PILL','0.5'));pl=pl.resize((int(pl.width*s),int(pl.height*s)),Image.LANCZOS)
     m=int(W*0.016);x=W-pl.width-m-(int(W*0.17) if pos=='brl' else 0);y=m if pos=='tr' else H-pl.height-m
     im.alpha_composite(pl,(x,y))
     im.convert('RGB').save(path,'WEBP',quality=88,method=6)
