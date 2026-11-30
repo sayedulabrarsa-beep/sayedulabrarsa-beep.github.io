@@ -168,7 +168,7 @@
     "date": "2026-11-10",
     "kicker": "Industry explainer",
     "title": "Pharmaceutical Industry in Bangladesh: How Does It Work?",
-    "image": "/assets/img/blog/pharma-industry/pi-cover.webp",
+    "image": "/assets/img/blog/pharma-industry/pharma-industry-cover.webp",
     "alt": "Pharmaceutical industry in Bangladesh, how medicines reach you",
     "accent": "#2f8f83",
     "read": "9–11 min",
@@ -178,7 +178,7 @@
         "p": [
           "Research, development, manufacturing, quality checks, regulation and distribution all work together."
         ],
-        "img": "/assets/img/blog/pharma-industry/pi-journey.webp",
+        "img": "/assets/img/blog/pharma-industry/pharma-industry-journey.webp",
         "alt": "The complete journey of a medicine in seven stages",
         "r": "A tablet is the last step of a long journey.",
         "sub": "",
@@ -190,7 +190,7 @@
           "Innovator, generic, API, biotech, CRO and CDMO organisations play different roles.",
           "Their activities can overlap."
         ],
-        "img": "/assets/img/blog/pharma-industry/pi-types.webp",
+        "img": "/assets/img/blog/pharma-industry/pharma-industry-types.webp",
         "alt": "Seven types of pharmaceutical companies",
         "r": "",
         "sub": "",
@@ -202,7 +202,7 @@
           "The API is the active ingredient.",
           "Excipients and the dosage form turn it into the tablet or capsule you take."
         ],
-        "img": "/assets/img/blog/pharma-industry/pi-api.webp",
+        "img": "/assets/img/blog/pharma-industry/pharma-industry-api.webp",
         "alt": "API versus finished pharmaceutical product (FPP)",
         "r": "",
         "sub": "",
@@ -213,7 +213,7 @@
         "p": [
           "GMP, QA, QC, regulatory affairs and pharmacovigilance each protect a different part of quality and safety."
         ],
-        "img": "/assets/img/blog/pharma-industry/pi-qual.webp",
+        "img": "/assets/img/blog/pharma-industry/pharma-industry-qual.webp",
         "alt": "Good Manufacturing Practices in pharmaceutical manufacturing, with a cleanroom operator inspecting a tablet production line.",
         "r": "",
         "sub": "",
@@ -225,7 +225,7 @@
           "BIDA’s profile says local manufacturers meet about 98% of domestic medicine demand.",
           "It also says over 85% of API needs are imported."
         ],
-        "img": "/assets/img/blog/pharma-industry/pi-supply.webp",
+        "img": "/assets/img/blog/pharma-industry/pharma-industry-supply.webp",
         "alt": "Pharmaceutical supply chain in Bangladesh",
         "r": "These profile figures carry no year.",
         "sub": "",
@@ -235,7 +235,7 @@
     "end": {
       "h": "A COMPLETE ECOSYSTEM",
       "t": "Distribution and storage are also essential to preserving product quality.",
-      "img": "/assets/img/blog/pharma-industry/pi-take.webp",
+      "img": "/assets/img/blog/pharma-industry/pharma-industry-take.webp",
       "alt": "Key takeaways about the pharmaceutical industry in Bangladesh"
     }
   },
@@ -643,7 +643,7 @@
     "date": "2026-10-27",
     "kicker": "Pharmacy basics",
     "title": "Generic Name vs Brand Name: The Simple Guide",
-    "image": "/assets/img/blog/generic-brand/gb-cover.webp",
+    "image": "/assets/img/blog/generic-brand/generic-vs-brand-name-cover.webp",
     "alt": "Generic name vs brand name of a medicine",
     "accent": "#2f8f83",
     "read": "5 min",
@@ -654,7 +654,7 @@
           "Generic name: the ingredient.",
           "Then strength, dosage form and manufacturer."
         ],
-        "img": "/assets/img/blog/generic-brand/gb-ten.webp",
+        "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-ten.webp",
         "alt": "Four parts of a medicine box",
         "r": "",
         "sub": "",
@@ -665,7 +665,7 @@
         "p": [
           "Finix 20 and Rabe-20 are different brands that both contain rabeprazole sodium 20 mg."
         ],
-        "img": "/assets/img/blog/generic-brand/gb-secret.webp",
+        "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-secret.webp",
         "alt": "Finix 20 and Rabe-20 packs",
         "r": "Same ingredient, different brand names.",
         "sub": "",
@@ -678,7 +678,7 @@
           "Brand name: the product name.",
           "Formulation: how it is made and released."
         ],
-        "img": "/assets/img/blog/generic-brand/gb-layers.webp",
+        "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-layers.webp",
         "alt": "Three layers of a medicine",
         "r": "",
         "sub": "",
@@ -690,7 +690,7 @@
           "Tablet, capsule, MUPS, sprinkle capsule and more.",
           "Same ingredient does not always mean same strength or form."
         ],
-        "img": "/assets/img/blog/generic-brand/gb-label.webp",
+        "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-label.webp",
         "alt": "Five dosage forms of the same medicine",
         "r": "",
         "sub": "",
@@ -703,7 +703,7 @@
           "A green tea packet is the brand.",
           "A tea bag is a different formulation."
         ],
-        "img": "/assets/img/blog/generic-brand/gb-tricks.webp",
+        "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-tricks.webp",
         "alt": "Tea analogy for medicine names",
         "r": "",
         "sub": "",
@@ -713,7 +713,7 @@
     "end": {
       "h": "READ THE LABEL",
       "t": "Check the generic name, strength and form. Ask a pharmacist if you are unsure.",
-      "img": "/assets/img/blog/generic-brand/gb-rina.webp",
+      "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-rina.webp",
       "alt": "Four-step pack check"
     }
   },
@@ -723,7 +723,7 @@
     "date": "2026-10-27",
     "kicker": "Pharmacy basics",
     "title": "Drug vs Medicine: Meaning, Differences, Examples",
-    "image": "/assets/img/blog/drug-vs-medicine/dm-cover.webp",
+    "image": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-cover.webp",
     "alt": "Drug vs medicine meaning and differences",
     "accent": "#6f6bb0",
     "read": "5 min",
@@ -734,7 +734,7 @@
           "The active pharmaceutical ingredient (API) that produces the effect in the body.",
           "Example: rabeprazole."
         ],
-        "img": "/assets/img/blog/drug-vs-medicine/dm-drug.webp",
+        "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-drug.webp",
         "alt": "What is a drug",
         "r": "",
         "sub": "",
@@ -746,7 +746,7 @@
           "A prepared product that contains a drug in a specific dose and form.",
           "A tablet, capsule or syrup."
         ],
-        "img": "/assets/img/blog/drug-vs-medicine/dm-medicine.webp",
+        "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-medicine.webp",
         "alt": "What is a medicine",
         "r": "",
         "sub": "",
@@ -758,7 +758,7 @@
           "A drug is a chemical substance with biological action.",
           "A medicine is a usable product to prevent, relieve or treat disease."
         ],
-        "img": "/assets/img/blog/drug-vs-medicine/dm-diff.webp",
+        "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-diff.webp",
         "alt": "Key differences at a glance",
         "r": "",
         "sub": "",
@@ -771,7 +771,7 @@
           "Finix is a medicine containing it.",
           "Finix MUPS is the same drug in a MUPS formulation."
         ],
-        "img": "/assets/img/blog/drug-vs-medicine/dm-rabe.webp",
+        "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-rabe.webp",
         "alt": "Rabeprazole, Finix and Finix MUPS",
         "r": "",
         "sub": "",
@@ -782,7 +782,7 @@
         "p": [
           "Drug (API), formulation, manufacturing, then a quality check for safety, strength and quality."
         ],
-        "img": "/assets/img/blog/drug-vs-medicine/dm-every.webp",
+        "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-every.webp",
         "alt": "From drug to medicine",
         "r": "",
         "sub": "",
@@ -792,7 +792,7 @@
     "end": {
       "h": "RELATED, NOT THE SAME",
       "t": "A drug is the active substance. A medicine is a prepared, usable product.",
-      "img": "/assets/img/blog/drug-vs-medicine/dm-takeaways.webp",
+      "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-takeaways.webp",
       "alt": "Key takeaways"
     }
   },
@@ -882,7 +882,7 @@
     "date": "2026-11-25",
     "kicker": "Pharmaceutical Marketing",
     "title": "Pharmaceutical Marketing Strategy in Bangladesh: A Practical, Ethical Framework",
-    "image": "/assets/img/blog/pharma-marketing-strategy/mk-social-en.jpg",
+    "image": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-social-en.jpg",
     "alt": "A teal glass staircase with a plain white medicine box and stethoscope on the steps and golden scales on top, in front of a Dhaka-style skyline at sunset.",
     "accent": "#2f8f83",
     "read": "12 min",
@@ -892,7 +892,7 @@
         "p": [
           "Define the category, period, market scope and evidence before choosing activities."
         ],
-        "img": "/assets/img/blog/pharma-marketing-strategy/mk-research.webp",
+        "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-research.webp",
         "alt": "A magnifying glass over a bar chart on a white board, with teal and coral map pins, a clipboard and a cup of tea on a desk.",
         "r": "A strategy begins with a reliable fact base.",
         "sub": "",
@@ -903,7 +903,7 @@
         "p": [
           "Use therapeutic context, professional information needs and practical access factors—not private personal assumptions."
         ],
-        "img": "/assets/img/blog/pharma-marketing-strategy/mk-segmentation.webp",
+        "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-segmentation.webp",
         "alt": "Five glass cubes in teal, green, gold, coral and steel blue on a pharmacy counter, with shelves of plain white boxes and a stethoscope behind.",
         "r": "Only use relevant, lawful and necessary information.",
         "sub": "",
@@ -914,7 +914,7 @@
         "p": [
           "A credible position connects an approved product attribute to a genuine healthcare need and clear limitations."
         ],
-        "img": "/assets/img/blog/pharma-marketing-strategy/mk-positioning.webp",
+        "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-positioning.webp",
         "alt": "Papers, a teal folder and a stethoscope drop into a glass funnel that ends in a single glowing white capsule.",
         "r": "Evidence before slogans.",
         "sub": "",
@@ -925,7 +925,7 @@
         "p": [
           "Review business outcomes alongside access, engagement quality, product quality and compliance."
         ],
-        "img": "/assets/img/blog/pharma-marketing-strategy/mk-scorecard.webp",
+        "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-scorecard.webp",
         "alt": "A glass panel with four dial gauges in teal, coral, gold and steel blue stands on a teal base, beside a stethoscope, capsule, clipboard with a ticked checklist and pen.",
         "r": "Define every KPI's source, period and denominator.",
         "sub": "",
@@ -935,7 +935,7 @@
     "end": {
       "h": "KEY TAKEAWAY",
       "t": "Sustainable pharmaceutical marketing connects market insight, evidence-based positioning, ethical communication, dependable access and balanced measurement.",
-      "img": "/assets/img/blog/pharma-marketing-strategy/mk-ethics.webp",
+      "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-ethics.webp",
       "alt": "A glass shield with a scales symbol stands on a bound stack of documents tied with a gold ribbon, beside a stethoscope and pen."
     }
   },
@@ -945,7 +945,7 @@
     "date": "2026-11-24",
     "kicker": "Pharmaceutical Marketing",
     "title": "Pharmaceutical Product Management in Bangladesh: From Market Insight to Brand Growth",
-    "image": "/assets/img/blog/pharma-product-management/pm-social-en.jpg",
+    "image": "/assets/img/blog/pharma-product-management/pharma-product-management-social-en.jpg",
     "alt": "A pharmacist in a white coat looks out of a glass office window at a Dhaka-style skyline at sunset, with a tablet, a plain white medicine box and a blister pack on the desk.",
     "accent": "#2f8f83",
     "read": "10 min",
@@ -955,7 +955,7 @@
         "p": [
           "Product management connects healthcare need, market data, positioning, availability and ethical execution."
         ],
-        "img": "/assets/img/blog/pharma-product-management/pm-what.webp",
+        "img": "/assets/img/blog/pharma-product-management/pharma-product-management-what.webp",
         "alt": "A white medicine box, blister pack, amber bottle, brass compass and a closed notebook arranged on a wooden desk in warm window light.",
         "r": "A brand is built by more than promotion.",
         "sub": "",
@@ -966,7 +966,7 @@
         "p": [
           "Move from insight to positioning, objectives, planning, execution and review."
         ],
-        "img": "/assets/img/blog/pharma-product-management/pm-framework.webp",
+        "img": "/assets/img/blog/pharma-product-management/pharma-product-management-framework.webp",
         "alt": "A man in smart casual clothes carrying a folder walks up wide sunlit stone steps toward a glass office building.",
         "r": "Plan the brand step by step.",
         "sub": "",
@@ -977,7 +977,7 @@
         "p": [
           "Use approved, current information and respect the doctor’s time and judgement."
         ],
-        "img": "/assets/img/blog/pharma-product-management/pm-hcp.webp",
+        "img": "/assets/img/blog/pharma-product-management/pharma-product-management-hcp.webp",
         "alt": "A doctor in a white coat and a medical representative with a closed folder talk calmly across a desk in a bright clinic office.",
         "r": "Science, not inducements.",
         "sub": "",
@@ -988,7 +988,7 @@
         "p": [
           "Track growth, availability, engagement quality and compliance together."
         ],
-        "img": "/assets/img/blog/pharma-product-management/pm-kpi.webp",
+        "img": "/assets/img/blog/pharma-product-management/pharma-product-management-kpi.webp",
         "alt": "A man looks at a monitor showing a line chart, bar chart and donut chart without labels, with a cup of tea and a notebook on the desk.",
         "r": "Choose KPIs that answer the strategy’s questions.",
         "sub": "",
@@ -998,7 +998,7 @@
     "end": {
       "h": "KEY TAKEAWAY",
       "t": "A strong pharmaceutical brand combines market insight, quality, ethical engagement and measurable follow-through.",
-      "img": "/assets/img/blog/pharma-product-management/pm-review.webp",
+      "img": "/assets/img/blog/pharma-product-management/pharma-product-management-review.webp",
       "alt": "A presenter in a teal jacket explains charts on a wall screen to three colleagues seated at a table with laptops."
     }
   }

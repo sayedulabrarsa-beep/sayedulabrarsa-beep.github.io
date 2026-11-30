@@ -6,7 +6,7 @@
     "title_bn": "ড্রাগ বনাম মেডিসিন",
     "desc_en": "What the two words really mean in pharmacy.",
     "desc_bn": "ফার্মেসিতে শব্দ দুটির আসল অর্থ কী।",
-    "img": "/assets/img/blog/drug-vs-medicine/dm-card.webp"
+    "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-card.webp"
   },
   "generic-name-vs-brand-name": {
     "tag_en": "Medicine labels",
@@ -15,7 +15,7 @@
     "title_bn": "জেনেরিক নাম বনাম ব্র্যান্ড নাম",
     "desc_en": "Find the ingredient name on any medicine pack.",
     "desc_bn": "ওষুধের প্যাকে উপাদানের নাম কোথায় পাবেন।",
-    "img": "/assets/img/blog/generic-brand/gb-card.webp"
+    "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-card.webp"
   },
   "expiry-date-vs-manufacturing-date-medicine": {
     "tag_en": "Medicine safety",
@@ -78,7 +78,7 @@
     "title_bn": "বাংলাদেশের ফার্মাসিউটিক্যাল শিল্প",
     "desc_en": "How medicines are made and reach patients.",
     "desc_bn": "ওষুধ কীভাবে তৈরি হয়ে রোগীর কাছে পৌঁছায়।",
-    "img": "/assets/img/blog/pharma-industry/pi-card.webp"
+    "img": "/assets/img/blog/pharma-industry/pharma-industry-card.webp"
   },
   "drug-absorption-how-medicine-enters-bloodstream": {
     "tag_en": "Pharmacology basics",
@@ -132,7 +132,7 @@
     "title_bn": "ফার্মাকোভিজিল্যান্স: ওষুধের নিরাপত্তা কীভাবে পর্যবেক্ষণ করা হয়?",
     "desc_en": "Understand adverse event reporting, safety signals, post-marketing surveillance and Bangladesh’s DGDA-led medicine safety system.",
     "desc_bn": "ADR রিপোর্টিং, safety signal, বাজার-পরবর্তী পর্যবেক্ষণ এবং DGDA-এর জাতীয় ব্যবস্থায় ওষুধের নিরাপত্তা পর্যবেক্ষণ জানুন।",
-    "img": "/assets/img/blog/pharmacovigilance/pv-card.webp"
+    "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp"
   },
   "ppi-acid-medicine-market-bangladesh": {
     "tag_en": "Pharmaceutical industry",
@@ -150,7 +150,7 @@
     "title_bn": "ক্লিনিক্যাল ট্রায়ালের ধাপগুলো: মানুষের ওপর প্রথম পরীক্ষা থেকে বাজার-পরবর্তী পর্যবেক্ষণ",
     "desc_en": "Understand Phase I–IV, optional Phase 0 studies, participant safeguards and post-marketing follow-up.",
     "desc_bn": "Phase I–IV, ঐচ্ছিক Phase 0, অংশগ্রহণকারীর সুরক্ষা ও বাজার-পরবর্তী পর্যবেক্ষণ সহজ ভাষায় জানুন।",
-    "img": "/assets/img/blog/clinical-trial-phases/ct-card.webp"
+    "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp"
   },
   "pharmaceutical-marketing-strategy-bangladesh": {
     "tag_en": "Pharmaceutical Marketing",
@@ -159,7 +159,7 @@
     "title_bn": "বাংলাদেশে ফার্মাসিউটিক্যাল মার্কেটিং কৌশল",
     "desc_en": "A practical, ethical framework for market analysis, segmentation, positioning, communication and performance measurement.",
     "desc_bn": "বাজার বিশ্লেষণ, segmentation, positioning, নৈতিক যোগাযোগ ও ফলাফল পরিমাপের ব্যবহারিক গাইড।",
-    "img": "/assets/img/blog/pharma-marketing-strategy/mk-card.webp"
+    "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp"
   },
   "pharmaceutical-cold-chain-medicines-storage-transport": {
     "tag_en": "Medicine safety & quality",
@@ -168,7 +168,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল কোল্ড চেইন: তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ ও পরিবহন করা হয়?",
     "desc_en": "Learn how temperature-sensitive medicines are stored, monitored and transported—and how quality teams assess a temperature excursion.",
     "desc_bn": "তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ, পর্যবেক্ষণ ও পরিবহন করা হয় এবং temperature excursion হলে কীভাবে মূল্যায়ন করা হয় জানুন।",
-    "img": "/assets/img/blog/cold-chain/cc-card.webp"
+    "img": "/assets/img/blog/cold-chain/cold-chain-card.webp"
   },
   "pharmaceutical-product-management-bangladesh": {
     "tag_en": "Pharmaceutical Marketing",
@@ -177,7 +177,7 @@
     "title_bn": "বাংলাদেশে ফার্মাসিউটিক্যাল প্রোডাক্ট ম্যানেজমেন্ট: কাজ, কৌশল ও দায়িত্ব",
     "desc_en": "A practical guide to market analysis, brand strategy, product lifecycle, ethical doctor engagement and KPIs.",
     "desc_bn": "বাজার বিশ্লেষণ, ব্র্যান্ড কৌশল, নৈতিক চিকিৎসক-যোগাযোগ ও KPI-সহ প্রোডাক্ট ম্যানেজমেন্টের ব্যবহারিক গাইড।",
-    "img": "/assets/img/blog/pharma-product-management/pm-card.webp"
+    "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp"
   },
   "out-of-specification-oos-results-pharma-investigation": {
     "tag_en": "Pharmaceutical Quality",
@@ -195,7 +195,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল রেগুলেটরি ইন্সপেকশন: পরিদর্শকেরা কী কী যাচাই করেন?",
     "desc_en": "How regulators plan risk-based inspections, examine facilities and records, document findings and follow up CAPA—with Bangladesh DGDA context.",
     "desc_bn": "ঝুঁকিভিত্তিক পরিদর্শন, DGDA-এর ক্ষমতা, নমুনা সংগ্রহ, finding ও CAPA সহজ ভাষায় জানুন।",
-    "img": "/assets/img/blog/regulatory-inspections/ri-card.webp"
+    "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp"
   },
   "square-pharmaceuticals-company-profile-bangladesh": {
     "tag_en": "Pharmaceutical industry",

@@ -62,7 +62,7 @@
   "desc_bn": "ঝুঁকিভিত্তিক পরিদর্শন, DGDA-এর ক্ষমতা, নমুনা সংগ্রহ, finding ও CAPA সহজ ভাষায় জানুন।",
   "url_en": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/",
   "url_bn": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check-bangla/",
-  "img": "/assets/img/blog/regulatory-inspections/ri-card.webp"
+  "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp"
  },
  {
   "slug": "out-of-specification-oos-results-pharma-investigation",
@@ -114,7 +114,7 @@
   "desc_bn": "তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ, পর্যবেক্ষণ ও পরিবহন করা হয় এবং temperature excursion হলে কীভাবে মূল্যায়ন করা হয় জানুন।",
   "url_en": "/blog/pharmaceutical-cold-chain-medicines-storage-transport/",
   "url_bn": "/blog/pharmaceutical-cold-chain-medicines-storage-transport-bangla/",
-  "img": "/assets/img/blog/cold-chain/cc-card.webp"
+  "img": "/assets/img/blog/cold-chain/cold-chain-card.webp"
  },
  {
   "slug": "prescription-vs-otc-medicines-bangladesh",
@@ -140,7 +140,7 @@
   "desc_bn": "জিনের ভিন্নতা কীভাবে ওষুধের বিপাক, কার্যকারিতা ও পার্শ্বপ্রতিক্রিয়ার ঝুঁকিতে প্রভাব ফেলতে…",
   "url_en": "/blog/pharmacogenetics-how-genes-affect-medicine-response/",
   "url_bn": "/blog/pharmacogenetics-how-genes-affect-medicine-response-bangla/",
-  "img": "/assets/img/blog/pharmacogenetics/px-social-en.jpg"
+  "img": "/assets/img/blog/pharmacogenetics/pharmacogenetics-social-en.jpg"
  },
  {
   "slug": "pharmaceutical-marketing-strategy-bangladesh",
@@ -153,7 +153,7 @@
   "desc_bn": "বাজার বিশ্লেষণ, segmentation, positioning, নৈতিক যোগাযোগ ও ফলাফল পরিমাপের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-marketing-strategy-bangladesh/",
   "url_bn": "/blog/pharmaceutical-marketing-strategy-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-marketing-strategy/mk-card.webp"
+  "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp"
  },
  {
   "slug": "clinical-trial-phases-explained",
@@ -166,7 +166,7 @@
   "desc_bn": "Phase I–IV, ঐচ্ছিক Phase 0, অংশগ্রহণকারীর সুরক্ষা ও বাজার-পরবর্তী পর্যবেক্ষণ সহজ ভাষায় জানুন।",
   "url_en": "/blog/clinical-trial-phases-explained/",
   "url_bn": "/blog/clinical-trial-phases-explained-bangla/",
-  "img": "/assets/img/blog/clinical-trial-phases/ct-card.webp"
+  "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp"
  },
  {
   "slug": "bioavailability-explained",
@@ -205,7 +205,7 @@
   "desc_bn": "বাজার বিশ্লেষণ, ব্র্যান্ড কৌশল, নৈতিক চিকিৎসক-যোগাযোগ ও KPI-সহ প্রোডাক্ট ম্যানেজমেন্টের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-product-management-bangladesh/",
   "url_bn": "/blog/pharmaceutical-product-management-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-product-management/pm-card.webp"
+  "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp"
  },
  {
   "slug": "biosimilars-explained",
@@ -218,7 +218,7 @@
   "desc_bn": "বায়োসিমিলার কী, কীভাবে তৈরি ও পরীক্ষা করা হয়, জেনেরিক ওষুধের সঙ্গে পার্থক্য এবং বাংলাদেশে…",
   "url_en": "/blog/biosimilars-explained/",
   "url_bn": "/blog/biosimilars-explained-bangla/",
-  "img": "/assets/img/blog/biosimilars/bs-social-en.jpg"
+  "img": "/assets/img/blog/biosimilars/biosimilars-social-en.jpg"
  },
  {
   "slug": "pharmacovigilance-medicine-safety-monitoring",
@@ -231,7 +231,7 @@
   "desc_bn": "ADR রিপোর্টিং, safety signal, বাজার-পরবর্তী পর্যবেক্ষণ এবং DGDA-এর জাতীয় ব্যবস্থায় ওষুধের নিরাপত্তা পর্যবেক্ষণ জানুন।",
   "url_en": "/blog/pharmacovigilance-medicine-safety-monitoring/",
   "url_bn": "/blog/pharmacovigilance-medicine-safety-monitoring-bangla/",
-  "img": "/assets/img/blog/pharmacovigilance/pv-card.webp"
+  "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp"
  },
  {
   "slug": "drug-half-life-explained",
@@ -387,7 +387,7 @@
   "desc_bn": "ওষুধ কীভাবে তৈরি হয়ে রোগীর কাছে পৌঁছায়।",
   "url_en": "/blog/what-is-the-pharmaceutical-industry/",
   "url_bn": "/blog/what-is-the-pharmaceutical-industry-bangla/",
-  "img": "/assets/img/blog/pharma-industry/pi-card.webp"
+  "img": "/assets/img/blog/pharma-industry/pharma-industry-card.webp"
  },
  {
   "slug": "when-to-take-ppi-before-meals",
@@ -478,7 +478,7 @@
   "desc_bn": "ওষুধের প্যাকে উপাদানের নাম কোথায় পাবেন।",
   "url_en": "/blog/generic-name-vs-brand-name/",
   "url_bn": "/blog/generic-name-vs-brand-name-bangla/",
-  "img": "/assets/img/blog/generic-brand/gb-card.webp"
+  "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-card.webp"
  },
  {
   "slug": "drug-vs-medicine",
@@ -491,6 +491,6 @@
   "desc_bn": "ফার্মেসিতে শব্দ দুটির আসল অর্থ কী।",
   "url_en": "/blog/drug-vs-medicine/",
   "url_bn": "/blog/drug-vs-medicine-bangla/",
-  "img": "/assets/img/blog/drug-vs-medicine/dm-card.webp"
+  "img": "/assets/img/blog/drug-vs-medicine/drug-vs-medicine-card.webp"
  }
 ]
