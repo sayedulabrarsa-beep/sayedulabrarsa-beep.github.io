@@ -5363,6 +5363,8 @@ DGDA ১১ মে ২০১৮ তারিখে একটি অফিস আ
 - QA ও QC-এর দায়িত্ব আলাদা, তবে একে অপরের পরিপূরক।
 - বাংলাদেশে ঔষধ ও কসমেটিকস আইন, ২০২৩-এর ধারা ১৭ একটি গুরুত্বপূর্ণ আইনগত ভিত্তি; পাশাপাশি বর্তমান DGDA নির্দেশনা যাচাই করতে হয়।
 
+আরও জানুন: QA ও QC-এর পার্থক্য বাংলায় · API কী ও কীভাবে তৈরি হয়
+
 ### সাধারণ জিজ্ঞাসা
 
 #### GMP কি শুধু Quality Control বা মান পরীক্ষা?
@@ -5511,6 +5513,8 @@ Key takeaways
 - Deviations, CAPA and change control help investigate problems and prevent recurrence.
 - QA and QC have different but complementary responsibilities.
 - In Bangladesh, section 17 of the Drugs and Cosmetics Act, 2023 is a key statutory reference; current DGDA requirements must also be checked.
+
+Read next: Quality Assurance vs Quality Control · How an API is made
 
 ### Frequently asked questions
 
@@ -9111,6 +9115,8 @@ NHS-এর পরামর্শে গাঢ় সবুজ শাক, ডা�
 
 দীর্ঘদিন ক্লান্তি, ফ্যাকাশে ত্বক, শ্বাসকষ্ট, বুক ধড়ফড়, খুব বেশি মাসিক রক্তস্রাব থাকলে বা গর্ভবতী হলে (অথবা পরিকল্পনা করলে) ডাক্তার দেখান। বুকে ব্যথা, তীব্র শ্বাসকষ্ট, অজ্ঞান হয়ে যাওয়া, কালো মল বা মলে দৃশ্যমান রক্ত দেখলে জরুরি চিকিৎসা নিন।
 
+পরের ধাপ: আয়রন ট্যাবলেট খাওয়ার নিয়ম: কখন খেতে হয়, খাবারের আগে না পরে
+
 ### সাধারণ প্রশ্নের উত্তর (FAQ)
 
 ১. আয়রনের ঘাটতি ও অ্যানিমিয়া কি একই?
@@ -9225,6 +9231,8 @@ It is better not to. If your symptoms come from another cause, iron will not fix
 ### When to see a doctor
 
 Book a visit if you have ongoing tiredness, paler skin, breathlessness, palpitations, very heavy periods, or you are pregnant or planning a pregnancy. Get urgent medical help for chest pain, severe breathlessness, fainting, or black stools or visible blood in the stool.
+
+Read next: When to take iron tablets: before or after food
 
 ### Frequently asked questions
 
@@ -9832,6 +9840,8 @@ WHO INN স্টেম পদ্ধতি নামের সূত্র দ�
 Educational content only; it does not replace individual medical advice. Examples are illustrative and may vary by country. Ask a pharmacist or prescriber before changing a medicine.
 এটি শুধুমাত্র শিক্ষামূলক তথ্য; ব্যক্তিগত চিকিৎসা পরামর্শের বিকল্প নয়। উদাহরণগুলো বোঝানোর জন্য দেওয়া এবং দেশভেদে ভিন্ন হতে পারে। ওষুধ বদলানোর আগে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
 
+আরও জানুন: জেনেরিক নামের পেছনের সক্রিয় উপাদান: API কী?
+
 ### সাইয়্যেদুল আবরার
 
 A Grade Pharmacist · Registration Code: A-22040
@@ -10065,6 +10075,8 @@ A) Assume they are identicalক) ধরে নেব দুটি একইB) Ch
 | MUPS is the name of the ingredient.MUPS হলো উপাদানের নাম। | No. MUPS describes the formulation.না। MUPS ফর্মুলেশনের বর্ণনা।
 
 | A brand name tells you what is inside.ব্র্যান্ড নাম দেখে ভেতরের উপাদান বোঝা যায়। | No. Check the generic name to identify the ingredient.না। উপাদান চিহ্নিত করতে জেনেরিক নাম দেখুন।
+
+Read next: The active ingredient behind a generic name: what is an API?
 
 ### Frequently asked questionsসাধারণ জিজ্ঞাসা
 
@@ -10756,6 +10768,8 @@ WHO একই সঙ্গে Drug Substance এবং Drug Product-এর ম�
 
 তথ্যসূত্র: WHO: Drug, Drug Substance ও Drug Product-এর Glossary · বাংলাদেশ: ঔষধ ও কসমেটিকস্ আইন, ২০২৩, ধারা ২ · ঔষধ প্রশাসন অধিদপ্তর (DGDA): আইন ও বিধিমালা।
 
+আরও জানুন: API এর পূর্ণরূপ কী? ওষুধের সক্রিয় উপাদান · ওষুধের মেয়াদ শেষ হওয়ার তারিখ কীভাবে পড়বেন
+
 ### সাধারণ প্রশ্নের উত্তর (FAQ)
 
 ১. Drug আর Medicine কি একই জিনিস?
@@ -10902,6 +10916,8 @@ The same WHO glossary makes a more specific distinction between a drug substance
 In Bangladesh, the Drugs and Cosmetics Act, 2023 (Act No. 29 of 2023) gives “drug” a broad statutory meaning in section 2(5). It includes medicines and substances used for human or animal treatment and also covers specified categories such as medical devices. This legal definition serves the purposes of the Act; it is not simply the everyday distinction between an ingredient and a tablet. For regulatory decisions, consult the law and the Directorate General of Drug Administration (DGDA).
 
 References: WHO: Glossary — drug, drug substance and drug product · Bangladesh: Drugs and Cosmetics Act, 2023, section 2 · DGDA: Laws and regulations.
+
+Read next: What is an API (active pharmaceutical ingredient)? · How to read the expiry date on medicine
 
 ### Frequently asked questions
 
