@@ -102,12 +102,14 @@ def main():
     ht = re.sub(r"(<!--HT-N-->)\d+(<!--/HT-N-->)", lambda m: m.group(1) + str(n) + m.group(2), ht)
 
     def fix_ld(m):
+        if '"ItemList"' not in m.group(2):
+            return m.group(0)
         d = json.loads(m.group(2))
         for g in d.get("@graph", []):
             if g.get("@type") == "ItemList":
                 g["itemListElement"] = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/blog/{s}/"} for i, s in enumerate(live)]
         return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
-    ht = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', fix_ld, ht, count=1, flags=re.S)
+    ht = re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)(</script>)', fix_ld, ht, flags=re.S)
     ht_p.write_text(ht, encoding="utf-8")
     print(f"health tips: {n} articles listed; pharma blog grid: {left} cards")
 
