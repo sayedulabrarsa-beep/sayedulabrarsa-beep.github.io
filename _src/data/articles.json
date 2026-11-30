@@ -223,5 +223,14 @@
     "desc_en": "A practical guide to study design, methods, results, bias and evidence quality.",
     "desc_bn": "Study design, methods, ফলাফল, bias ও evidence quality বুঝে medical research paper পড়ার সহজ গাইড।",
     "img": "/assets/img/blog/read-medical-research/research-paper-cover-en.svg"
+  },
+  "relative-risk-vs-absolute-risk": {
+    "tag_en": "Research & Clinical Science",
+    "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+    "title_en": "Relative Risk vs Absolute Risk: Understanding Medical Study Results",
+    "title_bn": "রিলেটিভ রিস্ক বনাম অ্যাবসোলিউট রিস্ক: গবেষণার ফলাফল কীভাবে বুঝবেন?",
+    "desc_en": "Learn how relative risk, absolute risk reduction and NNT describe a study’s results, with simple examples and common interpretation mistakes.",
+    "desc_bn": "Relative risk, absolute risk reduction ও NNT কীভাবে গবেষণার ফল বোঝায়—সহজ উদাহরণ ও সাধারণ ভুলসহ জানুন।",
+    "img": "/assets/img/blog/relative-absolute-risk/risk-comparison-en.svg"
   }
 }
