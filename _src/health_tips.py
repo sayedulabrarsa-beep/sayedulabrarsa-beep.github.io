@@ -86,7 +86,7 @@ def main():
     def strip_jsonld(m):
         d = json.loads(m.group(2))
         d["blogPost"] = [p for p in d.get("blogPost", []) if not any(f"/blog/{s}/" in p.get("url", "") or f"/blog/{s}-bangla/" in p.get("url", "") for s in slugs)]
-        return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
+        return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + m.group(3)
     blog = re.sub(r'(<script type="application/ld\+json" id="blog-jsonld">)(.*?)(</script>)', strip_jsonld, blog, flags=re.S)
     blog_p.write_text(blog, encoding="utf-8")
 
@@ -108,7 +108,7 @@ def main():
         for g in d.get("@graph", []):
             if g.get("@type") == "ItemList":
                 g["itemListElement"] = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/blog/{s}/"} for i, s in enumerate(live)]
-        return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
+        return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + m.group(3)
     ht = re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)(</script>)', fix_ld, ht, flags=re.S)
     ht_p.write_text(ht, encoding="utf-8")
     print(f"health tips: {n} articles listed; pharma blog grid: {left} cards")
