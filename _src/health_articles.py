@@ -65,13 +65,26 @@ def fig(a, key, bn, hero=False):
             f'<figcaption class="caption">{cap} {tip}</figcaption></figure>')
 
 
+def illus_fig(a, it, bn):
+    _, f, w, h, alt, alt_bn, cap, cap_bn = it
+    src = f'/assets/img/health/{a["slug"]}/{f}.webp?v=1'
+    tip = "বড় করে দেখতে ছবিতে চাপুন।" if bn else "Tap the image to view it full size."
+    return (f'<figure class="hero-visual"><a href="{src}" target="_blank" rel="noopener" aria-label="{esc(tip)}">'
+            f'<img src="{src}" alt="{esc(alt_bn if bn else alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
+            f'<figcaption class="caption">{cap_bn if bn else cap} {tip}</figcaption></figure>')
+
+
 def body(a, L):
     bn = L == "bn"; c = a[L]
     out = [f'<div class="quick"><strong>{"সহজ উত্তর" if bn else "Quick answer"}:</strong> {c["quick"]}</div>']
     s_h, s_ps = c["story"]
     out.append(f'<div class="story"><h2>{s_h}</h2>' + "".join(f"<p>{p}</p>" for p in s_ps) + "</div>")
-    for h, h_html in c["sections"]:
+    from health_illus import ILLUS
+    for i, (h, h_html) in enumerate(c["sections"]):
         out.append(f"<h2>{h}</h2>\n{h_html}")
+        for it in ILLUS.get(a["slug"], []):
+            if it[0] == i:
+                out.append(illus_fig(a, it, bn))
     out.append(f'<div class="doctor-box"><h2>{"কখন ডাক্তারের কাছে যাবেন" if bn else "When to see a doctor"}</h2>'
                f'<p>{c["doctor_intro"]}</p>{ul(c["doctor"])}</div>')
     out.append(f'<h2>{"মূল কথা" if bn else "Key takeaways"}</h2>\n{fig(a, "takeaways", bn)}\n<div class="takeaways">{ul(c["takeaways"])}</div>')
@@ -125,6 +138,8 @@ def build(a, L, all_articles):
     head = head.replace('<a href="/blog/" aria-current="page">', '<a href="/blog/">').replace('<a href="/health-tips/">', '<a href="/health-tips/" aria-current="page">', 1)
     main_html = body(a, L)
     imgs = [cover, f'{base}{a["img"]["takeaways"]["file"]}{"-bn" if bn else ""}.webp']
+    from health_illus import ILLUS
+    imgs += [f'{base}{it[1]}.webp' for it in ILLUS.get(slug, [])]
     blog = {"@context": "https://schema.org", "@type": "BlogPosting", "@id": full + "#article", "headline": c["short"], "alternativeHeadline": c["h1"],
             "description": c["desc"], "inLanguage": "bn-BD" if bn else "en-BD", "articleSection": "Health Tips", "datePublished": a["date"], "dateModified": a["date"],
             "image": imgs, "thumbnailUrl": cover,
