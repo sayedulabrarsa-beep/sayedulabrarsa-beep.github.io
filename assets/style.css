@@ -2632,14 +2632,14 @@ header .bar>.logo{justify-self:center!important}
 .pb-list-toolbar p{margin:0;color:#53675e;font-size:11px;font-weight:700;letter-spacing:.02em}
 .pb-list-toolbar label{display:flex;align-items:center;gap:9px;color:#53675e;font-size:10px;font-weight:700}
 .pb-list-toolbar select{max-width:100%;padding:9px 28px 9px 10px;border:1px solid #d8d9d0;border-radius:8px;background:#fff;color:#243c33;font:600 11px var(--display)}
-.pb-card-image{aspect-ratio:16/10!important}
+.pb-card-image{aspect-ratio:1200/630!important}
 .pb-card-image img{object-position:center;min-height:0}
 .pb-read-link,.pb-bangla-link{min-height:28px}
 .pb-bangla-link{display:inline-flex;align-items:center;margin-top:7px}
 .pb-feature-card[hidden]{display:none!important}
 .pb-topic-bar a{transition:transform .18s ease,background .18s ease,color .18s ease}
 .pb-topic-bar a:hover{transform:translateY(-2px)}
-@media(max-width:540px){.pb-list-toolbar{align-items:stretch;padding:11px 12px}.pb-list-toolbar label{justify-content:space-between}.pb-list-toolbar select{flex:1;min-width:0}.pb-card-image{aspect-ratio:16/10!important}}
+@media(max-width:540px){.pb-list-toolbar{align-items:stretch;padding:11px 12px}.pb-list-toolbar label{justify-content:space-between}.pb-list-toolbar select{flex:1;min-width:0}.pb-card-image{aspect-ratio:1200/630!important}}
 
 /* Daily Vlog: searchable bilingual travel journal with topic chips */
 .vlog-tools{display:grid;grid-template-columns:minmax(180px,1fr) auto;align-items:end;gap:14px;margin:18px 0 25px;padding:17px;background:var(--card);border:1px solid var(--line);border-radius:16px}

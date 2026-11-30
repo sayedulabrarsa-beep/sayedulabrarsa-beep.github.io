@@ -15,7 +15,7 @@
     "title_bn": "জেনেরিক নাম বনাম ব্র্যান্ড নাম",
     "desc_en": "Find the ingredient name on any medicine pack.",
     "desc_bn": "ওষুধের প্যাকে উপাদানের নাম কোথায় পাবেন।",
-    "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-card.webp"
+    "img": "/assets/img/blog/generic-brand/generic-vs-brand-name-cover-thumb.webp"
   },
   "expiry-date-vs-manufacturing-date-medicine": {
     "tag_en": "Medicine safety",
@@ -33,7 +33,7 @@
     "title_bn": "পিপিআই কখন খাবেন",
     "desc_en": "Timing, common mistakes and missed doses.",
     "desc_bn": "সময়, সাধারণ ভুল ও ডোজ মিস হলে করণীয়।",
-    "img": "/assets/img/blog/ppi-tablets/when-to-take-ppi-before-meals-thumbnail-16x9.webp"
+    "img": "/assets/img/blog/ppi-tablets/when-to-take-ppi-before-meals-thumbnail-16x9-thumb.webp"
   },
   "heartburn-vs-acid-reflux-vs-gerd": {
     "tag_en": "Digestive health",
@@ -51,7 +51,7 @@
     "title_bn": "আয়রন ট্যাবলেট সঠিকভাবে খাওয়ার নিয়ম",
     "desc_en": "Timing, food and interaction considerations.",
     "desc_bn": "সময়, খাবার ও ইন্টারঅ্যাকশনের বিষয়।",
-    "img": "/assets/img/blog/iron-tablets/how-to-take-iron-tablets-properly-timing-food-interactions-thumbnail-16x9.webp"
+    "img": "/assets/img/blog/iron-tablets/how-to-take-iron-tablets-properly-timing-food-interactions-thumbnail-16x9-thumb.webp"
   },
   "iron-deficiency-vs-anemia": {
     "tag_en": "Iron & health",
@@ -60,7 +60,7 @@
     "title_bn": "আয়রনের ঘাটতি বনাম রক্তাল্পতা",
     "desc_en": "Are they the same? A simple explanation.",
     "desc_bn": "দুটি কি একই? সহজ ব্যাখ্যা।",
-    "img": "/assets/img/blog/iron-deficiency-vs-anemia-social.jpg"
+    "img": "/assets/img/blog/iron-deficiency/iron-deficiency-vs-anemia-are-they-the-same-thumbnail-16x9-thumb.webp"
   },
   "glucosamine-alzheimers-nature-metabolism-study": {
     "tag_en": "Research review",
@@ -78,7 +78,7 @@
     "title_bn": "বাংলাদেশের ফার্মাসিউটিক্যাল শিল্প",
     "desc_en": "How medicines are made and reach patients.",
     "desc_bn": "ওষুধ কীভাবে তৈরি হয়ে রোগীর কাছে পৌঁছায়।",
-    "img": "/assets/img/blog/pharma-industry/pharma-industry-card.webp"
+    "img": "/assets/img/blog/pharma-industry/pharma-industry-cover-thumb.webp"
   },
   "drug-absorption-how-medicine-enters-bloodstream": {
     "tag_en": "Pharmacology basics",
@@ -87,7 +87,7 @@
     "title_bn": "ওষুধের শোষণ: ওষুধ কীভাবে রক্তে প্রবেশ করে?",
     "desc_en": "Follow a medicine from a swallowed tablet to the bloodstream.",
     "desc_bn": "ট্যাবলেট থেকে রক্তপ্রবাহে ওষুধের যাত্রা সহজভাবে জানুন।",
-    "img": "/assets/img/blog/drug-absorption/drug-absorption-cover-cinematic.webp"
+    "img": "/assets/img/blog/drug-absorption/drug-absorption-cover-cinematic-thumb.webp"
   },
   "how-do-medicines-work-in-the-body": {
     "tag_en": "Pharmacology basics",
@@ -105,7 +105,7 @@
     "title_bn": "অ্যান্টিবায়োটিক কোর্স কেন শেষ করবেন?",
     "desc_en": "Finishing the course, resistance, missed doses and leftovers.",
     "desc_bn": "কোর্স শেষ করা, রেজিস্ট্যান্স, ডোজ মিস ও বাকি ওষুধ।",
-    "img": "/assets/img/blog/antibiotic-course/why-complete-antibiotic-course-cover-16x9.webp"
+    "img": "/assets/img/blog/antibiotic-course/why-complete-antibiotic-course-cover-16x9-thumb.webp"
   },
   "drug-distribution-how-medicines-reach-their-target": {
     "tag_en": "Pharmacology basics",
@@ -213,7 +213,7 @@
     "title_bn": "বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?",
     "desc_en": "A practical explanation of test-versus-reference studies, AUC, Cmax, crossover design, the 80–125% confidence-interval rule and Bangladesh DGDA context.",
     "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
-    "img": "/assets/img/blog/bioequivalence/bioequivalence-cover.svg"
+    "img": "/assets/img/blog/bioequivalence/bq-card.webp"
   },
   "how-to-read-medical-research-paper": {
     "tag_en": "Research & Clinical Science",
@@ -222,7 +222,7 @@
     "title_bn": "মেডিকেল রিসার্চ পেপার কীভাবে পড়বেন? নতুনদের জন্য ব্যবহারিক গাইড",
     "desc_en": "A practical guide to study design, methods, results, bias and evidence quality.",
     "desc_bn": "Study design, methods, ফলাফল, bias ও evidence quality বুঝে medical research paper পড়ার সহজ গাইড।",
-    "img": "/assets/img/blog/read-medical-research/research-paper-cover-en.svg"
+    "img": "/assets/img/blog/read-medical-research/rp-card.webp"
   },
   "relative-risk-vs-absolute-risk": {
     "tag_en": "Research & Clinical Science",
