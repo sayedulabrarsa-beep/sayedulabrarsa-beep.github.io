@@ -479,7 +479,7 @@ Sayedul Abrar is a pharmacist and pharmaceutical product professional in Banglad
 
 ### Square Pharmaceuticals PLC: Company Profile, Top Products and IQVIA Rank
 URL: https://sayedulabrar.site/blog/square-pharmaceuticals-company-profile-bangladesh/ · Language: English · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
-Summary: Company profile of Square Pharmaceuticals PLC, Bangladesh: board, head office, plants, and an interactive explorer of its top brands by quarter and therapeutic class (IQVIA, MAT Sep 2026: Tk 7,056 crore, #1).
+Summary: Square Pharmaceuticals PLC profile: board, head office, plants and an interactive explorer of its top brands by quarter and class (IQVIA, MAT Sep 2026).
 
 By Sayedul Abrar, pharmacist · Published 29 November 2026
 
@@ -1115,7 +1115,7 @@ GMP, batch testing, stability, labelling এবং বাজার-পরবর�
 
 ### Bioequivalence Studies: How Are Generic Medicines Compared?
 URL: https://sayedulabrar.site/blog/bioequivalence-studies-how-generic-medicines-compared/ · Language: English · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
-Summary: Learn how bioequivalence studies compare generic medicines using AUC, Cmax, crossover design, the 80–125% confidence interval, biowaivers and Bangladesh DGDA guidance.
+Summary: How bioequivalence studies compare generic medicines: AUC, Cmax, crossover design, the 80–125% interval, biowaivers and Bangladesh DGDA guidance.
 
 Englishবাংলা
 
@@ -2069,7 +2069,7 @@ Inspection observation পাওয়ার পর প্রতিষ্ঠা�
 
 ### Pharmaceutical Regulatory Inspections: What Do Inspectors Check?
 URL: https://sayedulabrar.site/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/ · Language: English · Published: 2026-11-28 · Author: Sayedul Abrar, pharmacist
-Summary: Learn how pharmaceutical regulators plan risk-based inspections, examine facilities and supply-chain controls, document findings and review CAPA, with Bangladesh DGDA context.
+Summary: How regulators plan risk-based pharma inspections, check facilities and supply chains, record findings and review CAPA, with Bangladesh DGDA context.
 
 By Sayedul Abrar, pharmacist · Published 28 November 2026
 
@@ -4998,9 +4998,9 @@ Educational disclaimer: This article is for general learning and is not personal
 
 ---
 
-### QA ও QC-এর পার্থক্য: ওষুধশিল্পে কাজ ও উদাহরণ
+### QA ও QC-এর পার্থক্য বাংলায়: ওষুধশিল্পে কাজ ও উদাহরণ
 URL: https://sayedulabrar.site/blog/quality-assurance-vs-quality-control-bangla/ · Language: Bangla · Published: 2026-11-21 · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধশিল্পে QA (Quality Assurance) ও QC (Quality Control)-এর পার্থক্য, GMP, OOS ও CAPA-এর ভূমিকা সহজ বাংলায় জানুন।
+Summary: QA ও QC-এর পার্থক্য সহজ বাংলায়: কোয়ালিটি অ্যাসিউরেন্স প্রতিরোধ করে, কোয়ালিটি কন্ট্রোল পরীক্ষা করে। GMP, OOS ও CAPA উদাহরণসহ।
 
 লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ২১ নভেম্বর ২০২৬
 
@@ -6777,7 +6777,7 @@ Educational disclaimer: This article is for general learning and is not personal
 
 ### বাংলাদেশের ওষুধ শিল্প কীভাবে কাজ করে?
 URL: https://sayedulabrar.site/blog/what-is-the-pharmaceutical-industry-bangla/ · Language: Bangla · Published: 2026-11-10 · Author: Sayedul Abrar, pharmacist
-Summary: বাংলাদেশের ওষুধ শিল্প কীভাবে কাজ করে জানুন—API, স্থানীয় উৎপাদন, DGDA, GMP, মান নিয়ন্ত্রণ ও ওষুধ বিতরণ নিয়ে সহজ বাংলা গাইড। লিখেছেন ফার্মাসিস্ট সাইয়্যেদুল আবরার।
+Summary: বাংলাদেশের ওষুধ শিল্প কীভাবে কাজ করে: API, স্থানীয় উৎপাদন, DGDA-র অনুমোদন, GMP, মান নিয়ন্ত্রণ ও ফার্মেসি পর্যন্ত বিতরণ, সহজ বাংলায়।
 
 লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ১০ নভেম্বর ২০২৬
 
@@ -9268,9 +9268,9 @@ Medical Education Disclaimer: This article is for general education only and is 
 
 ---
 
-### আয়রন ট্যাবলেট খাওয়ার নিয়ম: কখন খাবেন, কী এড়াবেন?
+### আয়রন ট্যাবলেট খাওয়ার নিয়ম: কখন খেতে হয়, খাবারের আগে না পরে?
 URL: https://sayedulabrar.site/blog/how-to-take-iron-tablets-properly-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: আয়রন ট্যাবলেট খাওয়ার নিয়ম জানুন: খালি পেটে নাকি খাবারের পরে, চা-কফি, দুধ ও ক্যালসিয়ামের ব্যবধান, ভিটামিন C এবং ডোজ বাদ পড়লে করণীয়।
+Summary: আয়রন ট্যাবলেট কখন খেতে হয়, খালি পেটে না খাবারের পরে, চা-দুধ থেকে কত ঘণ্টা দূরে, কতদিন খেতে হয় ও ডোজ বাদ পড়লে কী করবেন।
 
 সহজ ভাষায় স্বাস্থ্য
 
@@ -9842,7 +9842,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Generic Name vs Brand Name of Medicine: Easy Guide (2026)
+### Generic Name vs Brand Name of Medicine: Simple Guide
 URL: https://sayedulabrar.site/blog/generic-name-vs-brand-name/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
 Summary: Generic name vs brand name of medicine: find the active ingredient, why Finix and Rabe share one, what MUPS means, and a 4-step label check.
 
@@ -10162,9 +10162,9 @@ Educational content only; it does not replace individual medical advice. Example
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও MFG কীভাবে পড়বেন?
+### মেয়াদ শেষ হওয়ার তারিখ কী? ওষুধের EXP ও MFG পড়ার নিয়ম
 URL: https://sayedulabrar.site/blog/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP), উৎপাদনের তারিখ (MFG) ও ব্যাচ নম্বর কীভাবে পড়বেন? 07/2027-এর অর্থ এবং নিরাপদ সংরক্ষণের নিয়ম জানুন।
+Summary: মেয়াদ শেষ হওয়ার তারিখ (EXP) কী, উৎপাদনের তারিখ (MFG) থেকে পার্থক্য, 07/2027 মানে কোন দিন, আর মেয়াদোত্তীর্ণ ওষুধ কেন খাবেন না।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
@@ -10625,7 +10625,7 @@ Educational content only; it does not replace individual medical advice. Example
 
 ---
 
-### ড্রাগ ও মেডিসিনের পার্থক্য: সহজ উদাহরণে বুঝুন
+### ড্রাগ ও মেডিসিনের পার্থক্য কী? ওষুধ আর ড্রাগ কি একই?
 URL: https://sayedulabrar.site/blog/drug-vs-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
 Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? সহজ উদাহরণ, তুলনামূলক ছক, WHO-এর সংজ্ঞা ও বাংলাদেশের আইনের আলোকে ফার্মাসিস্টের ব্যাখ্যা পড়ুন।
 
@@ -10951,9 +10951,9 @@ Medical Education Disclaimer: This article is for general education only and is 
 
 ---
 
-### API কী? ওষুধ তৈরিতে Active Pharmaceutical Ingredient
+### API এর পূর্ণরূপ কী? ফার্মায় Active Pharmaceutical Ingredient
 URL: https://sayedulabrar.site/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: API কী এবং ওষুধ তৈরিতে কেন জরুরি? কাঁচামাল, উৎপাদন, বিশুদ্ধকরণ, quality testing ও GMP ধাপে ধাপে সহজ বাংলায় জানুন।
+Summary: ফার্মায় API এর পূর্ণরূপ Active Pharmaceutical Ingredient। API কী, কাঁচামাল থেকে কীভাবে তৈরি, পরীক্ষা ও GMP, সহজ বাংলায় ধাপে ধাপে।
 
 লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশিত ১৭ নভেম্বর ২০২৬
 
@@ -11082,9 +11082,9 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Active Pharmaceutical Ingredient (API): From Raw Material to Medicine
+### API Full Form in Pharma: Active Pharmaceutical Ingredient
 URL: https://sayedulabrar.site/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: What is an active pharmaceutical ingredient (API)? Follow how an API is made, purified, tested and used in a finished medicine, with a simple process diagram.
+Summary: API full form in pharma: Active Pharmaceutical Ingredient. What an API is, how it is made, purified and tested, and how it becomes a finished medicine.
 
 By Sayedul Abrar, pharmacist · Published 17 November 2026
 
