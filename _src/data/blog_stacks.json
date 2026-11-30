@@ -1,5 +1,82 @@
 [
   {
+    "slug": "relative-risk-vs-absolute-risk",
+    "bn": "relative-risk-vs-absolute-risk-bangla",
+    "date": "2026-11-30",
+    "kicker": "Research & clinical science",
+    "title": "Relative Risk vs Absolute Risk: Understanding Medical Study Results",
+    "image": "/assets/img/blog/relative-absolute-risk/rr-cover.webp",
+    "alt": "Relative risk vs absolute risk: balance scales with tablets",
+    "accent": "#c2452f",
+    "read": "8 min",
+    "slides": [
+      {
+        "h": "Count the real events",
+        "p": [
+          "Absolute risk is the chance of the event in one group.",
+          "Compare both groups."
+        ],
+        "img": "/assets/img/blog/relative-absolute-risk/rr-absolute.webp",
+        "alt": "Two jars of beads with different numbers of coral beads",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      },
+      {
+        "h": "Compare two risks",
+        "p": [
+          "Relative risk is a ratio of two risks.",
+          "RR 0.5 means half the risk."
+        ],
+        "img": "/assets/img/blog/relative-absolute-risk/rr-relative.webp",
+        "alt": "Two stacks of blocks, one half the height of the other",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      },
+      {
+        "h": "Same cut, different benefit",
+        "p": [
+          "A 50% relative cut can prevent many events or few."
+        ],
+        "img": "/assets/img/blog/relative-absolute-risk/rr-diff.webp",
+        "alt": "Measuring cylinders halved from a high and a low start",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      },
+      {
+        "h": "How many treated for one to benefit?",
+        "p": [
+          "NNT = 1 ÷ absolute risk reduction."
+        ],
+        "img": "/assets/img/blog/relative-absolute-risk/rr-nnt.webp",
+        "alt": "A grid of figures with one coral figure",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      },
+      {
+        "h": "Use both measures",
+        "p": [
+          "Relative: strength of effect.",
+          "Absolute: real-world size."
+        ],
+        "img": "/assets/img/blog/relative-absolute-risk/rr-both.webp",
+        "alt": "Magnifying glass over a bar chart beside a scale",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      }
+    ],
+    "end": {
+      "h": "KEY TAKEAWAY",
+      "t": "Always ask: relative to what, how many people, over what time?",
+      "img": "/assets/img/blog/relative-absolute-risk/rr-take.webp",
+      "alt": "Key takeaways on relative and absolute risk: a light bulb, a checklist clipboard, tablets and a stethoscope."
+    }
+  },
+  {
     "slug": "active-pharmaceutical-ingredient-api-from-raw-material-to-medicine",
     "bn": "active-pharmaceutical-ingredient-api-from-raw-material-to-medicine-bangla",
     "date": "2026-11-17",
