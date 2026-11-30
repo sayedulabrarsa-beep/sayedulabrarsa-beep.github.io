@@ -4692,9 +4692,9 @@ Educational disclaimer: This article is for general learning and is not personal
 
 ---
 
-### QA vs QC: ওষুধশিল্পে পার্থক্য ও কাজের সহজ ব্যাখ্যা
+### QA ও QC-এর পার্থক্য: ওষুধশিল্পে কাজ ও উদাহরণ
 URL: https://sayedulabrar.site/blog/quality-assurance-vs-quality-control-bangla/ · Language: Bangla · Published: 2026-11-21 · Author: Sayedul Abrar, pharmacist
-Summary: QA ও QC কী? ওষুধ উৎপাদনে Quality Assurance ও Quality Control-এর কাজ, পার্থক্য, GMP, OOS ও CAPA সহজ বাংলায় বুঝুন।
+Summary: ওষুধশিল্পে QA (Quality Assurance) ও QC (Quality Control)-এর পার্থক্য, GMP, OOS ও CAPA-এর ভূমিকা সহজ বাংলায় জানুন।
 
 লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ২১ নভেম্বর ২০২৬
 
@@ -8327,7 +8327,7 @@ Healthcare need, target segment, market evidence, positioning, objective, activi
 
 ### আরও শিখুন
 
-সম্পর্কিত পড়ুন: বাংলাদেশের ফার্মাসিউটিক্যাল শিল্প, API, GMP এবং QA বনাম QC।
+সম্পর্কিত পড়ুন: বাংলাদেশের ফার্মাসিউটিক্যাল শিল্প, API, GMP এবং QA বনাম QC। আরও পড়ুন: বাংলাদেশে ফার্মাসিউটিক্যাল মার্কেটিং কৌশল।
 
 ### তথ্যসূত্র ও আরও পড়ুন
 
@@ -8962,9 +8962,9 @@ Medical Education Disclaimer: This article is for general education only and is 
 
 ---
 
-### আয়রন ট্যাবলেট কখন খাবেন? খালি পেটে নাকি খাবারের পর?
+### আয়রন ট্যাবলেট খাওয়ার নিয়ম: কখন খাবেন, কী এড়াবেন?
 URL: https://sayedulabrar.site/blog/how-to-take-iron-tablets-properly-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: আয়রন ট্যাবলেট খালি পেটে নাকি খাবারের পরে খাবেন? চা-কফি, দুধ, ক্যালসিয়াম ও ভিটামিন C-এর ব্যবধান এবং ডোজ বাদ পড়লে কী করবেন জানুন।
+Summary: আয়রন ট্যাবলেট খাওয়ার নিয়ম জানুন: খালি পেটে নাকি খাবারের পরে, চা-কফি, দুধ ও ক্যালসিয়ামের ব্যবধান, ভিটামিন C এবং ডোজ বাদ পড়লে করণীয়।
 
 সহজ ভাষায় স্বাস্থ্য
 
@@ -9856,9 +9856,9 @@ Educational content only; it does not replace individual medical advice. Example
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP): কীভাবে পড়বেন?
+### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও MFG কীভাবে পড়বেন?
 URL: https://sayedulabrar.site/blog/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) কীভাবে পড়বেন? 07/2027 মানে ৩১ জুলাই পর্যন্ত। MFG, ব্যাচ নম্বর ও নিরাপদ সংরক্ষণ সহজে জানুন।
+Summary: ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP), উৎপাদনের তারিখ (MFG) ও ব্যাচ নম্বর কীভাবে পড়বেন? 07/2027-এর অর্থ এবং নিরাপদ সংরক্ষণের নিয়ম জানুন।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
