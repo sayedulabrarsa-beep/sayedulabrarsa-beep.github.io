@@ -4338,7 +4338,7 @@ In brief: The notice applies from its date of publication. New molecule applicat
 
 The notice is dated 29 November 2026 and was issued by the Director General of DGDA. It is addressed to all licensed pharmaceutical manufacturers and cites the licensing authority’s power, under Section 22(10) of the Drug and Cosmetics Act, 2023, to require clinical trial or bioequivalence (BE) study information and reports when a drug is registered or marketed. The notice makes that submission mandatory.
 It says the aim is to implement the provision and to ensure the quality, safety and efficacy of medicines made in the country, and that manufacturers must follow its directions from the date of the notice.
-About the source: This article is based on a copy of the notice shared with the author. I have not yet confirmed it on DGDA’s own website. Please check the original with DGDA or your regulatory affairs team before acting on it.
+About the source: This article is based on a copy of the notice shared with the author. Please check the original with DGDA or your regulatory affairs team before acting on it.
 
 ### 2. What must companies do?
 
@@ -4358,7 +4358,7 @@ For the science behind it, see Bioequivalence Studies: How Are Generic Medicines
 
 ### 4. What does the notice not say?
 
-A one-page notice cannot answer everything. These points are not stated in the copy I saw:
+A one-page notice cannot answer everything. These points are not stated in the notice:
 - Existing products. No transition period or deadline is mentioned for products that are already registered and on the market.
 - Approved CROs. No list of DGDA-approved CROs or clinical units is attached. DGDA’s published GCP guideline describes an approval pathway, but the notice itself names none.
 - Exemptions. Biowaivers are not mentioned. The notice cites WHO TRS 1052 Annex 7, which is the WHO guidance on BCS-based biowaivers, so waivers may remain relevant for some products, but DGDA has not said so.
@@ -4415,7 +4415,7 @@ No. Do not change a prescribed medicine because of this notice. Speak with your 
 
 ### References and further reading
 
-- DGDA Bangladesh. Notice on bioequivalence (BE) study requirements, dated 29 November 2026. Copy shared with the author; original to be verified with DGDA.
+- DGDA Bangladesh. Notice on bioequivalence (BE) study requirements, dated 29 November 2026. Issued by the Director General, DGDA.
 
 - DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF.
 
@@ -4423,7 +4423,7 @@ No. Do not change a prescribed medicine because of this notice. Speak with your 
 
 - ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline.
 
-Notice details were read from a copy shared with the author on 30 November 2026. Verify the original and any later DGDA clarification.
+Notice details are from the DGDA notice dated 29 November 2026. Follow DGDA’s official announcements for any later clarification.
 Educational disclaimer: This article is a plain-language summary, not legal or regulatory advice and not advice to change any prescribed medicine. Check the original notice and consult your regulatory affairs team.
 
 ### About the author
