@@ -170,10 +170,10 @@ ARTICLES = [
 "slug": "nipah-virus-raw-date-palm-sap-khejur-rosh", "date": D, "mins": 6, "pal": "char", "pal2": "steel", "icon": "tree",
 "about": "Nipah virus infection", "related": ["food-poisoning-what-to-do-at-home", "dengue-danger-signs-when-to-go-to-hospital", "measles-symptoms-mr-vaccine-bangladesh"],
 "img": {
- "cover": {"file": "nipah-virus-khejur-rosh-cover",
-   "alt": "Health Tips cover in charcoal with a date palm tree icon and the title: Nipah virus, is raw date juice (khejur rosh) safe? By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "nipah-virus-khejur-rosh-cover", "v": 2, "full": True, "photo": "nipah-cover.png",
+   "alt": "Health Tips cover: illustration of a mother gently stopping her son from reaching a clay pot of raw date palm sap under a palm tree at a winter dawn, a bat flying away, with the title: Nipah virus, is raw khejur rosh safe? By Sayedul Abrar, Pharmacist.",
    "cap": "Raw date palm sap can carry Nipah virus. Drink it only after boiling.",
-   "alt_bn": "গাঢ় ধূসর রঙের হেলথ টিপস কভার, খেজুরগাছের আইকন ও শিরোনাম: নিপাহ ভাইরাস, কাঁচা খেজুরের রস কি নিরাপদ? সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
+   "alt_bn": "হেলথ টিপস কভার: শীতের ভোরে খেজুর গাছের নিচে কাঁচা রসের হাঁড়ির দিকে হাত বাড়ানো ছেলেকে আলতো করে থামাচ্ছেন মা, একটি বাদুড় উড়ে যাচ্ছে; শিরোনাম: নিপাহ ভাইরাস, কাঁচা খেজুরের রস কি নিরাপদ? সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
    "cap_bn": "কাঁচা খেজুরের রসে নিপাহ ভাইরাস থাকতে পারে। শুধু ফুটিয়ে খান।"},
  "takeaways": {"file": "nipah-key-takeaways",
    "alt": "Nipah virus key takeaways card: do not drink raw date palm sap; boiled sap and molasses (gur) are safe; do not eat fruit that bats have bitten; wash hands with soap when caring for a sick person; fever with confusion or breathing trouble after raw sap needs hospital now.",

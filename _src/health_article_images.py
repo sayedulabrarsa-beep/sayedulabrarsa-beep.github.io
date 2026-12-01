@@ -45,7 +45,35 @@ body{{font-family:{'HS,' if bn else ''}Poppins,Inter,sans-serif;-webkit-font-smo
 .card{{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}}
 """
 
+def cover_full_html(a, L, w, h):
+    """Full-bleed cover from Abrar's illustration (empty left side holds the title)."""
+    import base64, io as _io
+    from PIL import Image as _I
+    bn = L == "bn"; c = a[L]; sc = w / 1600; cv = a["img"]["cover"]
+    _b = _io.BytesIO(); _I.open(R / "_src/health_photo_src" / cv["photo"]).convert("RGB").save(_b, "JPEG", quality=92)
+    u = "data:image/jpeg;base64," + base64.b64encode(_b.getvalue()).decode()
+    by = "সাইয়্যেদুল আবরার · ফার্মাসিস্ট" if bn else "By Sayedul Abrar · Pharmacist"
+    kick = "হেলথ টিপস · সহজ ভাষায়" if bn else "HEALTH TIPS · IN SIMPLE WORDS"
+    cr = "ছবি: সাইয়্যেদুল আবরার · sayedulabrar.site" if bn else "Illustration: Sayedul Abrar · sayedulabrar.site"
+    soc = w < 1600
+    fs = (92 if bn else 84) * sc * cv.get("fs", 1) * (1.08 if soc else 1)
+    tw = 640 * (1.04 if soc else 1)
+    pw = cv.get("pw", 76)
+    return f"""<html><head><style>{css(bn)}
+.card{{width:{w}px;height:{h}px;background:#F7F1E6;color:#253238;padding:{70*sc}px {80*sc}px}}
+.pic{{position:absolute;right:0;bottom:0;width:{pw}%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(180deg,transparent 0,#000 14%);-webkit-mask-composite:source-in;mask-composite:intersect}}
+.card>div,.card>p{{position:relative}}
+.kick{{font-weight:700;letter-spacing:{0 if bn else 4*sc}px;font-size:{(34 if bn else 26)*sc*(1.15 if soc else 1)}px;color:#E98250}}
+h1{{font-weight:800;font-size:{fs}px;line-height:{1.24 if bn else 1.04};max-width:{tw*sc}px;margin-top:{16*sc}px}}
+h1 .a{{color:#E98250}} h1 .b{{color:#174F52}}
+.sub{{font-size:{(38 if bn else 32)*sc*(1.12 if soc else 1)}px;font-weight:500;max-width:{(tw-40)*sc}px;margin-top:{20*sc}px;line-height:1.35;color:#3a4a50}}
+.by{{display:inline-flex;align-self:flex-start;background:#174F52;color:#F7F1E6;font-weight:700;font-size:{(30 if bn else 26)*sc*(1.12 if soc else 1)}px;padding:{12*sc}px {26*sc}px;border-radius:{40*sc}px}}
+.cr{{position:absolute!important;right:{28*sc}px;bottom:{24*sc}px;background:rgba(23,79,82,.88);color:#F7F1E6;font-weight:600;font-size:{(22 if bn else 19)*sc*(1.15 if soc else 1)}px;padding:{9*sc}px {18*sc}px;border-radius:{30*sc}px}}
+</style></head><body><div class="card"><img class="pic" src="{u}">
+<div><p class="kick">{kick}</p><h1>{c["cover_title"]}</h1><p class="sub">{c["cover_sub"]}</p></div><p class="by">{by}</p><p class="cr">{cr}</p></div></body></html>"""
+
 def cover_html(a, L, w, h):
+    if a["img"]["cover"].get("full"): return cover_full_html(a, L, w, h)
     bn = L == "bn"; c = a[L]; bg, fg, acc, soft = PAL[a["pal"]]
     sc = w / 1600
     icon = ICONS[a["icon"]]
