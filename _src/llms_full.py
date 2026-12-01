@@ -26,20 +26,21 @@ about = (R / "about/index.html").read_text(encoding="utf-8")
 m = re.search(r"<main\b.*?</main>", about, re.S)
 out += ["## About Sayedul Abrar", f"URL: {B}/about/", text(m.group(0)) if m else "", ""]
 arts = []
-for p in sorted((R / "blog").glob("*/index.html")):
-    s = p.read_text(encoding="utf-8")
-    if "<article" not in s or 'content="noindex' in s: continue
-    d = re.search(r'article:published_time" content="([^"]+)"', s)
-    arts.append((d.group(1) if d else "", p.parent.name, s))
+for section in ("blog", "health-tips"):  # Health Tips articles moved to /health-tips/ on 1 Dec 2026
+    for p in sorted((R / section).glob("*/index.html")):
+        s = p.read_text(encoding="utf-8")
+        if "<article" not in s or 'content="noindex' in s or "ht-redirect" in s: continue
+        d = re.search(r'article:published_time" content="([^"]+)"', s)
+        arts.append((d.group(1) if d else "", p.parent.name, s, section))
 arts.sort(key=lambda a: (a[0], a[1]), reverse=True)
 out.append("## Pharma Blog articles (newest first)\n")
-for date, slug, s in arts:
+for date, slug, s, section in arts:
     t = re.sub(r"\s*\|\s*Sayedul Abrar\s*$", "", html.unescape(re.search(r"<title>(.*?)</title>", s, re.S).group(1))).strip()
     lang = "Bangla" if slug.endswith("-bangla") else "English"
     a = re.search(r"<article\b.*?</article>", s, re.S)
     body = text(a.group(0)) if a else ""
     body = re.split(r"\n#+ (?:Sayedul Abrar|Continue learning|আরও পড়ুন)\n", body)[0]
-    out += [f"### {t}", f"URL: {B}/blog/{slug}/ · Language: {lang} · Published: {date} · Author: Sayedul Abrar, pharmacist",
+    out += [f"### {t}", f"URL: {B}/{section}/{slug}/ · Language: {lang} · Published: {date} · Author: Sayedul Abrar, pharmacist",
             f"Summary: {meta(s, 'description')}", "", body, "", "---", ""]
 out.append("## Product profiles and FAQs (independent educational overviews)\n")
 for slug in ("finix", "finix-mups", "finix-hp", "malifa"):

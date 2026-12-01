@@ -6377,6 +6377,10 @@ MSD Manual এর সাথে আরেকটি দিক যোগ করে:
 
 ### সাধারণ প্রশ্ন
 
+#### Bioequivalent মানে কী? (Bioequivalent meaning in Bengali)
+
+Bioequivalent (বায়োইকুইভ্যালেন্ট) মানে দুটি ওষুধ প্রোডাক্ট, যেমন জেনেরিক ও রেফারেন্স, শরীরে একই গতিতে ও একই মাত্রায় সক্রিয় উপাদান পৌঁছায়। এটি AUC ও Cmax তুলনা করে দেখা হয়। সাধারণত গড়ের অনুপাতের ৯০% কনফিডেন্স ইন্টারভাল ৮০–১২৫% সীমার মধ্যে থাকতে হয়।
+
 #### সহজ ভাষায় বায়োঅ্যাভেইলেবিলিটি কী?
 
 ডোজের যত শতাংশ অপরিবর্তিত অবস্থায় রক্তপ্রবাহে পৌঁছায়, সেটাই বায়োঅ্যাভেইলেবিলিটি। ১০০ ভাগের ৬০ ভাগ রক্তে পৌঁছালে বায়োঅ্যাভেইলেবিলিটি ৬০%।
@@ -7570,6 +7574,9 @@ Sales, medical, regulatory, quality, customer-care এবং field team-ই অ�
 আরও পড়ুন: ওষুধের যাত্রা বুঝতে পড়ুন Drug Distribution, Drug Metabolism এবং Drug Excretion। পণ্যের গুণগত মানের ব্যবস্থা জানতে পড়ুন Quality Assurance vs Quality Control এবং Medicine Stability Testing।
 
 ### সাধারণ জিজ্ঞাসা
+
+Pharmacovigilance meaning in Bengali: ফার্মাকোভিজিল্যান্স মানে কী?
+ফার্মাকোভিজিল্যান্স মানে ওষুধের পার্শ্বপ্রতিক্রিয়া ও অন্যান্য ওষুধ-সংক্রান্ত সমস্যা শনাক্ত, মূল্যায়ন, বোঝা এবং প্রতিরোধ করার বিজ্ঞান ও কার্যক্রম। সহজ বাংলায় এটি ওষুধের নিরাপত্তা পর্যবেক্ষণ।
 
 ফার্মাকোভিজিল্যান্স কি ADR রিপোর্টিংয়ের সমান?
 না। ADR রিপোর্টিং তথ্যের একটি গুরুত্বপূর্ণ উৎস। ফার্মাকোভিজিল্যান্সে কেস মূল্যায়ন, সিগন্যাল শনাক্তকরণ, benefit–risk পর্যালোচনা, ঝুঁকি কমানো এবং নিরাপত্তা-তথ্য যোগাযোগও অন্তর্ভুক্ত।
@@ -9714,6 +9721,10 @@ PK ও PD বোঝা গেলে ডোজ, সময়, formulation, খা
 - ব্যক্তিভেদে প্রতিক্রিয়া ভিন্ন হয়; বেশি ডোজ মানেই বেশি উপকার নয়।
 
 ### সাধারণ প্রশ্ন
+
+#### Pharmacodynamics মানে কী? (Pharmacodynamics meaning in Bengali)
+
+Pharmacodynamics (ফার্মাকোডাইনামিক্স) মানে ওষুধ শরীরের ওপর কী প্রভাব ফেলে এবং কীভাবে ফেলে। এতে receptor, enzyme বা অন্য target-এর সঙ্গে ওষুধের ক্রিয়া এবং dose–response সম্পর্ক আসে। সহজ কথায়, ওষুধ শরীরের সঙ্গে কী করে তা pharmacodynamics, আর শরীর ওষুধের সঙ্গে কী করে তা pharmacokinetics।
 
 #### Potency ও efficacy-এর পার্থক্য কী?
 
@@ -12242,6 +12253,9 @@ NHS চা, কফি, ডিম ও দুগ্ধজাত খাবারে
 ৮. মল কালচে হচ্ছে কেন?
 কালচে মল আয়রন ট্যাবলেটের পরিচিত প্রভাব। তবে কালো আঠালো বা রক্তমিশ্রিত মলের সঙ্গে পেটব্যথা বা মাথা ঘোরা থাকলে দ্রুত ডাক্তার দেখান।
 
+সরকারি আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম কী?
+সরকারি স্বাস্থ্যকেন্দ্র বা স্বাস্থ্যকর্মীর দেওয়া আয়রন ট্যাবলেটেও একই সাধারণ নিয়ম খাটে। পেটে অস্বস্তি না হলে খালি পেটে, না হলে খাবারের সঙ্গে বা পরে খান। চা, কফি, ডিম ও দুগ্ধজাত খাবারের আগে বা পরে ২ ঘণ্টার ব্যবধান রাখুন। কত ডোজ ও কতদিন খাবেন তা প্যাকেট ও স্বাস্থ্যকর্মীর নির্দেশ অনুযায়ী মানুন, নিজে বাড়াবেন না।
+
 ### মূল কথা
 
 প্রেসক্রিপশন অনুযায়ী আয়রন খান, সহ্য হলে সাধারণত খালি পেটে, না হলে খাবারের সঙ্গে। চা, কফি, ডিম ও দুগ্ধজাত খাবার থেকে ফাঁক রাখুন, অন্য ওষুধের কথা ফার্মাসিস্টকে জানান, এবং আগে থেকে বন্ধ করবেন না।
@@ -14301,6 +14315,9 @@ A: Discoloured or dark stools are a common, expected effect of iron. Dark stools
 Q: Can Malifa be taken during pregnancy?
 A: The Navana Malifa insert says ferric maltol may be considered during pregnancy if necessary and may be used during breastfeeding if clinically needed. Malifa is indicated for adults with iron deficiency; a clinician should confirm the need for treatment and monitoring. This does not mean it is automatically appropriate for every pregnancy or infant.
 
+Q: What is the price of Malifa 30 in Bangladesh?
+A: The maximum retail price (MRP) is printed on every pack. Online pharmacy prices can differ from the printed MRP and can change, so check the pack or ask your pharmacist. This page does not list prices.
+
 Q: Malifa 30 এর কাজ কি?
 A: Malifa 30 ক্যাপসুলে আছে ৩০ মি.গ্রা. ফেরিক মালটল, যা মুখে খাওয়ার আয়রন। Navana Pharmaceuticals-এর তথ্য অনুযায়ী এটি প্রাপ্তবয়স্কদের আয়রনের ঘাটতির চিকিৎসায় ব্যবহৃত হয়।
 
@@ -14315,5 +14332,8 @@ A: Finix-এর মতো PPI এবং অ্যান্টাসিড পা
 
 Q: Malifa কতদিন খেতে হয়?
 A: সাধারণত অন্তত ১২ সপ্তাহ, এবং আয়রনের মজুদ (ফেরিটিন) স্বাভাবিক না হওয়া পর্যন্ত। চিকিৎসক রক্ত পরীক্ষা করে সময় ঠিক করবেন।
+
+Q: Malifa 30 এর দাম কত?
+A: প্রতিটি প্যাকে সর্বোচ্চ খুচরা মূল্য (MRP) ছাপা থাকে। অনলাইন ফার্মেসির দাম ছাপা MRP থেকে আলাদা হতে পারে এবং বদলাতে পারে, তাই প্যাক দেখুন বা ফার্মাসিস্টকে জিজ্ঞেস করুন। এই পাতায় দাম দেওয়া হয় না।
 
 ---
