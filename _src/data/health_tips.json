@@ -1,5 +1,5 @@
 {
- "note": "Articles for general readers. They keep their /blog/ URLs but are listed on /health-tips/ and removed from the Pharma Blog lists (grid, ring, board, library, Blog schema, homepage Pharma Blog strip). Run python3 _src/health_tips.py after editing. Articles that are still noindex are skipped until they are released.",
+ "note": "Articles for general readers. They live at /health-tips/<slug>/ (old /blog/ URLs redirect; generators still write blog/, so wrap them: python3 _src/ht_urls.py restore, then the generators, then python3 _src/ht_urls.py move). They are listed on /health-tips/ and removed from the Pharma Blog lists (grid, ring, board, library, Blog schema, homepage Pharma Blog strip). Run python3 _src/health_tips.py after editing. Articles that are still noindex are skipped until they are released.",
  "slugs": [
   "dengue-danger-signs-when-to-go-to-hospital",
   "child-cold-or-pneumonia-danger-signs",

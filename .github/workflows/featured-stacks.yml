@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'blog/**'
+      - 'health-tips/**'
       - '_src/data/blog_stacks.json'
       - '_src/blog_stacks.py'
       - '_src/seo_feeds.py'
@@ -33,6 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pillow cairosvg
+      - run: python3 _src/ht_urls.py restore # Health Tips pages back in blog/ so the scripts below find them
       - run: python3 _src/blog_stacks.py
       - run: python3 _src/seo_feeds.py   # RSS feed, llms.txt article list, Blog schema
       - run: python3 _src/home_health.py # homepage Health Tips strip
@@ -43,6 +45,7 @@ jobs:
       - run: python3 _src/alt_text_tune.py   # consistent author-photo alt text
       - run: python3 _src/image_credits.py   # image creator/credit/licence metadata for Google Images
       - run: python3 _src/sitemap_images.py  # every article picture listed in sitemap.xml
+      - run: python3 _src/ht_urls.py move    # Health Tips articles live at /health-tips/<slug>/, old /blog/ URLs redirect
       - name: Commit generated blog discovery and homepage data
         run: |
           if [ -n "$(git status --porcelain index.html assets blog llms.txt llms-full.txt sitemap.xml)" ]; then
