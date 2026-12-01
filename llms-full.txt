@@ -173,7 +173,7 @@ Get in touch ↗Find me on LinkedIn
 
 ### সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?
 URL: https://sayedulabrar.site/blog/systematic-review-vs-meta-analysis-bangla/ · Language: Bangla · Published: 2026-12-01 · Author: Sayedul Abrar, pharmacist
-Summary: সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।
+Summary: সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল একত্র করে। কখন একত্র করা যায় ও কীভাবে বুঝবেন জানুন।
 
 Englishবাংলা
 
@@ -350,7 +350,7 @@ Sayedul Abrar
 
 ### Systematic Review vs Meta-Analysis: What Is the Difference?
 URL: https://sayedulabrar.site/blog/systematic-review-vs-meta-analysis/ · Language: English · Published: 2026-12-01 · Author: Sayedul Abrar, pharmacist
-Summary: A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.
+Summary: A systematic review finds and appraises evidence with a planned method; a meta-analysis pools compatible results. Learn when pooling helps and how to read it.
 
 Englishবাংলা
 
@@ -939,7 +939,7 @@ Solution-এ ওষুধ তরলে দ্রবীভূত থাকে। 
 
 ---
 
-### Different Types of Medicine Dosage Forms: Tablets, Capsules, Liquids and More
+### Medicine Dosage Forms: Tablets, Capsules, Liquids & More
 URL: https://sayedulabrar.site/blog/different-types-of-medicine-dosage-forms/ · Language: English · Published: 2026-11-30T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: Learn the main medicine dosage forms—tablets, capsules, liquids, inhalers and injections—and why formulation, route and release design matter.
 
@@ -2661,7 +2661,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ### Early Signs of Diabetes and When to Get Tested
 URL: https://sayedulabrar.site/blog/early-signs-of-diabetes/ · Language: English · Published: 2026-11-30 · Author: Sayedul Abrar, pharmacist
-Summary: Early signs of diabetes in simple words: thirst, frequent urination, tiredness, slow healing, who should get tested, which blood tests, and habits that lower the risk.
+Summary: Early signs of diabetes in simple words: thirst, frequent urination, tiredness, slow healing, who should get tested, which tests, and habits that lower risk.
 
 By Sayedul Abrar, pharmacist · Published 30 November 2026
 
@@ -3657,7 +3657,7 @@ Educational disclaimer: This article is for general awareness and is not persona
 
 ---
 
-### Square Pharmaceuticals PLC: Company Profile, Top Products and IQVIA Rank
+### Square Pharmaceuticals PLC: Profile, Top Products & Rank
 URL: https://sayedulabrar.site/blog/square-pharmaceuticals-company-profile-bangladesh/ · Language: English · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
 Summary: Square Pharmaceuticals PLC profile: board, head office, plants and an interactive explorer of its top brands by quarter and class (IQVIA, MAT Sep 2026).
 
@@ -4707,7 +4707,7 @@ Educational disclaimer: This article is for general learning and is not personal
 
 ---
 
-### ফার্মাসিউটিক্যাল শিল্পে OOS ফলাফল: মানের বাইরে পরীক্ষা হলে কীভাবে তদন্ত করা হয়?
+### OOS ফলাফল: ওষুধের পরীক্ষায় ব্যর্থ হলে কীভাবে তদন্ত হয়
 URL: https://sayedulabrar.site/blog/out-of-specification-oos-results-pharma-investigation-bangla/ · Language: Bangla · Published: 2026-11-28T09:59:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ওষুধের QC পরীক্ষায় OOS ফলাফল কী বোঝায়? ল্যাব তদন্ত, উৎপাদন-পর্যালোচনা, retesting, resampling, batch rejection ও CAPA সহজভাবে জানুন।
 
@@ -4883,7 +4883,7 @@ Quality unit ব্যাচ hold করতে পারে এবং প্র�
 
 ---
 
-### Out-of-Specification (OOS) Results in Pharma: How Are Failed Tests Investigated?
+### OOS Results in Pharma: How Failed Tests Are Investigated
 URL: https://sayedulabrar.site/blog/out-of-specification-oos-results-pharma-investigation/ · Language: English · Published: 2026-11-28T09:59:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: What does an OOS result mean in pharmaceutical QC? Learn laboratory and manufacturing investigations, retesting rules, batch decisions and CAPA.
 
@@ -5443,7 +5443,7 @@ About the author · LinkedIn
 
 ---
 
-### ফার্মাসিউটিক্যাল কোল্ড চেইন: তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ ও পরিবহন করা হয়?
+### ফার্মাসিউটিক্যাল কোল্ড চেইন: ওষুধ সংরক্ষণ ও পরিবহন
 URL: https://sayedulabrar.site/blog/pharmaceutical-cold-chain-medicines-storage-transport-bangla/ · Language: Bangla · Published: 2026-11-27T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: কোল্ড চেইন কী, কোন ওষুধে তাপমাত্রা নিয়ন্ত্রণ দরকার, কীভাবে ডেটা লগার ও পরিবহন ব্যবস্থায় তাপমাত্রা দেখা হয় এবং তাপমাত্রা সীমা ছাড়ালে কী করতে হয়—জানুন।
 
@@ -5627,7 +5627,7 @@ Product Executive, Product Management Department, Opsonin Pharma Ltd., Dhaka, Ba
 
 ---
 
-### Pharmaceutical Cold Chain: How Are Temperature-Sensitive Medicines Stored and Transported?
+### Pharmaceutical Cold Chain: Storage & Transport Guide
 URL: https://sayedulabrar.site/blog/pharmaceutical-cold-chain-medicines-storage-transport/ · Language: English · Published: 2026-11-27T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: Understand the pharmaceutical cold chain, product-specific storage ranges, temperature monitoring, transport controls and what to do after a temperature excursion.
 
@@ -6503,7 +6503,7 @@ Educational disclaimer: This article is for general learning and is not personal
 
 ---
 
-### ক্লিনিক্যাল ট্রায়ালের ধাপগুলো: মানুষের ওপর প্রথম পরীক্ষা থেকে বাজার-পরবর্তী পর্যবেক্ষণ
+### ক্লিনিক্যাল ট্রায়ালের ধাপ: Phase 1 থেকে Phase 4 সহজ ভাষায়
 URL: https://sayedulabrar.site/blog/clinical-trial-phases-explained-bangla/ · Language: Bangla · Published: 2026-11-25T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ক্লিনিক্যাল ট্রায়ালের Phase I, II, III ও IV কীভাবে কাজ করে? নিরাপত্তা, কার্যকারিতা, অংশগ্রহণকারীর অধিকার এবং বাংলাদেশের DGDA-এর GCP নির্দেশনা সহজ ভাষায় জানুন।
 
@@ -6684,7 +6684,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Clinical Trial Phases Explained: From First-in-Human to Post-Marketing
+### Clinical Trial Phases Explained: Phase 0 to Phase 4
 URL: https://sayedulabrar.site/blog/clinical-trial-phases-explained/ · Language: English · Published: 2026-11-25T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: A pharmacist explains Phase 1, 2, 3 and 4 clinical trials, optional Phase 0 studies, participant safeguards and Bangladesh’s DGDA Good Clinical Practice guidance.
 
@@ -7123,7 +7123,7 @@ WHO, EMA ও FDA-এর আন্তর্জাতিক guideline থেকে
 
 ---
 
-### Biosimilars Explained: How Similar Are They to Original Biologic Medicines?
+### Biosimilars Explained: How They Compare to Biologics
 URL: https://sayedulabrar.site/blog/biosimilars-explained/ · Language: English · Published: 2026-11-24 · Author: Sayedul Abrar, pharmacist
 Summary: Learn what biosimilars are, how they are made and tested, how they differ from generics, and what Bangladesh’s DGDA guidance means.
 
@@ -8321,7 +8321,7 @@ Product Executive, Product Management Department · Opsonin Pharma Ltd.লেখ
 
 ---
 
-### Quality Assurance vs Quality Control: What Is the Difference in Pharmaceuticals?
+### Quality Assurance vs Quality Control (QA vs QC) in Pharma
 URL: https://sayedulabrar.site/blog/quality-assurance-vs-quality-control/ · Language: English · Published: 2026-11-21 · Author: Sayedul Abrar, pharmacist
 Summary: QA vs QC in pharmaceuticals: Quality Assurance builds the quality system, Quality Control does the sampling and testing. Roles, OOS investigation, CAPA and GMP.
 
@@ -8458,7 +8458,7 @@ Product Executive, Product Management Department · Opsonin Pharma Ltd.About the
 
 ---
 
-### গুড ম্যানুফ্যাকচারিং প্র্যাকটিস (GMP): ওষুধের গুণগত মান নিশ্চিত করার ভিত্তি
+### GMP কী? ওষুধের গুণগত মান নিশ্চিত করার ভিত্তি
 URL: https://sayedulabrar.site/blog/good-manufacturing-practices-gmp-pharmaceutical-quality-bangla/ · Language: Bangla · Published: 2026-11-19 · Author: Sayedul Abrar, pharmacist
 Summary: ওষুধশিল্পে GMP কী? কর্মী, কারখানা, যন্ত্রপাতি, নথিপত্র, validation, CAPA এবং বাংলাদেশের DGDA-এর প্রাসঙ্গিক নির্দেশনা কীভাবে ওষুধের মান রক্ষা করে জানুন।
 
@@ -8609,7 +8609,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Good Manufacturing Practices (GMP): The Foundation of Pharmaceutical Quality
+### Good Manufacturing Practices (GMP) in Pharma Explained
 URL: https://sayedulabrar.site/blog/good-manufacturing-practices-gmp-pharmaceutical-quality/ · Language: English · Published: 2026-11-19 · Author: Sayedul Abrar, pharmacist
 Summary: What is GMP in pharmaceuticals? How people, premises, documentation, validation, CAPA and Bangladesh DGDA rules work together to protect medicine quality.
 
@@ -10498,7 +10498,7 @@ Educational disclaimer: This article is for general learning. It does not provid
 
 ---
 
-### বুক জ্বালাপোড়া, অ্যাসিড রিফ্লাক্স ও GERD: লক্ষণ, কারণ ও কখন ডাক্তার দেখাবেন
+### বুক জ্বালাপোড়া, অ্যাসিড রিফ্লাক্স ও GERD: পার্থক্য ও লক্ষণ
 URL: https://sayedulabrar.site/blog/heartburn-vs-acid-reflux-vs-gerd-bangla/ · Language: Bangla · Published: 2026-10-30 · Author: Sayedul Abrar, pharmacist
 Summary: বুক জ্বালাপোড়া, অ্যাসিড রিফ্লাক্স ও GERD-এর পার্থক্য, লক্ষণ, কারণ, ৭টি অভ্যাস, বিপদ-সংকেত এবং কখন ডাক্তার দেখাবেন—ফার্মাসিস্ট সাইয়্যেদুল আবরারের সহজ গাইড।
 
@@ -10752,7 +10752,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Heartburn vs Acid Reflux vs GERD: Symptoms, Triggers and When to See a Doctor
+### Heartburn vs Acid Reflux vs GERD: What's the Difference?
 URL: https://sayedulabrar.site/blog/heartburn-vs-acid-reflux-vs-gerd/ · Language: English · Published: 2026-10-30 · Author: Sayedul Abrar, pharmacist
 Summary: Heartburn vs acid reflux vs GERD: understand the differences, symptoms, common triggers, 7 lifestyle tips, warning signs and when to see a doctor.
 
