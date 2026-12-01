@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">How to read a forest plot</title><desc id="d">A schematic forest plot with study estimates, confidence intervals, a no-effect reference line and a pooled estimate diamond. It contains no real study data.</desc>
+<rect width="1600" height="900" fill="#F7F1E6"/><text x="90" y="95" fill="#174F52" font-family="Arial,sans-serif" font-size="36" font-weight="700">READING A FOREST PLOT</text>
+<text x="90" y="140" fill="#526D82" font-family="Arial,sans-serif" font-size="22">Each row is a study; the diamond summarises the pooled estimate.</text>
+<rect x="90" y="190" width="1420" height="570" rx="22" fill="#fff" stroke="#D3E0DA" stroke-width="3"/>
+<g font-family="Arial,sans-serif" fill="#253238" font-size="22">
+ <text x="150" y="260" font-weight="700">Study</text><text x="620" y="260" font-weight="700">Effect estimate and confidence interval</text>
+ <text x="150" y="345">Study A</text><text x="150" y="425">Study B</text><text x="150" y="505">Study C</text><text x="150" y="585">Study D</text><text x="150" y="690" font-weight="700">Pooled estimate</text>
+</g>
+<line x1="1040" y1="285" x2="1040" y2="710" stroke="#E98250" stroke-width="5" stroke-dasharray="12 10"/>
+<text x="1055" y="305" fill="#C4573A" font-family="Arial,sans-serif" font-size="19" font-weight="700">No effect</text>
+<g stroke="#526D82" stroke-width="6" stroke-linecap="round">
+ <line x1="760" y1="338" x2="1150" y2="338"/><line x1="890" y1="418" x2="1320" y2="418"/><line x1="700" y1="498" x2="1080" y2="498"/><line x1="840" y1="578" x2="1240" y2="578"/>
+</g>
+<g fill="#174F52" stroke="#fff" stroke-width="3"><rect x="930" y="323" width="30" height="30" rx="4"/><rect x="1090" y="403" width="30" height="30" rx="4"/><rect x="840" y="483" width="30" height="30" rx="4"/><rect x="1010" y="563" width="30" height="30" rx="4"/></g>
+<path d="M930 685 L1060 652 L1190 685 L1060 718 Z" fill="#D8A84E" stroke="#9D762F" stroke-width="4"/>
+<line x1="600" y1="740" x2="1400" y2="740" stroke="#253238" stroke-width="3"/>
+<path d="M600 740 l18 -10 v20 z M1400 740 l-18 -10 v20 z" fill="#253238"/>
+<text x="600" y="785" fill="#526D82" font-family="Arial,sans-serif" font-size="20">Favours intervention</text><text x="1400" y="785" text-anchor="end" fill="#526D82" font-family="Arial,sans-serif" font-size="20">Favours comparator</text>
+<text x="800" y="845" fill="#C4573A" font-family="Arial,sans-serif" font-size="22" font-weight="700">SCHEMATIC ONLY — NOT REAL STUDY DATA</text>
+</svg>

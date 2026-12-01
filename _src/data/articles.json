@@ -1,12 +1,12 @@
 {
   "dgda-bioequivalence-notice-2026-explained": {
-      "tag_en": "Regulatory News",
-      "tag_bn": "নিয়ন্ত্রক সংবাদ",
-      "title_en": "DGDA Bioequivalence Notice 2026: What It Says and What Comes Next",
-      "title_bn": "DGDA-র নতুন বিজ্ঞপ্তি: বায়োইকুইভ্যালেন্স স্টাডি এখন বাধ্যতামূলক—কী বলা হয়েছে, সামনে কী?",
-      "desc_en": "DGDA’s 29 Nov 2026 notice makes BE study reports mandatory for new molecules and generic products. What it requires, what it leaves open and what may come next.",
-      "desc_bn": "২৯ নভেম্বর ২০২৬-এর DGDA বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study report বাধ্যতামূলক। কী বলা হয়েছে, কী বাকি, সামনে কী হতে পারে।",
-      "img": "/assets/img/blog/dgda-be-notice/dn-card.webp"
+    "tag_en": "Regulatory News",
+    "tag_bn": "নিয়ন্ত্রক সংবাদ",
+    "title_en": "DGDA Bioequivalence Notice 2026: What It Says and What Comes Next",
+    "title_bn": "DGDA-র নতুন বিজ্ঞপ্তি: বায়োইকুইভ্যালেন্স স্টাডি এখন বাধ্যতামূলক—কী বলা হয়েছে, সামনে কী?",
+    "desc_en": "DGDA’s 29 Nov 2026 notice makes BE study reports mandatory for new molecules and generic products. What it requires, what it leaves open and what may come next.",
+    "desc_bn": "২৯ নভেম্বর ২০২৬-এর DGDA বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study report বাধ্যতামূলক। কী বলা হয়েছে, কী বাকি, সামনে কী হতে পারে।",
+    "img": "/assets/img/blog/dgda-be-notice/dn-card.webp"
   },
   "drug-vs-medicine": {
     "tag_en": "Pharmacy basics",
@@ -241,5 +241,14 @@
     "desc_en": "Learn how relative risk, absolute risk reduction and NNT describe a study’s results, with simple examples and common interpretation mistakes.",
     "desc_bn": "Relative risk, absolute risk reduction ও NNT কীভাবে গবেষণার ফল বোঝায়—সহজ উদাহরণ ও সাধারণ ভুলসহ জানুন।",
     "img": "/assets/img/blog/relative-absolute-risk/rr-card.webp"
+  },
+  "systematic-review-vs-meta-analysis": {
+    "tag_en": "Research & Clinical Science",
+    "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+    "title_en": "Systematic Review vs Meta-Analysis: What Is the Difference?",
+    "title_bn": "সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?",
+    "desc_en": "A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.",
+    "desc_bn": "সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।",
+    "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg"
   }
 }

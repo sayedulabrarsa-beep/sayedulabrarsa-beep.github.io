@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Systematic review workflow and synthesis choices</title><desc id="d">Five stages of a systematic review lead to a synthesis decision: narrative synthesis or meta-analysis when results are compatible.</desc>
+<rect width="1600" height="900" fill="#F7F1E6"/><text x="90" y="100" fill="#174F52" font-family="Arial,sans-serif" font-size="34" font-weight="700">FROM QUESTION TO SYNTHESIS</text>
+<g font-family="Arial,sans-serif">
+ <g>
+  <rect x="80" y="170" width="260" height="180" rx="24" fill="#DCEBE7" stroke="#174F52" stroke-width="3"/><circle cx="120" cy="210" r="24" fill="#174F52"/><text x="120" y="218" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">1</text><text x="120" y="270" fill="#174F52" font-size="25" font-weight="700">Question</text><text x="120" y="310" fill="#253238" font-size="19">PICO + protocol</text>
+  <rect x="390" y="170" width="260" height="180" rx="24" fill="#fff" stroke="#9DB8B1" stroke-width="3"/><circle cx="430" cy="210" r="24" fill="#174F52"/><text x="430" y="218" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">2</text><text x="430" y="270" fill="#174F52" font-size="25" font-weight="700">Search</text><text x="430" y="310" fill="#253238" font-size="19">Databases + registers</text>
+  <rect x="700" y="170" width="260" height="180" rx="24" fill="#fff" stroke="#9DB8B1" stroke-width="3"/><circle cx="740" cy="210" r="24" fill="#174F52"/><text x="740" y="218" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">3</text><text x="740" y="270" fill="#174F52" font-size="25" font-weight="700">Screen</text><text x="740" y="310" fill="#253238" font-size="19">Apply eligibility rules</text>
+  <rect x="1010" y="170" width="260" height="180" rx="24" fill="#fff" stroke="#9DB8B1" stroke-width="3"/><circle cx="1050" cy="210" r="24" fill="#174F52"/><text x="1050" y="218" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">4</text><text x="1050" y="270" fill="#174F52" font-size="25" font-weight="700">Appraise</text><text x="1050" y="310" fill="#253238" font-size="19">Extract + assess bias</text>
+  <rect x="1320" y="170" width="200" height="180" rx="24" fill="#174F52"/><circle cx="1360" cy="210" r="24" fill="#D8A84E"/><text x="1360" y="218" text-anchor="middle" fill="#253238" font-size="22" font-weight="700">5</text><text x="1360" y="270" fill="#fff" font-size="25" font-weight="700">Synthesize</text><text x="1360" y="310" fill="#DCEBE7" font-size="18">Explain findings</text>
+ </g>
+ <g stroke="#D8A84E" stroke-width="8" stroke-linecap="round"><path d="M344 260 H376 M654 260 H686 M964 260 H996 M1274 260 H1306"/></g>
+ <path d="M1418 360 V450 H510 V510 M1418 450 H1090 V510" fill="none" stroke="#D8A84E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="250" y="510" width="520" height="190" rx="26" fill="#E8F0EC" stroke="#526D82" stroke-width="4"/>
+ <text x="510" y="575" text-anchor="middle" fill="#174F52" font-size="30" font-weight="700">Narrative / other synthesis</text><text x="510" y="625" text-anchor="middle" fill="#253238" font-size="21">When pooling is not suitable</text>
+ <rect x="830" y="510" width="520" height="190" rx="26" fill="#FFF1E6" stroke="#E98250" stroke-width="4"/>
+ <text x="1090" y="575" text-anchor="middle" fill="#174F52" font-size="30" font-weight="700">Meta-analysis</text><text x="1090" y="625" text-anchor="middle" fill="#253238" font-size="21">Only when results are compatible</text>
+ <rect x="390" y="760" width="820" height="72" rx="18" fill="#174F52"/>
+ <text x="800" y="805" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">The method is planned first; the statistical pooling decision comes later.</text>
+</g></svg>

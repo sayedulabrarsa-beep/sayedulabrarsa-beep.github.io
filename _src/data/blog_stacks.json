@@ -1,5 +1,48 @@
 [
   {
+    "slug": "systematic-review-vs-meta-analysis",
+    "bn": "systematic-review-vs-meta-analysis-bangla",
+    "date": "2026-12-01",
+    "kicker": "Research & clinical science",
+    "title": "Systematic Review vs Meta-Analysis: What Is the Difference?",
+    "image": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg",
+    "alt": "An original illustration of research papers moving through a review funnel toward a schematic forest plot.",
+    "accent": "#174F52",
+    "read": "9 min",
+    "slides": [
+      {
+        "h": "A review starts with a question",
+        "p": [
+          "Define the question and protocol before searching.",
+          "Search, screen and appraise the evidence."
+        ],
+        "img": "/assets/img/blog/systematic-review-meta-analysis/srma-process.svg",
+        "alt": "A systematic review workflow: define a question, search, screen, appraise, then choose an appropriate synthesis.",
+        "r": "",
+        "sub": "",
+        "fit": "contain"
+      },
+      {
+        "h": "Pool only compatible results",
+        "p": [
+          "A meta-analysis is one possible synthesis.",
+          "Do not combine studies just to create one number."
+        ],
+        "img": "/assets/img/blog/systematic-review-meta-analysis/srma-forest.svg",
+        "alt": "A schematic forest plot showing study estimates, confidence intervals, a no-effect line and a pooled estimate; not real data.",
+        "r": "",
+        "sub": "",
+        "fit": "contain"
+      }
+    ],
+    "end": {
+      "h": "KEY TAKEAWAY",
+      "t": "A systematic review is the method. Meta-analysis is one possible statistical synthesis.",
+      "img": "/assets/img/blog/systematic-review-meta-analysis/srma-forest.svg",
+      "alt": "A schematic forest plot showing study estimates, confidence intervals, a no-effect line and a pooled estimate; not real data."
+    }
+  },
+  {
     "slug": "relative-risk-vs-absolute-risk",
     "bn": "relative-risk-vs-absolute-risk-bangla",
     "date": "2026-11-30",
