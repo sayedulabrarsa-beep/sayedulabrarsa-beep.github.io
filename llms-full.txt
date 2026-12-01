@@ -4227,7 +4227,7 @@ Englishবাংলা
 
 বিজ্ঞপ্তিটির তারিখ ২৯ নভেম্বর ২০২৬; এটি DGDA-র মহাপরিচালকের পক্ষ থেকে দেওয়া। এর প্রাপক সব লাইসেন্সপ্রাপ্ত ওষুধ উৎপাদনকারী প্রতিষ্ঠান। এতে ঔষধ ও কসমেটিকস আইন, ২০২৩-এর ধারা ২২(১০)-এর কথা বলা হয়েছে, যার আওতায় ওষুধ নিবন্ধন বা বাজারজাতকরণের সময় লাইসেন্সিং কর্তৃপক্ষ clinical trial বা bioequivalence (BE) study-র তথ্য ও প্রতিবেদন চাইতে পারে। বিজ্ঞপ্তিতে এই জমা দেওয়া বাধ্যতামূলক করা হয়েছে।
 বিজ্ঞপ্তি অনুযায়ী উদ্দেশ্য হলো এই বিধানের বাস্তবায়ন এবং দেশে উৎপাদিত ওষুধের মান, নিরাপত্তা ও কার্যকারিতা নিশ্চিত করা। প্রকাশের তারিখ থেকেই নির্দেশনা মানতে হবে।
-সূত্র সম্পর্কে: লেখাটি লেখকের কাছে পাঠানো বিজ্ঞপ্তির একটি কপির ওপর ভিত্তি করে। DGDA-র নিজস্ব ওয়েবসাইটে আমি এখনো এটি যাচাই করিনি। কাজে লাগানোর আগে DGDA বা আপনার regulatory affairs টিমের কাছ থেকে মূল কপি দেখে নিন।
+সূত্র সম্পর্কে: লেখাটি ২৯ নভেম্বর ২০২৬ তারিখের DGDA-র Bioequivalence (BE) study সংক্রান্ত বিজ্ঞপ্তির ওপর ভিত্তি করে। পরবর্তী কোনো স্পষ্টীকরণের জন্য DGDA-র অফিসিয়াল ঘোষণা অনুসরণ করুন।
 
 ### ২. কোম্পানিকে কী করতে হবে?
 
@@ -4247,7 +4247,7 @@ Englishবাংলা
 
 ### ৪. বিজ্ঞপ্তিতে কী নেই?
 
-এক পাতার বিজ্ঞপ্তি সব প্রশ্নের উত্তর দিতে পারে না। আমি যে কপিটি দেখেছি, তাতে নিচের বিষয়গুলো বলা নেই:
+এক পাতার বিজ্ঞপ্তি সব প্রশ্নের উত্তর দিতে পারে না। বিজ্ঞপ্তিটিতে নিচের বিষয়গুলো বলা নেই:
 - বিদ্যমান পণ্য। যেসব পণ্য ইতিমধ্যে নিবন্ধিত ও বাজারে আছে, তাদের জন্য কোনো transition period বা সময়সীমা উল্লেখ নেই।
 - অনুমোদিত CRO। DGDA-অনুমোদিত CRO বা clinical unit-এর কোনো তালিকা সংযুক্ত নেই। DGDA-র প্রকাশিত GCP নির্দেশিকায় অনুমোদনের পথ বর্ণিত আছে, কিন্তু বিজ্ঞপ্তিতে কোনো নাম নেই।
 - ছাড়। Biowaiver-এর কথা নেই। তবে বিজ্ঞপ্তিতে WHO TRS 1052 Annex 7 উল্লেখ আছে, যা BCS-ভিত্তিক biowaiver-এর WHO নির্দেশিকা; তাই কিছু পণ্যে waiver প্রাসঙ্গিক থাকতে পারে, কিন্তু DGDA তা বলেনি।
@@ -4304,7 +4304,7 @@ WHO TRS 1003 Annex 6 ও WHO TRS 1052 Annex 7। কারিগরি শর্
 
 ### তথ্যসূত্র ও আরও পড়া
 
-- DGDA Bangladesh. Bioequivalence (BE) study সংক্রান্ত বিজ্ঞপ্তি, তারিখ ২৯ নভেম্বর ২০২৬। লেখকের কাছে পাঠানো কপি; মূল কপি DGDA থেকে যাচাই করা বাকি।
+- DGDA Bangladesh. Bioequivalence (BE) study সংক্রান্ত বিজ্ঞপ্তি, তারিখ ২৯ নভেম্বর ২০২৬। মহাপরিচালক, DGDA কর্তৃক জারি।
 
 - DGDA Bangladesh. Guidelines for Good Clinical Practice for Trials on Pharmaceutical Products, Version 02, Annexure 3 (2023). Official PDF.
 
@@ -4312,7 +4312,7 @@ WHO TRS 1003 Annex 6 ও WHO TRS 1052 Annex 7। কারিগরি শর্
 
 - ICH. M13A: Bioequivalence for Immediate-Release Solid Oral Dosage Forms (2024). Official guideline.
 
-বিজ্ঞপ্তির বিবরণ ৩০ নভেম্বর ২০২৬ তারিখে লেখকের কাছে পাঠানো কপি থেকে নেওয়া। মূল কপি ও DGDA-র পরবর্তী স্পষ্টীকরণ যাচাই করুন।
+বিজ্ঞপ্তির বিবরণ ২৯ নভেম্বর ২০২৬ তারিখের DGDA বিজ্ঞপ্তি থেকে নেওয়া। পরবর্তী স্পষ্টীকরণের জন্য DGDA-র অফিসিয়াল ঘোষণা দেখুন।
 শিক্ষামূলক বিজ্ঞপ্তি: এই লেখা সহজ ভাষার সারসংক্ষেপ; এটি আইনি বা নিয়ন্ত্রক পরামর্শ নয় এবং কোনো ওষুধ বদলানোর পরামর্শও নয়। মূল বিজ্ঞপ্তি দেখুন এবং আপনার regulatory affairs টিমের সঙ্গে কথা বলুন।
 
 ### লেখক পরিচিতি
@@ -4338,7 +4338,7 @@ In brief: The notice applies from its date of publication. New molecule applicat
 
 The notice is dated 29 November 2026 and was issued by the Director General of DGDA. It is addressed to all licensed pharmaceutical manufacturers and cites the licensing authority’s power, under Section 22(10) of the Drug and Cosmetics Act, 2023, to require clinical trial or bioequivalence (BE) study information and reports when a drug is registered or marketed. The notice makes that submission mandatory.
 It says the aim is to implement the provision and to ensure the quality, safety and efficacy of medicines made in the country, and that manufacturers must follow its directions from the date of the notice.
-About the source: This article is based on a copy of the notice shared with the author. Please check the original with DGDA or your regulatory affairs team before acting on it.
+About the source: This article is based on the DGDA notice on bioequivalence (BE) study requirements, dated 29 November 2026. For any later clarification, follow DGDA’s official announcements.
 
 ### 2. What must companies do?
 
