@@ -1,5 +1,19 @@
 [
  {
+  "slug": "systematic-review-vs-meta-analysis",
+  "date": "2026-12-01",
+  "tag_en": "Research & Clinical Science",
+  "tag_bn": "গবেষণা ও ক্লিনিক্যাল বিজ্ঞান",
+  "title_en": "Systematic Review vs Meta-Analysis: What Is the Difference?",
+  "title_bn": "সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?",
+  "desc_en": "A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.",
+  "desc_bn": "সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।",
+  "url_en": "/blog/systematic-review-vs-meta-analysis/",
+  "url_bn": "/blog/systematic-review-vs-meta-analysis-bangla/",
+  "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg",
+  "img_bn": ""
+ },
+ {
   "slug": "winter-dry-skin-cracked-lips-scabies",
   "date": "2026-11-30",
   "tag_en": "Health Tips",

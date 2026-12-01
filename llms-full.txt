@@ -171,6 +171,360 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?
+URL: https://sayedulabrar.site/blog/systematic-review-vs-meta-analysis-bangla/ · Language: Bangla · Published: 2026-12-01 · Author: Sayedul Abrar, pharmacist
+Summary: সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।
+
+Englishবাংলা
+
+লেখক: Sayedul Abrar · ফার্মাসিস্ট · প্রকাশিত ১ ডিসেম্বর ২০২৬ · পড়তে ৯ মিনিট
+
+সিস্টেম্যাটিক রিভিউ (Systematic Review) এবং মেটা-অ্যানালাইসিস (Meta-analysis) একে অপরের সঙ্গে সম্পর্কিত, কিন্তু একই বিষয় নয়। সিস্টেম্যাটিক রিভিউ হলো নির্দিষ্ট প্রশ্নের উত্তর খুঁজতে আগে থেকে পরিকল্পিত ও স্বচ্ছ পদ্ধতিতে গবেষণা খোঁজা, বাছাই করা এবং সমালোচনামূলকভাবে মূল্যায়ন করা। মেটা-অ্যানালাইসিস হলো একাধিক গবেষণার উপযুক্ত সংখ্যাগত ফল পরিসংখ্যানের মাধ্যমে একত্র করার পদ্ধতি। একটি systematic review-তে meta-analysis থাকতে পারে—আবার নাও থাকতে পারে।
+
+সংক্ষেপে: Systematic review হলো পুরো evidence-gathering ও appraisal পদ্ধতি। Meta-analysis হলো এর ভেতরে ব্যবহৃত হতে পারে এমন একটি statistical synthesis। অন্তর্ভুক্ত গবেষণাগুলো যথেষ্ট সামঞ্জস্যপূর্ণ না হলে pooled result অর্থপূর্ণ নাও হতে পারে।
+
+### ১. সিস্টেম্যাটিক রিভিউ কী?
+
+সিস্টেম্যাটিক রিভিউ শুরু হয় একটি স্পষ্ট প্রশ্ন এবং আগে থেকে নির্ধারিত পদ্ধতি দিয়ে। কোন জনগোষ্ঠী, intervention বা exposure, comparison, outcome এবং study design প্রাসঙ্গিক—তা নির্ধারণ করা হয়। এরপর নির্দিষ্ট উৎসে অনুসন্ধান, eligibility criteria অনুযায়ী গবেষণা বাছাই, অন্তর্ভুক্ত গবেষণার সীমাবদ্ধতা মূল্যায়ন এবং ফলাফল কীভাবে একত্র করা হয়েছে তা ব্যাখ্যা করা হয়।
+
+এখানে “systematic” শব্দটি গুরুত্বপূর্ণ। লেখকদের জানাতে হয় কোথায় ও কখন search করা হয়েছে, কী search strategy ব্যবহার করা হয়েছে, কোন গবেষণা অন্তর্ভুক্ত বা বাদ পড়েছে, সিদ্ধান্ত কীভাবে নেওয়া হয়েছে এবং bias কীভাবে মূল্যায়ন করা হয়েছে। পাঠক যেন review question থেকে final conclusion পর্যন্ত পথটি বুঝতে পারেন।
+
+সিস্টেম্যাটিক রিভিউ clinical trial, observational study, diagnostic accuracy, adverse effects, prevalence বা qualitative evidence নিয়ে হতে পারে। প্রশ্ন এবং evidence-এর ধরন অনুযায়ী পদ্ধতি ঠিক করতে হয়; সব review-এর জন্য একই ছক উপযুক্ত নয়।
+
+### ২. মেটা-অ্যানালাইসিস কী?
+
+মেটা-অ্যানালাইসিস হলো দুই বা তার বেশি আলাদা গবেষণার সংখ্যাগত ফল পরিসংখ্যানের মাধ্যমে একত্র করা। একটি প্রচলিত পদ্ধতিতে প্রতিটি গবেষণার effect estimate এবং তার অনিশ্চয়তার পরিমাপ বের করা হয়। এরপর নির্দিষ্ট statistical model ব্যবহার করে ফলগুলো combine করা হয়। অনেক পদ্ধতিতে বেশি precise estimate তুলনামূলক বেশি weight পায়; তবে weight নির্ভর করে data ও model-এর ওপর।
+
+এতে একটি pooled estimate পাওয়া যায়, সাধারণত confidence interval-সহ। এটি সামগ্রিক estimate-এর precision বাড়াতে পারে এবং গবেষণাগুলোর ফলের পার্থক্য বুঝতে সাহায্য করতে পারে। কিন্তু এটি অন্তর্ভুক্ত গবেষণার bias দূর করে না, দুর্বল গবেষণাকে শক্তিশালী প্রমাণে পরিণত করে না এবং একত্র করা ফল যে অর্থপূর্ণ প্রশ্নের উত্তর দিচ্ছে—তাও নিশ্চিত করে না।
+
+গুরুত্বপূর্ণ পার্থক্য: “Meta-analysis” শব্দটি statistical synthesis বোঝায়। শুধু এই শব্দ দেখে বোঝা যায় না যে authors সম্পূর্ণ search করেছেন, ন্যায্যভাবে study নির্বাচন করেছেন, risk of bias দেখেছেন বা সব গুরুত্বপূর্ণ outcome রিপোর্ট করেছেন কি না।
+
+### ৩. Systematic Review বনাম Meta-analysis: মূল পার্থক্য
+
+দুই পদ্ধতির তুলনা |
+| বিষয় | Systematic Review | Meta-analysis
+
+| মূল কাজ | পরিকল্পিত পদ্ধতিতে প্রাসঙ্গিক evidence খোঁজা, বাছাই, মূল্যায়ন ও synthesis করা। | সামঞ্জস্যপূর্ণ সংখ্যাগত ফল পরিসংখ্যানের মাধ্যমে একত্র করা।
+
+| কী ফল দেয় | গবেষণার বৈশিষ্ট্য, সীমাবদ্ধতা ও উপসংহারসহ evidence-এর structured summary। | উপযুক্ত হলে confidence interval-সহ pooled effect estimate।
+
+| আলাদাভাবে হতে পারে? | হ্যাঁ। Meta-analysis ছাড়াও narrative বা অন্য structured synthesis থাকতে পারে। | আলাদাভাবে করা সম্ভব, তবে নামটি একা comprehensive search প্রমাণ করে না।
+
+| গুণমান যাচাই | প্রশ্ন, search, selection এবং risk-of-bias পদ্ধতি কতটা ভালো ছিল? | গবেষণাগুলো যথেষ্ট সামঞ্জস্যপূর্ণ ছিল কি? effect measure, weight ও model কি যুক্তিসঙ্গত ছিল?
+
+Systematic review-কে পুরো evidence collection ও appraisal project হিসেবে ভাবুন। Meta-analysis হলো synthesis পর্যায়ে ব্যবহৃত হতে পারে এমন একটি tool। এগুলো পরস্পরের বিকল্প নয়; ভালো systematic review-এর জন্য pooled number থাকা বাধ্যতামূলক নয়।
+
+### ৪. একটি Systematic Review কীভাবে করা হয়?
+
+- প্রশ্ন ও protocol নির্ধারণ। Population, intervention বা exposure, comparator এবং outcome নির্ধারণ করুন—প্রায়ই PICO কাঠামো ব্যবহার করা হয়। Eligibility criteria ও planned analysis আগে থেকে লিখে রাখুন। উপযুক্ত হলে protocol register বা প্রকাশ করুন এবং পরবর্তী পরিবর্তনের কারণ জানান।
+
+- গবেষণা খোঁজা। প্রাসঙ্গিক bibliographic database, trial registry ও অন্যান্য উৎসে search করুন। শুধু Google-এর প্রথম পাতার ফলাফলকে comprehensive search বলা যায় না। Database, তারিখ, search strategy এবং ভাষা বা publication restriction থাকলে তা জানান।
+
+- গবেষণা বাছাই। আগে নির্ধারিত criteria অনুযায়ী title, abstract ও full text যাচাই করুন। কতগুলো record পাওয়া গেছে, বাদ গেছে, full text দেখা হয়েছে এবং কেন বাদ পড়েছে—তা স্বচ্ছভাবে দেখাতে হয়।
+
+- তথ্য সংগ্রহ ও bias মূল্যায়ন। প্রাসঙ্গিক study characteristics ও outcome data সংগ্রহ করুন। Study design অনুযায়ী উপযুক্ত tool দিয়ে design, conduct ও reporting-এর সীমাবদ্ধতা মূল্যায়ন করুন।
+
+- ফল একত্র করা। Statistical meta-analysis অর্থপূর্ণ হবে কি না তা যাচাই করুন। উপযুক্ত না হলে structured table, group-wise comparison এবং স্বচ্ছ narrative synthesis ব্যবহার করুন।
+
+- Certainty মূল্যায়ন ও রিপোর্ট। প্রতিটি গুরুত্বপূর্ণ outcome-এর জন্য পুরো evidence-এর সীমাবদ্ধতা বিবেচনা করুন। Method, result, limitation ও conflict of interest পরিষ্কারভাবে জানান।
+
+### ৫. কখন গবেষণার ফল একত্র করা উচিত?
+
+Pooled estimate হিসাব করার আগে দেখতে হবে গবেষণাগুলো আসলে কাছাকাছি একই প্রশ্নের উত্তর দিচ্ছে কি না। অংশগ্রহণকারী, intervention বা exposure, comparator, outcome, study design, setting এবং follow-up period তুলনা করুন। পার্থক্য থাকলেই pooling অসম্ভব নয়, কিন্তু সম্মিলিত ফলের অর্থ স্পষ্ট থাকতে হবে।
+
+গবেষণায় outcome-এর সংজ্ঞা আলাদা হলে, intervention অনেক ভিন্ন হলে, population বা follow-up-এ বড় পার্থক্য থাকলে অথবা data একত্র করার মতো না হলে pooling অনুপযুক্ত হতে পারে। মাত্র একটি eligible study পাওয়া গেলেও meta-analysis করা যাবে না।
+
+এ অবস্থাতেও systematic review মূল্যবান। লেখকেরা structured table, pattern ও পার্থক্য ব্যাখ্যা করে স্বচ্ছ narrative synthesis দিতে পারেন। SWiM guideline meta-analysis ছাড়া synthesis কীভাবে রিপোর্ট করতে হয় তা দেখায়। শুধু কয়টি গবেষণার ফল “positive” বা “negative”—তা গুনে ফেলা evidence analysis-এর বিকল্প নয়।
+
+### ৬. Forest plot কীভাবে পড়বেন?
+
+Meta-analysis-এর ফল দেখানোর পরিচিত উপায় হলো forest plot:
+
+- প্রতিটি row একটি গবেষণা ও তার effect estimate দেখায়।
+
+- Square গবেষণার point estimate চিহ্নিত করে। এর আকার অনেক সময় analysis-এ study-টির weight বোঝায়।
+
+- Horizontal line confidence interval দেখায়। লাইন যত চওড়া, statistical uncertainty সাধারণত তত বেশি।
+
+- Vertical reference line নির্বাচিত measure-এ no effect বোঝায়—যেমন ratio measure-এর ক্ষেত্রে ১ বা difference measure-এর ক্ষেত্রে ০।
+
+- Diamond সাধারণত pooled estimate দেখায়; এর প্রস্থ pooled result-এর confidence interval বোঝায়।
+
+শুধু confidence interval reference line ছেদ করেছে কি না দেখে সিদ্ধান্ত নেবেন না। Effect size, clinical importance, bias, certainty এবং পদ্ধতি বিবেচনা করুন। Forest plot হলো visual summary, methods section পড়ার বিকল্প নয়।
+
+### ৭. Heterogeneity ও statistical model
+
+বিভিন্ন গবেষণা কখনোই পুরোপুরি এক রকম হয় না। Clinical diversity হলো participant, intervention ও outcome-এর পার্থক্য। Methodological diversity হলো study design, measurement ও risk of bias-এর পার্থক্য। Statistical heterogeneity বোঝায় study effect estimate-এর মধ্যে এমন বৈচিত্র্য, যা শুধু sampling error দিয়ে ব্যাখ্যা করা কঠিন হতে পারে।
+
+Review-তে I2, tau-squared (τ2) এবং Chi-squared test-এর মতো পরিমাপ থাকতে পারে। এগুলো ইঙ্গিত দেয়, কিন্তু নিজে নিজে সিদ্ধান্ত নেওয়ার নিয়ম নয়। I2 বলে না পার্থক্যগুলো clinical দিক থেকে কতটা গুরুত্বপূর্ণ; আবার অল্প কয়েকটি study থাকলে heterogeneity-এর কারণ খুঁজে বের করাও কঠিন। Individual study result ও clinical context গুরুত্বপূর্ণ।
+
+Fixed-effect model সাধারণত ধরে নেয় যে গবেষণাগুলো একটি common underlying effect estimate করছে। Random-effects model ধরে নেয় প্রকৃত effect study ভেদে পরিবর্তিত হতে পারে এবং সেই distribution-এর একটি average estimate করে। Random-effects model heterogeneity মুছে দেয় না; পদ্ধতি অনুযায়ী ছোট study তুলনামূলক বেশি weight পেতে পারে। পছন্দের ফল পাওয়ার জন্য model বেছে না নিয়ে, কেন modelটি ব্যবহার করা হয়েছে তা ব্যাখ্যা করতে হয়।
+
+### ৮. Missing evidence, PRISMA ও GRADE
+
+কিছু গবেষণা বা outcome অনুপস্থিত থাকতে পারে—কারণ ফল কখনো প্রকাশিত হয়নি, বেছে বেছে রিপোর্ট হয়েছে বা খুঁজে পাওয়া কঠিন। এতে review-এর ফল বিকৃত হতে পারে। প্রয়োজন অনুযায়ী journal article-এর বাইরে trial register ও অন্য উৎসও খুঁজতে হয়। Funnel plot-এ asymmetry দেখা গেলে তা small-study effect বা missing evidence নিয়ে প্রশ্ন তুলতে পারে; কিন্তু এর একাধিক ব্যাখ্যা আছে, তাই এটি publication bias-এর নিশ্চিত প্রমাণ নয়।
+
+PRISMA 2020 হলো reporting guideline। এর ২৭-আইটেমের checklist ও flow diagram দিয়ে review কেন করা হয়েছে, কী পদ্ধতি নেওয়া হয়েছে এবং কী পাওয়া গেছে—তা স্বচ্ছভাবে জানানো যায়। PRISMA reporting উন্নত করে; এটি একা কোনো review ভালোভাবে করা হয়েছে—এমন quality score নয়।
+
+GRADE হলো evidence-এর certainty মূল্যায়নের একটি framework। সাধারণত প্রতিটি গুরুত্বপূর্ণ outcome-এর জন্য risk of bias, inconsistency, indirectness, imprecision এবং publication bias বিবেচনা করা হয়। Certainty high, moderate, low বা very low হতে পারে। Pooled estimate খুব precise হলেও গুরুত্বপূর্ণ সীমাবদ্ধতা থাকলে evidence certainty কম হতে পারে।
+
+### ৯. পাঠকের checklist
+
+- Review question কি নির্দিষ্ট ও প্রাসঙ্গিক?
+
+- Protocol বা planned method কি দেখানো হয়েছে? পরিবর্তন হলে কারণ বলা হয়েছে?
+
+- কোন database বা register-এ search হয়েছে এবং সর্বশেষ search date কী?
+
+- Inclusion ও exclusion criteria কি পরিষ্কার?
+
+- অন্তর্ভুক্ত গবেষণার risk of bias কি মূল্যায়ন করা হয়েছে?
+
+- গবেষণাগুলোর সামঞ্জস্য দেখে pooling করার সিদ্ধান্ত কি ব্যাখ্যা করা হয়েছে?
+
+- Heterogeneity, missing evidence ও sensitivity analysis কি বিবেচনা করা হয়েছে?
+
+- প্রতিটি গুরুত্বপূর্ণ outcome-এর certainty, limitation ও applicability কি ব্যাখ্যা করা হয়েছে?
+
+মূল কথা: Systematic review জানায় কীভাবে evidence খোঁজা ও মূল্যায়ন করা হয়েছে। Meta-analysis জানায় উপযুক্ত সংখ্যাগত ফল কীভাবে একত্র করা হয়েছে। শুধু নাম বা pooled number নয়—পদ্ধতি, অন্তর্ভুক্ত গবেষণা ও অনিশ্চয়তা দেখে evidence বুঝুন।
+
+### ১০. সাধারণ প্রশ্নোত্তর
+
+#### প্রতিটি Systematic Review কি Meta-analysis?
+
+না। গবেষণাগুলো অর্থপূর্ণভাবে একত্র করা না গেলে, মাত্র একটি উপযুক্ত গবেষণা পাওয়া গেলে বা তথ্য পরিসংখ্যানগতভাবে একত্র করার মতো না হলে systematic review-তে narrative বা অন্য structured synthesis ব্যবহার করা যায়।
+
+#### Systematic Review ছাড়াও কি Meta-analysis হতে পারে?
+
+নির্বাচিত কয়েকটি গবেষণার ফল নিয়ে meta-analysis করা সম্ভব। তবে শুধু 'meta-analysis' লেখা থাকলেই অনুসন্ধান সম্পূর্ণ বা নির্বাচন নিরপেক্ষ ছিল—এটি প্রমাণ হয় না। স্বচ্ছ search ও appraisal জরুরি।
+
+#### Meta-analysis কি সব সময় বেশি শক্তিশালী প্রমাণ দেয়?
+
+না। ফল একত্র করলে precision বাড়তে পারে, কিন্তু অন্তর্ভুক্ত গবেষণার bias, missing evidence, indirectness বা বড় ধরনের পার্থক্য দূর হয় না। প্রমাণের certainty আলাদাভাবে মূল্যায়ন করতে হয়।
+
+#### Forest plot কী দেখায়?
+
+এতে প্রতিটি গবেষণার effect estimate ও confidence interval দেখানো হয়। Meta-analysis করা হলে সম্মিলিত estimate-ও থাকে; সাধারণত diamond সেটি দেখায় এবং উল্লম্ব reference line no effect বোঝায়।
+
+#### Heterogeneity কী?
+
+বিভিন্ন গবেষণার মধ্যে পার্থক্য বা বৈচিত্র্যকে heterogeneity বলা হয়। অংশগ্রহণকারী, intervention, outcome, পদ্ধতি বা প্রকৃত effect ভিন্ন হওয়ার কারণে এটি হতে পারে। শুধু I-squared সংখ্যা দেখে সিদ্ধান্ত নেওয়া ঠিক নয়।
+
+#### PRISMA 2020 কী কাজে লাগে?
+
+PRISMA 2020 একটি reporting guideline। এর ২৭-আইটেমের checklist দিয়ে review কেন করা হয়েছে, কী পদ্ধতি নেওয়া হয়েছে এবং কী পাওয়া গেছে—তা স্বচ্ছভাবে জানানো যায়। এটি quality score বা ভালো পদ্ধতির বিকল্প নয়।
+
+#### Pooled result কি প্রমাণ করে যে চিকিৎসাটি সবার জন্য কাজ করবে?
+
+না। Pooled estimate অন্তর্ভুক্ত গবেষণা ও ব্যবহৃত model-এর ফল। এটি কার ক্ষেত্রে প্রযোজ্য হবে তা নির্ভর করে population, setting, intervention, comparator, outcome, follow-up এবং evidence certainty-এর ওপর।
+
+### তথ্যসূত্র ও আরও পড়ুন
+
+- Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M. Chapter 10: Analysing data and undertaking meta-analyses. Cochrane Handbook for Systematic Reviews of Interventions, Version 6.5.1; last updated November 2026. অধ্যায়টি পড়ুন.
+
+- Thomas J, Kneale D, McKenzie JE, Brennan SE, Bhaumik S. Chapter 2: Determining the scope of the review and the questions it will address. Cochrane Handbook, Version 6.5; 2024. অধ্যায়টি পড়ুন.
+
+- Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. গাইডলাইনটি পড়ুন.
+
+- Campbell M, McKenzie JE, Sowden A, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: a reporting guideline. BMJ. 2020;368:l6890. গাইডলাইনটি পড়ুন.
+
+- Page MJ, Higgins JP, Sterne JAC. Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis. Cochrane Handbook, Version 6.5; updated August 2024. অধ্যায়টি পড়ুন.
+
+- Guyatt G, Iorio A, De Beer H, et al. Core GRADE 1: overview of the Core GRADE approach. BMJ. 2025;389:e081903. গবেষণাটি পড়ুন.
+
+এই ব্যাখ্যাটি সাধারণ শিক্ষার জন্য methodological guidance সংক্ষেপে তুলে ধরে। Systematic review পরিচালনার জন্য পূর্ণ handbook, reporting standard এবং অভিজ্ঞ methodologist-এর পরামর্শের বিকল্প এটি নয়।
+
+### সম্পর্কিত লেখা
+
+- মেডিকেল রিসার্চ পেপার কীভাবে পড়বেন? নতুনদের জন্য ব্যবহারিক গাইড
+- রিলেটিভ রিস্ক বনাম অ্যাবসোলিউট রিস্ক: গবেষণার ফলাফল কীভাবে বুঝবেন?
+- ক্লিনিক্যাল ট্রায়ালের ধাপগুলো
+- বায়োইকুইভ্যালেন্স স্টাডি
+
+শিক্ষামূলক সতর্কতা: এই লেখা গবেষণা-পদ্ধতি বোঝানোর জন্য। এটি ব্যক্তিগত চিকিৎসা-পরামর্শ নয় এবং এর ভিত্তিতে কোনো ওষুধ শুরু, বন্ধ বা পরিবর্তন করবেন না। চিকিৎসা-সংক্রান্ত সিদ্ধান্তে সম্পূর্ণ evidence, বর্তমান নির্দেশনা এবং যোগ্য স্বাস্থ্য-পেশাজীবীর পরামর্শ প্রয়োজন।
+
+Sayedul Abrar
+ফার্মাসিস্ট · ফার্মাসিউটিক্যাল জ্ঞান ও গবেষণা-পাঠলেখক সম্পর্কে
+
+---
+
+### Systematic Review vs Meta-Analysis: What Is the Difference?
+URL: https://sayedulabrar.site/blog/systematic-review-vs-meta-analysis/ · Language: English · Published: 2026-12-01 · Author: Sayedul Abrar, pharmacist
+Summary: A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.
+
+Englishবাংলা
+
+By Sayedul Abrar · Pharmacist · Published 1 December 2026 · 9 min read
+
+A systematic review and a meta-analysis are closely related, but they are not the same thing. A systematic review is a planned, transparent way to find, select and critically assess research that answers a question. A meta-analysis is a statistical method that combines results from two or more studies when doing so is appropriate. A review may include a meta-analysis—or it may not.
+
+In brief: The systematic review is the overall research method. Meta-analysis is one possible statistical synthesis inside it. A pooled number is useful only when the included studies are sufficiently comparable and the limitations are made clear.
+
+### 1. What is a systematic review?
+
+A systematic review starts with a clearly framed question and a pre-planned method. Reviewers define which people, interventions or exposures, comparisons, outcomes and study designs are relevant. They then search specified sources, apply eligibility criteria, assess the included studies and explain how the findings were brought together.
+
+The word systematic matters. The authors should describe where they searched, when they searched, what terms or strategies they used, what they included or excluded, how decisions were made and how they assessed risk of bias. A reader should be able to follow the route from the review question to the final conclusions.
+
+A systematic review can examine clinical trials, observational studies, diagnostic accuracy, harms, prevalence or other questions. It can also include qualitative evidence. The methods must fit the question and the type of evidence; one template does not suit every review.
+
+### 2. What is a meta-analysis?
+
+A meta-analysis statistically combines numerical results from two or more separate studies. In a common approach, each study first contributes an effect estimate and a measure of its uncertainty. The estimates are then combined using a statistical model. Many methods give more weight to estimates that are more precise, but the exact weighting depends on the data and model.
+
+The result is a pooled estimate, usually reported with a confidence interval. It can make an overall estimate more precise and help readers examine whether findings differ across studies. It does not turn weak or biased studies into strong evidence, and it does not guarantee that the combined result answers a meaningful question.
+
+Important distinction: “Meta-analysis” describes the statistical synthesis. It does not, by itself, tell you whether the authors searched comprehensively, selected studies fairly, assessed risk of bias or reported all relevant outcomes.
+
+### 3. Systematic review vs meta-analysis: the key differences
+
+How the two methods differ |
+| Question | Systematic review | Meta-analysis
+
+| Main role | Finds, selects, appraises and synthesises the relevant evidence using a planned method. | Combines compatible numerical results statistically.
+
+| What it produces | A structured account of the evidence, including study characteristics, limitations and conclusions. | A pooled effect estimate with statistical uncertainty, when pooling is appropriate.
+
+| Can it exist alone? | Yes. It can report a narrative or other structured synthesis without pooling. | It can be performed separately, but the label does not prove a comprehensive systematic search.
+
+| Key quality questions | Was the question clear? Was the search comprehensive? Were selection and risk-of-bias methods sound? | Were the studies sufficiently compatible? Were effect measures, weights and model justified? Was heterogeneity examined?
+
+Think of a systematic review as the whole evidence-gathering and appraisal project. Meta-analysis is one possible tool used at the synthesis stage. They are not competing study designs, and a good systematic review does not need to produce a pooled number.
+
+### 4. How does a systematic review work?
+
+- Frame the question and protocol. Define the population, intervention or exposure, comparator and outcomes (often using PICO). Specify eligibility criteria and planned analyses before looking at the results. Register or publish a protocol where appropriate, and explain any later changes.
+
+- Search for evidence. Search relevant bibliographic databases, trial registries and other sources. A strong search is not simply the first page of Google results. Record the databases, dates, search strategies and any language or publication restrictions.
+
+- Screen and select studies. Apply the pre-defined criteria to titles, abstracts and full texts. Transparent reviews explain how many records were found, removed, assessed and included, and why full-text reports were excluded.
+
+- Extract information and assess risk of bias. Collect the relevant study details and outcome data. Assess limitations in how each study was designed, conducted and reported using tools appropriate to its design.
+
+- Synthesise the findings. Decide whether a statistical meta-analysis is meaningful. If it is not, use a transparent alternative synthesis and explain how the findings were grouped and compared.
+
+- Assess certainty and report. Consider the limitations of the whole body of evidence for each important outcome. Report methods, results, limitations and conflicts of interest clearly.
+
+### 5. When should researchers combine results?
+
+Before calculating a pooled estimate, reviewers should ask whether the studies address a sufficiently similar question. Compare their participants, interventions or exposures, comparators, outcomes, study designs, settings and follow-up periods. Differences do not automatically prevent pooling, but the combined estimate must still have a clear interpretation.
+
+Pooling may be inappropriate when studies measure different outcomes, use incompatible definitions, test substantially different interventions, include very different populations or report data that cannot be combined responsibly. It may also be impossible when only one eligible study is found or when essential data are missing.
+
+In these situations, a systematic review can still be valuable. Authors can present structured tables, explain patterns and differences, and use a transparent narrative synthesis. The SWiM guideline provides reporting guidance for synthesis without meta-analysis; simply counting how many studies were “positive” or “negative” is not an adequate substitute for analysing the evidence.
+
+### 6. How to read a forest plot
+
+A forest plot is a common way to display a meta-analysis:
+
+- Each row represents a study and its effect estimate.
+
+- The square marks the study’s point estimate. Its size often reflects the weight assigned in the analysis.
+
+- The horizontal line shows the confidence interval. A wider line indicates greater statistical uncertainty.
+
+- The vertical reference line marks the value of no effect for the chosen measure (for example, 1 for a ratio measure or 0 for a difference measure).
+
+- The diamond commonly represents the pooled estimate; its width shows the confidence interval around that pooled result.
+
+Do not judge a result by whether a line crosses the reference line alone. Consider the effect size, interval, clinical importance, risk of bias and certainty of the evidence. The plot is a visual summary, not a replacement for reading the methods.
+
+### 7. Heterogeneity and statistical models
+
+Studies rarely match perfectly. Clinical diversity includes differences in participants, interventions and outcomes. Methodological diversity includes differences in design, measurement and risk of bias. Statistical heterogeneity describes variation in study effect estimates beyond what might be expected from sampling error alone.
+
+Reviewers may report statistics such as I2, tau-squared (τ2) and the Chi-squared test. These are clues, not automatic decision rules. I2 does not tell you whether the differences matter clinically, and a small number of studies may make the causes of heterogeneity difficult to investigate. The individual study results and the clinical context still matter.
+
+A fixed-effect model is commonly interpreted under an assumption that studies estimate one common underlying effect. A random-effects model allows the underlying effects to vary and estimates an average across a distribution of effects. The random-effects model does not make heterogeneity disappear; depending on the method, it can give relatively more weight to smaller studies. Authors should justify their model rather than choose one after seeing which gives the preferred result.
+
+### 8. Missing evidence, PRISMA and GRADE
+
+Some studies or outcomes may be missing because results were never published, were reported selectively or were difficult to locate. This can distort a review. Authors should look beyond journal articles where appropriate, including trial registers and other relevant sources. Funnel plots may help explore small-study effects or asymmetry, but asymmetry has several possible explanations and is not proof of publication bias.
+
+PRISMA 2020 is a reporting guideline. Its 27-item checklist and flow diagrams help authors explain why the review was done, what they did and what they found. PRISMA improves transparency; it is not a stand-alone score that proves the review was well conducted.
+
+GRADE is one framework for assessing certainty in a body of evidence, usually for each important outcome. It considers risk of bias, inconsistency, indirectness, imprecision and publication bias. Certainty may be rated high, moderate, low or very low. A precise pooled estimate can still have low certainty if important limitations remain.
+
+### 9. A reader’s checklist
+
+- Is the review question specific and relevant?
+
+- Was a protocol or planned method described, and were changes explained?
+
+- Are the databases, registers and last search dates reported?
+
+- Are inclusion and exclusion criteria clear?
+
+- Did the authors assess risk of bias in the included studies?
+
+- Was pooling justified by the similarities between studies?
+
+- Were heterogeneity, missing evidence and sensitivity analyses considered?
+
+- Are certainty, limitations and applicability explained for each important outcome?
+
+Key takeaway: A systematic review tells you how the evidence was found and assessed. A meta-analysis tells you how compatible numerical results were combined. Trust the methods, the included studies and the uncertainty—not the label or the pooled number alone.
+
+### 10. Frequently asked questions
+
+#### Is every systematic review a meta-analysis?
+
+No. A systematic review may use narrative or other structured synthesis when the studies cannot be combined meaningfully, when only one eligible study is found, or when the evidence is not suitable for statistical pooling.
+
+#### Can a meta-analysis exist without a systematic review?
+
+A meta-analysis can be performed on a selected group of studies, but the label alone does not prove that the search and selection were comprehensive. A transparent, systematic search and appraisal reduce the risk of selective inclusion.
+
+#### Does a meta-analysis always provide stronger evidence?
+
+No. Pooling can improve precision, but it cannot remove bias in the included studies, missing evidence, indirectness or serious differences between studies. The certainty of evidence must still be assessed.
+
+#### What does a forest plot show?
+
+It displays each study's effect estimate and confidence interval, plus a pooled estimate when one is calculated. The diamond commonly represents the pooled result; the vertical reference line marks no effect.
+
+#### What is heterogeneity?
+
+Heterogeneity is variation among studies. It can reflect differences in participants, interventions, outcomes, methods or the effects being estimated. It needs clinical and methodological interpretation, not just an I-squared number.
+
+#### What is PRISMA 2020 used for?
+
+PRISMA 2020 is a reporting guideline. Its 27-item checklist helps authors transparently report why a review was done, what methods were used and what was found. It is not a stand-alone quality score or a substitute for sound methods.
+
+#### Does a pooled result prove that a treatment works for everyone?
+
+No. A pooled estimate summarises the studies included and the model used. Applicability depends on the populations, setting, intervention, comparator, outcomes, follow-up and certainty of the evidence.
+
+### References and further reading
+
+- Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M. Chapter 10: Analysing data and undertaking meta-analyses. Cochrane Handbook for Systematic Reviews of Interventions, Version 6.5.1; last updated November 2026. Read the chapter.
+
+- Thomas J, Kneale D, McKenzie JE, Brennan SE, Bhaumik S. Chapter 2: Determining the scope of the review and the questions it will address. Cochrane Handbook, Version 6.5; 2024. Read the chapter.
+
+- Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. Read the statement.
+
+- Campbell M, McKenzie JE, Sowden A, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: a reporting guideline. BMJ. 2020;368:l6890. Read the guideline.
+
+- Page MJ, Higgins JP, Sterne JAC. Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis. Cochrane Handbook, Version 6.5; updated August 2024. Read the chapter.
+
+- Guyatt G, Iorio A, De Beer H, et al. Core GRADE 1: overview of the Core GRADE approach. BMJ. 2025;389:e081903. Read the paper.
+
+This explainer summarises methodological guidance for general education. It does not replace the full handbooks, reporting standards or expert methods review needed to conduct a systematic review.
+
+### Related reading
+
+- How to Read a Medical Research Paper: A Practical Beginner’s Guide
+- Relative Risk vs Absolute Risk: Understanding Medical Study Results
+- Clinical Trial Phases Explained
+- Bioequivalence Studies: How Are Generic Medicines Compared?
+
+Educational disclaimer: This article explains research methods. It is not personal medical advice and should not be used to start, stop or change a medicine. Clinical decisions require the total evidence, current guidance and a qualified healthcare professional.
+
+Sayedul Abrar
+Pharmacist · Pharmaceutical knowledge and research literacyAbout the author
+
+---
+
 ### ওষুধের বিভিন্ন Dosage Form: ট্যাবলেট, ক্যাপসুল, সিরাপ ও আরও
 URL: https://sayedulabrar.site/blog/different-types-of-medicine-dosage-forms-bangla/ · Language: Bangla · Published: 2026-11-30T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ট্যাবলেট, ক্যাপসুল, সিরাপ, ক্রিম, ইনহেলার ও ইনজেকশন: ওষুধের ডোজেজ ফর্ম কী, কেন আলাদা, আর কখন ভাঙা বা গুঁড়ো করা যায় না, সহজ ভাষায়।
