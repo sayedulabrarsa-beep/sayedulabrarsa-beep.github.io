@@ -4449,7 +4449,7 @@ URL: https://sayedulabrar.site/blog/different-types-of-medicine-dosage-forms-ban
 Summary: ট্যাবলেট, ক্যাপসুল, সিরাপ, ক্রিম, ইনহেলার ও ইনজেকশন: ওষুধের ডোজেজ ফর্ম কী, কেন আলাদা, আর কখন ভাঙা বা গুঁড়ো করা যায় না, সহজ ভাষায়।
 
 By Sayedul Abrar, pharmacist · 30 November 2026
-সহজভাবে: ট্যাবলেট, ক্যাপসুল, তরল, ইনহেলার, ইনজেকশনসহ সাধারণ dosage form ও এগুলোর ব্যবহারের কারণ জানুন।
+সহজভাবে: Dosage form হলো ওষুধ যে আকারে সরবরাহ করা হয়, যেমন ট্যাবলেট, ক্যাপসুল, তরল, ক্রিম, ইনহেলার বা ইনজেকশন। প্রতিটি form নির্দিষ্ট route, release pattern ও স্থিতিশীলতার প্রয়োজনে তৈরি। লেবেল পড়ুন, liquid সঠিকভাবে মাপুন এবং tablet বা capsule পরিবর্তনের আগে pharmacist-এর পরামর্শ নিন।
 
 ### 1. ডোজেজ ফর্ম (dosage form) কী?
 
@@ -4519,7 +4519,7 @@ URL: https://sayedulabrar.site/blog/different-types-of-medicine-dosage-forms/ ·
 Summary: Learn the main medicine dosage forms—tablets, capsules, liquids, inhalers and injections—and why formulation, route and release design matter.
 
 By Sayedul Abrar, pharmacist · 30 November 2026
-In simple terms: A practical guide to common dosage forms and why medicines are made in different forms.
+In simple terms: A dosage form is the physical form a medicine is supplied in, such as a tablet, capsule, oral liquid, cream, inhaler or injection. Different forms suit different routes, release patterns and stability needs. Read the label, measure liquids accurately and ask a pharmacist before altering a tablet or capsule.
 
 ### 1. What is a dosage form?
 
@@ -13877,7 +13877,7 @@ URL: https://sayedulabrar.site/blog/drug-excretion-how-medicines-leave-the-body-
 Summary: কিডনি, প্রস্রাব, পিত্ত ও clearance—শরীর থেকে ওষুধ কীভাবে বের হয় এবং কিডনির কার্যক্ষমতা কেন ডোজকে প্রভাবিত করে, সহজ ভাষায় জানুন।
 
 By Sayedul Abrar, pharmacist · ২১ নভেম্বর ২০২৬
-সহজভাবে: কিডনি, প্রস্রাব, clearance এবং শরীর থেকে ওষুধ বের হওয়ার অন্যান্য পথ সহজভাবে জানুন।
+সহজভাবে: ওষুধের নিঃসরণ হলো শরীর থেকে ওষুধ বা তার metabolite বের হয়ে যাওয়া। অনেক ওষুধের ক্ষেত্রে কিডনি রক্ত ছেঁকে প্রস্রাবের মাধ্যমে এটি করে; পিত্ত ও মলও অন্য পথ। কিডনির কার্যক্ষমতা ওষুধ শরীরে কতক্ষণ থাকবে তা প্রভাবিত করে, তাই ডোজ বদলাতে হতে পারে।
 এই লেখাটি ফার্মাকোলজির একটি গুরুত্বপূর্ণ ধারণা সহজ ভাষায় ব্যাখ্যা করে।
 
 ### 1. সহজ অর্থ
@@ -13958,7 +13958,7 @@ URL: https://sayedulabrar.site/blog/drug-excretion-how-medicines-leave-the-body/
 Summary: Learn how medicines leave the body: kidney filtration, urine, bile, clearance, and why kidney function affects dosing.
 
 By Sayedul Abrar, pharmacist · 21 November 2026
-In simple terms: Understand renal and other routes of drug excretion, urine, clearance and why kidney function matters.
+In simple terms: Drug excretion is how the body removes a medicine or its breakdown products (metabolites). The kidneys do this for many medicines by filtering blood into urine, while bile and faeces are other routes. Because kidney function affects how long a drug stays in the body, doses may need adjusting.
 This article explains an important pharmacology concept in clear, beginner-friendly language.
 
 ### 1. The simple meaning
@@ -14606,7 +14606,7 @@ URL: https://sayedulabrar.site/blog/drug-metabolism-how-the-body-processes-medic
 Summary: ওষুধের বিপাক কীভাবে হয় জানুন—যকৃত, CYP enzyme, Phase I ও Phase II reaction, first-pass metabolism এবং prodrug activation সহজভাবে ব্যাখ্যা করা হয়েছে।
 
 By Sayedul Abrar, pharmacist · 18 November 2026
-সহজভাবে: Drug metabolism, যকৃত, enzyme, active metabolite এবং first-pass metabolism সম্পর্কে সহজ ও প্রমাণভিত্তিক ধারণা।
+সহজভাবে: ওষুধের বিপাক হলো শরীরের মাধ্যমে ওষুধের রাসায়নিক পরিবর্তন, প্রধানত যকৃতে। CYP-এর মতো enzyme ওষুধকে নিষ্ক্রিয় করতে, prodrug-কে সক্রিয় করতে বা active metabolite তৈরি করতে পারে। বয়স, জিন, অসুখ, খাবার ও অন্য ওষুধ এটি বদলাতে পারে; এ কারণেই drug interaction হয়।
 এই লেখাটি ফার্মাকোলজির একটি গুরুত্বপূর্ণ ধারণা সহজ ভাষায় ব্যাখ্যা করে।
 
 ### 1. সহজ অর্থ
@@ -14684,7 +14684,7 @@ URL: https://sayedulabrar.site/blog/drug-metabolism-how-the-body-processes-medic
 Summary: Drug metabolism explained: how the liver and CYP enzymes process medicines, what Phase I and Phase II reactions mean, plus first-pass metabolism and prodrugs.
 
 By Sayedul Abrar, pharmacist · 18 November 2026
-In simple terms: A simple guide to drug metabolism, the liver, enzymes, active metabolites and first-pass metabolism.
+In simple terms: Drug metabolism is the chemical change of a medicine by the body, mainly in the liver. Enzymes such as CYPs can switch a medicine off, activate a prodrug or form active metabolites. Age, genes, illness, food and other medicines can change this, which is one reason medicines interact.
 This article explains an important pharmacology concept in clear, beginner-friendly language.
 
 ### 1. The simple meaning
@@ -14762,7 +14762,7 @@ URL: https://sayedulabrar.site/blog/drug-distribution-how-medicines-reach-their-
 Summary: রক্তে প্রবেশের পর ওষুধ কীভাবে বিভিন্ন অঙ্গ ও টিস্যুতে পৌঁছায়, রক্তপ্রবাহ, tissue barrier ও protein binding কীভাবে বণ্টনকে প্রভাবিত করে জানুন।
 
 By Sayedul Abrar, pharmacist · 15 November 2026
-সহজভাবে: রক্তে প্রবেশের পর ওষুধ কীভাবে বিভিন্ন অঙ্গ ও টিস্যুতে পৌঁছায়, রক্তপ্রবাহ, tissue barrier ও protein binding কীভাবে বণ্টনকে প্রভাবিত করে জানুন।
+সহজভাবে: ওষুধের বণ্টন হলো রক্তপ্রবাহ থেকে শরীরের তরল ও টিস্যুতে ওষুধের বিপরীতমুখী (reversible) চলাচল। রক্তপ্রবাহ, blood–brain barrier-এর মতো টিস্যুর বাধা, protein binding এবং ওষুধের নিজস্ব বৈশিষ্ট্য ঠিক করে কোন অঙ্গে কতটা এবং কত দ্রুত ওষুধ পৌঁছাবে।
 এই লেখাটি ফার্মাকোলজির একটি গুরুত্বপূর্ণ ধারণা সহজ ভাষায় ব্যাখ্যা করে।
 
 ### 1. সহজ অর্থ
@@ -14831,7 +14831,7 @@ URL: https://sayedulabrar.site/blog/drug-distribution-how-medicines-reach-their-
 Summary: Follow a medicine after it enters the bloodstream. Learn how blood flow, tissue barriers and protein binding shape drug distribution.
 
 By Sayedul Abrar, pharmacist · 15 November 2026
-In simple terms: Follow a medicine after it enters the bloodstream. Learn how blood flow, tissue barriers and protein binding shape drug distribution.
+In simple terms: Drug distribution is the reversible movement of a medicine from the blood into body fluids and tissues. Blood flow, tissue barriers such as the blood–brain barrier, protein binding and the medicine’s own properties decide how much reaches each organ, and how quickly.
 This article explains an important pharmacology concept in clear, beginner-friendly language.
 
 ### 1. The simple meaning
