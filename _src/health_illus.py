@@ -468,7 +468,22 @@ ILLUS = {'air-pollution-protect-your-lungs': [(0,
                                                             'more than any single medicine.',
                                                             'খাবার, চলাফেরা ও নিয়মিত চেকআপ যেকোনো একটি '
                                                             'ওষুধের চেয়ে বেশি গুরুত্বপূর্ণ।')],
- 'winter-diarrhoea-in-children-rotavirus-what-to-do': [(2,
+ 'winter-diarrhoea-in-children-rotavirus-what-to-do': [(1,
+                                                        'rotavirus-making-story',
+                                                        1600,
+                                                        900,
+                                                        'Illustration in three steps: a mother washes her '
+                                                        'hands with soap at a tube well, pours clean water '
+                                                        'into a measuring jug, and empties one packet into '
+                                                        'the jug while stirring with a spoon.',
+                                                        'তিন ধাপের ছবি: মা টিউবওয়েলের পাশে সাবান দিয়ে হাত '
+                                                        'ধুচ্ছেন, মাপার জগে পরিষ্কার পানি ঢালছেন, আর জগে '
+                                                        'একটি প্যাকেট খালি করে চামচ দিয়ে নাড়ছেন।',
+                                                        'Wash your hands, measure clean water, add the whole '
+                                                        'packet and stir.',
+                                                        'হাত ধুয়ে নিন, মেপে পরিষ্কার পানি নিন, পুরো প্যাকেট '
+                                                        'ঢেলে নাড়ুন।'),
+                                                       (2,
                                                         'rotavirus-feeding-story',
                                                         1600,
                                                         900,
