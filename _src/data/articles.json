@@ -250,5 +250,14 @@
     "desc_en": "A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.",
     "desc_bn": "সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।",
     "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg"
+  },
+  "evidence-based-medicine-guide": {
+    "tag_en": "Research Literacy",
+    "tag_bn": "গবেষণা বোঝার দক্ষতা",
+    "title_en": "Evidence-Based Medicine: How Research, Clinical Expertise and Patient Values Guide Care",
+    "title_bn": "Evidence-Based Medicine কী? গবেষণা, চিকিৎসকের অভিজ্ঞতা ও রোগীর পছন্দের সমন্বয়",
+    "desc_en": "Learn how the best available research, clinical expertise, patient values and context work together in evidence-based medicine, with the five-step EBM cycle and evidence certainty.",
+    "desc_bn": "Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।",
+    "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg"
   }
 }
