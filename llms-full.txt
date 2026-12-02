@@ -11433,6 +11433,18 @@ Not alone. It may help for certain non-biologic products, but cannot replace the
 
 The 2024 Model Pharmacy/Model Medicine Shop accreditation guideline checks temperature-sensitive medicine preservation and monitoring, including a pharmacy-grade refrigerator for a Model Pharmacy. It does not set one temperature for every medicine.
 
+#### What is the cold chain for medicines?
+
+The pharmaceutical cold chain is a controlled, monitored and documented journey for medicines that are sensitive to time and temperature. It links the manufacturer, warehouse, transport provider, distributor, pharmacy or hospital and patient. The product label sets the required conditions.
+
+#### What is temperature-controlled transport for pharmaceuticals?
+
+It means moving temperature-sensitive medicines within the conditions set by the manufacturer, using suitable packaging, trained staff and reliable temperature records at every hand-off. WHO TRS 961, Annex 9 provides model guidance for storing and transporting these products.
+
+#### Why is the cold chain important for medicines?
+
+A medicine can leave a manufacturing site within specification, yet face heat, freezing, delays or a power failure before it reaches a patient. A controlled cold chain helps protect quality at every hand-off, not just inside a refrigerator.
+
 ### Related reading
 
 - Medicine Stability Testing: How Do Pharmaceutical Companies Establish Shelf Life?
@@ -12224,7 +12236,7 @@ MSD Manual এর সাথে আরেকটি দিক যোগ করে:
 
 Bioequivalent (বায়োইকুইভ্যালেন্ট) মানে দুটি ওষুধ প্রোডাক্ট, যেমন জেনেরিক ও রেফারেন্স, শরীরে একই গতিতে ও একই মাত্রায় সক্রিয় উপাদান পৌঁছায়। এটি AUC ও Cmax তুলনা করে দেখা হয়। সাধারণত গড়ের অনুপাতের ৯০% কনফিডেন্স ইন্টারভাল ৮০–১২৫% সীমার মধ্যে থাকতে হয়।
 
-#### সহজ ভাষায় বায়োঅ্যাভেইলেবিলিটি কী?
+#### বায়োঅ্যাভেইলেবিলিটি (Bioavailability) কী? বাংলায় অর্থ
 
 ডোজের যত শতাংশ অপরিবর্তিত অবস্থায় রক্তপ্রবাহে পৌঁছায়, সেটাই বায়োঅ্যাভেইলেবিলিটি। ১০০ ভাগের ৬০ ভাগ রক্তে পৌঁছালে বায়োঅ্যাভেইলেবিলিটি ৬০%।
 
@@ -13176,6 +13188,10 @@ StatPearls অনুযায়ী ৪–৫ হাফ-লাইফ পরে �
 #### সহজ ভাষায় ওষুধের হাফ-লাইফ কী?
 
 হাফ-লাইফ হলো রক্তে ওষুধের পরিমাণ অর্ধেক হতে যে সময় লাগে। এক হাফ-লাইফ পরে ৫০% বাকি থাকে, দুই হাফ-লাইফ পরে ২৫%।
+
+#### ওষুধের অর্ধজীবন (হাফ-লাইফ) মানে কী?
+
+অর্ধজীবন বা হাফ-লাইফ হলো শরীরে ওষুধের পরিমাণ বা রক্তে ঘনত্ব অর্ধেকে নামতে যে সময় লাগে। সাধারণত ৪–৫ হাফ-লাইফ পরে ওষুধ প্রায় সম্পূর্ণ শরীর থেকে বেরিয়ে যায়। এটি ওষুধভেদে ও ব্যক্তিভেদে আলাদা হতে পারে।
 
 #### হাফ-লাইফ পার হলে কি ওষুধ কাজ করা বন্ধ করে?
 
@@ -14137,6 +14153,9 @@ Pharmacy student ও পেশাজীবীদের জন্য মূল �
 QA কি QC-এর চেয়ে বেশি গুরুত্বপূর্ণ?
 না। তাদের কাজ আলাদা, কিন্তু পরস্পর সংযুক্ত। কার্যকর quality system-এর জন্য assurance এবং দক্ষ control/testing—দুটিই প্রয়োজন।
 
+কোয়ালিটি অ্যাসুরেন্স ও কোয়ালিটি কন্ট্রোলের মধ্যে পার্থক্য কী? (QA vs QC)
+কোয়ালিটি অ্যাসিউরেন্স (অ্যাসুরেন্স, QA) এমন পরিকল্পিত ব্যবস্থা ও প্রক্রিয়া তৈরি করে, যাতে মানের সমস্যা আগেই প্রতিরোধ করা যায়। কোয়ালিটি কন্ট্রোল (QC) নমুনা সংগ্রহ করে নির্ধারিত specification অনুযায়ী পরীক্ষা করে। দুটি আলাদা, কিন্তু একসঙ্গে কাজ করে।
+
 QC কি QA-এর অংশ?
 ফার্মাসিউটিক্যাল quality assurance-এর বিস্তৃত কাঠামোতে QC হলো quality management-এর আন্তঃসম্পর্কিত একটি উপাদান এবং সামগ্রিক quality system-এর অংশ হিসেবে কাজ করে।
 
@@ -14406,6 +14425,10 @@ DGDA ১১ মে ২০১৮ তারিখে একটি অফিস আ
 #### GMP কি শুধু Quality Control বা মান পরীক্ষা?
 
 না। Quality Control GMP-এর একটি অংশ। GMP-এর মধ্যে কর্মী, ভবন, যন্ত্রপাতি, নথিপত্র, উৎপাদন, প্রক্রিয়া যাচাই, সরবরাহকারী নিয়ন্ত্রণ, বিচ্যুতি তদন্ত এবং সামগ্রিক গুণগত ব্যবস্থাপনা অন্তর্ভুক্ত।
+
+#### GMP এর পূর্ণরূপ কী?
+
+GMP-এর পূর্ণরূপ Good Manufacturing Practice, বাংলায় গুড ম্যানুফ্যাকচারিং প্র্যাকটিস। ওষুধ যেন ধারাবাহিকভাবে মান অনুযায়ী তৈরি ও নিয়ন্ত্রিত হয়, সেজন্য এটি উৎপাদনের মানদণ্ড ও অনুশীলন নির্ধারণ করে।
 
 #### GMP থাকলে কি প্রতিটি ওষুধ শতভাগ ত্রুটিমুক্ত হবে?
 
@@ -19358,7 +19381,7 @@ Summary: আয়রন ট্যাবলেট কখন খেতে হয�
 - গোটা গিলুন পানি দিয়ে। চিবাবেন না, চুষবেন না।
 - ব্যবধান রাখুন: চা, কফি, ডিম ও দুগ্ধজাত খাবারের সঙ্গে, আর ক্যালসিয়াম ও অন্য ওষুধ নিয়ে জিজ্ঞেস করুন।
 
-### আয়রন ট্যাবলেট খাওয়ার সবচেয়ে ভালো সময় কখন?
+### আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম ও সবচেয়ে ভালো সময় কখন?
 
 ফেরাস সালফেট নিয়ে NHS-এর পাতা অনুযায়ী আয়রন খালি পেটে সবচেয়ে ভালো কাজ করে। তাদের পরামর্শ হলো খাবারের প্রায় ৩০ মিনিট আগে বা খাবারের ২ ঘণ্টা পরে। একই পাতায় বলা আছে, ট্যাবলেটে পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খাওয়া যায়।
 
@@ -19428,7 +19451,7 @@ NIH ব্যাখ্যা করে, খাবারের আয়রন �
 
 ### সাধারণ প্রশ্নের উত্তর (FAQ)
 
-১. আয়রন ট্যাবলেট খাওয়ার সবচেয়ে ভালো সময় কখন?
+১. আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম ও সবচেয়ে ভালো সময় কখন?
 NHS বলছে ফেরাস সালফেট খালি পেটে সবচেয়ে ভালো কাজ করে, আদর্শভাবে খাবারের ৩০ মিনিট আগে বা ২ ঘণ্টা পরে। পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খেতে পারেন।
 
 ২. খাবারের সঙ্গে কি আয়রন ট্যাবলেট খাওয়া যায়?
@@ -19451,6 +19474,12 @@ NHS চা, কফি, ডিম ও দুগ্ধজাত খাবারে
 
 ৮. মল কালচে হচ্ছে কেন?
 কালচে মল আয়রন ট্যাবলেটের পরিচিত প্রভাব। তবে কালো আঠালো বা রক্তমিশ্রিত মলের সঙ্গে পেটব্যথা বা মাথা ঘোরা থাকলে দ্রুত ডাক্তার দেখান।
+
+আয়রন ট্যাবলেট কখন খেতে হয়: সকালে না রাতে?
+দিনের যে সময়েই খান, নিয়মটি একই। NHS বলছে ফেরাস সালফেট খালি পেটে সবচেয়ে ভালো কাজ করে, অর্থাৎ খাবারের ৩০ মিনিট আগে বা ২ ঘণ্টা পরে। পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খেতে পারেন। নিজের ওষুধের লিফলেট ও চিকিৎসকের নির্দেশ মানুন।
+
+আয়রন ট্যাবলেট দিনে কয়বার খেতে হয়?
+কতবার ও কত মাত্রায় খাবেন তা চিকিৎসকের প্রেসক্রিপশন বা প্যাকের লিফলেটে লেখা থাকে এবং রোগীভেদে আলাদা হয়। নিজে মাত্রা বাড়াবেন বা কমাবেন না। ডোজ বাদ পড়লে পরের ডোজ দ্বিগুণ করবেন না।
 
 সরকারি আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম কী?
 সরকারি স্বাস্থ্যকেন্দ্র বা স্বাস্থ্যকর্মীর দেওয়া আয়রন ট্যাবলেটেও একই সাধারণ নিয়ম খাটে। পেটে অস্বস্তি না হলে খালি পেটে, না হলে খাবারের সঙ্গে বা পরে খান। চা, কফি, ডিম ও দুগ্ধজাত খাবারের আগে বা পরে ২ ঘণ্টার ব্যবধান রাখুন। কত ডোজ ও কতদিন খাবেন তা প্যাকেট ও স্বাস্থ্যকর্মীর নির্দেশ অনুযায়ী মানুন, নিজে বাড়াবেন না।
@@ -19482,7 +19511,7 @@ Summary: আয়রন ট্যাবলেট কখন খেতে হয�
 - গোটা গিলুন পানি দিয়ে। চিবাবেন না, চুষবেন না।
 - ব্যবধান রাখুন: চা, কফি, ডিম ও দুগ্ধজাত খাবারের সঙ্গে, আর ক্যালসিয়াম ও অন্য ওষুধ নিয়ে জিজ্ঞেস করুন।
 
-### আয়রন ট্যাবলেট খাওয়ার সবচেয়ে ভালো সময় কখন?
+### আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম ও সবচেয়ে ভালো সময় কখন?
 
 ফেরাস সালফেট নিয়ে NHS-এর পাতা অনুযায়ী আয়রন খালি পেটে সবচেয়ে ভালো কাজ করে। তাদের পরামর্শ হলো খাবারের প্রায় ৩০ মিনিট আগে বা খাবারের ২ ঘণ্টা পরে। একই পাতায় বলা আছে, ট্যাবলেটে পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খাওয়া যায়।
 
@@ -19552,7 +19581,7 @@ NIH ব্যাখ্যা করে, খাবারের আয়রন �
 
 ### সাধারণ প্রশ্নের উত্তর (FAQ)
 
-১. আয়রন ট্যাবলেট খাওয়ার সবচেয়ে ভালো সময় কখন?
+১. আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম ও সবচেয়ে ভালো সময় কখন?
 NHS বলছে ফেরাস সালফেট খালি পেটে সবচেয়ে ভালো কাজ করে, আদর্শভাবে খাবারের ৩০ মিনিট আগে বা ২ ঘণ্টা পরে। পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খেতে পারেন।
 
 ২. খাবারের সঙ্গে কি আয়রন ট্যাবলেট খাওয়া যায়?
@@ -19575,6 +19604,12 @@ NHS চা, কফি, ডিম ও দুগ্ধজাত খাবারে
 
 ৮. মল কালচে হচ্ছে কেন?
 কালচে মল আয়রন ট্যাবলেটের পরিচিত প্রভাব। তবে কালো আঠালো বা রক্তমিশ্রিত মলের সঙ্গে পেটব্যথা বা মাথা ঘোরা থাকলে দ্রুত ডাক্তার দেখান।
+
+আয়রন ট্যাবলেট কখন খেতে হয়: সকালে না রাতে?
+দিনের যে সময়েই খান, নিয়মটি একই। NHS বলছে ফেরাস সালফেট খালি পেটে সবচেয়ে ভালো কাজ করে, অর্থাৎ খাবারের ৩০ মিনিট আগে বা ২ ঘণ্টা পরে। পেটে অস্বস্তি হলে খাবারের সঙ্গে বা পরে খেতে পারেন। নিজের ওষুধের লিফলেট ও চিকিৎসকের নির্দেশ মানুন।
+
+আয়রন ট্যাবলেট দিনে কয়বার খেতে হয়?
+কতবার ও কত মাত্রায় খাবেন তা চিকিৎসকের প্রেসক্রিপশন বা প্যাকের লিফলেটে লেখা থাকে এবং রোগীভেদে আলাদা হয়। নিজে মাত্রা বাড়াবেন বা কমাবেন না। ডোজ বাদ পড়লে পরের ডোজ দ্বিগুণ করবেন না।
 
 সরকারি আয়রন (আইরন) ট্যাবলেট খাওয়ার নিয়ম কী?
 সরকারি স্বাস্থ্যকেন্দ্র বা স্বাস্থ্যকর্মীর দেওয়া আয়রন ট্যাবলেটেও একই সাধারণ নিয়ম খাটে। পেটে অস্বস্তি না হলে খালি পেটে, না হলে খাবারের সঙ্গে বা পরে খান। চা, কফি, ডিম ও দুগ্ধজাত খাবারের আগে বা পরে ২ ঘণ্টার ব্যবধান রাখুন। কত ডোজ ও কতদিন খাবেন তা প্যাকেট ও স্বাস্থ্যকর্মীর নির্দেশ অনুযায়ী মানুন, নিজে বাড়াবেন না।
@@ -19699,6 +19734,15 @@ For deficiency, usually several months, and often for some months after levels i
 
 8. Why are my stools dark?
 Darker stools are a known effect of iron tablets. Black, tarry or bloody stools with stomach pain or dizziness should be checked by a doctor promptly.
+
+How long after taking iron can I eat?
+The NHS describes taking many ferrous sulfate tablets on an empty stomach, about 30 minutes before food or 2 hours after a meal, so waiting around 30 minutes fits that guidance. If iron upsets your stomach, you can take it with or after food. If your leaflet or prescriber gives a different gap, follow that.
+
+Can I take an iron tablet at night after dinner?
+You can, but dinner may reduce absorption. The NHS says ferrous sulfate works best on an empty stomach, about 2 hours after a meal, and tea, coffee, eggs and dairy should be kept 2 hours apart from it. A little less absorption is better than stopping, so ask your pharmacist which timing suits you.
+
+Can I take iron tablets with milk or orange juice?
+Milk and other dairy can reduce iron absorption, so keep a 2-hour gap. The NHS says a doctor or pharmacist may suggest orange juice or a vitamin C supplement with the tablet, because vitamin C may help absorption. Ask first if you have hereditary haemochromatosis.
 
 ### Key takeaway
 
@@ -19831,6 +19875,15 @@ For deficiency, usually several months, and often for some months after levels i
 
 8. Why are my stools dark?
 Darker stools are a known effect of iron tablets. Black, tarry or bloody stools with stomach pain or dizziness should be checked by a doctor promptly.
+
+How long after taking iron can I eat?
+The NHS describes taking many ferrous sulfate tablets on an empty stomach, about 30 minutes before food or 2 hours after a meal, so waiting around 30 minutes fits that guidance. If iron upsets your stomach, you can take it with or after food. If your leaflet or prescriber gives a different gap, follow that.
+
+Can I take an iron tablet at night after dinner?
+You can, but dinner may reduce absorption. The NHS says ferrous sulfate works best on an empty stomach, about 2 hours after a meal, and tea, coffee, eggs and dairy should be kept 2 hours apart from it. A little less absorption is better than stopping, so ask your pharmacist which timing suits you.
+
+Can I take iron tablets with milk or orange juice?
+Milk and other dairy can reduce iron absorption, so keep a 2-hour gap. The NHS says a doctor or pharmacist may suggest orange juice or a vitamin C supplement with the tablet, because vitamin C may help absorption. Ask first if you have hereditary haemochromatosis.
 
 ### Key takeaway
 
@@ -21332,10 +21385,16 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 খোলার পর ওষুধ কতদিন ভালো থাকে?
 পণ্যভেদে আলাদা। লেবেলের সীমা দেখুন; না লেখা থাকলে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
-ওষুধের প্যাকে মেয়াদ কোথায় থাকে?
+ওষুধের ডেট (মেয়াদ) প্যাকের কোথায় লেখা থাকে?
 পাতার কিনারা, বাক্সের ভাঁজ বা বোতলের নিচে/লেবেলে। ভালো আলোয় দেখুন।
 
-একটা ঔষধের মেয়াদ কতদিন থাকে?
+ওষুধের মেয়াদ কিভাবে বুঝবো?
+প্যাকে EXP বা Expiry Date লেখা তারিখটি দেখুন; সেটিই মেয়াদ শেষের তারিখ। শুধু মাস ও বছর (যেমন 07/2027) ছাপা থাকলে সেই মাসের শেষ দিন পর্যন্ত ওষুধ ব্যবহার করা যায়। MFG হলো উৎপাদনের তারিখ, শেষ ব্যবহারের তারিখ নয়। তারিখ পড়া না গেলে ফার্মাসিস্টকে দেখান।
+
+এক্সপায়ারি ডেট কী? EXP এর অর্থ কী?
+এক্সপায়ারি ডেট (EXP) মানে মেয়াদ শেষের তারিখ, যাকে মেয়াদ উত্তীর্ণের তারিখও বলা হয়। নির্দেশ অনুযায়ী সংরক্ষণ করলে এই তারিখ পর্যন্ত ওষুধের শক্তি ও গুণমান নির্ধারিত মানে থাকার কথা। এই তারিখের পর ওষুধ ব্যবহার করবেন না।
+
+ঔষধ বা ট্যাবলেটের মেয়াদ কতদিন থাকে?
 এটি ওষুধভেদে আলাদা। প্রস্তুতকারক স্থিতিশীলতা পরীক্ষা (stability testing) করে মেয়াদ ঠিক করে, যা প্যাকে উৎপাদনের তারিখ (MFG) থেকে মেয়াদ শেষের তারিখ (EXP) পর্যন্ত সময় হিসেবে লেখা থাকে। আপনার ওষুধের জন্য প্যাকের EXP দেখুন; সিরাপ, ড্রপ বা ক্রিম খোলার পর এর মেয়াদ কম হতে পারে, তাই লিফলেট দেখুন। বিস্তারিত পড়ুন ওষুধের মেয়াদ কীভাবে ঠিক হয়।
 
 ওষুধের মেয়াদ কেন শেষ হয়?
@@ -21565,10 +21624,16 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 খোলার পর ওষুধ কতদিন ভালো থাকে?
 পণ্যভেদে আলাদা। লেবেলের সীমা দেখুন; না লেখা থাকলে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
-ওষুধের প্যাকে মেয়াদ কোথায় থাকে?
+ওষুধের ডেট (মেয়াদ) প্যাকের কোথায় লেখা থাকে?
 পাতার কিনারা, বাক্সের ভাঁজ বা বোতলের নিচে/লেবেলে। ভালো আলোয় দেখুন।
 
-একটা ঔষধের মেয়াদ কতদিন থাকে?
+ওষুধের মেয়াদ কিভাবে বুঝবো?
+প্যাকে EXP বা Expiry Date লেখা তারিখটি দেখুন; সেটিই মেয়াদ শেষের তারিখ। শুধু মাস ও বছর (যেমন 07/2027) ছাপা থাকলে সেই মাসের শেষ দিন পর্যন্ত ওষুধ ব্যবহার করা যায়। MFG হলো উৎপাদনের তারিখ, শেষ ব্যবহারের তারিখ নয়। তারিখ পড়া না গেলে ফার্মাসিস্টকে দেখান।
+
+এক্সপায়ারি ডেট কী? EXP এর অর্থ কী?
+এক্সপায়ারি ডেট (EXP) মানে মেয়াদ শেষের তারিখ, যাকে মেয়াদ উত্তীর্ণের তারিখও বলা হয়। নির্দেশ অনুযায়ী সংরক্ষণ করলে এই তারিখ পর্যন্ত ওষুধের শক্তি ও গুণমান নির্ধারিত মানে থাকার কথা। এই তারিখের পর ওষুধ ব্যবহার করবেন না।
+
+ঔষধ বা ট্যাবলেটের মেয়াদ কতদিন থাকে?
 এটি ওষুধভেদে আলাদা। প্রস্তুতকারক স্থিতিশীলতা পরীক্ষা (stability testing) করে মেয়াদ ঠিক করে, যা প্যাকে উৎপাদনের তারিখ (MFG) থেকে মেয়াদ শেষের তারিখ (EXP) পর্যন্ত সময় হিসেবে লেখা থাকে। আপনার ওষুধের জন্য প্যাকের EXP দেখুন; সিরাপ, ড্রপ বা ক্রিম খোলার পর এর মেয়াদ কম হতে পারে, তাই লিফলেট দেখুন। বিস্তারিত পড়ুন ওষুধের মেয়াদ কীভাবে ঠিক হয়।
 
 ওষুধের মেয়াদ কেন শেষ হয়?
