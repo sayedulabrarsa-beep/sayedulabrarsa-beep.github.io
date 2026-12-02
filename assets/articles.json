@@ -1,5 +1,19 @@
 [
  {
+  "slug": "evidence-based-medicine-guide",
+  "date": "2026-12-02",
+  "tag_en": "Research Literacy",
+  "tag_bn": "গবেষণা বোঝার দক্ষতা",
+  "title_en": "Evidence-Based Medicine: How Research, Clinical Expertise and Patient Values Guide Care",
+  "title_bn": "Evidence-Based Medicine কী? গবেষণা, চিকিৎসকের অভিজ্ঞতা ও রোগীর পছন্দের সমন্বয়",
+  "desc_en": "Learn how the best available research, clinical expertise, patient values and context work together in evidence-based medicine, with the five-step EBM cycle and evidence certainty.",
+  "desc_bn": "Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।",
+  "url_en": "/blog/evidence-based-medicine-guide/",
+  "url_bn": "/blog/evidence-based-medicine-guide-bangla/",
+  "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg",
+  "img_bn": ""
+ },
+ {
   "slug": "systematic-review-vs-meta-analysis",
   "date": "2026-12-01",
   "tag_en": "Research & Clinical Science",

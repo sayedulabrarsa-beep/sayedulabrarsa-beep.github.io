@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>Evidence-Based Medicine কী? গবেষণা, চিকিৎসকের অভিজ্ঞতা ও রোগীর পছন্দের সমন্বয়</title>
+      <link>https://sayedulabrar.site/blog/evidence-based-medicine-guide-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/evidence-based-medicine-guide-bangla/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/evidence-based-medicine/ebm-cover.svg" type="image/svg+xml" length="2622"/>
+    </item>
+    <item>
+      <title>Evidence-Based Medicine: How Research, Clinical Expertise and Patient Values Guide Care</title>
+      <link>https://sayedulabrar.site/blog/evidence-based-medicine-guide/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/evidence-based-medicine-guide/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Learn how the best available research, clinical expertise, patient values and context work together in evidence-based medicine, with the five-step EBM cycle and evidence certainty.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/evidence-based-medicine/ebm-cover.svg" type="image/svg+xml" length="2622"/>
+    </item>
     <item>
       <title>সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?</title>
       <link>https://sayedulabrar.site/blog/systematic-review-vs-meta-analysis-bangla/</link>
