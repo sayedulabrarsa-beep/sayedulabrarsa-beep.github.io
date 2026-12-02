@@ -1055,7 +1055,7 @@ Summary: ফ্লু কি বাংলাদেশে শীতের অস�
 | জ্বর | কম হয় | সাধারণ, প্রায়ই বেশি
 | গায়ে ব্যথা ও ক্লান্তি | হালকা | প্রায়ই তীব্র
 | নাক ও গলা | নাক দিয়ে পানি বা বন্ধ নাক, হাঁচি, গলাব্যথা | শুকনো কাশি, গলাব্যথা; নাকের উপসর্গ কম হতে পারে
-| সেরে ওঠা | ২-৩ দিনে চূড়া; নাক দিয়ে পানি ও কাশি ১০-১৪ দিন পর্যন্ত থাকতে পারে (সিডিসি) | অনেকে প্রায় এক সপ্তাহে সেরে ওঠেন, কাশি ও ক্লান্তি বেশি দিন থাকতে পারে
+| সেরে ওঠা | ২-৩ দিনে চূড়া; নাক দিয়ে পানি ও কাশি ১০-১৪ দিন পর্যন্ত থাকতে পারে | অনেকে প্রায় এক সপ্তাহে সেরে ওঠেন, কাশি ও ক্লান্তি বেশি দিন থাকতে পারে
 | গুরুতর অসুস্থতার ঝুঁকি | সুস্থদের কম | বয়স্ক, ছোট শিশু, গর্ভাবস্থা ও দীর্ঘস্থায়ী রোগীদের বেশি
 লক্ষণ অনেক মিলে যায়, তাই পার্থক্য বোঝার নির্ভরযোগ্য উপায় ডাক্তারের মূল্যায়ন ও পরীক্ষা।
 
@@ -1162,7 +1162,7 @@ Summary: ফ্লু কি বাংলাদেশে শীতের অস�
 | জ্বর | কম হয় | সাধারণ, প্রায়ই বেশি
 | গায়ে ব্যথা ও ক্লান্তি | হালকা | প্রায়ই তীব্র
 | নাক ও গলা | নাক দিয়ে পানি বা বন্ধ নাক, হাঁচি, গলাব্যথা | শুকনো কাশি, গলাব্যথা; নাকের উপসর্গ কম হতে পারে
-| সেরে ওঠা | ২-৩ দিনে চূড়া; নাক দিয়ে পানি ও কাশি ১০-১৪ দিন পর্যন্ত থাকতে পারে (সিডিসি) | অনেকে প্রায় এক সপ্তাহে সেরে ওঠেন, কাশি ও ক্লান্তি বেশি দিন থাকতে পারে
+| সেরে ওঠা | ২-৩ দিনে চূড়া; নাক দিয়ে পানি ও কাশি ১০-১৪ দিন পর্যন্ত থাকতে পারে | অনেকে প্রায় এক সপ্তাহে সেরে ওঠেন, কাশি ও ক্লান্তি বেশি দিন থাকতে পারে
 | গুরুতর অসুস্থতার ঝুঁকি | সুস্থদের কম | বয়স্ক, ছোট শিশু, গর্ভাবস্থা ও দীর্ঘস্থায়ী রোগীদের বেশি
 লক্ষণ অনেক মিলে যায়, তাই পার্থক্য বোঝার নির্ভরযোগ্য উপায় ডাক্তারের মূল্যায়ন ও পরীক্ষা।
 
@@ -1269,7 +1269,7 @@ A test is the only sure way to know whether an illness is influenza. Do not assu
 | Fever | Uncommon | Common, often high
 | Body aches and tiredness | Mild | Often strong
 | Nose and throat | Runny or blocked nose, sneezing, sore throat | Dry cough, sore throat; nose symptoms may be milder
-| Recovery | Peaks in 2 to 3 days; runny nose and cough can last up to 10 to 14 days (CDC) | Many people recover in about a week, but cough and tiredness can last longer
+| Recovery | Peaks in 2 to 3 days; runny nose and cough can last up to 10 to 14 days | Many people recover in about a week, but cough and tiredness can last longer
 | Risk of serious illness | Low in healthy people | Higher in older adults, young children, pregnancy and people with long-term illness
 Symptoms overlap a lot, so a doctor’s assessment and a test are the only reliable way to tell.
 
@@ -1370,7 +1370,7 @@ A test is the only sure way to know whether an illness is influenza. Do not assu
 | Fever | Uncommon | Common, often high
 | Body aches and tiredness | Mild | Often strong
 | Nose and throat | Runny or blocked nose, sneezing, sore throat | Dry cough, sore throat; nose symptoms may be milder
-| Recovery | Peaks in 2 to 3 days; runny nose and cough can last up to 10 to 14 days (CDC) | Many people recover in about a week, but cough and tiredness can last longer
+| Recovery | Peaks in 2 to 3 days; runny nose and cough can last up to 10 to 14 days | Many people recover in about a week, but cough and tiredness can last longer
 | Risk of serious illness | Low in healthy people | Higher in older adults, young children, pregnancy and people with long-term illness
 Symptoms overlap a lot, so a doctor’s assessment and a test are the only reliable way to tell.
 
