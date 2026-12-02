@@ -35,6 +35,7 @@ def stub(page):
 <html lang="{'bn' if bn else 'en'}"><head><meta charset="utf-8">
 <title>{'নতুন ঠিকানায় সরানো হয়েছে' if bn else 'Moved to Health Tips'}</title>
 <link rel="canonical" href="{SITE}{new}">
+<meta name="robots" content="noindex,follow">
 <meta http-equiv="refresh" content="0; url={new}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>location.replace("{new}"+location.search+location.hash);</script>
