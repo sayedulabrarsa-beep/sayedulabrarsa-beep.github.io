@@ -9,7 +9,7 @@ OLD = {"what-is-a-drug-active-pharmaceutical-ingredient": "drug", "what-is-a-med
        "drug-vs-medicine-key-differences-at-a-glance": "diff", "rabeprazole-finix-finix-mups-real-world-example": "rabe", "from-drug-to-medicine-the-journey-formulation-manufacturing-quality-check": "every",
        "what-is-pharmacology-pharmacokinetics-pharmacodynamics": "pharm", "why-drug-vs-medicine-knowledge-matters-safe-rational-use": "why", "drug-vs-medicine-key-takeaways": "takeaways"}
 ORDER = ["cover", "drug", "medicine", "diff", "remember", "rabe", "every", "pharm", "why", "takeaways"]
-AIEN, AIBN = " AI-generated photo-style illustration.", " AI-তৈরি ছবি-ধাঁচের চিত্র।"
+AIEN, AIBN = "", ""
 ALT = {
  "cover": ("Drug vs Medicine: a dish of white powder, a glowing arrow and a finished medicine pack with tablet strip, tablet and capsule, showing the active substance becoming a prepared product.",
            "Drug vs Medicine: সাদা পাউডারের ডিশ, উজ্জ্বল তীর এবং প্রস্তুত ওষুধের প্যাক, ট্যাবলেটের স্ট্রিপ, ট্যাবলেট ও ক্যাপসুল, যা সক্রিয় পদার্থ থেকে প্রস্তুত পণ্য হওয়ার ধারণা দেখায়।"),

@@ -157,7 +157,7 @@ def build(cfg, lang, w=1600, h=900):
             f'<div class="panel{" ctr" if side=="ctr" else ""}" style="{panel_css(side, cfg.get("pw",520), w, h, foot)};--ts:{ts}px">'
             f'<p class="kick">{g("kick")}</p><h1 class="title">{g("title")}</h1>'
             f'{f"<p class=sub>{sub}</p>" if sub else ""}{chips}{leg}{byline}</div>'
-            f'{ill if cfg.get("ill", True) else ""}{footer}</body></html>')
+            f'{ill if cfg.get("ill", False) else ""}{footer}</body></html>')
 
 STEEL, GOLD, TEAL, CORAL = "#526D82", "#D8A84E", "#174F52", "#E98250"
 SRC = ("WHO TRS 986 Annex 2; ICH Q10; Drugs and Cosmetics Act, 2023",

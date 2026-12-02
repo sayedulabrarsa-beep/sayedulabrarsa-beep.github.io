@@ -3,7 +3,7 @@
 import re, json, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent.parent
 SITE = "https://sayedulabrar.site"; V = "?v=p3-20261130"; TODAY = "2026-11-30"
-AIEN, AIBN = " AI-generated photo-style illustration.", " AI-তৈরি ছবি-ধাঁচের চিত্র।"
+AIEN, AIBN = "", ""
 def esc(s): return html.escape(s, quote=True)
 src = (R / "_src/qa3_images/apply8.py").read_text(encoding="utf-8"); a = src.index("def io("); b = src.index("\n", a); exec(src[a:b])
 a = src.index("def seo("); b = src.index("def w750("); exec(src[a:b])

@@ -8,7 +8,7 @@ a3.ART["lb"] = dict(slug="how-to-read-a-medicine-label", dir="medicine-label", p
   idx={0:"which",1:"brand",2:"strength",3:"dirs",4:"warn",5:"dates",6:"storage",7:"checklist",8:"takeaways"})
 EN, BN = a3.EN, a3.BN
 def add(k, en, bn): EN[("lb", k)] = en; BN[("lb", k)] = bn
-S, SB = " AI-generated photo-style illustration.", " AI-তৈরি ছবি-ধাঁচের চিত্র।"
+S, SB = "", ""
 add("cover",("A pharmacist in a white coat holding a medicine bottle and a clipboard, with bottles and blister packs on the counter in front of him.","Read the label before you take a medicine: name, strength, directions, warnings, dates and storage."+S),
     ("সাদা কোট পরা একজন ফার্মাসিস্ট ওষুধের বোতল ও ক্লিপবোর্ড হাতে, সামনে কাউন্টারে বোতল ও ব্লিস্টার প্যাক।","ওষুধ খাওয়ার আগে লেবেল পড়ুন: নাম, শক্তি, নির্দেশনা, সতর্কতা, তারিখ ও সংরক্ষণ।"+SB))
 add("which",("Medicine bottles, blister packs and a shopping trolley beside a magnifying glass, showing the different labels on a medicine pack.","A medicine has more than one label: the outer carton, the strip or bottle, and the leaflet."+S),

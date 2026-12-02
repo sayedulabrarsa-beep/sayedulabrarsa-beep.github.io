@@ -4,7 +4,7 @@ import re, json, html, pathlib
 from PIL import Image
 R = pathlib.Path(__file__).resolve().parent.parent.parent
 SITE = "https://sayedulabrar.site"; V = "?v=q8-20261129"; TODAY = "2026-11-29"
-AIEN, AIBN = " AI-generated photo-style illustration.", " AI-তৈরি ছবি-ধাঁচের চিত্র।"
+AIEN, AIBN = "", ""
 def esc(s): return html.escape(s, quote=True)
 PI_ALT = {
  "cover": ("Pharmaceutical industry in Bangladesh: a modern pharmaceutical factory at sunrise with a plain medicine box and tablet strip on a wooden table. By pharmacist Sayedul Abrar.", "বাংলাদেশের ওষুধ শিল্প: সূর্যোদয়ে আধুনিক ওষুধ কারখানা, কাঠের টেবিলে সাদা ওষুধের বাক্স ও ট্যাবলেটের স্ট্রিপ। ফার্মাসিস্ট সাইয়্যেদুল আবরার।"),

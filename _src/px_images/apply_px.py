@@ -7,16 +7,16 @@ SLUG = "pharmacogenetics-how-genes-affect-medicine-response"
 def esc(s): return html.escape(s, quote=True)
 KEYS = ["cover", "what", "same", "pathways", "types", "prodrug", "test", "care", "bangladesh", "key"]
 EN = {
- "cover": "AI-generated photo-style image: a scientist's gloved hands hold a clear sample tube in front of a DNA sequencing machine with teal lights.",
- "what": "AI-generated photo-style image: a laboratory scientist in a mask and safety glasses holds up a small sample vial beside a screen showing a DNA helix.",
- "same": "AI-generated photo-style image: three open hands of different ages, each holding one identical white tablet.",
- "pathways": "AI-generated photo-style image: a brass padlock with one key in the lock and two other keys beside it, used as a metaphor for enzymes and medicines.",
- "types": "AI-generated photo-style image: three glasses of water with an effervescent tablet at different stages of dissolving, from fully dissolved to barely started.",
- "prodrug": "AI-generated photo-style image: a closed magnolia bud and an open flower on the same branch, with dew drops, as a metaphor for a medicine becoming active.",
- "test": "AI-generated photo-style image: gloved hands hold a clear collection tube with a cheek swab; a second tube lies on a tray in front of a DNA model.",
- "care": "AI-generated photo-style image: a hand lifts one of four fanned blister packs of tablets in yellow, pink, blue and white on a pharmacy counter.",
- "bangladesh": "AI-generated photo-style image: a pharmacist serving a customer through the lit front of a neighbourhood pharmacy on a Dhaka street at dusk, with rickshaws in the street.",
- "key": "AI-generated photo-style image: a doctor shows a patient coloured bars on a tablet during a calm consultation in a bright clinic.",
+ "cover": "A scientist's gloved hands hold a clear sample tube in front of a DNA sequencing machine with teal lights.",
+ "what": "A laboratory scientist in a mask and safety glasses holds up a small sample vial beside a screen showing a DNA helix.",
+ "same": "Three open hands of different ages, each holding one identical white tablet.",
+ "pathways": "A brass padlock with one key in the lock and two other keys beside it, used as a metaphor for enzymes and medicines.",
+ "types": "Three glasses of water with an effervescent tablet at different stages of dissolving, from fully dissolved to barely started.",
+ "prodrug": "A closed magnolia bud and an open flower on the same branch, with dew drops, as a metaphor for a medicine becoming active.",
+ "test": "Gloved hands hold a clear collection tube with a cheek swab; a second tube lies on a tray in front of a DNA model.",
+ "care": "A hand lifts one of four fanned blister packs of tablets in yellow, pink, blue and white on a pharmacy counter.",
+ "bangladesh": "A pharmacist serving a customer through the lit front of a neighbourhood pharmacy on a Dhaka street at dusk, with rickshaws in the street.",
+ "key": "A doctor shows a patient coloured bars on a tablet during a calm consultation in a bright clinic.",
 }
 CAP = {
  "cover": "Genes can influence a medicine's journey and effect, but they are only one part of the clinical picture.",
@@ -31,16 +31,16 @@ CAP = {
  "key": "Illustration only: genetic information is one part of care, discussed together with a clinician.",
 }
 BN = {
- "cover": "AI-তৈরি ফটো-ধাঁচের ছবি: গ্লাভস পরা হাতে স্বচ্ছ একটি নমুনার টিউব, পেছনে টিল আলোর DNA সিকোয়েন্সিং মেশিন।",
- "what": "AI-তৈরি ফটো-ধাঁচের ছবি: মাস্ক ও সেফটি চশমা পরা একজন ল্যাব-বিজ্ঞানী ছোট একটি নমুনার ভায়াল তুলে ধরেছেন; পাশের পর্দায় DNA হেলিক্স।",
- "same": "AI-তৈরি ফটো-ধাঁচের ছবি: ভিন্ন বয়সের তিনটি খোলা হাত, প্রতিটিতে একই রকম একটি সাদা ট্যাবলেট।",
- "pathways": "AI-তৈরি ফটো-ধাঁচের ছবি: পিতলের একটি তালায় একটি চাবি লাগানো, পাশে আরও দুটি চাবি; এনজাইম ও ওষুধের রূপক।",
- "types": "AI-তৈরি ফটো-ধাঁচের ছবি: তিন গ্লাস পানিতে ফিজি ট্যাবলেট ভিন্ন ভিন্ন পর্যায়ে গুলছে, পুরো গোলা থেকে সবে শুরু পর্যন্ত।",
- "prodrug": "AI-তৈরি ফটো-ধাঁচের ছবি: একই ডালে একটি বন্ধ ম্যাগনোলিয়া কুঁড়ি ও একটি ফোটা ফুল, শিশিরবিন্দুসহ; ওষুধ সক্রিয় হওয়ার রূপক।",
- "test": "AI-তৈরি ফটো-ধাঁচের ছবি: গ্লাভস পরা হাতে গালের swab-সহ স্বচ্ছ সংগ্রহ-টিউব; ট্রেতে আরেকটি টিউব, পেছনে DNA মডেল।",
- "care": "AI-তৈরি ফটো-ধাঁচের ছবি: ফার্মেসির কাউন্টারে হলুদ, গোলাপি, নীল ও সাদা ট্যাবলেটের চারটি ব্লিস্টার প্যাক সাজানো; একটি হাত একটি প্যাক তুলছে।",
- "bangladesh": "AI-তৈরি ফটো-ধাঁচের ছবি: ঢাকার সন্ধ্যার রাস্তায় পাড়ার এক ফার্মেসির আলোকিত সামনের কাচ দিয়ে ফার্মাসিস্ট ক্রেতাকে সেবা দিচ্ছেন; রাস্তায় রিকশা।",
- "key": "AI-তৈরি ফটো-ধাঁচের ছবি: উজ্জ্বল ক্লিনিকে শান্ত পরামর্শের সময় চিকিৎসক রোগীকে ট্যাবলেটে রঙিন বার দেখাচ্ছেন।",
+ "cover": "গ্লাভস পরা হাতে স্বচ্ছ একটি নমুনার টিউব, পেছনে টিল আলোর DNA সিকোয়েন্সিং মেশিন।",
+ "what": "মাস্ক ও সেফটি চশমা পরা একজন ল্যাব-বিজ্ঞানী ছোট একটি নমুনার ভায়াল তুলে ধরেছেন; পাশের পর্দায় DNA হেলিক্স।",
+ "same": "ভিন্ন বয়সের তিনটি খোলা হাত, প্রতিটিতে একই রকম একটি সাদা ট্যাবলেট।",
+ "pathways": "পিতলের একটি তালায় একটি চাবি লাগানো, পাশে আরও দুটি চাবি; এনজাইম ও ওষুধের রূপক।",
+ "types": "তিন গ্লাস পানিতে ফিজি ট্যাবলেট ভিন্ন ভিন্ন পর্যায়ে গুলছে, পুরো গোলা থেকে সবে শুরু পর্যন্ত।",
+ "prodrug": "একই ডালে একটি বন্ধ ম্যাগনোলিয়া কুঁড়ি ও একটি ফোটা ফুল, শিশিরবিন্দুসহ; ওষুধ সক্রিয় হওয়ার রূপক।",
+ "test": "গ্লাভস পরা হাতে গালের swab-সহ স্বচ্ছ সংগ্রহ-টিউব; ট্রেতে আরেকটি টিউব, পেছনে DNA মডেল।",
+ "care": "ফার্মেসির কাউন্টারে হলুদ, গোলাপি, নীল ও সাদা ট্যাবলেটের চারটি ব্লিস্টার প্যাক সাজানো; একটি হাত একটি প্যাক তুলছে।",
+ "bangladesh": "ঢাকার সন্ধ্যার রাস্তায় পাড়ার এক ফার্মেসির আলোকিত সামনের কাচ দিয়ে ফার্মাসিস্ট ক্রেতাকে সেবা দিচ্ছেন; রাস্তায় রিকশা।",
+ "key": "উজ্জ্বল ক্লিনিকে শান্ত পরামর্শের সময় চিকিৎসক রোগীকে ট্যাবলেটে রঙিন বার দেখাচ্ছেন।",
 }
 BCAP = {
  "cover": "জিন ওষুধের যাত্রা ও প্রভাবে ভূমিকা রাখতে পারে, তবে এটি ক্লিনিক্যাল ছবির একটি অংশ মাত্র।",
@@ -90,8 +90,8 @@ def process(lang):
     p = h.index('<h2 id="takeaways"'); e = h.index("</h2>", p) + 5
     h = h[:e] + "\n" + fig(lang, "key") + h[e:]
     soc = f"{SITE}{IMG}px-social-{lang}.jpg{V}"
-    og_alt = ("Pharmacogenetics: gloved hands holding a sample tube in front of a DNA sequencing machine (AI-generated photo-style image)." if lang == "en"
-              else "ফার্মাকোজেনেটিক্স: DNA সিকোয়েন্সিং মেশিনের সামনে নমুনার টিউব হাতে (AI-তৈরি ফটো-ধাঁচের ছবি)।")
+    og_alt = ("Pharmacogenetics: gloved hands holding a sample tube in front of a DNA sequencing machine." if lang == "en"
+              else "ফার্মাকোজেনেটিক্স: DNA সিকোয়েন্সিং মেশিনের সামনে নমুনার টিউব হাতে।")
     for pat in (r'(<meta property="og:image" content=")', r'(<meta property="og:image:secure_url" content=")', r'(<meta name="twitter:image" content=")'):
         h = re.sub(pat + r'[^"]*', r'\g<1>' + soc, h)
     h = re.sub(r'(<meta property="og:image:type" content=")[^"]*', r'\g<1>image/jpeg', h)

@@ -118,7 +118,7 @@ def build(cfg, lang, w=1600, h=900):
             f'<div class="bg" style="background-image:url({U}/bg/{cfg["bg"]}.webp);{cfg.get("bgcss","")}"></div><div class="veil" style="--a:{cfg.get("a","30%")};--b:{cfg.get("b","46%")};{cfg.get("veilcss","")}"></div><div class="vig"></div>'
             f'<svg width="{w}" height="{h}" style="position:absolute;inset:0">{svg}</svg>{html}'
             f'<div class="panel" style="{cfg.get("panelcss","")};--pw:{cfg.get("pw",560)}px;--ts:{ts}px;--fb:{58 if cfg.get("foot", True) else 0}px"><p class="kick">{g("kick")}</p><h1 class="title">{g("title")}</h1>'
-            f'{f"<p class=sub>{sub}</p>" if sub else ""}{chips}{leg}{byline}</div>{ill if cfg.get("ill", True) else ""}{foot}</body></html>')
+            f'{f"<p class=sub>{sub}</p>" if sub else ""}{chips}{leg}{byline}</div>{ill if cfg.get("ill", False) else ""}{foot}</body></html>')
 
 TEAL, CORAL, GOLD, STEEL = "#174F52", "#E98250", "#D8A84E", "#526D82"
 SRC = ("ICH Q7; US FDA", "ICH Q7; US FDA")
