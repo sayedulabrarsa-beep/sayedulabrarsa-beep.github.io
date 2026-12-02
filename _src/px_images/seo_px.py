@@ -23,7 +23,7 @@ for lang, (path, A, C) in PAGES.items():
     pat = re.compile(r'(<link>' + re.escape(f"{SITE}/{path}") + r'</link>.*?<enclosure url=")[^"]*(" type=")[^"]*(" length=")\d+(")', re.S)
     fd, n = pat.subn(lambda m: m.group(1) + f"{SITE}{IMG}{f.name}" + m.group(2) + "image/jpeg" + m.group(3) + str(f.stat().st_size) + m.group(4), fd, count=1); assert n == 1, lang
 fp.write_text(fd, encoding="utf-8")
-OLD = IMG + "pgx-cover.svg"; ALT = "AI-generated photo-style image: gloved hands holding a clear sample tube in front of a DNA sequencing machine."
+OLD = IMG + "pgx-cover.svg"; ALT = "Gloved hands holding a clear sample tube in front of a DNA sequencing machine."
 def swap(t):
     t = t.replace(OLD, IMG + "px-card.webp")
     for a in ("Original vector artwork showing a DNA double helix beside a medicine capsule, representing how genes can influence medicine response.",

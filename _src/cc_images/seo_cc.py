@@ -23,7 +23,7 @@ for lang, (path, A, C) in PAGES.items():
     pat = re.compile(r'(<link>' + re.escape(f"{SITE}/{path}") + r'</link>.*?<enclosure url=")[^"]*(" type=")[^"]*(" length=")\d+(")', re.S)
     fd, n = pat.subn(lambda m: m.group(1) + f"{SITE}{IMG}{f.name}" + m.group(2) + "image/jpeg" + m.group(3) + str(f.stat().st_size) + m.group(4), fd, count=1); assert n == 1, lang
 fp.write_text(fd, encoding="utf-8")
-ALT = "AI-generated photo-style image: a gloved hand lifts the lid of a white insulated shipper, with cold vapour drifting over glass vials."
+ALT = "A gloved hand lifts the lid of a white insulated shipper, with cold vapour drifting over glass vials."
 OLD_ALT = ["Original vector illustration of a temperature-sensitive medicine protected inside an insulated shipper, with a logger and a route from manufacturer to patient.",
            "Original vector illustration of a temperature-sensitive medicine protected in an insulated shipper, with a digital logger and a route from manufacturer to patient."]
 srcset_old = "/assets/img/blog/cold-chain/cold-chain-cover-w750.webp 750w, /assets/img/blog/cold-chain/cold-chain-cover.svg 1600w"

@@ -7,16 +7,16 @@ SLUG = "pharmaceutical-cold-chain-medicines-storage-transport"
 def esc(s): return html.escape(s, quote=True)
 KEYS = ["cover", "what", "which", "why", "how", "monitor", "excursion", "bangladesh", "advice", "key"]
 EN = {
- "cover": "AI-generated photo-style image: a gloved hand lifts the lid of a white insulated shipper, with cold vapour drifting over five glass vials with blue caps in a foam tray.",
- "what": "AI-generated photo-style image: an aisle in a pharmaceutical cold-storage room with shelves of plain white cartons, a frosted door and cold mist on the floor.",
- "which": "AI-generated photo-style image: a wooden tray holding a pen injector, a glass vial, a prefilled syringe and an ampoule, surrounded by ice crystals.",
- "why": "AI-generated photo-style image: two identical glass vials side by side, one with clear liquid and frost droplets, the other with cloudy liquid and white clumps.",
- "how": "AI-generated photo-style image: a worker in a navy jacket and blue gloves slides a white insulated box onto a trolley beside a white refrigerated van with open rear doors at dusk.",
- "monitor": "AI-generated photo-style image: a small white digital temperature data logger with a green light, taped to a carton inside an insulated box beside a glass vial and frozen gel packs.",
- "excursion": "AI-generated photo-style image: gloved hands attach a blank tag to a carton wrapped in yellow tape on a metal storage shelf.",
- "bangladesh": "AI-generated photo-style image: a pharmacist in a white coat places a box in a glass-door medicine refrigerator inside a pharmacy, with rickshaws on a rainy street at dusk outside.",
- "advice": "AI-generated photo-style image: hands place a plain white medicine box on a refrigerator shelf beside a glass of water and a folded cloth.",
- "key": "AI-generated photo-style image: an open insulated shipper with frozen blue gel packs around a foam tray holding six glass vials.",
+ "cover": "A gloved hand lifts the lid of a white insulated shipper, with cold vapour drifting over five glass vials with blue caps in a foam tray.",
+ "what": "An aisle in a pharmaceutical cold-storage room with shelves of plain white cartons, a frosted door and cold mist on the floor.",
+ "which": "A wooden tray holding a pen injector, a glass vial, a prefilled syringe and an ampoule, surrounded by ice crystals.",
+ "why": "Two identical glass vials side by side, one with clear liquid and frost droplets, the other with cloudy liquid and white clumps.",
+ "how": "A worker in a navy jacket and blue gloves slides a white insulated box onto a trolley beside a white refrigerated van with open rear doors at dusk.",
+ "monitor": "A small white digital temperature data logger with a green light, taped to a carton inside an insulated box beside a glass vial and frozen gel packs.",
+ "excursion": "Gloved hands attach a blank tag to a carton wrapped in yellow tape on a metal storage shelf.",
+ "bangladesh": "A pharmacist in a white coat places a box in a glass-door medicine refrigerator inside a pharmacy, with rickshaws on a rainy street at dusk outside.",
+ "advice": "Hands place a plain white medicine box on a refrigerator shelf beside a glass of water and a folded cloth.",
+ "key": "An open insulated shipper with frozen blue gel packs around a foam tray holding six glass vials.",
 }
 CAP = {
  "what": "A cold chain links the manufacturer, warehouse, transport provider, distributor, pharmacy or hospital and patient. A cold room is only one link.",
@@ -30,16 +30,16 @@ CAP = {
  "key": "Illustration only: a validated shipper with conditioned coolant protects products in transit, but storage limits remain product-specific.",
 }
 BN = {
- "cover": "AI-তৈরি ফটো-ধাঁচের ছবি: গ্লাভস পরা হাতে সাদা ইনসুলেটেড শিপারের ঢাকনা তোলা হচ্ছে; ফোম ট্রেতে নীল ঢাকনার পাঁচটি কাচের ভায়ালের ওপর ঠান্ডা বাষ্প।",
- "what": "AI-তৈরি ফটো-ধাঁচের ছবি: ফার্মাসিউটিক্যাল কোল্ড-স্টোরেজ রুমের করিডরে সাদা কার্টনভরা তাক, কুয়াশাচ্ছন্ন কাচের দরজা ও মেঝেতে ঠান্ডা কুয়াশা।",
- "which": "AI-তৈরি ফটো-ধাঁচের ছবি: কাঠের ট্রেতে একটি পেন ইনজেক্টর, কাচের ভায়াল, প্রিফিলড সিরিঞ্জ ও অ্যাম্পুল; চারপাশে বরফের কণা।",
- "why": "AI-তৈরি ফটো-ধাঁচের ছবি: পাশাপাশি দুটি একই রকম কাচের ভায়াল; একটিতে স্বচ্ছ তরল ও হিমের ফোঁটা, অন্যটিতে ঘোলা তরল ও সাদা দলা।",
- "how": "AI-তৈরি ফটো-ধাঁচের ছবি: গোধূলিতে খোলা পেছনের দরজাসহ সাদা রেফ্রিজারেটেড ভ্যানের পাশে নেভি জ্যাকেট ও নীল গ্লাভস পরা একজন কর্মী ট্রলিতে সাদা ইনসুলেটেড বাক্স তুলছেন।",
- "monitor": "AI-তৈরি ফটো-ধাঁচের ছবি: ইনসুলেটেড বাক্সের ভেতরে কার্টনের ওপর টেপ দিয়ে লাগানো সবুজ বাতিসহ ছোট সাদা ডিজিটাল তাপমাত্রা ডেটা লগার; পাশে কাচের ভায়াল ও জমাট জেল প্যাক।",
- "excursion": "AI-তৈরি ফটো-ধাঁচের ছবি: ধাতব তাকে হলুদ টেপে মোড়ানো কার্টনে গ্লাভস পরা হাতে ফাঁকা একটি ট্যাগ লাগানো হচ্ছে।",
- "bangladesh": "AI-তৈরি ফটো-ধাঁচের ছবি: সাদা কোট পরা ফার্মাসিস্ট ফার্মেসির কাচের দরজার ওষুধ-রেফ্রিজারেটরে একটি বাক্স রাখছেন; বাইরে গোধূলির বৃষ্টিভেজা রাস্তায় রিকশা।",
- "advice": "AI-তৈরি ফটো-ধাঁচের ছবি: রেফ্রিজারেটরের তাকে এক গ্লাস পানি ও ভাঁজ করা কাপড়ের পাশে সাদা একটি ওষুধের বাক্স রাখা হচ্ছে।",
- "key": "AI-তৈরি ফটো-ধাঁচের ছবি: খোলা ইনসুলেটেড শিপারে জমাট নীল জেল প্যাকে ঘেরা ফোম ট্রেতে ছয়টি কাচের ভায়াল।",
+ "cover": "গ্লাভস পরা হাতে সাদা ইনসুলেটেড শিপারের ঢাকনা তোলা হচ্ছে; ফোম ট্রেতে নীল ঢাকনার পাঁচটি কাচের ভায়ালের ওপর ঠান্ডা বাষ্প।",
+ "what": "ফার্মাসিউটিক্যাল কোল্ড-স্টোরেজ রুমের করিডরে সাদা কার্টনভরা তাক, কুয়াশাচ্ছন্ন কাচের দরজা ও মেঝেতে ঠান্ডা কুয়াশা।",
+ "which": "কাঠের ট্রেতে একটি পেন ইনজেক্টর, কাচের ভায়াল, প্রিফিলড সিরিঞ্জ ও অ্যাম্পুল; চারপাশে বরফের কণা।",
+ "why": "পাশাপাশি দুটি একই রকম কাচের ভায়াল; একটিতে স্বচ্ছ তরল ও হিমের ফোঁটা, অন্যটিতে ঘোলা তরল ও সাদা দলা।",
+ "how": "গোধূলিতে খোলা পেছনের দরজাসহ সাদা রেফ্রিজারেটেড ভ্যানের পাশে নেভি জ্যাকেট ও নীল গ্লাভস পরা একজন কর্মী ট্রলিতে সাদা ইনসুলেটেড বাক্স তুলছেন।",
+ "monitor": "ইনসুলেটেড বাক্সের ভেতরে কার্টনের ওপর টেপ দিয়ে লাগানো সবুজ বাতিসহ ছোট সাদা ডিজিটাল তাপমাত্রা ডেটা লগার; পাশে কাচের ভায়াল ও জমাট জেল প্যাক।",
+ "excursion": "ধাতব তাকে হলুদ টেপে মোড়ানো কার্টনে গ্লাভস পরা হাতে ফাঁকা একটি ট্যাগ লাগানো হচ্ছে।",
+ "bangladesh": "সাদা কোট পরা ফার্মাসিস্ট ফার্মেসির কাচের দরজার ওষুধ-রেফ্রিজারেটরে একটি বাক্স রাখছেন; বাইরে গোধূলির বৃষ্টিভেজা রাস্তায় রিকশা।",
+ "advice": "রেফ্রিজারেটরের তাকে এক গ্লাস পানি ও ভাঁজ করা কাপড়ের পাশে সাদা একটি ওষুধের বাক্স রাখা হচ্ছে।",
+ "key": "খোলা ইনসুলেটেড শিপারে জমাট নীল জেল প্যাকে ঘেরা ফোম ট্রেতে ছয়টি কাচের ভায়াল।",
 }
 BCAP = {
  "what": "কোল্ড চেইন উৎপাদনকারী, ওয়্যারহাউস, পরিবহনকারী, ডিস্ট্রিবিউটর, ফার্মেসি বা হাসপাতাল এবং রোগীকে যুক্ত করে। কোল্ড রুম এর একটি ধাপ মাত্র।",
@@ -83,8 +83,8 @@ def process(lang):
     h = after_h2(h, "practical-advice", fig(lang, "advice"))
     h = after_h2(h, "key-takeaways", fig(lang, "key"))
     soc = f"{SITE}{IMG}cc-social-{lang}.jpg{V}"
-    og_alt = ("Pharmaceutical cold chain: a gloved hand opens an insulated shipper holding glass vials (AI-generated photo-style image)." if lang == "en"
-              else "ফার্মাসিউটিক্যাল কোল্ড চেইন: গ্লাভস পরা হাতে কাচের ভায়ালসহ ইনসুলেটেড শিপার খোলা হচ্ছে (AI-তৈরি ফটো-ধাঁচের ছবি)।")
+    og_alt = ("Pharmaceutical cold chain: a gloved hand opens an insulated shipper holding glass vials." if lang == "en"
+              else "ফার্মাসিউটিক্যাল কোল্ড চেইন: গ্লাভস পরা হাতে কাচের ভায়ালসহ ইনসুলেটেড শিপার খোলা হচ্ছে।")
     for pat in (r'(<meta property="og:image" content=")', r'(<meta property="og:image:secure_url" content=")', r'(<meta name="twitter:image" content=")'):
         h = re.sub(pat + r'[^"]*', r'\g<1>' + soc, h)
     h = re.sub(r'(<meta property="og:image:type" content=")[^"]*', r'\g<1>image/jpeg', h)

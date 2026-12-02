@@ -15,7 +15,7 @@ esc = lambda x: html.escape(x, quote=True)
 F = {
  "cover": ("why-complete-antibiotic-course-cover-16x9",
    "Why you must complete an antibiotic course: teal-and-white capsules in a blister strip, a seven-day pill organiser and a glass of water on a pharmacy counter, with glowing bacteria above. By Sayedul Abrar, Pharmacist.",
-   "Finish the course your doctor prescribed. AI-generated photo; no real product shown.",
+   "Finish the course your doctor prescribed. No real product shown.",
    "অ্যান্টিবায়োটিক কোর্স শেষ করা কেন জরুরি: ফার্মেসির টেবিলে ব্লিস্টারে সাদা-সবুজ ক্যাপসুল, সাত দিনের পিল অর্গানাইজার, এক গ্লাস পানি এবং ওপরে ব্যাকটেরিয়ার ছবি। লিখেছেন ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "ডাক্তার যতদিনের কোর্স দিয়েছেন, ততদিন শেষ করুন। AI দিয়ে তৈরি ছবি, কোনো আসল পণ্য নয়।"),
  "resistance": ("how-antibiotic-resistance-develops-simplified",
@@ -40,7 +40,7 @@ F = {
    "NHS রোগী-তথ্য লিফলেটের সাধারণ পরামর্শ। আপনার ওষুধের লিফলেটে ভিন্ন নির্দেশনা থাকতে পারে।"),
  "redlabel": ("bangladesh-red-mark-on-antibiotic-packs-dgda",
    "A plain unbranded white medicine box with a red stripe beside a blister strip of capsules, with text explaining the DGDA decision to put a red identification mark and the warning 'Do not use without a prescription of registered physician' on antibiotic packs in Bangladesh from December 2022. Not a real product.",
-   "AI-generated photo, not a real product. Source: WHO Bangladesh.",
+   "Not a real product. Source: WHO Bangladesh.",
    "লাল দাগওয়ালা একটি সাদা, নামহীন ওষুধের বাক্স ও ক্যাপসুলের ছবি। ডিসেম্বর ২০২২ থেকে বাংলাদেশে অ্যান্টিবায়োটিকের প্যাকে লাল চিহ্ন ও প্রেসক্রিপশন ছাড়া ব্যবহার না করার সতর্কবার্তা দেওয়ার DGDA সিদ্ধান্ত ব্যাখ্যা করা হয়েছে। আসল পণ্য নয়।",
    "AI দিয়ে তৈরি ছবি, আসল পণ্য নয়। সূত্র: WHO বাংলাদেশ।"),
  "sideeffects": ("antibiotic-side-effects-when-to-get-help",

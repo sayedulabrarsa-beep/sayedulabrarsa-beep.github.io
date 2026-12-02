@@ -79,7 +79,7 @@ def page(cfg, lang, w=1600, h=900):
     if kind == "photo":
         back = (f'<div class="bg" style="background-image:url({U}/bg/{cfg["bg"]}.webp);{cfg.get("bgcss","")}"></div>'
                 f'<div class="veil" style="background:linear-gradient(90deg,{CREAM} 0%,{CREAM} {cfg.get("a",30)}%,rgba(247,241,230,.86) {cfg.get("a",30)+8}%,rgba(247,241,230,0) {cfg.get("a",30)+22}%)"></div>')
-        mid = f'<div class="ill">{"AI-তৈরি প্রতীকী ছবি" if bn else "AI-generated illustration"}</div>' if cfg.get("ill", True) else ""
+        mid = f'<div class="ill">{"AI-তৈরি প্রতীকী ছবি" if bn else "AI-generated illustration"}</div>' if cfg.get("ill", False) else ""
     else:
         back = f'<div class="bg" style="background:radial-gradient(circle at 85% 20%,{SAGE} 0,{CREAM} 60%)"></div>'
         svg = cfg["svg"](bn)

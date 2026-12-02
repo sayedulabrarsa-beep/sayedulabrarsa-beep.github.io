@@ -80,7 +80,7 @@ def page(lang, d):
 <div class="bg" style="background-image:url({BG}/{d['bg']}.webp)"></div><div class="veil"></div>
 <svg class="ld" width="1600" height="900">{lines}</svg>{ov}
 <div class="panel"><div class="kick">{d['kick']}</div><h1>{d['title']}</h1>{('<p class="sub">'+d['sub']+'</p>') if d.get('sub') else ''}<div class="cards">{d.get('cards','')}</div></div>
-<div class="ai">{AIT[lang]}</div><div class="foot"><span>{SRC[lang]}</span><span>{AUTH[lang]}</span></div></body></html>'''
+<div class="foot"><span>{SRC[lang]}</span><span>{AUTH[lang]}</span></div></body></html>'''
 
 S = {}
 def add(key, en, bn, geo=None, both=None):

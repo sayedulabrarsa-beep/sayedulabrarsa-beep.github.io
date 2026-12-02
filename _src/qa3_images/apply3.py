@@ -4,7 +4,7 @@ import re, json, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent.parent
 SITE = "https://sayedulabrar.site"; V = "?v=q3-20261128"
 def esc(s): return html.escape(s, quote=True)
-AI_EN = " AI-generated photo-style illustration."; AI_BN = " AI-তৈরি ছবি-ধাঁচের চিত্র।"
+AI_EN = ""; AI_BN = ""
 ART = {
  "ri": dict(slug="pharmaceutical-regulatory-inspections-what-inspectors-check", dir="regulatory-inspections", pre="ri", order=["cover", "what", "types", "check", "during", "capa"],
    secs={"meaning": "what", "risk": "types", "scope": "check", "process": "during", "findings": "capa"}),
