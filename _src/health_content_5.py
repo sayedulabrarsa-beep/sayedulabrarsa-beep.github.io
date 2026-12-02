@@ -15,9 +15,9 @@ ARTICLES = [
 "slug": "how-to-spot-fake-medicine-bangladesh", "date": D, "mins": 6, "pal": "steel", "pal2": "cream", "icon": "hand",
 "about": "Substandard and falsified medicines", "related": ["expiry-date-vs-manufacturing-date-medicine", "how-to-read-a-medicine-label", "prescription-vs-otc-medicines-bangladesh", "weight-loss-injections-semaglutide-tirzepatide-safety"],
 "img": {
- "cover": {"file": "how-to-spot-fake-medicine-cover", "alt": "Health Tips cover: hand icon with the title: How to spot fake or substandard medicine and what to do. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "how-to-spot-fake-medicine-cover", "v": 2, "full": True, "photo": "fakemed-cover.png", "alt": "Illustration of a man comparing two plain medicine boxes at a pharmacy. Title: How to spot fake or substandard medicine. By Sayedul Abrar, Pharmacist.",
    "cap": "Buy from a licensed pharmacy, check the pack, and report doubts.",
-   "alt_bn": "হেলথ টিপস কভার: হাতের আইকন ও শিরোনাম: নকল বা নিম্নমানের ওষুধ কীভাবে চিনবেন ও কী করবেন। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
+   "alt_bn": "ফার্মেসিতে একজন পুরুষ দুটি সাদামাটা ওষুধের বাক্স তুলনা করে দেখছেন। শিরোনাম: নকল বা নিম্নমানের ওষুধ কীভাবে চিনবেন। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "লাইসেন্সপ্রাপ্ত ফার্মেসি থেকে কিনুন, প্যাক দেখুন, সন্দেহ হলে জানান।"},
  "takeaways": {"file": "how-to-spot-fake-medicine-key-takeaways", "alt": "Fake medicine key takeaways card: buy from a licensed pharmacy, check packaging, batch number and dates, be careful online, keep the pack if in doubt, tell a pharmacist or doctor and report to the regulator.",
    "cap": "Five things to remember about fake medicine.",
@@ -195,9 +195,9 @@ ARTICLES = [
 "slug": "is-flu-a-winter-disease-in-bangladesh", "date": D, "mins": 6, "pal": "sage", "pal2": "teal", "icon": "thermo",
 "about": "Influenza", "related": ["cold-cough-do-antibiotics-work-cough-syrup-safety", "child-cold-or-pneumonia-danger-signs", "air-pollution-protect-your-lungs", "winter-diarrhoea-in-children-rotavirus-what-to-do"],
 "img": {
- "cover": {"file": "flu-season-bangladesh-cover", "alt": "Health Tips cover: thermometer icon with the title: Is flu really a winter disease in Bangladesh, the monsoon myth. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "flu-season-bangladesh-cover", "v": 2, "full": True, "photo": "flu-cover.png", "alt": "Illustration of a woman wrapped in a shawl blowing her nose by a rainy window while her husband comforts her. Title: Is flu really a winter disease in Bangladesh? By Sayedul Abrar, Pharmacist.",
    "cap": "In Bangladesh, flu peaks in the monsoon months, not in winter.",
-   "alt_bn": "হেলথ টিপস কভার: থার্মোমিটারের আইকন ও শিরোনাম: বাংলাদেশে ফ্লু কি সত্যিই শীতের অসুখ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
+   "alt_bn": "বর্ষার জানালার পাশে শালে মোড়া এক নারী নাক মুছছেন, স্বামী তাঁকে সান্ত্বনা দিচ্ছেন। শিরোনাম: ফ্লু কি সত্যিই বাংলাদেশে শীতের অসুখ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "বাংলাদেশে ফ্লু বেশি হয় বর্ষার মাসগুলোয়, শীতে নয়।"},
  "takeaways": {"file": "flu-season-bangladesh-key-takeaways", "alt": "Flu season key takeaways card: flu in Bangladesh runs from April to September and peaks in June and July, winter coughs are often other viruses, high-risk groups should ask about vaccination, wash hands, and do not use antibiotics for flu.",
    "cap": "Five things to remember about flu in Bangladesh.",
