@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [বাংলাদেশে মাঙ্কিপক্স (Mpox): লক্ষণ, সংক্রমণ ও প্রতিরোধ](https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/): English, 2026-12-04. বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা, চিকিৎসা ও প্রতিরোধ সম্পর্কে সহজ ও নির্ভরযোগ্য নির্দেশনা।
+- [Mpox in Bangladesh: Symptoms, Transmission and Prevention](https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/): English, 2026-12-04. A practical guide to Mpox symptoms, how it spreads, testing, treatment, vaccination and prevention, following a suspected case reported in Bangladesh.
 - [প্যারাসিটামল নিরাপদে ব্যবহারের নিয়ম: অতিরিক্ত সেবন ও লিভারের ঝুঁকি](https://sayedulabrar.site/health-tips/paracetamol-safety-and-proper-use-bangla/): বাংলা, 2026-12-03. প্যারাসিটামল নিরাপদে খাওয়ার নিয়ম: লেবেল পড়া, সর্দি-জ্বরের ওষুধে লুকানো দ্বিগুণ ডোজ, শিশুদের সতর্কতা, আর বেশি খেলে দ্রুত করণীয়।
 - [Paracetamol Safety: How to Use It Correctly and Avoid Overdose](https://sayedulabrar.site/health-tips/paracetamol-safety-and-proper-use/): English, 2026-12-03. Use paracetamol safely: read the label, avoid hidden double doses in cold and flu products, take care with children, and act fast after too much.
 - [শিশুর জ্বর ও র‍্যাশ: হাম না ডেঙ্গু?](https://sayedulabrar.site/health-tips/child-fever-and-rash-measles-or-dengue-when-to-worry-bangla/): বাংলা, 2026-12-03. বাংলাদেশে শিশুর জ্বর ও র‍্যাশ হাম বা ডেঙ্গু হতে পারে। দুটির পার্থক্য, বাসায় নিরাপদ যত্ন, যে ব্যথানাশক এড়াবেন ও কখন হাসপাতালে যাবেন।

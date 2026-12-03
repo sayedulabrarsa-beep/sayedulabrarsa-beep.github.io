@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>বাংলাদেশে মাঙ্কিপক্স (Mpox): লক্ষণ, সংক্রমণ ও প্রতিরোধ</title>
+      <link>https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা, চিকিৎসা ও প্রতিরোধ সম্পর্কে সহজ ও নির্ভরযোগ্য নির্দেশনা।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/health/mpox-awareness/mpox-cover.svg" type="image/svg+xml" length="3289"/>
+    </item>
+    <item>
+      <title>Mpox in Bangladesh: Symptoms, Transmission and Prevention</title>
+      <link>https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>A practical guide to Mpox symptoms, how it spreads, testing, treatment, vaccination and prevention, following a suspected case reported in Bangladesh.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/health/mpox-awareness/mpox-cover.svg" type="image/svg+xml" length="3289"/>
+    </item>
     <item>
       <title>প্যারাসিটামল নিরাপদে ব্যবহারের নিয়ম: অতিরিক্ত সেবন ও লিভারের ঝুঁকি</title>
       <link>https://sayedulabrar.site/health-tips/paracetamol-safety-and-proper-use-bangla/</link>

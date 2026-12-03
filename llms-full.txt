@@ -171,6 +171,416 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### বাংলাদেশে মাঙ্কিপক্স (Mpox): লক্ষণ, সংক্রমণ ও প্রতিরোধ
+URL: https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/ · Language: Bangla · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা, চিকিৎসা ও প্রতিরোধ সম্পর্কে সহজ ও নির্ভরযোগ্য নির্দেশনা।
+
+লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ৪ ডিসেম্বর ২০২৬
+
+সংক্ষেপে: Mpox একটি ভাইরাসজনিত সংক্রমণ, যা মূলত আক্রান্ত ব্যক্তির সঙ্গে ঘনিষ্ঠ শারীরিক সংস্পর্শ, দূষিত সামগ্রী অথবা সংক্রমিত প্রাণীর মাধ্যমে ছড়াতে পারে। ত্বকে ফুসকুড়ি বা ক্ষত, জ্বর, মাথাব্যথা, পেশিতে ব্যথা এবং লসিকাগ্রন্থি ফুলে যাওয়ার মতো লক্ষণ দেখা দিতে পারে। অস্বাভাবিক ফুসকুড়ি বা পরিচিত সংস্পর্শের ইতিহাস থাকলে অন্যদের সঙ্গে ঘনিষ্ঠ যোগাযোগ এড়িয়ে চিকিৎসকের পরামর্শ নিন। পরীক্ষা ছাড়া সন্দেহজনক কেসকে নিশ্চিত রোগ বলা যায় না।
+
+ঢাকায় Mpox-এর একটি সন্দেহজনক রোগীর খবর প্রকাশের পর বাংলাদেশে রোগটি নিয়ে আবার সচেতনতার প্রয়োজন তৈরি হয়েছে। The Business Standard-এর ৩ ডিসেম্বর ২০২৬-এর প্রতিবেদনে বলা হয়, মধ্যপ্রাচ্যের একটি দেশ থেকে ফেরা এক ব্যক্তিকে মূল্যায়নের জন্য সংক্রামক ব্যাধি হাসপাতালে ভর্তি করা হয়েছে। আইইডিসিআর তাঁর নমুনা সংগ্রহ করেছে এবং ঘনিষ্ঠ সংস্পর্শে আসা ব্যক্তিদের শনাক্তের কাজ চলছিল। প্রতিবেদনটিতে পরীক্ষার মাধ্যমে সংক্রমণ নিশ্চিত হওয়ার কথা বলা হয়নি।
+আইইডিসিআরের প্রকাশিত তালিকায় ৮ ফেব্রুয়ারি ২০২৬ তারিখে ঢাকার সংক্রামক ব্যাধি হাসপাতালে একটি আগের সন্দেহজনক Mpox কেস তদন্তের তথ্যও রয়েছে। তাই খবরটি সতর্কভাবে বোঝা জরুরি: সন্দেহজনক কেস মানেই নিশ্চিত রোগ নয়, আর একটি খবর দিয়ে দেশে কমিউনিটি সংক্রমণ ছড়িয়েছে—এমন সিদ্ধান্তে পৌঁছানো যায় না।
+
+### ১. Mpox বা মাঙ্কিপক্স কী?
+
+Mpox, যা আগে Monkeypox নামে পরিচিত ছিল, monkeypox virus-এর কারণে হওয়া একটি সংক্রামক রোগ। ভাইরাসটি Orthopoxvirus গোত্রের অন্তর্ভুক্ত। এতে ত্বক বা শরীরের ভেতরের আবরণে ফুসকুড়ি, ফোসকা বা ক্ষত হতে পারে। পাশাপাশি জ্বর ও শরীর ব্যথার মতো উপসর্গও দেখা যায়। অধিকাংশ মানুষ যথাযথ পরিচর্যায় সুস্থ হন, তবে কারও কারও জটিলতা তৈরি হতে পারে এবং হাসপাতালে চিকিৎসা প্রয়োজন হতে পারে।
+
+### ২. Mpox-এর লক্ষণ কী কী?
+
+ভাইরাসের সংস্পর্শে আসার সাধারণত ১ থেকে ২১ দিনের মধ্যে লক্ষণ দেখা দিতে পারে। অসুস্থতা প্রায়ই ২–৪ সপ্তাহ স্থায়ী হয়, তবে ব্যক্তিভেদে সময় ভিন্ন হতে পারে।
+- ত্বকে ফুসকুড়ি, ফোসকা বা ব্যথাযুক্ত/চুলকানিযুক্ত ক্ষত।
+- জ্বর, মাথাব্যথা, পেশি বা পিঠে ব্যথা।
+- দুর্বলতা, কাঁপুনি বা গলাব্যথা।
+- লসিকাগ্রন্থি বা লিম্ফ নোড ফুলে যাওয়া।
+- মুখ, হাত, পা, মুখগহ্বর, যৌনাঙ্গ বা পায়ুপথের আশপাশে ক্ষত হতে পারে। কারও ক্ষেত্রে ক্ষতের সংখ্যা খুব কমও হতে পারে।
+ফুসকুড়ি জ্বরের আগে, সঙ্গে বা পরে দেখা দিতে পারে। সবার লক্ষণ একই রকম হয় না; তাই একটি লক্ষণ দেখে রোগ নিশ্চিত করা যায় না।
+
+### ৩. Mpox কীভাবে ছড়ায়?
+
+Mpox প্রধানত আক্রান্ত ব্যক্তির সঙ্গে ঘনিষ্ঠ সংস্পর্শের মাধ্যমে ছড়ায়। সংক্রমণের সম্ভাব্য পথগুলো হলো:
+- ত্বকের সরাসরি সংস্পর্শ: ফুসকুড়ি, ফোসকা, ক্ষত বা শুকনো খোসা স্পর্শ করা।
+- ঘনিষ্ঠ শারীরিক সংস্পর্শ: চুম্বন, ঘনিষ্ঠভাবে জড়িয়ে ধরা বা যৌন সম্পর্ক। তবে Mpox কেবল যৌনবাহিত রোগ নয়।
+- দীর্ঘক্ষণ কাছাকাছি মুখোমুখি থাকা: দীর্ঘ ও ঘনিষ্ঠ কথোপকথন বা অবস্থানের সময় শ্বাসতন্ত্রের সংক্রামক কণা ছড়াতে পারে।
+- দূষিত সামগ্রী: আক্রান্ত ব্যক্তির ক্ষত বা শরীরের তরলে দূষিত পোশাক, বিছানার চাদর, তোয়ালে বা অন্যান্য জিনিস ব্যবহার করা।
+- সংক্রমিত প্রাণী: কামড়, আঁচড় অথবা আক্রান্ত প্রাণীর রক্ত, শরীরের তরল বা ক্ষতের সংস্পর্শ।
+গর্ভাবস্থায় মায়ের শরীর থেকে ভ্রূণে এবং জন্মের সময় বা পরে নবজাতকের মধ্যেও ভাইরাসটি ছড়াতে পারে।
+
+### ৪. কারা গুরুতর অসুস্থতার ঝুঁকিতে বেশি?
+
+যে কেউ Mpox-এ আক্রান্ত হতে পারেন। তবে শিশু, গর্ভবতী নারী এবং যাঁদের রোগ প্রতিরোধক্ষমতা কম, তাঁদের গুরুতর অসুস্থতার ঝুঁকি বেশি হতে পারে। নিয়ন্ত্রণে নেই এমন HIV সংক্রমণসহ কিছু রোগ প্রতিরোধক্ষমতা-দুর্বল অবস্থায় ঝুঁকি বাড়ে। আক্রান্ত ব্যক্তির সঙ্গে একই বাড়িতে থাকা বা ঘনিষ্ঠ শারীরিক সংস্পর্শেও সংক্রমণের সম্ভাবনা বাড়তে পারে।
+
+### ৫. Mpox কীভাবে শনাক্ত করা হয়?
+
+চিকেনপক্স, হারপিস, স্ক্যাবিস এবং কিছু ব্যাকটেরিয়াজনিত ত্বকের সংক্রমণ দেখতে Mpox-এর মতো হতে পারে। শুধু ফুসকুড়ি দেখে রোগ নিশ্চিত করা যায় না। সাধারণত ত্বকের ক্ষত, ক্ষতের তরল বা শুকনো খোসা থেকে নমুনা নিয়ে PCR পরীক্ষার মাধ্যমে ভাইরাস শনাক্ত করা হয়। কোন পরীক্ষা প্রয়োজন, তা চিকিৎসক বা জনস্বাস্থ্য দল নির্ধারণ করবেন।
+
+### ৬. Mpox সন্দেহ হলে কী করবেন?
+
+- দ্রুত চিকিৎসকের সঙ্গে যোগাযোগ করুন। লক্ষণ, সাম্প্রতিক ভ্রমণ এবং কারও সংস্পর্শে এসেছেন কি না—তা জানান।
+- চিকিৎসকের মূল্যায়ন না হওয়া পর্যন্ত ঘনিষ্ঠ শারীরিক সংস্পর্শ, চুম্বন ও যৌন সম্পর্ক এড়িয়ে চলুন।
+- ত্বকে ক্ষত থাকলে সম্ভব হলে পরিষ্কার পোশাক বা ড্রেসিং দিয়ে ঢেকে রাখুন। ক্ষত খোঁচাবেন না বা ফোসকা ফাটাবেন না।
+- তোয়ালে, পোশাক, বিছানার চাদর বা ব্যক্তিগত সামগ্রী ভাগাভাগি করবেন না। ব্যবহৃত কাপড় আলাদা রাখুন এবং স্বাস্থ্যকর্মীর নির্দেশনা অনুযায়ী পরিষ্কার করুন।
+- সাবান-পানি দিয়ে নিয়মিত হাত ধুয়ে নিন অথবা অ্যালকোহলযুক্ত হ্যান্ড রাব ব্যবহার করুন।
+- আইসোলেশন, পরীক্ষা এবং সংস্পর্শে আসা ব্যক্তিদের পর্যবেক্ষণ বিষয়ে চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের নির্দেশনা মেনে চলুন। নিজে থেকে অন্য কাউকে কোয়ারেন্টাইনে রাখার সিদ্ধান্ত নেবেন না।
+
+### কখন দ্রুত হাসপাতালে যাবেন?
+
+তীব্র বা বাড়তে থাকা ব্যথা, চোখে ব্যথা বা দৃষ্টির পরিবর্তন, শ্বাস নিতে বা গিলতে কষ্ট, পানি পান করতে না পারা, পানিশূন্যতার লক্ষণ, বিভ্রান্তি বা দ্রুত অবনতি হলে জরুরি চিকিৎসা নিন। গর্ভবতী নারী, ছোট শিশু এবং রোগ প্রতিরোধক্ষমতা কম এমন ব্যক্তিদের শুরুতেই চিকিৎসকের পরামর্শ নেওয়া উচিত।
+
+### ৭. Mpox-এর চিকিৎসা কী?
+
+চিকিৎসা মূলত রোগীর উপসর্গ ও শারীরিক অবস্থার ওপর নির্ভর করে। ব্যথা ও জ্বর নিয়ন্ত্রণ, পর্যাপ্ত পানি ও পুষ্টি, ত্বক ও ক্ষতের যত্ন এবং জটিলতা বা অন্য সংক্রমণের চিকিৎসা দেওয়া হতে পারে। অধিকাংশ রোগী যথাযথ সহায়ক চিকিৎসায় সুস্থ হন। সবার জন্য নিয়মিত ব্যবহারের মতো নির্দিষ্ট অ্যান্টিভাইরাল চিকিৎসা নেই; বিশেষ পরিস্থিতিতে বিশেষজ্ঞ দল বর্তমান নির্দেশনা অনুযায়ী অতিরিক্ত চিকিৎসা বিবেচনা করতে পারেন।
+নিজে থেকে অ্যান্টিবায়োটিক, স্টেরয়েড বা অ্যান্টিভাইরাল ওষুধ খাবেন না। অ্যান্টিবায়োটিক Mpox ভাইরাসের বিরুদ্ধে কাজ করে না; ব্যাকটেরিয়াজনিত সংক্রমণ থাকলে চিকিৎসক প্রয়োজন অনুযায়ী দিতে পারেন।
+
+### ৮. Mpox প্রতিরোধে টিকা আছে কি?
+
+হ্যাঁ, Mpox প্রতিরোধে কিছু ভ্যাকসিন রয়েছে। সংক্রমণের ঝুঁকি বা গুরুতর রোগের ঝুঁকি বেশি এমন ব্যক্তি—যেমন নির্দিষ্ট ঘনিষ্ঠ সংস্পর্শে আসা ব্যক্তি বা পেশাগত কারণে ঝুঁকিতে থাকা স্বাস্থ্যকর্মী—স্থানীয় জনস্বাস্থ্য নীতির ভিত্তিতে টিকার অগ্রাধিকার পেতে পারেন। টিকা নিলেও অন্যান্য সতর্কতা মেনে চলা প্রয়োজন। নিজের টিকা নেওয়ার যোগ্যতা ও সময় জানতে চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের পরামর্শ নিন।
+
+### ৯. বাংলাদেশে পরিবারগুলোর জন্য প্রতিরোধের করণীয়
+
+- অজানা কারণে হওয়া ফুসকুড়ি, ফোসকা বা ক্ষত সরাসরি স্পর্শ করবেন না।
+- অসুস্থ বা Mpox পরীক্ষাধীন ব্যক্তির তোয়ালে, বিছানা ও পোশাক ব্যবহার করবেন না।
+- সন্দেহজনকভাবে দূষিত সামগ্রী স্পর্শের পর হাত পরিষ্কার করুন।
+- সন্দেহজনক বা নিশ্চিত রোগীর সেবা দেওয়ার সময় স্বাস্থ্যকর্মীদের নির্দেশনা অনুযায়ী উপযুক্ত সুরক্ষাসামগ্রী ব্যবহার করুন।
+- পরিচিত সংস্পর্শের পর উপসর্গ দেখা দিলে ভিড়ের জায়গায় না গিয়ে চিকিৎসকের পরামর্শ নিন।
+- পরীক্ষা বা চিকিৎসা নিচ্ছেন এমন কাউকে হেয় করবেন না। তাঁর ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষা করুন এবং যাচাই করা তথ্যই ছড়ান।
+
+মনে রাখবেন: আতঙ্ক নয়, সচেতনতাই জরুরি। ২০২৬ সালের ডিসেম্বরের TBS প্রতিবেদনে সন্দেহজনক কেস ও নমুনা সংগ্রহের কথা বলা হয়েছে—পরীক্ষায় নিশ্চিত হওয়ার কথা নয়। আইইডিসিআর, স্বাস্থ্য অধিদপ্তর (DGHS) এবং সংশ্লিষ্ট সরকারি স্বাস্থ্য কর্তৃপক্ষের হালনাগাদ তথ্য অনুসরণ করুন।
+
+### সাধারণ জিজ্ঞাসা (FAQ)
+
+যৌন সম্পর্ক ছাড়াও কি Mpox ছড়াতে পারে?
+হ্যাঁ। ত্বক বা মুখের ঘনিষ্ঠ সংস্পর্শ, দীর্ঘক্ষণ কাছাকাছি মুখোমুখি থাকা, দূষিত সামগ্রী এবং সংক্রমিত প্রাণীর মাধ্যমে Mpox ছড়াতে পারে। যৌন সংস্পর্শ একটি সম্ভাব্য পথ, একমাত্র পথ নয়।
+
+সংস্পর্শের কত দিন পর লক্ষণ দেখা দিতে পারে?
+সাধারণত সংস্পর্শের ১ থেকে ২১ দিনের মধ্যে লক্ষণ দেখা দিতে পারে। এই সময় উপসর্গের দিকে খেয়াল রাখুন এবং চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের পরামর্শ অনুসরণ করুন।
+
+শরীরে ফুসকুড়ি হলেই কি Mpox?
+না। চিকেনপক্স, হারপিস, স্ক্যাবিস, ব্যাকটেরিয়াজনিত ত্বকের সংক্রমণসহ অন্য রোগেও কাছাকাছি লক্ষণ দেখা যায়। চিকিৎসকের মূল্যায়ন ও প্রয়োজনীয় পরীক্ষা ছাড়া রোগ নিশ্চিত করা যায় না।
+
+Mpox-এর নির্দিষ্ট কোনো নিরাময় আছে?
+অধিকাংশ রোগী সহায়ক চিকিৎসায় সুস্থ হন। চিকিৎসায় ব্যথা ও জ্বর নিয়ন্ত্রণ, পানি ও পুষ্টি নিশ্চিত করা, ক্ষতের যত্ন এবং জটিলতা প্রতিরোধে গুরুত্ব দেওয়া হয়। সবার জন্য নিয়মিত ব্যবহারের মতো নির্দিষ্ট অ্যান্টিভাইরাল চিকিৎসা নেই।
+
+সবার কি Mpox-এর টিকা নেওয়া উচিত?
+না। স্থানীয় জনস্বাস্থ্য নির্দেশনা অনুযায়ী সাধারণত বেশি ঝুঁকিতে থাকা বা গুরুতর রোগের ঝুঁকি বেশি এমন ব্যক্তিদের টিকাদানে অগ্রাধিকার দেওয়া হয়। নিজের যোগ্যতা জানতে চিকিৎসকের পরামর্শ নিন।
+
+### তথ্যসূত্র ও আরও পড়ুন
+
+- The Business Standard: দেশে প্রথমবারের মতো এমপক্স সন্দেহে একজনকে হাসপাতালে ভর্তি (৩ ডিসেম্বর ২০২৬)।
+- আইইডিসিআর: ২০২৬ সালের রোগ প্রাদুর্ভাব তদন্তের তালিকা।
+- বিশ্ব স্বাস্থ্য সংস্থা (WHO): Mpox Fact Sheet।
+- বিশ্ব স্বাস্থ্য সংস্থা (WHO): Mpox Questions and Answers।
+
+চিকিৎসা-সংক্রান্ত সতর্কতা: এই লেখা সাধারণ স্বাস্থ্যশিক্ষার জন্য। এটি চিকিৎসকের সরাসরি পরীক্ষা, রোগ নির্ণয় বা চিকিৎসা পরিকল্পনার বিকল্প নয়। বাংলাদেশের স্বাস্থ্য কর্তৃপক্ষের হালনাগাদ নির্দেশনা অনুসরণ করুন।
+
+---
+
+### বাংলাদেশে মাঙ্কিপক্স (Mpox): লক্ষণ, সংক্রমণ ও প্রতিরোধ
+URL: https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/ · Language: Bangla · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা, চিকিৎসা ও প্রতিরোধ সম্পর্কে সহজ ও নির্ভরযোগ্য নির্দেশনা।
+
+লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ৪ ডিসেম্বর ২০২৬
+
+সংক্ষেপে: Mpox একটি ভাইরাসজনিত সংক্রমণ, যা মূলত আক্রান্ত ব্যক্তির সঙ্গে ঘনিষ্ঠ শারীরিক সংস্পর্শ, দূষিত সামগ্রী অথবা সংক্রমিত প্রাণীর মাধ্যমে ছড়াতে পারে। ত্বকে ফুসকুড়ি বা ক্ষত, জ্বর, মাথাব্যথা, পেশিতে ব্যথা এবং লসিকাগ্রন্থি ফুলে যাওয়ার মতো লক্ষণ দেখা দিতে পারে। অস্বাভাবিক ফুসকুড়ি বা পরিচিত সংস্পর্শের ইতিহাস থাকলে অন্যদের সঙ্গে ঘনিষ্ঠ যোগাযোগ এড়িয়ে চিকিৎসকের পরামর্শ নিন। পরীক্ষা ছাড়া সন্দেহজনক কেসকে নিশ্চিত রোগ বলা যায় না।
+
+ঢাকায় Mpox-এর একটি সন্দেহজনক রোগীর খবর প্রকাশের পর বাংলাদেশে রোগটি নিয়ে আবার সচেতনতার প্রয়োজন তৈরি হয়েছে। The Business Standard-এর ৩ ডিসেম্বর ২০২৬-এর প্রতিবেদনে বলা হয়, মধ্যপ্রাচ্যের একটি দেশ থেকে ফেরা এক ব্যক্তিকে মূল্যায়নের জন্য সংক্রামক ব্যাধি হাসপাতালে ভর্তি করা হয়েছে। আইইডিসিআর তাঁর নমুনা সংগ্রহ করেছে এবং ঘনিষ্ঠ সংস্পর্শে আসা ব্যক্তিদের শনাক্তের কাজ চলছিল। প্রতিবেদনটিতে পরীক্ষার মাধ্যমে সংক্রমণ নিশ্চিত হওয়ার কথা বলা হয়নি।
+আইইডিসিআরের প্রকাশিত তালিকায় ৮ ফেব্রুয়ারি ২০২৬ তারিখে ঢাকার সংক্রামক ব্যাধি হাসপাতালে একটি আগের সন্দেহজনক Mpox কেস তদন্তের তথ্যও রয়েছে। তাই খবরটি সতর্কভাবে বোঝা জরুরি: সন্দেহজনক কেস মানেই নিশ্চিত রোগ নয়, আর একটি খবর দিয়ে দেশে কমিউনিটি সংক্রমণ ছড়িয়েছে—এমন সিদ্ধান্তে পৌঁছানো যায় না।
+
+### ১. Mpox বা মাঙ্কিপক্স কী?
+
+Mpox, যা আগে Monkeypox নামে পরিচিত ছিল, monkeypox virus-এর কারণে হওয়া একটি সংক্রামক রোগ। ভাইরাসটি Orthopoxvirus গোত্রের অন্তর্ভুক্ত। এতে ত্বক বা শরীরের ভেতরের আবরণে ফুসকুড়ি, ফোসকা বা ক্ষত হতে পারে। পাশাপাশি জ্বর ও শরীর ব্যথার মতো উপসর্গও দেখা যায়। অধিকাংশ মানুষ যথাযথ পরিচর্যায় সুস্থ হন, তবে কারও কারও জটিলতা তৈরি হতে পারে এবং হাসপাতালে চিকিৎসা প্রয়োজন হতে পারে।
+
+### ২. Mpox-এর লক্ষণ কী কী?
+
+ভাইরাসের সংস্পর্শে আসার সাধারণত ১ থেকে ২১ দিনের মধ্যে লক্ষণ দেখা দিতে পারে। অসুস্থতা প্রায়ই ২–৪ সপ্তাহ স্থায়ী হয়, তবে ব্যক্তিভেদে সময় ভিন্ন হতে পারে।
+- ত্বকে ফুসকুড়ি, ফোসকা বা ব্যথাযুক্ত/চুলকানিযুক্ত ক্ষত।
+- জ্বর, মাথাব্যথা, পেশি বা পিঠে ব্যথা।
+- দুর্বলতা, কাঁপুনি বা গলাব্যথা।
+- লসিকাগ্রন্থি বা লিম্ফ নোড ফুলে যাওয়া।
+- মুখ, হাত, পা, মুখগহ্বর, যৌনাঙ্গ বা পায়ুপথের আশপাশে ক্ষত হতে পারে। কারও ক্ষেত্রে ক্ষতের সংখ্যা খুব কমও হতে পারে।
+ফুসকুড়ি জ্বরের আগে, সঙ্গে বা পরে দেখা দিতে পারে। সবার লক্ষণ একই রকম হয় না; তাই একটি লক্ষণ দেখে রোগ নিশ্চিত করা যায় না।
+
+### ৩. Mpox কীভাবে ছড়ায়?
+
+Mpox প্রধানত আক্রান্ত ব্যক্তির সঙ্গে ঘনিষ্ঠ সংস্পর্শের মাধ্যমে ছড়ায়। সংক্রমণের সম্ভাব্য পথগুলো হলো:
+- ত্বকের সরাসরি সংস্পর্শ: ফুসকুড়ি, ফোসকা, ক্ষত বা শুকনো খোসা স্পর্শ করা।
+- ঘনিষ্ঠ শারীরিক সংস্পর্শ: চুম্বন, ঘনিষ্ঠভাবে জড়িয়ে ধরা বা যৌন সম্পর্ক। তবে Mpox কেবল যৌনবাহিত রোগ নয়।
+- দীর্ঘক্ষণ কাছাকাছি মুখোমুখি থাকা: দীর্ঘ ও ঘনিষ্ঠ কথোপকথন বা অবস্থানের সময় শ্বাসতন্ত্রের সংক্রামক কণা ছড়াতে পারে।
+- দূষিত সামগ্রী: আক্রান্ত ব্যক্তির ক্ষত বা শরীরের তরলে দূষিত পোশাক, বিছানার চাদর, তোয়ালে বা অন্যান্য জিনিস ব্যবহার করা।
+- সংক্রমিত প্রাণী: কামড়, আঁচড় অথবা আক্রান্ত প্রাণীর রক্ত, শরীরের তরল বা ক্ষতের সংস্পর্শ।
+গর্ভাবস্থায় মায়ের শরীর থেকে ভ্রূণে এবং জন্মের সময় বা পরে নবজাতকের মধ্যেও ভাইরাসটি ছড়াতে পারে।
+
+### ৪. কারা গুরুতর অসুস্থতার ঝুঁকিতে বেশি?
+
+যে কেউ Mpox-এ আক্রান্ত হতে পারেন। তবে শিশু, গর্ভবতী নারী এবং যাঁদের রোগ প্রতিরোধক্ষমতা কম, তাঁদের গুরুতর অসুস্থতার ঝুঁকি বেশি হতে পারে। নিয়ন্ত্রণে নেই এমন HIV সংক্রমণসহ কিছু রোগ প্রতিরোধক্ষমতা-দুর্বল অবস্থায় ঝুঁকি বাড়ে। আক্রান্ত ব্যক্তির সঙ্গে একই বাড়িতে থাকা বা ঘনিষ্ঠ শারীরিক সংস্পর্শেও সংক্রমণের সম্ভাবনা বাড়তে পারে।
+
+### ৫. Mpox কীভাবে শনাক্ত করা হয়?
+
+চিকেনপক্স, হারপিস, স্ক্যাবিস এবং কিছু ব্যাকটেরিয়াজনিত ত্বকের সংক্রমণ দেখতে Mpox-এর মতো হতে পারে। শুধু ফুসকুড়ি দেখে রোগ নিশ্চিত করা যায় না। সাধারণত ত্বকের ক্ষত, ক্ষতের তরল বা শুকনো খোসা থেকে নমুনা নিয়ে PCR পরীক্ষার মাধ্যমে ভাইরাস শনাক্ত করা হয়। কোন পরীক্ষা প্রয়োজন, তা চিকিৎসক বা জনস্বাস্থ্য দল নির্ধারণ করবেন।
+
+### ৬. Mpox সন্দেহ হলে কী করবেন?
+
+- দ্রুত চিকিৎসকের সঙ্গে যোগাযোগ করুন। লক্ষণ, সাম্প্রতিক ভ্রমণ এবং কারও সংস্পর্শে এসেছেন কি না—তা জানান।
+- চিকিৎসকের মূল্যায়ন না হওয়া পর্যন্ত ঘনিষ্ঠ শারীরিক সংস্পর্শ, চুম্বন ও যৌন সম্পর্ক এড়িয়ে চলুন।
+- ত্বকে ক্ষত থাকলে সম্ভব হলে পরিষ্কার পোশাক বা ড্রেসিং দিয়ে ঢেকে রাখুন। ক্ষত খোঁচাবেন না বা ফোসকা ফাটাবেন না।
+- তোয়ালে, পোশাক, বিছানার চাদর বা ব্যক্তিগত সামগ্রী ভাগাভাগি করবেন না। ব্যবহৃত কাপড় আলাদা রাখুন এবং স্বাস্থ্যকর্মীর নির্দেশনা অনুযায়ী পরিষ্কার করুন।
+- সাবান-পানি দিয়ে নিয়মিত হাত ধুয়ে নিন অথবা অ্যালকোহলযুক্ত হ্যান্ড রাব ব্যবহার করুন।
+- আইসোলেশন, পরীক্ষা এবং সংস্পর্শে আসা ব্যক্তিদের পর্যবেক্ষণ বিষয়ে চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের নির্দেশনা মেনে চলুন। নিজে থেকে অন্য কাউকে কোয়ারেন্টাইনে রাখার সিদ্ধান্ত নেবেন না।
+
+### কখন দ্রুত হাসপাতালে যাবেন?
+
+তীব্র বা বাড়তে থাকা ব্যথা, চোখে ব্যথা বা দৃষ্টির পরিবর্তন, শ্বাস নিতে বা গিলতে কষ্ট, পানি পান করতে না পারা, পানিশূন্যতার লক্ষণ, বিভ্রান্তি বা দ্রুত অবনতি হলে জরুরি চিকিৎসা নিন। গর্ভবতী নারী, ছোট শিশু এবং রোগ প্রতিরোধক্ষমতা কম এমন ব্যক্তিদের শুরুতেই চিকিৎসকের পরামর্শ নেওয়া উচিত।
+
+### ৭. Mpox-এর চিকিৎসা কী?
+
+চিকিৎসা মূলত রোগীর উপসর্গ ও শারীরিক অবস্থার ওপর নির্ভর করে। ব্যথা ও জ্বর নিয়ন্ত্রণ, পর্যাপ্ত পানি ও পুষ্টি, ত্বক ও ক্ষতের যত্ন এবং জটিলতা বা অন্য সংক্রমণের চিকিৎসা দেওয়া হতে পারে। অধিকাংশ রোগী যথাযথ সহায়ক চিকিৎসায় সুস্থ হন। সবার জন্য নিয়মিত ব্যবহারের মতো নির্দিষ্ট অ্যান্টিভাইরাল চিকিৎসা নেই; বিশেষ পরিস্থিতিতে বিশেষজ্ঞ দল বর্তমান নির্দেশনা অনুযায়ী অতিরিক্ত চিকিৎসা বিবেচনা করতে পারেন।
+নিজে থেকে অ্যান্টিবায়োটিক, স্টেরয়েড বা অ্যান্টিভাইরাল ওষুধ খাবেন না। অ্যান্টিবায়োটিক Mpox ভাইরাসের বিরুদ্ধে কাজ করে না; ব্যাকটেরিয়াজনিত সংক্রমণ থাকলে চিকিৎসক প্রয়োজন অনুযায়ী দিতে পারেন।
+
+### ৮. Mpox প্রতিরোধে টিকা আছে কি?
+
+হ্যাঁ, Mpox প্রতিরোধে কিছু ভ্যাকসিন রয়েছে। সংক্রমণের ঝুঁকি বা গুরুতর রোগের ঝুঁকি বেশি এমন ব্যক্তি—যেমন নির্দিষ্ট ঘনিষ্ঠ সংস্পর্শে আসা ব্যক্তি বা পেশাগত কারণে ঝুঁকিতে থাকা স্বাস্থ্যকর্মী—স্থানীয় জনস্বাস্থ্য নীতির ভিত্তিতে টিকার অগ্রাধিকার পেতে পারেন। টিকা নিলেও অন্যান্য সতর্কতা মেনে চলা প্রয়োজন। নিজের টিকা নেওয়ার যোগ্যতা ও সময় জানতে চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের পরামর্শ নিন।
+
+### ৯. বাংলাদেশে পরিবারগুলোর জন্য প্রতিরোধের করণীয়
+
+- অজানা কারণে হওয়া ফুসকুড়ি, ফোসকা বা ক্ষত সরাসরি স্পর্শ করবেন না।
+- অসুস্থ বা Mpox পরীক্ষাধীন ব্যক্তির তোয়ালে, বিছানা ও পোশাক ব্যবহার করবেন না।
+- সন্দেহজনকভাবে দূষিত সামগ্রী স্পর্শের পর হাত পরিষ্কার করুন।
+- সন্দেহজনক বা নিশ্চিত রোগীর সেবা দেওয়ার সময় স্বাস্থ্যকর্মীদের নির্দেশনা অনুযায়ী উপযুক্ত সুরক্ষাসামগ্রী ব্যবহার করুন।
+- পরিচিত সংস্পর্শের পর উপসর্গ দেখা দিলে ভিড়ের জায়গায় না গিয়ে চিকিৎসকের পরামর্শ নিন।
+- পরীক্ষা বা চিকিৎসা নিচ্ছেন এমন কাউকে হেয় করবেন না। তাঁর ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষা করুন এবং যাচাই করা তথ্যই ছড়ান।
+
+মনে রাখবেন: আতঙ্ক নয়, সচেতনতাই জরুরি। ২০২৬ সালের ডিসেম্বরের TBS প্রতিবেদনে সন্দেহজনক কেস ও নমুনা সংগ্রহের কথা বলা হয়েছে—পরীক্ষায় নিশ্চিত হওয়ার কথা নয়। আইইডিসিআর, স্বাস্থ্য অধিদপ্তর (DGHS) এবং সংশ্লিষ্ট সরকারি স্বাস্থ্য কর্তৃপক্ষের হালনাগাদ তথ্য অনুসরণ করুন।
+
+### সাধারণ জিজ্ঞাসা (FAQ)
+
+যৌন সম্পর্ক ছাড়াও কি Mpox ছড়াতে পারে?
+হ্যাঁ। ত্বক বা মুখের ঘনিষ্ঠ সংস্পর্শ, দীর্ঘক্ষণ কাছাকাছি মুখোমুখি থাকা, দূষিত সামগ্রী এবং সংক্রমিত প্রাণীর মাধ্যমে Mpox ছড়াতে পারে। যৌন সংস্পর্শ একটি সম্ভাব্য পথ, একমাত্র পথ নয়।
+
+সংস্পর্শের কত দিন পর লক্ষণ দেখা দিতে পারে?
+সাধারণত সংস্পর্শের ১ থেকে ২১ দিনের মধ্যে লক্ষণ দেখা দিতে পারে। এই সময় উপসর্গের দিকে খেয়াল রাখুন এবং চিকিৎসক বা জনস্বাস্থ্য কর্তৃপক্ষের পরামর্শ অনুসরণ করুন।
+
+শরীরে ফুসকুড়ি হলেই কি Mpox?
+না। চিকেনপক্স, হারপিস, স্ক্যাবিস, ব্যাকটেরিয়াজনিত ত্বকের সংক্রমণসহ অন্য রোগেও কাছাকাছি লক্ষণ দেখা যায়। চিকিৎসকের মূল্যায়ন ও প্রয়োজনীয় পরীক্ষা ছাড়া রোগ নিশ্চিত করা যায় না।
+
+Mpox-এর নির্দিষ্ট কোনো নিরাময় আছে?
+অধিকাংশ রোগী সহায়ক চিকিৎসায় সুস্থ হন। চিকিৎসায় ব্যথা ও জ্বর নিয়ন্ত্রণ, পানি ও পুষ্টি নিশ্চিত করা, ক্ষতের যত্ন এবং জটিলতা প্রতিরোধে গুরুত্ব দেওয়া হয়। সবার জন্য নিয়মিত ব্যবহারের মতো নির্দিষ্ট অ্যান্টিভাইরাল চিকিৎসা নেই।
+
+সবার কি Mpox-এর টিকা নেওয়া উচিত?
+না। স্থানীয় জনস্বাস্থ্য নির্দেশনা অনুযায়ী সাধারণত বেশি ঝুঁকিতে থাকা বা গুরুতর রোগের ঝুঁকি বেশি এমন ব্যক্তিদের টিকাদানে অগ্রাধিকার দেওয়া হয়। নিজের যোগ্যতা জানতে চিকিৎসকের পরামর্শ নিন।
+
+### তথ্যসূত্র ও আরও পড়ুন
+
+- The Business Standard: দেশে প্রথমবারের মতো এমপক্স সন্দেহে একজনকে হাসপাতালে ভর্তি (৩ ডিসেম্বর ২০২৬)।
+- আইইডিসিআর: ২০২৬ সালের রোগ প্রাদুর্ভাব তদন্তের তালিকা।
+- বিশ্ব স্বাস্থ্য সংস্থা (WHO): Mpox Fact Sheet।
+- বিশ্ব স্বাস্থ্য সংস্থা (WHO): Mpox Questions and Answers।
+
+চিকিৎসা-সংক্রান্ত সতর্কতা: এই লেখা সাধারণ স্বাস্থ্যশিক্ষার জন্য। এটি চিকিৎসকের সরাসরি পরীক্ষা, রোগ নির্ণয় বা চিকিৎসা পরিকল্পনার বিকল্প নয়। বাংলাদেশের স্বাস্থ্য কর্তৃপক্ষের হালনাগাদ নির্দেশনা অনুসরণ করুন।
+
+---
+
+### Mpox in Bangladesh: Symptoms, Transmission and Prevention
+URL: https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/ · Language: English · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: A practical guide to Mpox symptoms, how it spreads, testing, treatment, vaccination and prevention, following a suspected case reported in Bangladesh.
+
+By Sayedul Abrar, pharmacist · Published 4 December 2026
+
+Quick answer: Mpox is a viral infection that usually spreads through close physical contact with an infected person, contaminated materials or infected animals. Symptoms can include a rash or lesions, fever, headache, muscle aches and swollen lymph nodes. If you develop an unexplained rash or have had a known exposure, avoid close contact with others and seek medical advice. A suspected case must be confirmed by appropriate testing.
+
+### 1. What is Mpox?
+
+Mpox (previously called monkeypox) is an infectious disease caused by the monkeypox virus, which belongs to the Orthopoxvirus genus. It can cause a rash or lesions on the skin or mucous membranes, together with flu-like symptoms. Many people recover fully, but some develop complications and need hospital care.
+
+### 2. What are the symptoms?
+
+Symptoms usually begin 1–21 days after exposure. The illness commonly lasts 2–4 weeks, although duration can vary.
+- Rash, blisters or sores that may be painful or itchy.
+- Fever, headache, muscle aches or backache.
+- Low energy, chills or sore throat.
+- Swollen lymph nodes (swollen glands).
+- Lesions may occur on the face, hands, feet, inside the mouth, or around the genital or anal area. Some people have only a few lesions.
+The rash may appear before, during or after other symptoms. Not everyone has the same pattern, so do not rely on one symptom alone.
+
+### 3. How does Mpox spread?
+
+Mpox mainly spreads through close contact with someone who has the infection. Routes include:
+- Skin-to-skin contact: touching a rash, blister, scab or lesion.
+- Intimate contact: kissing, close physical contact or sexual contact. Mpox is not exclusively a sexually transmitted infection.
+- Prolonged close face-to-face contact: infectious respiratory particles may spread during prolonged, close interaction.
+- Contaminated items: handling clothing, bedding, towels or other materials recently contaminated by lesions or body fluids.
+- Infected animals: bites, scratches or contact with an infected animal’s blood, body fluids or lesions.
+During pregnancy, the virus may also pass to the fetus, or to a newborn during or after birth.
+
+### 4. Who may be at greater risk of severe illness?
+
+Anyone can get Mpox. Children, pregnant people and people with weakened immune systems may be at greater risk of severe disease. This includes some people living with HIV, particularly when HIV is not well controlled. People with close household or intimate contact with an infected person may also have a higher chance of exposure.
+
+### 5. How is Mpox diagnosed?
+
+Other conditions—including chickenpox, herpes, scabies and some bacterial skin infections—can look similar. A rash alone cannot confirm Mpox. The preferred laboratory method is PCR testing of a sample collected directly from a skin lesion, such as a swab of lesion material or crust. A healthcare professional or public-health team will decide which test is appropriate.
+
+### 6. What should you do if you suspect Mpox?
+
+- Contact a healthcare professional promptly and explain your symptoms and any known exposure or recent travel.
+- Avoid close physical contact, kissing and sexual contact until you have been assessed.
+- If you have lesions, cover them with clothing or a clean dressing where practical, and avoid touching or scratching them.
+- Do not share towels, clothing, bedding or personal items. Keep potentially contaminated laundry separate and follow health-worker instructions for cleaning.
+- Wash your hands regularly with soap and water or use an alcohol-based hand rub.
+- Follow instructions from the treating team or public-health authority about isolation, testing and monitoring of contacts. Do not independently impose quarantine on others.
+
+### When should you seek urgent care?
+
+Seek urgent medical assessment for severe or worsening pain, eye pain or vision changes, difficulty breathing or swallowing, inability to drink, signs of dehydration, confusion, or rapidly worsening illness. Pregnant people, young children and people with weakened immunity should seek medical advice early.
+
+### 7. How is Mpox treated?
+
+Care is mainly supportive and tailored to the patient. It may include pain and fever relief, fluids, nutrition, skin and wound care, and treatment of complications or other infections. Most people recover with appropriate care. There is no routinely recommended specific antiviral treatment for everyone; specialist teams may consider additional treatment for selected patients under current guidance.
+Do not self-medicate with antibiotics, steroids or antiviral medicines. Antibiotics do not treat the Mpox virus and should only be used when a clinician identifies a reason, such as a bacterial infection.
+
+### 8. Can vaccination prevent Mpox?
+
+Vaccines are available and can help prevent Mpox. They are generally prioritised for people at higher risk of exposure or severe disease, including certain close contacts and health workers with occupational exposure, depending on the outbreak and local policy. Vaccination is not a reason to ignore other precautions. Ask a qualified healthcare professional or public-health authority about eligibility and timing.
+
+### 9. Practical prevention for families in Bangladesh
+
+- Avoid direct contact with unexplained rashes, blisters or sores.
+- Do not share towels, bedding or clothing with someone who is unwell or being assessed for Mpox.
+- Clean hands after contact with shared surfaces or potentially contaminated items.
+- Use appropriate protective equipment when caring for a suspected or confirmed patient, following healthcare guidance.
+- If you develop symptoms after a known exposure, seek advice rather than attending crowded gatherings.
+- Do not stigmatise people who are being tested or treated. Protect privacy and share only verified information.
+
+Key takeaway: Stay informed, not alarmed. The December 2026 TBS report described a suspected case and sample collection—not a confirmed diagnosis. Follow updates from IEDCR, DGHS and other official health authorities.
+
+### Frequently asked questions
+
+Can Mpox spread without sexual contact?
+Yes. Mpox can spread through close skin-to-skin or mouth-to-skin contact, prolonged close face-to-face contact, contaminated materials and infected animals. Sexual contact is one possible route, not the only route.
+
+How long after exposure can symptoms appear?
+Symptoms usually begin within 1 to 21 days after exposure. Monitor for symptoms during this period and follow advice from a healthcare professional or public-health authority.
+
+Does every person with a rash have Mpox?
+No. Chickenpox, herpes, scabies, bacterial skin infections and other conditions can look similar. A healthcare professional should assess the symptoms and arrange appropriate testing.
+
+Is there a specific cure for Mpox?
+Most people recover with supportive care. Care focuses on pain and fever relief, hydration, nutrition, skin care and preventing complications. There is no routinely recommended specific antiviral treatment for everyone.
+
+Should everyone get an Mpox vaccine?
+No. Vaccination is generally prioritised for people at higher risk of exposure or severe disease, according to local public-health guidance. Ask a qualified healthcare professional about eligibility.
+
+### References and further reading
+
+- The Business Standard: দেশে প্রথমবারের মতো এমপক্স সন্দেহে একজনকে হাসপাতালে ভর্তি (3 December 2026).
+- IEDCR: List of outbreak investigations done in 2026.
+- World Health Organization: Mpox fact sheet.
+- World Health Organization: Mpox questions and answers.
+
+Medical disclaimer: This article is for general health education. It does not replace an examination, diagnosis or treatment plan from a qualified healthcare professional. Follow current advice from Bangladesh’s health authorities.
+
+---
+
+### Mpox in Bangladesh: Symptoms, Transmission and Prevention
+URL: https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/ · Language: English · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: A practical guide to Mpox symptoms, how it spreads, testing, treatment, vaccination and prevention, following a suspected case reported in Bangladesh.
+
+By Sayedul Abrar, pharmacist · Published 4 December 2026
+
+Quick answer: Mpox is a viral infection that usually spreads through close physical contact with an infected person, contaminated materials or infected animals. Symptoms can include a rash or lesions, fever, headache, muscle aches and swollen lymph nodes. If you develop an unexplained rash or have had a known exposure, avoid close contact with others and seek medical advice. A suspected case must be confirmed by appropriate testing.
+
+### 1. What is Mpox?
+
+Mpox (previously called monkeypox) is an infectious disease caused by the monkeypox virus, which belongs to the Orthopoxvirus genus. It can cause a rash or lesions on the skin or mucous membranes, together with flu-like symptoms. Many people recover fully, but some develop complications and need hospital care.
+
+### 2. What are the symptoms?
+
+Symptoms usually begin 1–21 days after exposure. The illness commonly lasts 2–4 weeks, although duration can vary.
+- Rash, blisters or sores that may be painful or itchy.
+- Fever, headache, muscle aches or backache.
+- Low energy, chills or sore throat.
+- Swollen lymph nodes (swollen glands).
+- Lesions may occur on the face, hands, feet, inside the mouth, or around the genital or anal area. Some people have only a few lesions.
+The rash may appear before, during or after other symptoms. Not everyone has the same pattern, so do not rely on one symptom alone.
+
+### 3. How does Mpox spread?
+
+Mpox mainly spreads through close contact with someone who has the infection. Routes include:
+- Skin-to-skin contact: touching a rash, blister, scab or lesion.
+- Intimate contact: kissing, close physical contact or sexual contact. Mpox is not exclusively a sexually transmitted infection.
+- Prolonged close face-to-face contact: infectious respiratory particles may spread during prolonged, close interaction.
+- Contaminated items: handling clothing, bedding, towels or other materials recently contaminated by lesions or body fluids.
+- Infected animals: bites, scratches or contact with an infected animal’s blood, body fluids or lesions.
+During pregnancy, the virus may also pass to the fetus, or to a newborn during or after birth.
+
+### 4. Who may be at greater risk of severe illness?
+
+Anyone can get Mpox. Children, pregnant people and people with weakened immune systems may be at greater risk of severe disease. This includes some people living with HIV, particularly when HIV is not well controlled. People with close household or intimate contact with an infected person may also have a higher chance of exposure.
+
+### 5. How is Mpox diagnosed?
+
+Other conditions—including chickenpox, herpes, scabies and some bacterial skin infections—can look similar. A rash alone cannot confirm Mpox. The preferred laboratory method is PCR testing of a sample collected directly from a skin lesion, such as a swab of lesion material or crust. A healthcare professional or public-health team will decide which test is appropriate.
+
+### 6. What should you do if you suspect Mpox?
+
+- Contact a healthcare professional promptly and explain your symptoms and any known exposure or recent travel.
+- Avoid close physical contact, kissing and sexual contact until you have been assessed.
+- If you have lesions, cover them with clothing or a clean dressing where practical, and avoid touching or scratching them.
+- Do not share towels, clothing, bedding or personal items. Keep potentially contaminated laundry separate and follow health-worker instructions for cleaning.
+- Wash your hands regularly with soap and water or use an alcohol-based hand rub.
+- Follow instructions from the treating team or public-health authority about isolation, testing and monitoring of contacts. Do not independently impose quarantine on others.
+
+### When should you seek urgent care?
+
+Seek urgent medical assessment for severe or worsening pain, eye pain or vision changes, difficulty breathing or swallowing, inability to drink, signs of dehydration, confusion, or rapidly worsening illness. Pregnant people, young children and people with weakened immunity should seek medical advice early.
+
+### 7. How is Mpox treated?
+
+Care is mainly supportive and tailored to the patient. It may include pain and fever relief, fluids, nutrition, skin and wound care, and treatment of complications or other infections. Most people recover with appropriate care. There is no routinely recommended specific antiviral treatment for everyone; specialist teams may consider additional treatment for selected patients under current guidance.
+Do not self-medicate with antibiotics, steroids or antiviral medicines. Antibiotics do not treat the Mpox virus and should only be used when a clinician identifies a reason, such as a bacterial infection.
+
+### 8. Can vaccination prevent Mpox?
+
+Vaccines are available and can help prevent Mpox. They are generally prioritised for people at higher risk of exposure or severe disease, including certain close contacts and health workers with occupational exposure, depending on the outbreak and local policy. Vaccination is not a reason to ignore other precautions. Ask a qualified healthcare professional or public-health authority about eligibility and timing.
+
+### 9. Practical prevention for families in Bangladesh
+
+- Avoid direct contact with unexplained rashes, blisters or sores.
+- Do not share towels, bedding or clothing with someone who is unwell or being assessed for Mpox.
+- Clean hands after contact with shared surfaces or potentially contaminated items.
+- Use appropriate protective equipment when caring for a suspected or confirmed patient, following healthcare guidance.
+- If you develop symptoms after a known exposure, seek advice rather than attending crowded gatherings.
+- Do not stigmatise people who are being tested or treated. Protect privacy and share only verified information.
+
+Key takeaway: Stay informed, not alarmed. The December 2026 TBS report described a suspected case and sample collection—not a confirmed diagnosis. Follow updates from IEDCR, DGHS and other official health authorities.
+
+### Frequently asked questions
+
+Can Mpox spread without sexual contact?
+Yes. Mpox can spread through close skin-to-skin or mouth-to-skin contact, prolonged close face-to-face contact, contaminated materials and infected animals. Sexual contact is one possible route, not the only route.
+
+How long after exposure can symptoms appear?
+Symptoms usually begin within 1 to 21 days after exposure. Monitor for symptoms during this period and follow advice from a healthcare professional or public-health authority.
+
+Does every person with a rash have Mpox?
+No. Chickenpox, herpes, scabies, bacterial skin infections and other conditions can look similar. A healthcare professional should assess the symptoms and arrange appropriate testing.
+
+Is there a specific cure for Mpox?
+Most people recover with supportive care. Care focuses on pain and fever relief, hydration, nutrition, skin care and preventing complications. There is no routinely recommended specific antiviral treatment for everyone.
+
+Should everyone get an Mpox vaccine?
+No. Vaccination is generally prioritised for people at higher risk of exposure or severe disease, according to local public-health guidance. Ask a qualified healthcare professional about eligibility.
+
+### References and further reading
+
+- The Business Standard: দেশে প্রথমবারের মতো এমপক্স সন্দেহে একজনকে হাসপাতালে ভর্তি (3 December 2026).
+- IEDCR: List of outbreak investigations done in 2026.
+- World Health Organization: Mpox fact sheet.
+- World Health Organization: Mpox questions and answers.
+
+Medical disclaimer: This article is for general health education. It does not replace an examination, diagnosis or treatment plan from a qualified healthcare professional. Follow current advice from Bangladesh’s health authorities.
+
+---
+
 ### প্যারাসিটামল নিরাপদে ব্যবহারের নিয়ম: অতিরিক্ত সেবন ও লিভারের ঝুঁকি
 URL: https://sayedulabrar.site/health-tips/paracetamol-safety-and-proper-use-bangla/ · Language: Bangla · Published: 2026-12-03T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: প্যারাসিটামল নিরাপদে খাওয়ার নিয়ম: লেবেল পড়া, সর্দি-জ্বরের ওষুধে লুকানো দ্বিগুণ ডোজ, শিশুদের সতর্কতা, আর বেশি খেলে দ্রুত করণীয়।
