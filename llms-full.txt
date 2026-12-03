@@ -21887,7 +21887,7 @@ Summary: মেয়াদ শেষ হওয়ার তারিখ (EXP) �
 ### আপনার ওষুধের প্যাকে লুকিয়ে আছে ছোট্ট ঘড়ি
 
 যেকোনো ওষুধের প্যাক উল্টে দেখুন, সেখানে ছোট ছাপা একটি “ঘড়ি” লুকিয়ে আছে। এটি থাকে কিনারায় বা নিচের দিকে, খুব ছোট অক্ষরে। তিনটি কোড পুরো গল্প বলে দেয়: MFG (তৈরি), EXP (মেয়াদ শেষ) আর B.No. (কোন ব্যাচ)।
-লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ২৮ অক্টোবর ২০২৬ · হালনাগাদ: ২৬ নভেম্বর ২০২৬
+লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ২৮ অক্টোবর ২০২৬ · হালনাগাদ: ৩ ডিসেম্বর ২০২৬
 পাতার কিনারা, বাক্সের ভাঁজ বা বোতলের নিচে ভালো আলোয় দেখুন। তারিখ পড়তে না পারলে আন্দাজ না করে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
 #### ৩টি কোডে ট্যাপ করুন
@@ -22126,7 +22126,7 @@ Summary: মেয়াদ শেষ হওয়ার তারিখ (EXP) �
 ### আপনার ওষুধের প্যাকে লুকিয়ে আছে ছোট্ট ঘড়ি
 
 যেকোনো ওষুধের প্যাক উল্টে দেখুন, সেখানে ছোট ছাপা একটি “ঘড়ি” লুকিয়ে আছে। এটি থাকে কিনারায় বা নিচের দিকে, খুব ছোট অক্ষরে। তিনটি কোড পুরো গল্প বলে দেয়: MFG (তৈরি), EXP (মেয়াদ শেষ) আর B.No. (কোন ব্যাচ)।
-লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ২৮ অক্টোবর ২০২৬ · হালনাগাদ: ২৬ নভেম্বর ২০২৬
+লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ২৮ অক্টোবর ২০২৬ · হালনাগাদ: ৩ ডিসেম্বর ২০২৬
 পাতার কিনারা, বাক্সের ভাঁজ বা বোতলের নিচে ভালো আলোয় দেখুন। তারিখ পড়তে না পারলে আন্দাজ না করে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
 #### ৩টি কোডে ট্যাপ করুন
@@ -22365,7 +22365,7 @@ Quick answer: The manufacturing date (MFG) is when the medicine was made. The ex
 ### Your medicine pack is hiding a tiny clock
 
 Turn over any medicine pack and you will find a tiny stamped clock near an edge or on the bottom. Three short codes tell the story: MFG (made), EXP (expires) and B.No. (which batch).
-By Sayedul Abrar, pharmacist · Published 28 October 2026 · Updated 26 November 2026
+By Sayedul Abrar, pharmacist · Published 28 October 2026 · Updated 3 December 2026
 Look at the edge of a strip, the end flap of a box, or the bottom or label of a bottle. Use good light; if you cannot read the date, ask your pharmacist instead of guessing.
 
 #### Tap the 3 codes
@@ -22595,7 +22595,7 @@ Quick answer: The manufacturing date (MFG) is when the medicine was made. The ex
 ### Your medicine pack is hiding a tiny clock
 
 Turn over any medicine pack and you will find a tiny stamped clock near an edge or on the bottom. Three short codes tell the story: MFG (made), EXP (expires) and B.No. (which batch).
-By Sayedul Abrar, pharmacist · Published 28 October 2026 · Updated 26 November 2026
+By Sayedul Abrar, pharmacist · Published 28 October 2026 · Updated 3 December 2026
 Look at the edge of a strip, the end flap of a box, or the bottom or label of a bottle. Use good light; if you cannot read the date, ask your pharmacist instead of guessing.
 
 #### Tap the 3 codes
