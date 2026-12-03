@@ -16,7 +16,7 @@ def last(path):
 about_path = R / "about/index.html"
 s = about_path.read_text(encoding="utf-8")
 about_date = last("about/index.html") or "2026-11-30"
-scripts = list(re.finditer(r'<script type="application/ld\\+json">(.*?)</script>', s, re.S))
+scripts = list(re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S))
 profile_found = False
 for m in reversed(scripts):
     try:
@@ -32,7 +32,7 @@ for m in reversed(scripts):
 
 if not profile_found:
     person = next(
-        json.loads(x) for x in re.findall(r'<script type="application/ld\\+json">(.*?)</script>', s, re.S)
+        json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
         if json.loads(x).get("@type") == "Person"
     )
     prof = {
