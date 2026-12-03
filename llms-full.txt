@@ -13833,6 +13833,12 @@ Esomeprazole, PPI বিক্রির প্রায় ৬৩%। বাক�
 
 সংখ্যাগুলো IQVIA বাংলাদেশের ওষুধ বাজারের তথ্য থেকে নেওয়া: MAT (মুভিং অ্যানুয়াল টোটাল, অর্থাৎ সেপ্টেম্বর ২০২৬ পর্যন্ত ১২ মাস)। মানগুলো কোটি টাকায় বিক্রয়মূল্য এবং রাউন্ড করা। এই লেখায় “PPI” বলতে উল্লিখিত পাঁচটি PPI মলিকিউল বোঝানো হয়েছে। PPI বাজারের প্রবৃদ্ধি IQVIA-র মলিকিউল-ভিত্তিক প্রবৃদ্ধি থেকে হিসাব করা, তাই এটিকে আনুমানিক হিসেবে ধরুন। এগুলো বাজারে রেকর্ড করা বিক্রয়মূল্য; পরিবারগুলোর সরাসরি নিজস্ব খরচ বা সরকারের ব্যয়ের পরিমাপ নয়।
 
+### বাজারের এই সংখ্যাগুলো কীভাবে বুঝবেন?
+
+এখানে দেখানো তথ্য বিক্রয়মূল্য বোঝায়; কত প্যাকেট, ট্যাবলেট, প্রেসক্রিপশন বা রোগী রয়েছে তা নয়। টাকার অঙ্কে বিক্রি বাড়ার পেছনে পণ্যের ইউনিট বিক্রি, দাম, brand ও strength-এর মিশ্রণ—একটি বা একাধিক কারণ থাকতে পারে। তাই বিক্রয়মূল্য বাড়লেই রোগীর ওষুধ ব্যবহার বেড়েছে—এমন সিদ্ধান্ত নেওয়া ঠিক নয়।
+এই লেখার বাজার-পরিধি ইচ্ছাকৃতভাবে নির্দিষ্ট: এখানে উপরে উল্লেখ করা পাঁচটি PPI molecule অন্তর্ভুক্ত। অ্যাসিডিটির জন্য ব্যবহৃত সব পণ্য বা সব চিকিৎসা-পদ্ধতি এতে নেই; যেমন antacid, alginate বা H2-receptor blocker এই পাঁচটি PPI molecule-এর অংশ নয়। একইভাবে value share, prescription share বা unit share এক জিনিস নয়।
+এই তথ্য নির্দিষ্ট PPI বাজারের বাণিজ্যিক আকার ও গতিপ্রকৃতি বুঝতে সাহায্য করে। শুধু এই বিক্রয়তথ্য দিয়ে GERD বা ulcer রোগ কতটা সাধারণ, চিকিৎসকের প্রেসক্রিপশন যথাযথ কি না, অথবা পরিবারের ব্যক্তিগত ওষুধ খরচ কত—তা নির্ধারণ করা যায় না। চিকিৎসার সিদ্ধান্ত বাজারের ranking নয়, রোগীর প্রয়োজন ও বর্তমান clinical guidance অনুযায়ী হওয়া উচিত।
+
 শিক্ষামূলক নোট: এই লেখা সাধারণ শিক্ষার জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। যোগ্য স্বাস্থ্যপেশাজীবীর পরামর্শ ছাড়া কোনো ওষুধ শুরু, বন্ধ বা পরিবর্তন করবেন না।
 
 
@@ -13910,6 +13916,12 @@ Only take it every day if a doctor has advised it. If acidity keeps coming back,
 ### About the data
 
 Figures are from IQVIA Bangladesh pharmaceutical market data, MAT (moving annual total: the 12 months to September 2026). Values are sales value in taka crore and are rounded. “PPI” here means the five PPI molecules listed in this article. Market growth for PPIs is calculated from IQVIA molecule-level growth and should be read as approximate. These are recorded market sales values, not a direct measure of household out-of-pocket spending or government expenditure.
+
+### How should these market figures be interpreted?
+
+These figures describe sales value, not the number of packs, tablets, prescriptions or patients. A rise in taka value can reflect a change in the number of units sold, prices, the mix of brands and strengths, or more than one factor at the same time. It should not automatically be described as an increase in patient use.
+The market scope in this article is deliberately narrow: it covers the five PPI molecules listed above. It does not represent every product used for acidity or every acid-related treatment category, such as antacids, alginates or H2-receptor blockers. Likewise, value share is not the same as prescription share or unit share.
+The figures are useful for understanding the commercial size and direction of this defined market. They cannot, by themselves, establish how common GERD or ulcer disease is, whether prescribing is appropriate, or how much individual households spend. Clinical decisions should be based on patient need and current clinical guidance—not market rankings.
 
 Educational note: This article is for general education, not individual medical advice. Do not start, stop or change a medicine without advice from a qualified healthcare professional.
 
@@ -17849,8 +17861,15 @@ GERD — বারবার ফিরে আসা অবস্থা: রিফ
 - ধূমপান ছাড়ুন এবং অ্যালকোহল সীমিত করুন।
 - কোমরে ঢিলেঢালা পোশাক পরুন।
 - নিজের ট্রিগার চিনে নিন এবং সেগুলো কমান।
+- American College of Gastroenterology. Acid Reflux / GERD: Patient Resource.
 
 এই পরিবর্তনের পরেও উপসর্গ থাকলে ডাক্তার দেখান।
+
+### প্রতিটি রিফ্লাক্স কি অ্যাসিডযুক্ত?
+
+না। Reflux বলতে পাকস্থলীর উপাদান খাদ্যনালিতে উল্টো দিকে উঠে আসাকে বোঝায়। এই উপাদান acidic, weakly acidic অথবা non-acidic হতে পারে। GERD-এর ক্ষেত্রে শুধু অ্যাসিড নয়, অন্য উপাদানও ভূমিকা রাখতে পারে—এ কারণে মানুষের উপসর্গ ও চিকিৎসায় সাড়া ভিন্ন হতে পারে।
+Proton pump inhibitor (PPI) পাকস্থলীতে অ্যাসিড তৈরি কমায়। কিন্তু এটি lower oesophageal sphincter-কে যান্ত্রিকভাবে বন্ধ করে না এবং প্রতিটি reflux episode আটকায় না। তাই অ্যাসিডের সংস্পর্শ কমলেও কারও regurgitation বা অন্য উপসর্গ থাকতে পারে।
+উপসর্গ চলতে থাকলেই ডোজ বাড়াতে হবে বা ওষুধ কাজ করছে না—এমন সিদ্ধান্ত নেওয়া যায় না। চিকিৎসক রোগনির্ণয়, ওষুধ কীভাবে ও কখন খাওয়া হচ্ছে, অন্য সম্ভাব্য কারণ এবং আরও পরীক্ষা দরকার কি না তা মূল্যায়ন করতে পারেন। চিকিৎসকের পরামর্শ ছাড়া PPI-এর ডোজ বাড়াবেন, বন্ধ করবেন বা পরিবর্তন করবেন না।
 
 ### কখন ডাক্তার দেখাবেন: বিপদ-সংকেত
 
@@ -18115,8 +18134,15 @@ GERD — বারবার ফিরে আসা অবস্থা: রিফ
 - ধূমপান ছাড়ুন এবং অ্যালকোহল সীমিত করুন।
 - কোমরে ঢিলেঢালা পোশাক পরুন।
 - নিজের ট্রিগার চিনে নিন এবং সেগুলো কমান।
+- American College of Gastroenterology. Acid Reflux / GERD: Patient Resource.
 
 এই পরিবর্তনের পরেও উপসর্গ থাকলে ডাক্তার দেখান।
+
+### প্রতিটি রিফ্লাক্স কি অ্যাসিডযুক্ত?
+
+না। Reflux বলতে পাকস্থলীর উপাদান খাদ্যনালিতে উল্টো দিকে উঠে আসাকে বোঝায়। এই উপাদান acidic, weakly acidic অথবা non-acidic হতে পারে। GERD-এর ক্ষেত্রে শুধু অ্যাসিড নয়, অন্য উপাদানও ভূমিকা রাখতে পারে—এ কারণে মানুষের উপসর্গ ও চিকিৎসায় সাড়া ভিন্ন হতে পারে।
+Proton pump inhibitor (PPI) পাকস্থলীতে অ্যাসিড তৈরি কমায়। কিন্তু এটি lower oesophageal sphincter-কে যান্ত্রিকভাবে বন্ধ করে না এবং প্রতিটি reflux episode আটকায় না। তাই অ্যাসিডের সংস্পর্শ কমলেও কারও regurgitation বা অন্য উপসর্গ থাকতে পারে।
+উপসর্গ চলতে থাকলেই ডোজ বাড়াতে হবে বা ওষুধ কাজ করছে না—এমন সিদ্ধান্ত নেওয়া যায় না। চিকিৎসক রোগনির্ণয়, ওষুধ কীভাবে ও কখন খাওয়া হচ্ছে, অন্য সম্ভাব্য কারণ এবং আরও পরীক্ষা দরকার কি না তা মূল্যায়ন করতে পারেন। চিকিৎসকের পরামর্শ ছাড়া PPI-এর ডোজ বাড়াবেন, বন্ধ করবেন বা পরিবর্তন করবেন না।
 
 ### কখন ডাক্তার দেখাবেন: বিপদ-সংকেত
 
@@ -18382,8 +18408,15 @@ My habit checklist: tick the ones you already follow
 - Stop smoking and limit alcohol.
 - Wear loose clothing around the waist.
 - Notice your own triggers and limit them.
+- American College of Gastroenterology. Acid Reflux / GERD: Patient Resource.
 
 If symptoms continue despite these changes, see a doctor.
+
+### Is every reflux episode acidic?
+
+No. Reflux means that stomach contents move back into the oesophagus. The material may be acidic, weakly acidic or non-acidic. GERD can involve more than acid alone, which is one reason symptoms and treatment response vary between people.
+Proton pump inhibitors (PPIs) reduce the amount of acid the stomach produces. They do not physically close the lower oesophageal sphincter or prevent every episode of reflux. A person may therefore continue to experience regurgitation or other symptoms even when acid exposure has been reduced.
+Persistent symptoms do not automatically mean that the dose should be increased or that the medicine has failed. A clinician may review the diagnosis, how and when the medicine is taken, other causes of symptoms and whether further testing is appropriate. Do not increase, stop or change a PPI without medical advice.
 
 ### When to see a doctor: warning signs
 
@@ -18640,8 +18673,15 @@ My habit checklist: tick the ones you already follow
 - Stop smoking and limit alcohol.
 - Wear loose clothing around the waist.
 - Notice your own triggers and limit them.
+- American College of Gastroenterology. Acid Reflux / GERD: Patient Resource.
 
 If symptoms continue despite these changes, see a doctor.
+
+### Is every reflux episode acidic?
+
+No. Reflux means that stomach contents move back into the oesophagus. The material may be acidic, weakly acidic or non-acidic. GERD can involve more than acid alone, which is one reason symptoms and treatment response vary between people.
+Proton pump inhibitors (PPIs) reduce the amount of acid the stomach produces. They do not physically close the lower oesophageal sphincter or prevent every episode of reflux. A person may therefore continue to experience regurgitation or other symptoms even when acid exposure has been reduced.
+Persistent symptoms do not automatically mean that the dose should be increased or that the medicine has failed. A clinician may review the diagnosis, how and when the medicine is taken, other causes of symptoms and whether further testing is appropriate. Do not increase, stop or change a PPI without medical advice.
 
 ### When to see a doctor: warning signs
 
@@ -21029,6 +21069,12 @@ Summary: Generic name meaning in Bengali: জেনেরিক নাম কী
 
 Category: Pharmacology basics · 5 min readফার্মাকোলজির মৌলিক বিষয় · ৫ মিনিটে পড়ুন
 
+### Why can two brands with the same generic name look different?একই জেনেরিক নাম হলেও দুটি ব্র্যান্ড দেখতে আলাদা কেন?
+
+The generic name identifies the active ingredient, but it does not mean every pack will look identical. Different manufacturers may use different colours, shapes, packaging and inactive ingredients (excipients). These differences do not automatically mean that one product is weaker or stronger.জেনেরিক নাম সক্রিয় উপাদানকে চিহ্নিত করে, কিন্তু একই জেনেরিক নাম থাকলেই প্রতিটি প্যাক দেখতে একরকম হবে—এমন নয়। ভিন্ন প্রস্তুতকারকের পণ্যে রং, আকৃতি, প্যাকেজিং এবং নিষ্ক্রিয় উপাদান (excipient) আলাদা হতে পারে। এই পার্থক্য মানেই একটি ওষুধ দুর্বল বা বেশি শক্তিশালী—এমন নয়।
+Before using a different brand, check more than the generic name: confirm the active ingredient, strength, dosage form, route, and whether the product is immediate-release, delayed-release or modified-release. Combination products must have the same active ingredients and strengths. Excipients can matter for people with a known allergy or intolerance.অন্য ব্র্যান্ড ব্যবহারের আগে শুধু জেনেরিক নাম নয়, সক্রিয় উপাদান, strength, dosage form, ব্যবহারের পথ এবং ওষুধটি immediate-release, delayed-release নাকি modified-release—সব মিলিয়ে দেখুন। Combination product হলে সক্রিয় উপাদান ও strength-ও একই হতে হবে। পরিচিত allergy বা intolerance থাকলে excipient-এর পার্থক্য গুরুত্বপূর্ণ হতে পারে।
+Regulatory standards for generic medicines vary by country. In the United States, FDA-approved generics must meet standards for the same active ingredient, strength, dosage form, route and quality, and are expected to provide the same clinical benefit and risks as the reference product. In Bangladesh, check the product's DGDA registration and approved label. Do not switch a prescribed formulation or brand on your own; ask a pharmacist or prescriber when the product, release type or clinical situation needs closer review.জেনেরিক ওষুধের নিয়ন্ত্রক মান দেশভেদে ভিন্ন হতে পারে। যুক্তরাষ্ট্রে FDA-approved generic-কে reference product-এর মতো সক্রিয় উপাদান, strength, dosage form, route ও quality মান পূরণ করতে হয় এবং একই clinical benefit ও risk দেওয়ার প্রত্যাশা থাকে। বাংলাদেশে পণ্যের DGDA registration ও অনুমোদিত label যাচাই করুন। নিজে থেকে prescribed formulation বা brand পরিবর্তন করবেন না; পণ্য, release type বা রোগীর পরিস্থিতি অনুযায়ী বাড়তি যাচাই দরকার হলে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
+
 ### Quick answerসংক্ষিপ্ত উত্তর
 
 Quick answer: The generic name tells you the ingredient in the medicine. The brand name is the name of the product that a company sells.
@@ -21155,6 +21201,8 @@ There are three layers on a medicine label. Many people mix them up.
 - Generic name (ingredient): what the medicine contains. Example: rabeprazole.জেনেরিক নাম (উপাদান): ওষুধের ভেতরে কী আছে। উদাহরণ: র‍্যাবিপ্রাজোল।
 - Brand name (product): what the company calls it. Example: Finix.ব্র্যান্ড নাম (পণ্য): কোম্পানি ওষুধটিকে কী নামে ডাকে। উদাহরণ: ফিনিক্স।
 - Formulation / technology: how it is made or presented. MUPS stands for Multiple Unit Pellet System. MUPS describes a type of formulation; it is not a generic name.ফর্মুলেশন / প্রযুক্তি: কীভাবে তৈরি বা উপস্থাপন করা হয়। MUPS-এর পূর্ণরূপ Multiple Unit Pellet System। MUPS একটি ফর্মুলেশনের ধরন; এটি জেনেরিক নাম নয়।
+- Healthdirect Australia. What are generic medicines?.
+- U.S. Food and Drug Administration. Generic Drug Facts.
 
 Simple example with tea: tea leaves = ingredient; the brand on the packet = brand name; loose leaf or tea bag = formulation.
 চায়ের উদাহরণ: চা পাতা = উপাদান; প্যাকেটের ব্র্যান্ড = ব্র্যান্ড নাম; খোলা চা না টি-ব্যাগ = ফর্মুলেশন।
@@ -21353,6 +21401,12 @@ Summary: Generic name meaning in Bengali: জেনেরিক নাম কী
 
 Category: Pharmacology basics · 5 min readফার্মাকোলজির মৌলিক বিষয় · ৫ মিনিটে পড়ুন
 
+### Why can two brands with the same generic name look different?একই জেনেরিক নাম হলেও দুটি ব্র্যান্ড দেখতে আলাদা কেন?
+
+The generic name identifies the active ingredient, but it does not mean every pack will look identical. Different manufacturers may use different colours, shapes, packaging and inactive ingredients (excipients). These differences do not automatically mean that one product is weaker or stronger.জেনেরিক নাম সক্রিয় উপাদানকে চিহ্নিত করে, কিন্তু একই জেনেরিক নাম থাকলেই প্রতিটি প্যাক দেখতে একরকম হবে—এমন নয়। ভিন্ন প্রস্তুতকারকের পণ্যে রং, আকৃতি, প্যাকেজিং এবং নিষ্ক্রিয় উপাদান (excipient) আলাদা হতে পারে। এই পার্থক্য মানেই একটি ওষুধ দুর্বল বা বেশি শক্তিশালী—এমন নয়।
+Before using a different brand, check more than the generic name: confirm the active ingredient, strength, dosage form, route, and whether the product is immediate-release, delayed-release or modified-release. Combination products must have the same active ingredients and strengths. Excipients can matter for people with a known allergy or intolerance.অন্য ব্র্যান্ড ব্যবহারের আগে শুধু জেনেরিক নাম নয়, সক্রিয় উপাদান, strength, dosage form, ব্যবহারের পথ এবং ওষুধটি immediate-release, delayed-release নাকি modified-release—সব মিলিয়ে দেখুন। Combination product হলে সক্রিয় উপাদান ও strength-ও একই হতে হবে। পরিচিত allergy বা intolerance থাকলে excipient-এর পার্থক্য গুরুত্বপূর্ণ হতে পারে।
+Regulatory standards for generic medicines vary by country. In the United States, FDA-approved generics must meet standards for the same active ingredient, strength, dosage form, route and quality, and are expected to provide the same clinical benefit and risks as the reference product. In Bangladesh, check the product's DGDA registration and approved label. Do not switch a prescribed formulation or brand on your own; ask a pharmacist or prescriber when the product, release type or clinical situation needs closer review.জেনেরিক ওষুধের নিয়ন্ত্রক মান দেশভেদে ভিন্ন হতে পারে। যুক্তরাষ্ট্রে FDA-approved generic-কে reference product-এর মতো সক্রিয় উপাদান, strength, dosage form, route ও quality মান পূরণ করতে হয় এবং একই clinical benefit ও risk দেওয়ার প্রত্যাশা থাকে। বাংলাদেশে পণ্যের DGDA registration ও অনুমোদিত label যাচাই করুন। নিজে থেকে prescribed formulation বা brand পরিবর্তন করবেন না; পণ্য, release type বা রোগীর পরিস্থিতি অনুযায়ী বাড়তি যাচাই দরকার হলে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
+
 ### Quick answerসংক্ষিপ্ত উত্তর
 
 Quick answer: The generic name tells you the ingredient in the medicine. The brand name is the name of the product that a company sells.
@@ -21479,6 +21533,8 @@ There are three layers on a medicine label. Many people mix them up.
 - Generic name (ingredient): what the medicine contains. Example: rabeprazole.জেনেরিক নাম (উপাদান): ওষুধের ভেতরে কী আছে। উদাহরণ: র‍্যাবিপ্রাজোল।
 - Brand name (product): what the company calls it. Example: Finix.ব্র্যান্ড নাম (পণ্য): কোম্পানি ওষুধটিকে কী নামে ডাকে। উদাহরণ: ফিনিক্স।
 - Formulation / technology: how it is made or presented. MUPS stands for Multiple Unit Pellet System. MUPS describes a type of formulation; it is not a generic name.ফর্মুলেশন / প্রযুক্তি: কীভাবে তৈরি বা উপস্থাপন করা হয়। MUPS-এর পূর্ণরূপ Multiple Unit Pellet System। MUPS একটি ফর্মুলেশনের ধরন; এটি জেনেরিক নাম নয়।
+- Healthdirect Australia. What are generic medicines?.
+- U.S. Food and Drug Administration. Generic Drug Facts.
 
 Simple example with tea: tea leaves = ingredient; the brand on the packet = brand name; loose leaf or tea bag = formulation.
 চায়ের উদাহরণ: চা পাতা = উপাদান; প্যাকেটের ব্র্যান্ড = ব্র্যান্ড নাম; খোলা চা না টি-ব্যাগ = ফর্মুলেশন।
@@ -21677,6 +21733,12 @@ Summary: Generic name vs brand name of medicine: find the active ingredient, why
 
 Category: Pharmacology basics · 5 min readফার্মাকোলজির মৌলিক বিষয় · ৫ মিনিটে পড়ুন
 
+### Why can two brands with the same generic name look different?একই জেনেরিক নাম হলেও দুটি ব্র্যান্ড দেখতে আলাদা কেন?
+
+The generic name identifies the active ingredient, but it does not mean every pack will look identical. Different manufacturers may use different colours, shapes, packaging and inactive ingredients (excipients). These differences do not automatically mean that one product is weaker or stronger.জেনেরিক নাম সক্রিয় উপাদানকে চিহ্নিত করে, কিন্তু একই জেনেরিক নাম থাকলেই প্রতিটি প্যাক দেখতে একরকম হবে—এমন নয়। ভিন্ন প্রস্তুতকারকের পণ্যে রং, আকৃতি, প্যাকেজিং এবং নিষ্ক্রিয় উপাদান (excipient) আলাদা হতে পারে। এই পার্থক্য মানেই একটি ওষুধ দুর্বল বা বেশি শক্তিশালী—এমন নয়।
+Before using a different brand, check more than the generic name: confirm the active ingredient, strength, dosage form, route, and whether the product is immediate-release, delayed-release or modified-release. Combination products must have the same active ingredients and strengths. Excipients can matter for people with a known allergy or intolerance.অন্য ব্র্যান্ড ব্যবহারের আগে শুধু জেনেরিক নাম নয়, সক্রিয় উপাদান, strength, dosage form, ব্যবহারের পথ এবং ওষুধটি immediate-release, delayed-release নাকি modified-release—সব মিলিয়ে দেখুন। Combination product হলে সক্রিয় উপাদান ও strength-ও একই হতে হবে। পরিচিত allergy বা intolerance থাকলে excipient-এর পার্থক্য গুরুত্বপূর্ণ হতে পারে।
+Regulatory standards for generic medicines vary by country. In the United States, FDA-approved generics must meet standards for the same active ingredient, strength, dosage form, route and quality, and are expected to provide the same clinical benefit and risks as the reference product. In Bangladesh, check the product's DGDA registration and approved label. Do not switch a prescribed formulation or brand on your own; ask a pharmacist or prescriber when the product, release type or clinical situation needs closer review.জেনেরিক ওষুধের নিয়ন্ত্রক মান দেশভেদে ভিন্ন হতে পারে। যুক্তরাষ্ট্রে FDA-approved generic-কে reference product-এর মতো সক্রিয় উপাদান, strength, dosage form, route ও quality মান পূরণ করতে হয় এবং একই clinical benefit ও risk দেওয়ার প্রত্যাশা থাকে। বাংলাদেশে পণ্যের DGDA registration ও অনুমোদিত label যাচাই করুন। নিজে থেকে prescribed formulation বা brand পরিবর্তন করবেন না; পণ্য, release type বা রোগীর পরিস্থিতি অনুযায়ী বাড়তি যাচাই দরকার হলে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
+
 ### What is the difference between generic name and brand name?জেনেরিক নাম ও ব্র্যান্ড নামের পার্থক্য কী?
 
 Quick answer: The generic name tells you the ingredient in the medicine. The brand name is the name of the product that a company sells.
@@ -21809,6 +21871,8 @@ There are three layers on a medicine label. Many people mix them up.
 - Generic name (ingredient): what the medicine contains. Example: rabeprazole.জেনেরিক নাম (উপাদান): ওষুধের ভেতরে কী আছে। উদাহরণ: র‍্যাবিপ্রাজোল।
 - Brand name (product): what the company calls it. Example: Finix.ব্র্যান্ড নাম (পণ্য): কোম্পানি ওষুধটিকে কী নামে ডাকে। উদাহরণ: ফিনিক্স।
 - Formulation / technology: how it is made or presented. MUPS stands for Multiple Unit Pellet System. MUPS describes a type of formulation; it is not a generic name.ফর্মুলেশন / প্রযুক্তি: কীভাবে তৈরি বা উপস্থাপন করা হয়। MUPS-এর পূর্ণরূপ Multiple Unit Pellet System। MUPS একটি ফর্মুলেশনের ধরন; এটি জেনেরিক নাম নয়।
+- Healthdirect Australia. What are generic medicines?.
+- U.S. Food and Drug Administration. Generic Drug Facts.
 
 Simple example with tea: tea leaves = ingredient; the brand on the packet = brand name; loose leaf or tea bag = formulation.
 চায়ের উদাহরণ: চা পাতা = উপাদান; প্যাকেটের ব্র্যান্ড = ব্র্যান্ড নাম; খোলা চা না টি-ব্যাগ = ফর্মুলেশন।
@@ -22000,6 +22064,12 @@ Summary: Generic name vs brand name of medicine: find the active ingredient, why
 
 Category: Pharmacology basics · 5 min readফার্মাকোলজির মৌলিক বিষয় · ৫ মিনিটে পড়ুন
 
+### Why can two brands with the same generic name look different?একই জেনেরিক নাম হলেও দুটি ব্র্যান্ড দেখতে আলাদা কেন?
+
+The generic name identifies the active ingredient, but it does not mean every pack will look identical. Different manufacturers may use different colours, shapes, packaging and inactive ingredients (excipients). These differences do not automatically mean that one product is weaker or stronger.জেনেরিক নাম সক্রিয় উপাদানকে চিহ্নিত করে, কিন্তু একই জেনেরিক নাম থাকলেই প্রতিটি প্যাক দেখতে একরকম হবে—এমন নয়। ভিন্ন প্রস্তুতকারকের পণ্যে রং, আকৃতি, প্যাকেজিং এবং নিষ্ক্রিয় উপাদান (excipient) আলাদা হতে পারে। এই পার্থক্য মানেই একটি ওষুধ দুর্বল বা বেশি শক্তিশালী—এমন নয়।
+Before using a different brand, check more than the generic name: confirm the active ingredient, strength, dosage form, route, and whether the product is immediate-release, delayed-release or modified-release. Combination products must have the same active ingredients and strengths. Excipients can matter for people with a known allergy or intolerance.অন্য ব্র্যান্ড ব্যবহারের আগে শুধু জেনেরিক নাম নয়, সক্রিয় উপাদান, strength, dosage form, ব্যবহারের পথ এবং ওষুধটি immediate-release, delayed-release নাকি modified-release—সব মিলিয়ে দেখুন। Combination product হলে সক্রিয় উপাদান ও strength-ও একই হতে হবে। পরিচিত allergy বা intolerance থাকলে excipient-এর পার্থক্য গুরুত্বপূর্ণ হতে পারে।
+Regulatory standards for generic medicines vary by country. In the United States, FDA-approved generics must meet standards for the same active ingredient, strength, dosage form, route and quality, and are expected to provide the same clinical benefit and risks as the reference product. In Bangladesh, check the product's DGDA registration and approved label. Do not switch a prescribed formulation or brand on your own; ask a pharmacist or prescriber when the product, release type or clinical situation needs closer review.জেনেরিক ওষুধের নিয়ন্ত্রক মান দেশভেদে ভিন্ন হতে পারে। যুক্তরাষ্ট্রে FDA-approved generic-কে reference product-এর মতো সক্রিয় উপাদান, strength, dosage form, route ও quality মান পূরণ করতে হয় এবং একই clinical benefit ও risk দেওয়ার প্রত্যাশা থাকে। বাংলাদেশে পণ্যের DGDA registration ও অনুমোদিত label যাচাই করুন। নিজে থেকে prescribed formulation বা brand পরিবর্তন করবেন না; পণ্য, release type বা রোগীর পরিস্থিতি অনুযায়ী বাড়তি যাচাই দরকার হলে ফার্মাসিস্ট বা চিকিৎসকের পরামর্শ নিন।
+
 ### What is the difference between generic name and brand name?জেনেরিক নাম ও ব্র্যান্ড নামের পার্থক্য কী?
 
 Quick answer: The generic name tells you the ingredient in the medicine. The brand name is the name of the product that a company sells.
@@ -22132,6 +22202,8 @@ There are three layers on a medicine label. Many people mix them up.
 - Generic name (ingredient): what the medicine contains. Example: rabeprazole.জেনেরিক নাম (উপাদান): ওষুধের ভেতরে কী আছে। উদাহরণ: র‍্যাবিপ্রাজোল।
 - Brand name (product): what the company calls it. Example: Finix.ব্র্যান্ড নাম (পণ্য): কোম্পানি ওষুধটিকে কী নামে ডাকে। উদাহরণ: ফিনিক্স।
 - Formulation / technology: how it is made or presented. MUPS stands for Multiple Unit Pellet System. MUPS describes a type of formulation; it is not a generic name.ফর্মুলেশন / প্রযুক্তি: কীভাবে তৈরি বা উপস্থাপন করা হয়। MUPS-এর পূর্ণরূপ Multiple Unit Pellet System। MUPS একটি ফর্মুলেশনের ধরন; এটি জেনেরিক নাম নয়।
+- Healthdirect Australia. What are generic medicines?.
+- U.S. Food and Drug Administration. Generic Drug Facts.
 
 Simple example with tea: tea leaves = ingredient; the brand on the packet = brand name; loose leaf or tea bag = formulation.
 চায়ের উদাহরণ: চা পাতা = উপাদান; প্যাকেটের ব্র্যান্ড = ব্র্যান্ড নাম; খোলা চা না টি-ব্যাগ = ফর্মুলেশন।
@@ -22408,6 +22480,12 @@ MFGEXP
 
 সংক্ষিপ্ত উত্তর: না। মেয়াদ শেষ হলে ওষুধটি আর লেবেলে নির্ধারিত শেলফ লাইফের মধ্যে থাকে না। এর শক্তি বা গুণমান কমে যেতে পারে; শুধু দেখে বা গন্ধ শুঁকে তা নির্ভরযোগ্যভাবে বোঝা যায় না। পুরোনো তরল ওষুধ, চোখের ড্রপ, ইনজেকশন ও গুরুতর রোগের ওষুধে বাড়তি ঝুঁকি থাকতে পারে।
 নিরাপদে ফেলার উপায় ফার্মেসিতে জিজ্ঞেস করুন এবং ফেলে দেওয়ার আগে শিশুদের নাগালের বাইরে রাখুন।
+
+### প্যাক খোলার পর বা ওষুধ তৈরি করার পর ব্যবহারের সময়সীমা কেন বদলায়?
+
+প্যাকে ছাপানো প্রস্তুতকারকের expiry date সাধারণত না-খোলা পণ্যের জন্য প্রযোজ্য, যদি সেটি label-এ উল্লেখিত পরিবেশে সংরক্ষণ করা হয়। কিছু ওষুধের ক্ষেত্রে বোতল খোলা, গুঁড়া ও পানির মিশ্রণে ওষুধ তৈরি (reconstitution), dilute করা বা প্রথমবার ব্যবহারের পর আলাদা ও আরও কম in-use period থাকে।
+এই সময়সীমা ওষুধভেদে আলাদা। চোখের ড্রপ, reconstituted antibiotic suspension, insulin, multi-dose container এবং অন্য কিছু পণ্যে এটি প্রযোজ্য হতে পারে; তবে সব ওষুধের জন্য একই সময় ধরে নেওয়া যাবে না। প্যাকের leaflet বা ফার্মাসিস্টের দেওয়া নির্দেশনা অনুসরণ করুন। নির্দেশনা থাকলে খোলার বা reconstitution-এর তারিখ প্যাকে লিখে রাখুন এবং discard date হিসাব করুন।
+প্রযোজ্য সময়সীমার মধ্যে ওষুধ ব্যবহার করুন—প্রস্তুতকারকের expiry date এবং তার চেয়ে কম কোনো in-use limit থাকলে সেটিও। বোতল খোলার পরও ছাপানো expiry date পর্যন্ত ব্যবহার করা যাবে—এমন ধরে নেবেন না। label পরিষ্কার না হলে ব্যবহারের আগে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
 ### ঘরে ওষুধ কীভাবে রাখবেন: ৫টি নিয়ম
 
@@ -22647,6 +22725,12 @@ MFGEXP
 
 সংক্ষিপ্ত উত্তর: না। মেয়াদ শেষ হলে ওষুধটি আর লেবেলে নির্ধারিত শেলফ লাইফের মধ্যে থাকে না। এর শক্তি বা গুণমান কমে যেতে পারে; শুধু দেখে বা গন্ধ শুঁকে তা নির্ভরযোগ্যভাবে বোঝা যায় না। পুরোনো তরল ওষুধ, চোখের ড্রপ, ইনজেকশন ও গুরুতর রোগের ওষুধে বাড়তি ঝুঁকি থাকতে পারে।
 নিরাপদে ফেলার উপায় ফার্মেসিতে জিজ্ঞেস করুন এবং ফেলে দেওয়ার আগে শিশুদের নাগালের বাইরে রাখুন।
+
+### প্যাক খোলার পর বা ওষুধ তৈরি করার পর ব্যবহারের সময়সীমা কেন বদলায়?
+
+প্যাকে ছাপানো প্রস্তুতকারকের expiry date সাধারণত না-খোলা পণ্যের জন্য প্রযোজ্য, যদি সেটি label-এ উল্লেখিত পরিবেশে সংরক্ষণ করা হয়। কিছু ওষুধের ক্ষেত্রে বোতল খোলা, গুঁড়া ও পানির মিশ্রণে ওষুধ তৈরি (reconstitution), dilute করা বা প্রথমবার ব্যবহারের পর আলাদা ও আরও কম in-use period থাকে।
+এই সময়সীমা ওষুধভেদে আলাদা। চোখের ড্রপ, reconstituted antibiotic suspension, insulin, multi-dose container এবং অন্য কিছু পণ্যে এটি প্রযোজ্য হতে পারে; তবে সব ওষুধের জন্য একই সময় ধরে নেওয়া যাবে না। প্যাকের leaflet বা ফার্মাসিস্টের দেওয়া নির্দেশনা অনুসরণ করুন। নির্দেশনা থাকলে খোলার বা reconstitution-এর তারিখ প্যাকে লিখে রাখুন এবং discard date হিসাব করুন।
+প্রযোজ্য সময়সীমার মধ্যে ওষুধ ব্যবহার করুন—প্রস্তুতকারকের expiry date এবং তার চেয়ে কম কোনো in-use limit থাকলে সেটিও। বোতল খোলার পরও ছাপানো expiry date পর্যন্ত ব্যবহার করা যাবে—এমন ধরে নেবেন না। label পরিষ্কার না হলে ব্যবহারের আগে ফার্মাসিস্টকে জিজ্ঞেস করুন।
 
 ### ঘরে ওষুধ কীভাবে রাখবেন: ৫টি নিয়ম
 
@@ -22886,6 +22970,12 @@ Whichever comes first
 
 Short answer: no. After its expiry date, a medicine is outside its labelled shelf life. It may have lost strength or changed in quality, and you cannot reliably tell by looking or smelling. Old liquids, eye drops, injections and medicines for serious conditions can carry extra risk.
 Ask your pharmacy how to dispose of expired medicine safely, and keep it out of children's reach until it is gone.
+
+### Expiry date vs in-use period: what changes after opening?
+
+The printed manufacturer expiry date generally applies to the unopened product stored under the conditions stated on its label. Some medicines have a shorter in-use period after the container is opened, the product is reconstituted or diluted, or it is first prepared for use.
+This shorter period is product-specific. It may apply to eye drops, reconstituted antibiotic suspensions, insulin, multi-dose containers and other products, but the allowed time is not the same for every medicine. Follow the exact package leaflet or pharmacist's label. If instructed, write the opening or reconstitution date on the pack and calculate the discard date.
+Use the medicine only within the applicable limit: the manufacturer's expiry date and any shorter in-use limit. Do not assume that an opened bottle remains suitable until the printed expiry date. If the label is unclear, ask a pharmacist before using it.
 
 ### How to store medicine at home: 5 rules
 
@@ -23116,6 +23206,12 @@ Whichever comes first
 
 Short answer: no. After its expiry date, a medicine is outside its labelled shelf life. It may have lost strength or changed in quality, and you cannot reliably tell by looking or smelling. Old liquids, eye drops, injections and medicines for serious conditions can carry extra risk.
 Ask your pharmacy how to dispose of expired medicine safely, and keep it out of children's reach until it is gone.
+
+### Expiry date vs in-use period: what changes after opening?
+
+The printed manufacturer expiry date generally applies to the unopened product stored under the conditions stated on its label. Some medicines have a shorter in-use period after the container is opened, the product is reconstituted or diluted, or it is first prepared for use.
+This shorter period is product-specific. It may apply to eye drops, reconstituted antibiotic suspensions, insulin, multi-dose containers and other products, but the allowed time is not the same for every medicine. Follow the exact package leaflet or pharmacist's label. If instructed, write the opening or reconstitution date on the pack and calculate the discard date.
+Use the medicine only within the applicable limit: the manufacturer's expiry date and any shorter in-use limit. Do not assume that an opened bottle remains suitable until the printed expiry date. If the label is unclear, ask a pharmacist before using it.
 
 ### How to store medicine at home: 5 rules
 
