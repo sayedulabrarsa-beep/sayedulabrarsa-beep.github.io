@@ -35,7 +35,9 @@ def run(S,ART,page,adir,bn,TOK):
                 sn=st.replace('-cover','')+'-social.jpg'; nn=sn if l=='en' else bn(sn)
                 d=adir(a,fn).relative_to(R).as_posix()
                 t=re.sub(r'((?:og|twitter):image"\s+content=")[^"]*'+re.escape(fn)+r'[^"]*"',lambda m:m.group(1)+'https://sayedulabrar.site/'+d+'/'+nn+'?v='+TOK+'"',t)
-            t=sub_name(t,old,new,TOK); t=set_alt(t,new,alt,size)
+            t=sub_name(t,old,new,TOK)
+            if '/'+new in t: t=sub_name(t,new,new,TOK)
+            t=set_alt(t,new,alt,size)
             if kind=='cover':
                 names=set()
                 for f in related(a,fn if ext!='.svg' else fn):

@@ -4,7 +4,7 @@ Sources: /home/claude/pics_all (sorted, 1-based index). Run from repo root:  pyt
 import base64, json, os, pathlib, re, sys
 from PIL import Image
 R=pathlib.Path('.').resolve(); FD=R/'_src/stability_images/fonts/'; SRC=pathlib.Path('/home/claude/pics_all')
-PICS=sorted(os.listdir(SRC)); TOK='pic3'
+PICS=sorted(os.listdir(SRC)); TOK='pic4'
 ART={'EBM':('blog','evidence-based-medicine-guide','blog/evidence-based-medicine'),'SRMA':('blog','systematic-review-vs-meta-analysis','blog/systematic-review-meta-analysis'),
 'ENT':('blog','immediate-sustained-enteric-coated-medicines','blog/release-designs'),'DOS':('blog','different-types-of-medicine-dosage-forms','blog/dosage-forms'),
 'GLU':('blog','glucosamine-alzheimers-nature-metabolism-study','blog/glucosamine'),'SQ':('blog','square-pharmaceuticals-company-profile-bangladesh','blog/square-profile'),
@@ -97,20 +97,33 @@ CSS=f"""@font-face{{font-family:S;font-weight:800;src:url('{U('sora-latin-800-no
 @font-face{{font-family:B;font-weight:800;unicode-range:U+0000-00FF;src:url('{U('noto-serif-bengali-latin-700-normal.woff2')}')}}
 @font-face{{font-family:B;font-weight:700;unicode-range:U+0000-00FF;src:url('{U('noto-serif-bengali-latin-700-normal.woff2')}')}}
 *{{margin:0;box-sizing:border-box}}body{{position:relative;overflow:hidden;font-family:S,B}}body.bn{{font-family:B,S}}
-.ph{{position:absolute;object-fit:cover;left:0;top:0;width:100%;height:100%}}
-.w{{position:absolute;left:0;right:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.28em}}
-.t{{display:inline-block;max-width:92%;background:#17434a;color:#fff;font-weight:800;line-height:1.2;border-radius:.4em;padding:.18em .65em .24em;box-shadow:0 8px 22px rgba(23,67,74,.3);border-bottom:.09em solid #ffd166}}.bn .t{{line-height:1.32}}
-.p{{display:inline-block;max-width:90%;background:#e98250;color:#fff;font-weight:700;line-height:1.25;border-radius:999px;padding:.2em .9em .26em;box-shadow:0 5px 14px rgba(0,0,0,.18)}}"""
+.bg{{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:blur(26px) saturate(1.15)}}
+.ov{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,241,227,.94) 0,rgba(251,241,227,.86) 20%,rgba(251,241,227,.62) 100%)}}
+.hd{{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
+.k{{display:flex;align-items:center;gap:.9em;color:#e98250;font-weight:700;letter-spacing:.3em;text-transform:uppercase;line-height:1.2}}.k:before,.k:after{{content:"";width:2.4em;height:2px;background:linear-gradient(90deg,transparent,#e98250)}}.k:after{{transform:scaleX(-1)}}.bn .k{{letter-spacing:.12em}}
+.t{{color:#17434a;font-weight:800;line-height:1.18;white-space:nowrap;margin-top:.12em}}.bn .t{{line-height:1.3}}
+.s{{color:#2c6670;font-weight:700;line-height:1.3;white-space:nowrap;position:relative;padding-top:.5em}}.s:before{{content:"";position:absolute;left:50%;top:0;width:3.2em;height:.2em;margin-left:-1.6em;border-radius:9px;background:linear-gradient(90deg,#ffd166,#e98250)}}
+.pic{{position:absolute;object-fit:cover;border-radius:18px;border:5px solid #fff;box-shadow:0 14px 34px rgba(23,67,74,.32)}}"""
 def data(p): return 'data:image/png;base64,'+base64.b64encode(pathlib.Path(p).read_bytes()).decode()
-def credit(im,lang):
-    W=im.width; pl=Image.open(f'/tmp/pill_{lang}.png').convert('RGBA'); s=W/1600*0.8
-    pl=pl.resize((max(1,int(pl.width*s)),max(1,int(pl.height*s))),Image.LANCZOS); m=max(6,int(W*0.0135))
-    im=im.convert('RGBA'); im.alpha_composite(pl,(im.width-pl.width-m,im.height-pl.height-m)); return im.convert('RGB')
-def render(pg,pic,W,H,lang,title,pill):
-    fs=W*0.0375; top=H*0.035
-    html=f"<!doctype html><meta charset=utf-8><style>{CSS}body{{width:{W}px;height:{H}px}}</style><body class={lang}><img class=ph src=\"{data(SRC/PICS[pic-1])}\"><div class=w style='top:{top}px;font-size:{fs}px'><div class=t>{title}</div><div class=p style='font-size:{fs*.56}px'>{pill}</div></div>"
-    pg.set_viewport_size({'width':W,'height':H}); pg.set_content(html); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(250)
-    pg.screenshot(path='/tmp/bt.png'); return credit(Image.open('/tmp/bt.png').convert('RGB'),lang)
+def credit(im,lang,xr,yc,h):
+    pl=Image.open(f'/tmp/pill_{lang}.png').convert('RGBA'); k=h/pl.height
+    pl=pl.resize((max(1,int(pl.width*k)),max(1,int(pl.height*k))),Image.LANCZOS)
+    im=im.convert('RGBA'); im.alpha_composite(pl,(int(xr-pl.width),int(yc-pl.height/2))); return im.convert('RGB')
+def render(pg,pic,W,H,lang,title,pill,kick):
+    f=SRC/PICS[pic-1]; iw,ih=Image.open(f).size; ratio=iw/ih
+    band=H*0.17; mar=H*0.06; ph=H-band-mar; pw=ph*ratio
+    if pw>W*0.95: pw=W*0.95; ph=pw/ratio
+    x=(W-pw)/2; y=band+(H-band-mar-ph)/2
+    ks=band*.14; ts=band*.33; ss=band*.165; d=data(f)
+    html=(f"<!doctype html><meta charset=utf-8><style>{CSS}body{{width:{W}px;height:{H}px;background:#fbf1e3}}</style><body class={lang}>"
+      f"<img class=bg src=\"{d}\"><div class=ov></div>"
+      f"<div class=hd style='height:{band}px'><div class=k style='font-size:{ks}px'>{kick}</div><div class=t id=t style='font-size:{ts}px'>{title}</div><div class=s id=s style='font-size:{ss}px'>{pill}</div></div>"
+      f"<img class=pic src=\"{d}\" style='left:{x}px;top:{y}px;width:{pw}px;height:{ph}px;border-width:{max(2,H*.0055)}px;border-radius:{H*.02}px'>")
+    pg.set_viewport_size({'width':W,'height':H}); pg.set_content(html); pg.evaluate('document.fonts.ready')
+    pg.evaluate("""(w)=>{for(const id of ['t','s']){const e=document.getElementById(id);let f=parseFloat(e.style.fontSize)||parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>w*0.9&&f>10){f-=1;e.style.fontSize=f+'px'}}}""",W)
+    pg.wait_for_timeout(200)
+    pg.screenshot(path='/tmp/bt.png'); im=Image.open('/tmp/bt.png').convert('RGB')
+    h=mar*0.72; return credit(im,lang,x+pw,y+ph+mar*0.5 if y+ph+mar*0.5<H-h/2 else H-h/2-2,h)
 def save(im,path):
     path=str(path)
     if path.endswith('.jpg'): im.save(path,'JPEG',quality=90,optimize=True)
@@ -167,7 +180,8 @@ def do_render():
                 elif f.exists(): W,H=Image.open(f).size
                 else: W,H=1600,900
                 if ext=='.svg': W,H=(1200,630) if f.suffix=='.jpg' else (1600,900)
-                im=render(pg,pic,W,H,lang,te if lang=='en' else tb,pe if lang=='en' else pb)
+                kk={'blog':('PHARMA BLOG','ফার্মা ব্লগ'),'health-tips':('HEALTH TIPS','স্বাস্থ্য টিপস')}[ART[a][0]]
+                im=render(pg,pic,W,H,lang,te if lang=='en' else tb,pe if lang=='en' else pb,kk[0] if lang=='en' else kk[1])
                 save(im,f)
             print(a,fn,len(targets),flush=True)
         b.close()
