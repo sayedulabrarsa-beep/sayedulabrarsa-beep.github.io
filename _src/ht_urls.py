@@ -27,14 +27,29 @@ def is_stub(p):
     return p.exists() and MARK in p.read_text(encoding="utf-8")[:400]
 
 
+def target_snippet(page):
+    """Title and meta description of the real article, so the old /blog/ URL that Google still lists
+    shows the real search snippet instead of a blank 'Moved' title."""
+    f = R / "health-tips" / page / "index.html"
+    if not f.exists():
+        return None, None
+    h = f.read_text(encoding="utf-8")
+    t = re.search(r"<title>(.*?)</title>", h, re.S)
+    d = re.search(r'<meta name="description" content="(.*?)"', h, re.S)
+    return (t.group(1).strip() if t else None), (d.group(1).strip() if d else None)
+
+
 def stub(page):
     new = f"/health-tips/{page}/"
     bn = page.endswith("-bangla")
+    t, d = target_snippet(page)
+    title = t or ('নতুন ঠিকানায় সরানো হয়েছে' if bn else 'Moved to Health Tips')
+    desc = f'<meta name="description" content="{d}">\n' if d else ""
     return f"""<!DOCTYPE html>
 {MARK}
 <html lang="{'bn' if bn else 'en'}"><head><meta charset="utf-8">
-<title>{'নতুন ঠিকানায় সরানো হয়েছে' if bn else 'Moved to Health Tips'}</title>
-<link rel="canonical" href="{SITE}{new}">
+<title>{title}</title>
+{desc}<link rel="canonical" href="{SITE}{new}">
 <meta http-equiv="refresh" content="0; url={new}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>location.replace("{new}"+location.search+location.hash);</script>
