@@ -24004,6 +24004,17 @@ API-এর গুণগত মান প্রস্তুত ওষুধের
 বাংলাদেশে প্রস্তুত ওষুধ উৎপাদনের একটি প্রতিষ্ঠিত শিল্প রয়েছে। পাশাপাশি দেশে API উৎপাদন সক্ষমতা বাড়ানোর উদ্যোগ ও বিনিয়োগের বিষয়ও আলোচিত হয়েছে। এ বিষয়ে বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ (BIDA) এবং ঔষধ প্রশাসন অধিদপ্তরের (DGDA) সরকারি তথ্য দেখা যেতে পারে। তবে বাংলাদেশে ব্যবহৃত প্রতিটি ওষুধের API দেশেই উৎপাদিত হয়—এমন ধারণা করা ঠিক নয়। উপাদানের উৎস ও সরবরাহব্যবস্থা ওষুধ এবং প্রস্তুতকারকভেদে ভিন্ন হতে পারে।
 DGDA বাংলাদেশের জাতীয় ঔষধ নিয়ন্ত্রক কর্তৃপক্ষ। বর্তমান নিয়ন্ত্রক শর্ত জানতে সাধারণ ব্যাখ্যার ওপর নির্ভর না করে DGDA-এর প্রকাশনা ও প্রযোজ্য আইন দেখা উচিত।
 
+### Impurity control: কী পরীক্ষা করা হয় এবং কেন?
+
+API-এর মান যাচাই শুধু identity ও assay বা strength পরীক্ষায় শেষ হয় না। এর impurity profile-ও উপযুক্ত ও validated analytical method এবং যৌক্তিক acceptance limit দিয়ে মূল্যায়ন করা হয়। Synthesis, isolation, purification, storage অথবা উৎপাদন-উপকরণের সংস্পর্শ থেকে impurity তৈরি বা প্রবেশ করতে পারে।
+বিভিন্ন ধরনের impurity-এর জন্য আলাদা নিয়ন্ত্রণব্যবস্থা রয়েছে:
+- Organic impurities: starting materials, intermediates, by-products এবং degradation products। নতুন drug substance-এর impurity নিয়ে ICH Q3A নির্দেশনা দেয়; কোন ক্ষেত্রে কীভাবে প্রযোজ্য হবে তা substance ও development context-এর ওপর নির্ভর করে।
+- Residual solvents: উৎপাদনে ব্যবহৃত solvent-এর কিছু অংশ প্রক্রিয়ার পর থেকে যেতে পারে। ICH Q3C সংশ্লিষ্ট solvent-এর জন্য risk-based framework ও permitted daily exposure নির্ধারণে সহায়তা করে।
+- Elemental impurities: catalyst, raw material, পানি বা equipment থেকে কিছু element প্রবেশ করতে পারে। Drug product-এ এগুলো নিয়ন্ত্রণে ICH Q3D risk-based approach দেয়।
+- Mutagenic impurities: DNA-তে প্রতিক্রিয়া করতে পারে এমন নির্দিষ্ট impurity-এর জন্য ICH M7 অনুযায়ী বিশেষ মূল্যায়ন ও নিয়ন্ত্রণ প্রয়োজন হতে পারে।
+কোনো manufacturing process, API-এর chemical structure, raw material বা storage condition থেকে ঝুঁকির যুক্তিসঙ্গত কারণ থাকলে nitrosamine বিশেষভাবে বিবেচনা করতে হয়। FDA guidance অনুযায়ী risk assessment এবং প্রয়োজন হলে উপযুক্ত পদ্ধতিতে confirmatory testing ও control strategy দরকার। এর অর্থ এই নয় যে প্রতিটি API-তে nitrosamine থাকে; পরীক্ষা ও নিয়ন্ত্রণের প্রয়োজন documented risk assessment এবং প্রযোজ্য নিয়মের ওপর নির্ভর করে।
+Quality team-এর ব্যবহারিক কাজের ধাপ হলো: process বোঝা, সম্ভাব্য impurity source শনাক্ত করা, risk assessment করা, উপযুক্ত analytical method নির্বাচন করা, যুক্তিসঙ্গত specification নির্ধারণ করা এবং out-of-specification ফল তদন্ত করা। Certificate of Analysis গুরুত্বপূর্ণ প্রমাণ, তবে এটি supplier qualification, process understanding বা চলমান quality oversight-এর বিকল্প নয়।
+
 ### মূল কথা
 
 - API অর্থ Active Pharmaceutical Ingredient—ওষুধের সক্রিয় উপাদান।
@@ -24047,6 +24058,8 @@ DGDA বাংলাদেশের জাতীয় ঔষধ নিয়ন
 - FDA. Q7 Questions and Answers।
 - বাংলাদেশ ঔষধ প্রশাসন অধিদপ্তর (DGDA)। সরকারি ওয়েবসাইট ও নিয়ন্ত্রক তথ্য।
 - বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ (BIDA)। সরকারি বিনিয়োগসংক্রান্ত তথ্য।
+- European Medicines Agency. Quality guidelines on impurities: ICH Q3A, Q3B, Q3C, Q3D and M7।
+- US Food and Drug Administration. Control of Nitrosamine Impurities in Human Drugs: Guidance for Industry (2024)।
 
 শিক্ষামূলক সতর্কতা: এই লেখা ফার্মাসিউটিক্যাল উৎপাদনের সাধারণ ধারণা বোঝানোর জন্য। এটি প্রযোজ্য নিয়ন্ত্রক নির্দেশনা, অনুমোদিত specification বা পেশাগত quality-system procedure-এর বিকল্প নয়।
 
@@ -24135,6 +24148,17 @@ Finished-product manufacturers also need to control formulation, manufacturing, 
 Bangladesh has an established finished-medicine manufacturing sector and has also pursued greater local capacity for API production. The policy and investment context can be explored through Bangladesh's official investment and medicines-regulatory sources. However, a general article should not assume that every medicine ingredient used locally is manufactured domestically. The origin and supply route can differ by substance and manufacturer.
 The Directorate General of Drug Administration (DGDA) is Bangladesh's national medicines regulatory authority. For current regulatory requirements, readers should consult DGDA publications and applicable laws rather than rely on a general explainer.
 
+### Impurity control: what is tested and why?
+
+An API is not assessed only for identity and assay (strength). Its impurity profile is also evaluated using suitable, validated analytical procedures and limits justified for the substance and its intended use. Impurities may be introduced during synthesis, isolation, purification, storage or through contact with materials and equipment.
+Different impurity groups have different control frameworks:
+- Organic impurities: starting materials, intermediates, by-products and degradation products. ICH Q3A addresses impurities in new drug substances; the applicable scope and thresholds depend on the substance and development context.
+- Residual solvents: solvents used during manufacture that may remain after processing. ICH Q3C provides a risk-based framework and permitted daily exposures for relevant solvents.
+- Elemental impurities: elements that may enter through catalysts, raw materials, water or equipment. ICH Q3D provides a risk-based approach to control in drug products.
+- Mutagenic impurities: certain DNA-reactive impurities require specific assessment and control under ICH M7.
+Nitrosamines need particular attention when a process, API structure, raw material or storage condition creates a plausible risk. FDA guidance recommends risk assessment and, where indicated, confirmatory testing with suitable methods and a control strategy. This does not mean that every API contains nitrosamines; the need for testing depends on the documented risk assessment and applicable requirements.
+For quality teams, the practical sequence is to understand the process, identify potential impurity sources, assess risk, select fit-for-purpose analytical methods, set justified specifications and investigate any out-of-specification result. A certificate of analysis is useful evidence, but it does not replace supplier qualification, process understanding or ongoing quality oversight.
+
 ### Key takeaways
 
 - API means active pharmaceutical ingredient; it is the active substance in a medicine.
@@ -24178,6 +24202,8 @@ For the wider Bangladesh context, read What is the pharmaceutical industry? to s
 - FDA. Q7 Questions and Answers.
 - Bangladesh Directorate General of Drug Administration. Official website and regulatory information.
 - Bangladesh Investment Development Authority. Official investment information.
+- European Medicines Agency. Quality guidelines on impurities: ICH Q3A, Q3B, Q3C, Q3D and M7.
+- US Food and Drug Administration. Control of Nitrosamine Impurities in Human Drugs: Guidance for Industry (2024).
 
 Educational note: This article explains general pharmaceutical manufacturing concepts. It is not a substitute for applicable regulatory requirements, approved specifications, or professional quality-system procedures.
 
