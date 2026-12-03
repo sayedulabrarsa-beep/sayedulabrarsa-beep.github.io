@@ -36,20 +36,3 @@ def render5(pg,pic,W,H,lang,title,pill,kick):
     im=Image.open('/tmp/v5.png').convert('RGB')
     h=H*0.04; return m.credit(im,lang,W-W*.02,H-H*.03-h/2,h)
 KICK={'blog':('PHARMA BLOG','ফার্মা ব্লগ'),'health-tips':('HEALTH TIPS · IN SIMPLE WORDS','স্বাস্থ্য টিপস')}
-if __name__=='__main__':
-    from playwright.sync_api import sync_playwright
-    want=[('EBM','ebm-cycle.svg'),('RO','winter-diarrhoea-in-children-cover.webp'),('ME',None),('GLU',None)]
-    rows=[]
-    for a,fn in want:
-        r=[x for x in m.S if x[0]==a and (fn is None and x[3]=='cover' or x[1]==fn)][0]; rows.append(r)
-    with sync_playwright() as p:
-        pg=p.chromium.launch().new_page()
-        for i,(a,fn,pic,k,te,tb,pe,pb) in enumerate(rows):
-            for l in('en','bn'):
-                kk=KICK[m.ART[a][0]]
-                render5(pg,pic,1600,900,l,te if l=='en' else tb,pe if l=='en' else pb,kk[0] if l=='en' else kk[1]).save(f'/tmp/v5_{i}{l}.png')
-    s=Image.new('RGB',(1600,1800))
-    for i,n in enumerate(['v5_0en','v5_1en','v5_2bn','v5_3en']): s.paste(Image.open(f'/tmp/{n}.png').resize((800,450)),((i%2)*800,(i//2)*450))
-    s.crop((0,0,1600,900)).save('/tmp/v5sheet.jpg',quality=88)
-for i,n in enumerate(['v5_0bn','v5_1bn']): s.paste(Image.open(f'/tmp/{n}.png').resize((800,450)),((i%2)*800,900+(i//2)*450))
-s.crop((0,0,1600,1350)).save('/tmp/v5sheet.jpg',quality=88)
