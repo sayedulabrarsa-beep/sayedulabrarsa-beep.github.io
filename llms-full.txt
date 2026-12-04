@@ -581,6 +581,308 @@ Medical disclaimer: This article is for general health education. It does not re
 
 ---
 
+### বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়
+URL: https://sayedulabrar.site/blog/global-pharmaceutical-supply-chain-bangla/ · Language: Bangla · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: কাঁচামাল, উৎপাদন, মাননিয়ন্ত্রণ, নিয়ন্ত্রক সংস্থা ও পরিবহন কীভাবে যুক্ত হয়ে ওষুধ রোগীর কাছে পৌঁছায় এবং সরবরাহব্যবস্থা কীভাবে স্থিতিশীল রাখা যায় জানুন।
+
+৪ ডিসেম্বর ২০২৬
+
+## বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়
+
+একটি ওষুধের নকশা হতে পারে এক দেশে, কাঁচামাল ও প্যাকেজিং আসতে পারে একাধিক দেশ থেকে, উৎপাদন ও পরীক্ষা হতে পারে অন্য স্থানে—এরপর সীমান্ত পেরিয়ে ওষুধ পৌঁছায় রোগীর কাছে। এই সংযোগ এবং প্রতিটি ধাপে থাকা নিয়ন্ত্রণ বুঝলে বোঝা যায়, ওষুধ সরবরাহ আসলে একটি বৈশ্বিক ব্যবস্থা।
+
+Englishবাংলা
+
+সংক্ষেপে: ওষুধ সরবরাহব্যবস্থায় কাঁচামালের সরবরাহকারী, উৎপাদনকারী, পরীক্ষা ও ব্যাচ ছাড়ের দায়িত্বে থাকা প্রতিষ্ঠান, নিয়ন্ত্রক সংস্থা, পরিবহনকারী, আমদানিকারক, পরিবেশক এবং স্বাস্থ্যসেবা প্রতিষ্ঠান যুক্ত থাকে। এর স্থিতিশীলতা নির্ভর করে তথ্যের দৃশ্যমানতা, যোগ্য সরবরাহকারী, মানব্যবস্থা, সঠিক চাহিদা-তথ্য এবং আগাম প্রস্তুতির ওপর—শুধু বেশি মজুত রাখার ওপর নয়।
+
+### ১. ওষুধ সরবরাহব্যবস্থা কেন বৈশ্বিক?
+
+আধুনিক ওষুধ সাধারণত একটি কারখানার ওপর নির্ভর করে না; এটি একাধিক প্রতিষ্ঠানের নেটওয়ার্কের ওপর নির্ভরশীল। একটি finished product তৈরিতে Active Pharmaceutical Ingredient (API), excipients, container, closure, printed packaging, বিশেষ যন্ত্রপাতি, পরীক্ষার সেবা এবং পরিবহন—বিভিন্ন দেশ বা স্থান থেকে আসতে পারে। কিছু কাজ marketing authorisation holder নিজে করে, আবার কিছু কাজ চুক্তিভিত্তিক manufacturer, laboratory, packer বা logistics partner-এর মাধ্যমে হয়।
+
+বৈশ্বিক sourcing বিশেষায়িত সক্ষমতা, উৎপাদনের পরিসর এবং বিকল্প সরবরাহকারীর সুযোগ তৈরি করে। তবে এতে পারস্পরিক নির্ভরশীলতাও বাড়ে। একটি গুরুত্বপূর্ণ কাঁচামাল বা উৎপাদনধাপে বিলম্ব হলে পরবর্তী একাধিক পণ্যের সরবরাহ বাধাগ্রস্ত হতে পারে। OECD-এর ২০২৬ সালের বিশ্লেষণে নির্বাচিত কিছু medical product-এর ক্ষেত্রে upstream input সম্পর্কে সীমিত তথ্য এবং অল্পসংখ্যক সরবরাহকারীর ওপর নির্ভরতার ঝুঁকি তুলে ধরা হয়েছে। এই উদাহরণগুলো নির্দিষ্ট পণ্য ও বাজারভিত্তিক; সব ওষুধের জন্য একই মানচিত্র নয়।
+
+### ২. প্রধান ধাপ ও এক প্রতিষ্ঠান থেকে অন্য প্রতিষ্ঠানে হস্তান্তর
+
+#### সরবরাহকারী যাচাই ও কাঁচামাল সংগ্রহ
+
+নির্দিষ্ট specification এবং নিয়ন্ত্রক প্রত্যাশা ধারাবাহিকভাবে পূরণ করতে পারে কি না—তা যাচাই করে সরবরাহকারী নির্বাচন করা হয়। এতে নথি পর্যালোচনা, প্রয়োজন অনুযায়ী audit, quality agreement, পরিবর্তনের আগাম তথ্য দেওয়ার ব্যবস্থা এবং নিয়মিত performance monitoring থাকতে পারে। শুধু কম দাম বা একটি certificate থাকলেই কোনো সরবরাহকারী সব পণ্য বা উপাদানের জন্য উপযুক্ত প্রমাণিত হয় না।
+
+#### পরিকল্পনা ও ক্রয়
+
+চাহিদার পূর্বাভাস, উৎপাদন সূচি, lead time, minimum order quantity এবং inventory policy—সবকিছু ক্রয়কে প্রভাবিত করে। Forecast অনুমান, নিশ্চয়তা নয়। হঠাৎ চাহিদা বৃদ্ধি, দীর্ঘ replenishment time, বন্দরে জট বা সীমিত উৎপাদনক্ষমতা পরিকল্পনার সঙ্গে বাস্তবতার অমিল তৈরি করতে পারে। তাই ক্রয়ের সময় খরচের পাশাপাশি মান ও ধারাবাহিক সরবরাহ বিবেচনা করা দরকার।
+
+#### উৎপাদন ও প্যাকেজিং
+
+উৎপাদন একাধিক site বা চুক্তিভিত্তিক প্রতিষ্ঠানে হতে পারে। কাজ outsource করলেও product owner-কে উপযুক্ত technical ও quality arrangement-এর মাধ্যমে কাজ নিয়ন্ত্রণ করতে হয়। Batch record, অনুমোদিত instruction, প্রয়োজনীয় validated process, deviation handling এবং change control উৎপাদনের ধারাবাহিকতা বজায় রাখতে সাহায্য করে। এই নিবন্ধে আলাদা GMP নিবন্ধের বিস্তারিত পুনরাবৃত্তি করা হচ্ছে না।
+
+#### পরীক্ষা, ব্যাচের সিদ্ধান্ত ও release
+
+Quality-control testing এবং manufacturing record পর্যালোচনা করে দেখা হয় ব্যাচটি অনুমোদিত requirement পূরণ করেছে কি না। শুধু পরীক্ষা করাই যথেষ্ট নয়; process-ও নিয়ন্ত্রণে থাকতে হয়। প্রযোজ্য ব্যবস্থায় দায়িত্বপ্রাপ্ত quality unit বা আইনগতভাবে নির্ধারিত ব্যক্তি ব্যাচের disposition সিদ্ধান্ত নেন। চালানের সময়সীমা ঘনিয়ে এলেও ব্যাচকে বিক্রয়যোগ্য বিতরণে পাঠানো উচিত নয়, যদি প্রয়োজনীয় release সম্পন্ন না হয়।
+
+#### আন্তর্জাতিক পরিবহন, আমদানি ও পণ্য গ্রহণ
+
+পরিবহন পরিকল্পনায় পণ্যের নির্দিষ্ট storage condition, নিরাপত্তা, customs document, handling risk এবং যাত্রার সময় বিবেচনা করতে হয়। WHO-এর Good Storage and Distribution Practices-এ ক্রয়, সংরক্ষণ, repackaging, relabelling, transport ও distribution—বিভিন্ন ধাপে ঝুঁকির কথা বলা হয়েছে। পণ্য গ্রহণের সময় পরিচয়, অবস্থা, নথি এবং প্রয়োজনীয় temperature বা custody record যাচাই করা উচিত। Cold-chain নিয়ে এই সাইটে আলাদা নিবন্ধ রয়েছে।
+
+#### বিতরণ ও স্বাস্থ্যসেবায় প্রবেশাধিকার
+
+আইনসম্মত import বা domestic release-এর পর পণ্য wholesaler, depot, hospital, clinic ও pharmacy-তে যেতে পারে। প্রতিটি প্রতিষ্ঠানের নিজস্ব ভূমিকা অনুযায়ী যথাযথ অনুমোদন, নথিভুক্ত procedure এবং নিয়ন্ত্রণ থাকা দরকার। লক্ষ্য শুধু গুদামে পণ্য পৌঁছানো নয়; প্রয়োজনীয় মান বজায় রেখে রোগীর কাছে পৌঁছানো।
+
+### ৩. Traceability ও নথি কেন গুরুত্বপূর্ণ?
+
+Traceability হলো প্রাসঙ্গিক নথির মাধ্যমে কোনো পণ্য বা batch-এর চলাচল ও handling history পুনর্গঠন করতে পারা। ব্যবস্থাভেদে supplier ও batch identifier, উৎপাদন ও পরীক্ষার নথি, shipment details, receipt check, distribution transaction এবং complaint বা recall information থাকতে পারে। কিছু দেশে ও পণ্যের ক্ষেত্রে individual pack-এর serialisation বাধ্যতামূলক; তবে এটি সারা বিশ্বের জন্য একক নিয়ম নয়।
+
+উদাহরণ হিসেবে, যুক্তরাষ্ট্রের Drug Supply Chain Security Act (DSCSA) সে দেশের আওতাভুক্ত prescription drug-এর জন্য electronic, interoperable tracing এবং distribution security-সংক্রান্ত শর্ত নির্ধারণ করে। এটিকে বাংলাদেশের আইন হিসেবে উপস্থাপন করা যাবে না। আন্তর্জাতিকভাবে identifier ও data standard তথ্য আদান-প্রদান উন্নত করতে পারে; তবে interoperability নির্ভর করে data quality, governance, access control এবং প্রতিষ্ঠানগুলোর তথ্য ব্যবহার করার সক্ষমতার ওপরও।
+
+### ৪. সরবরাহে বিঘ্ন কোথা থেকে শুরু হতে পারে?
+
+- অল্প কয়েকটি উৎসের ওপর নির্ভরতা: গুরুত্বপূর্ণ উপাদানের জন্য একটিমাত্র যোগ্য সরবরাহকারী থাকলে দ্রুত বিকল্প পাওয়া কঠিন হতে পারে।
+- উৎপাদনক্ষমতার সীমাবদ্ধতা: বিশেষায়িত উৎপাদন, পরীক্ষা বা sterile operation দ্রুত অন্যত্র সরানো যায় না।
+- মানসংক্রান্ত ঘটনা: supplier deviation, failed test বা manufacturing investigation উপাদান কিংবা batch release বিলম্বিত করতে পারে।
+- পরিবহন ও সীমান্তে বিলম্ব: আবহাওয়া, বন্দরের জট, customs document বা route disruption lead time বাড়াতে পারে।
+- হঠাৎ চাহিদা বৃদ্ধি: outbreak, মৌসুমি পরিবর্তন, tender timing বা অপ্রত্যাশিত ক্রয় পরিকল্পিত সক্ষমতার বাইরে যেতে পারে।
+- তথ্যের ঘাটতি: কোনো প্রতিষ্ঠান সরাসরি supplier-কে চিনলেও তার upstream নির্ভরতা সম্পর্কে অসম্পূর্ণ তথ্য থাকতে পারে।
+
+ওষুধের ঘাটতি সাধারণত একটি কারণেই হয় না। OECD-এর ২০২৬ সালের প্রতিবেদনে বলা হয়েছে, একাধিক তথ্যসূত্র ব্যবহার করেও প্রকাশ্য তথ্য দিয়ে upstream supply chain-এর পূর্ণ মানচিত্র পাওয়া কঠিন হতে পারে। তাই supply-chain map অনেক সময় অসম্পূর্ণ; সরবরাহকারীর সংখ্যা দেখলেই প্রকৃত market share বা অব্যবহৃত উৎপাদনক্ষমতা বোঝা যায় না।
+
+### ৫. কীভাবে সরবরাহব্যবস্থাকে আরও স্থিতিশীল করা যায়?
+
+Resilience বা স্থিতিস্থাপকতা হলো মান ও নিরাপত্তা রক্ষা করে বিঘ্নের জন্য প্রস্তুত থাকা, ধাক্কা সামলানো, সাড়া দেওয়া এবং পুনরুদ্ধার করার সক্ষমতা। ব্যবহারিক পদক্ষেপগুলো হলো:
+
+- শুধু সরাসরি supplier নয়, গুরুত্বপূর্ণ কাঁচামাল, site, route ও upstream dependency চিহ্নিত করা।
+- জরুরি অবস্থা আসার আগেই বিকল্প উৎস যাচাই করা; অমূল্যায়িত বিকল্প প্রস্তুত backup নয়।
+- Shelf life, demand variability ও replenishment time বিবেচনা করে risk-based inventory policy রাখা।
+- Contractor-এর সঙ্গে quality responsibility, change notification, escalation এবং continuity expectation লিখিতভাবে নির্ধারণ করা।
+- Supplier performance, lead time, quality signal ও demand change নির্ভরযোগ্য data দিয়ে পর্যবেক্ষণ করা।
+- বিকল্প route, capacity এবং কর্তৃপক্ষ ও গ্রাহকের সঙ্গে যোগাযোগসহ contingency plan পরীক্ষা করা।
+- Commercially sensitive তথ্য সুরক্ষিত রেখে আইনসম্মত ও নিরাপদভাবে তথ্য বিনিময় করা।
+
+বেশি inventory কিছু বিলম্ব সামলাতে পারে, কিন্তু এতে অর্থ আটকে থাকে এবং expiry বা wastage বাড়তে পারে। উৎস বৈচিত্র্য ঝুঁকি কমাতে পারে, তবে বিকল্প উৎস একই upstream supplier বা ভৌগোলিক ঝুঁকির ওপর নির্ভরশীল হতে পারে। তাই resilience একক কৌশল নয়; একাধিক নিয়ন্ত্রণের সমন্বয়।
+
+### ৬. বাংলাদেশের জন্য এর তাৎপর্য
+
+বাংলাদেশের ওষুধশিল্প কাঁচামাল, যন্ত্রপাতি, technical service এবং export market-এর আন্তর্জাতিক নেটওয়ার্কের অংশ। দেশে উৎপাদিত কোনো ওষুধও আমদানিকৃত উপাদান বা বিশেষ component-এর ওপর নির্ভর করতে পারে। আবার স্থানীয়ভাবে উৎপাদিত finished product বিদেশে সরবরাহ করা হলে গন্তব্য দেশের শর্ত পূরণ করতে হয়।
+
+বাংলাদেশে কাজ করা প্রতিষ্ঠানের জন্য ব্যবহারিক অগ্রাধিকার হলো supplier ও import document হালনাগাদ রাখা, প্রযোজ্য DGDA requirement যাচাই করা, manufacturing ও distribution partner যথাযথভাবে অনুমোদিত কি না দেখা, batch ও shipment record সংরক্ষণ করা এবং প্রতিটি export destination-এর শর্ত যাচাই করা। স্থানীয় আইনি বিষয়ে Drugs and Cosmetics Act 2023 এবং DGDA-এর বর্তমান নির্দেশনা দিয়ে শুরু করা উচিত। নিয়ম পরিবর্তিত হতে পারে; এই নিবন্ধ কোনো নির্দিষ্ট পণ্যের regulatory assessment-এর বিকল্প নয়।
+
+রপ্তানিকারকদের আরও বুঝতে হবে, এক বাজারে ব্যবহৃত certificate বা document অন্য বাজারের authorisation-এর সমান নয়। Certificate of Pharmaceutical Product, free-sale document, product registration, site approval এবং import permission—এগুলো একে অন্যের বিকল্প নয়। নির্দিষ্ট নথি নির্ভর করে গন্তব্য দেশ ও সংশ্লিষ্ট কর্তৃপক্ষের বর্তমান নিয়মের ওপর।
+
+### ৭. প্রযুক্তি সহায়ক—কিন্তু governance-এর বিকল্প নয়
+
+Enterprise planning system, warehouse system, barcode বা DataMatrix identifier, temperature-monitoring device, electronic quality record এবং analytics তথ্যের দৃশ্যমানতা বাড়াতে পারে। Predictive tool অস্বাভাবিক lead time বা demand pattern শনাক্ত করতে সাহায্য করতে পারে। তবে ভুল master data, অস্পষ্ট দায়িত্ব, দুর্বল supplier oversight বা অনুপস্থিত record প্রযুক্তি দিয়ে ঠিক করা যায় না। তথ্য বিনিময়ে privacy, cybersecurity, commercial confidentiality ও access control-ও জরুরি।
+
+### ৮. সরবরাহব্যবস্থা পর্যালোচনার checklist
+
+- এই পণ্যের জন্য কোন উপাদান, site ও service অত্যন্ত গুরুত্বপূর্ণ?
+- সরাসরি ও গুরুত্বপূর্ণ upstream supplier কি যোগ্য এবং পর্যবেক্ষণে আছে?
+- Quality agreement ও পরিবর্তনের আগাম জানানোর দায়িত্ব কি হালনাগাদ?
+- প্রতিষ্ঠান কি batch, shipment ও hand-off-এর প্রাসঙ্গিক তথ্য অনুসরণ করতে পারে?
+- Forecast, lead time ও inventory assumption কি নিয়মিত পর্যালোচনা হয়?
+- বিকল্প উৎস ও route কি সত্যিই যাচাই করা এবং ব্যবহারযোগ্য?
+- বিঘ্ন ঘটলে কে সিদ্ধান্ত নেবে এবং কার সঙ্গে যোগাযোগ করবে?
+
+### সাধারণ প্রশ্নোত্তর
+
+#### Pharmaceutical supply chain কী?
+
+এটি এমন একটি নেটওয়ার্ক, যেখানে কাঁচামাল সংগ্রহ, উৎপাদন, পরীক্ষা, সংরক্ষণ, পরিবহন ও বিতরণের সঙ্গে যুক্ত প্রতিষ্ঠান, কাজ, তথ্য এবং নিয়ন্ত্রণ একসঙ্গে কাজ করে।
+
+#### দেশে তৈরি ওষুধ অন্য দেশের ওপর নির্ভরশীল হতে পারে কেন?
+
+এর ingredient, packaging, equipment, testing service বা বিশেষ component বিদেশ থেকে আসতে পারে। Finished product কোথায় তৈরি হয়েছে, তা দিয়ে সব উপাদান স্থানীয় কি না বোঝা যায় না।
+
+#### Supplier qualification কী?
+
+এটি নথিভুক্ত ও ঝুঁকিভিত্তিক প্রক্রিয়া, যার মাধ্যমে supplier এবং তার উপাদান বা সেবার উপযুক্ততা ও নির্ধারিত requirement ধারাবাহিকভাবে পূরণের সক্ষমতা যাচাই করা হয়।
+
+#### Traceability ও serialisation কি একই?
+
+না। Traceability হলো পণ্য ও তার চলাচলের প্রাসঙ্গিক ইতিহাস পুনর্গঠন করার বিস্তৃত সক্ষমতা। Serialisation হলো কোনো ব্যবস্থায় প্রতিটি pack বা unit-কে আলাদা identifier দেওয়া।
+
+#### যুক্তরাষ্ট্রের DSCSA কি বাংলাদেশে প্রযোজ্য?
+
+না। DSCSA যুক্তরাষ্ট্রের আইন। বাংলাদেশের প্রতিষ্ঠানকে বাংলাদেশের প্রযোজ্য আইন এবং প্রতিটি গন্তব্য দেশের শর্ত মানতে হয়।
+
+#### বেশি মজুত রাখলেই কি ঘাটতি সমাধান হয়?
+
+সব সময় নয়। Inventory কিছু বিলম্ব সামলাতে পারে, কিন্তু অতিরিক্ত মজুত মেয়াদোত্তীর্ণ বা অপচয় হতে পারে। Shelf life, demand এবং replenishment uncertainty অনুযায়ী মজুত নির্ধারণ করা উচিত।
+
+#### স্থিতিশীল pharmaceutical supply chain-এর বৈশিষ্ট্য কী?
+
+নির্ভরতার দৃশ্যমানতা, যোগ্য বিকল্প উৎস, কার্যকর quality system, নির্ভরযোগ্য record, বাস্তবসম্মত পরিকল্পনা, contingency arrangement এবং সমন্বিত যোগাযোগ—সবই এতে ভূমিকা রাখে।
+
+### তথ্যসূত্র ও আরও পড়ুন
+
+- World Health Organization. Good storage and distribution practices for medical products. WHO Technical Report Series 1025, Annex 7 (2020). WHO publication.
+
+- World Health Organization. Quality assurance policy for the procurement of essential medicines and other health products. 2021. WHO policy.
+
+- OECD. Strengthening the EU’s Medical Supply Chains: International Co-operation and New Technologies for Better Emergency Preparedness. 22 September 2026. OECD report.
+
+- U.S. Food and Drug Administration. Drug Supply Chain Security Act (DSCSA). FDA overview. US-specific requirements; not Bangladesh law.
+
+- Bangladesh Laws. ঔষধ ও কসমেটিকস্ আইন, ২০২৩. Official law portal.
+
+- Directorate General of Drug Administration, Bangladesh. Regulatory functions and services. DGDA official website.
+
+এই নিবন্ধ সাধারণ শিক্ষামূলক তথ্য। এটি বর্তমান আইনগত পরামর্শ, নিয়ন্ত্রক নির্দেশনা বা নির্দিষ্ট পণ্যের quality ও supply-chain assessment-এর বিকল্প নয়।
+শিক্ষামূলক সতর্কতা: নিয়ন্ত্রক ও traceability requirement দেশ ও পণ্যভেদে আলাদা। সব সময় সংশ্লিষ্ট কর্তৃপক্ষের বর্তমান নির্দেশনা যাচাই করুন।
+
+Sayedul Abrar
+ফার্মাসিস্ট · ফার্মাসিউটিক্যাল জ্ঞান ও শিল্পবিষয়ক শিক্ষালেখক সম্পর্কে
+
+---
+
+### The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries
+URL: https://sayedulabrar.site/blog/global-pharmaceutical-supply-chain/ · Language: English · Published: 2026-12-04 · Author: Sayedul Abrar, pharmacist
+Summary: Explore how pharmaceutical supply chains connect raw-material suppliers, manufacturers, quality systems, regulators, logistics and patients—and how resilience is built.
+
+4 December 2026
+
+## The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries
+
+A medicine may be designed in one country, rely on ingredients and packaging from several others, be manufactured and tested at another site, then cross borders before reaching a patient. Understanding the connections—and the controls at each hand-off—helps explain why medicine supply is a global system.
+
+Englishবাংলা
+
+In brief: A pharmaceutical supply chain connects material suppliers, manufacturers, testing and release functions, regulators, logistics providers, importers, distributors and healthcare delivery points. Resilience depends on visibility, qualified sources, quality systems, accurate demand information and coordinated contingency planning—not simply holding more stock.
+
+### 1. What makes the pharmaceutical supply chain global?
+
+Modern medicines depend on networks rather than a single factory. A finished product can rely on an active ingredient, excipients, containers, closures, printed packaging, specialised equipment, testing services and transport capacity sourced from different locations. Some steps are performed by the marketing authorisation holder; others may be contracted to manufacturers, laboratories, packers or logistics partners.
+
+Global sourcing can provide access to specialised capabilities, scale and alternative suppliers. It also creates interdependence: a delay affecting one critical input or manufacturing step can interrupt several downstream products. The OECD's 2026 analysis of selected medical products describes how limited visibility of upstream inputs and concentrated suppliers can make vulnerabilities difficult to anticipate. Its case studies are specific to the products and markets examined; they should not be treated as a universal map of every medicine.
+
+### 2. The main stages and hand-offs
+
+#### Supplier qualification and sourcing
+
+Companies assess whether suppliers can consistently meet defined specifications and regulatory expectations. Qualification may include documentation review, audits where appropriate, quality agreements, change notification arrangements and ongoing performance monitoring. A supplier's low price or certificate alone does not establish that every material or site is suitable for every product.
+
+#### Planning and procurement
+
+Demand forecasts, production schedules, lead times, minimum order quantities and inventory policies influence purchasing. Forecasts are estimates, not guarantees. Sudden demand changes, long replenishment times, port congestion or limited manufacturing capacity can create mismatches. Procurement decisions should consider quality and continuity as well as cost.
+
+#### Manufacturing and packaging
+
+Manufacturing may involve multiple sites and contracted organisations. The product owner remains responsible for ensuring that outsourced activities are controlled through suitable technical and quality arrangements. Batch records, approved instructions, validated processes where required, deviation handling and change control support consistent production. This article does not repeat the detailed GMP principles covered in the site's separate GMP guide.
+
+#### Testing, batch disposition and release
+
+Quality-control testing and review of manufacturing records help determine whether a batch meets its approved requirements. Testing is not a substitute for controlling the process. The responsible quality unit or legally designated person makes the relevant disposition decision under the applicable system. A batch should not move into saleable distribution merely because a shipment deadline is approaching.
+
+#### International transport, import and receipt
+
+Shipping plans must account for product-specific storage conditions, security, customs documentation, handling risks and transport duration. WHO good storage and distribution practices describe risks across purchasing, storage, repackaging, relabelling, transport and distribution. Receipt checks should confirm identity, condition, documentation and any required temperature or custody records. Cold-chain detail is covered separately on this site.
+
+#### Distribution and healthcare access
+
+After lawful import or domestic release, products may pass through wholesalers, depots, hospitals, clinics and pharmacies. Each organisation needs suitable authorisation, documented procedures and controls appropriate to its role. The final objective is not simply delivery to a warehouse; it is reliable access to a product that has retained its required quality.
+
+### 3. Why traceability and documentation matter
+
+Traceability means being able to reconstruct the movement and handling history of a product or batch through relevant records. Depending on the system, records may include supplier and batch identifiers, manufacturing and testing documentation, shipment details, receipt checks, distribution transactions and complaint or recall information. Product-level serialisation is required in some jurisdictions and product categories, but it is not a single worldwide rule.
+
+For example, the US Drug Supply Chain Security Act establishes requirements for enhanced drug distribution security and electronic, interoperable tracing for covered prescription drugs in the United States. Those requirements must not be presented as Bangladesh law. Internationally, identifiers and data standards can improve information exchange, but interoperability also depends on consistent data quality, governance, access controls and the ability of organisations to use the information.
+
+### 4. Where disruptions can begin
+
+- Concentrated sourcing: dependence on one qualified source for a critical input can leave few immediate alternatives.
+- Capacity constraints: specialised production, testing or sterile operations may not be quickly replaceable.
+- Quality events: a supplier deviation, failed test or manufacturing investigation can delay material or batch release.
+- Transport and border delays: weather, port congestion, customs documentation or route disruption can extend lead times.
+- Demand shocks: outbreaks, seasonal changes, tender timing or unexpected purchasing can outpace planned capacity.
+- Limited visibility: a company may know its direct supplier but have incomplete information about upstream dependencies.
+
+A shortage is rarely explained by one cause alone. The OECD's 2026 report notes that publicly available data may not reveal the complete upstream chain, even when several sources are combined. This is an important limitation: supply-chain maps are often partial, and apparent supplier counts do not necessarily show actual market share or available capacity.
+
+### 5. How organisations build resilience
+
+Resilience is the ability to prepare for, absorb, respond to and recover from disruption while protecting quality. Practical measures include:
+
+- Map critical materials, sites, routes and dependencies beyond immediate suppliers.
+- Qualify alternative sources before an emergency; an unassessed substitute is not a ready backup.
+- Use risk-based inventory and safety-stock policies that consider shelf life, demand variability and replenishment time.
+- Agree clear quality responsibilities, change notifications, escalation routes and continuity expectations with contractors.
+- Monitor supplier performance, lead times, quality signals and demand changes using reliable data.
+- Test contingency plans, including alternative routes, capacity options and communication with relevant authorities and customers.
+- Share information lawfully and securely while protecting commercially sensitive data.
+
+More inventory can help with some disruptions, but it also ties up resources and may increase expiry or wastage. Diversification can reduce dependence, but alternative sources may share the same upstream supplier or geographic risk. Resilience is therefore a portfolio of controls, not a single tactic.
+
+### 6. What this means for Bangladesh
+
+Bangladesh's pharmaceutical sector operates within international networks for inputs, equipment, technical services and export markets. A medicine manufactured locally may still depend on imported materials or specialised components. Conversely, locally manufactured finished products may be supplied to overseas markets subject to the destination country's requirements.
+
+For Bangladesh-based organisations, practical priorities include maintaining current supplier and import documentation, verifying the applicable DGDA requirements, ensuring that manufacturing and distribution partners are appropriately authorised, retaining batch and shipment records, and checking the requirements of each export destination. The Drugs and Cosmetics Act 2023 and current DGDA directions are the relevant starting points for local legal questions. Requirements can change, and an article cannot replace a product-specific regulatory assessment.
+
+Exporters must also distinguish between a certificate or document used in one market and the authorisation required in another. A certificate of a pharmaceutical product, free-sale documentation, product registration, site approval and import permission are not interchangeable concepts. The exact documents depend on the destination and the current rules of the competent authority.
+
+### 7. Technology: useful, but not a substitute for governance
+
+Enterprise planning systems, warehouse systems, barcode or DataMatrix identifiers, temperature-monitoring devices, electronic quality records and analytics can improve visibility. Predictive tools may help identify unusual lead times or demand patterns. Yet technology cannot correct inaccurate master data, unclear ownership, poor supplier oversight or missing records. Data sharing also needs privacy, cybersecurity, commercial-confidentiality and access-control safeguards.
+
+### 8. A practical supply-chain review checklist
+
+- Which materials, sites and services are critical to this product?
+- Are direct and important upstream suppliers qualified and monitored?
+- Are quality agreements and change-notification responsibilities current?
+- Can the organisation trace relevant batches, shipments and hand-offs?
+- Are forecasts, lead times and inventory assumptions reviewed regularly?
+- Are alternate sources and routes genuinely qualified and usable?
+- Who makes decisions and communicates during a disruption?
+
+### Frequently asked questions
+
+#### What is a pharmaceutical supply chain?
+
+It is the network of organisations, activities, information and controls that source materials, manufacture, test, store, move and deliver medicines to the places where they are needed.
+
+#### Why can a medicine made locally depend on other countries?
+
+Its ingredients, packaging, equipment, testing services or specialised components may be sourced internationally. The location of finished-product manufacturing does not prove that every input is local.
+
+#### What is supplier qualification?
+
+It is a documented, risk-based process to assess whether a supplier and its materials or services are suitable and can consistently meet defined requirements.
+
+#### Is traceability the same as serialisation?
+
+No. Traceability is the broader ability to reconstruct relevant product and movement history. Serialisation assigns unique identifiers to individual packs or units where a system requires it.
+
+#### Does the US DSCSA apply in Bangladesh?
+
+No. DSCSA is US legislation. Bangladesh organisations must follow applicable Bangladesh law and the requirements of each destination market.
+
+#### Does keeping more stock solve shortages?
+
+Not by itself. Inventory can buffer some delays, but excess stock can expire or become waste. Risk-based stock policies should reflect shelf life, demand and replenishment uncertainty.
+
+#### What makes a pharmaceutical supply chain resilient?
+
+Visibility of dependencies, qualified alternatives, effective quality systems, reliable records, realistic planning, contingency arrangements and coordinated communication all contribute.
+
+### References and further reading
+
+- World Health Organization. Good storage and distribution practices for medical products. WHO Technical Report Series 1025, Annex 7 (2020). WHO publication.
+
+- World Health Organization. Quality assurance policy for the procurement of essential medicines and other health products. 2021. WHO policy.
+
+- OECD. Strengthening the EU’s Medical Supply Chains: International Co-operation and New Technologies for Better Emergency Preparedness. 22 September 2026. OECD report.
+
+- U.S. Food and Drug Administration. Drug Supply Chain Security Act (DSCSA). FDA overview. US-specific requirements; not Bangladesh law.
+
+- Bangladesh Laws. ঔষধ ও কসমেটিকস্ আইন, ২০২৩. Official law portal.
+
+- Directorate General of Drug Administration, Bangladesh. Regulatory functions and services. DGDA official website.
+
+This article is general educational information. It does not replace current legal advice, regulatory instructions or product-specific quality and supply-chain assessment.
+Educational disclaimer: Regulatory and traceability requirements differ by jurisdiction and product. Always verify current requirements with the competent authority.
+
+Sayedul Abrar
+Pharmacist · Pharmaceutical knowledge and industry educationAbout the author
+
+---
+
 ### প্যারাসিটামল নিরাপদে ব্যবহারের নিয়ম: অতিরিক্ত সেবন ও লিভারের ঝুঁকি
 URL: https://sayedulabrar.site/health-tips/paracetamol-safety-and-proper-use-bangla/ · Language: Bangla · Published: 2026-12-03T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: প্যারাসিটামল নিরাপদে খাওয়ার নিয়ম: লেবেল পড়া, সর্দি-জ্বরের ওষুধে লুকানো দ্বিগুণ ডোজ, শিশুদের সতর্কতা, আর বেশি খেলে দ্রুত করণীয়।

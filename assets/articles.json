@@ -14,6 +14,20 @@
   "img_bn": "/assets/img/health/mpox-awareness/mpox-cover.svg"
  },
  {
+  "slug": "global-pharmaceutical-supply-chain",
+  "date": "2026-12-04",
+  "tag_en": "Pharmaceutical Industry",
+  "tag_bn": "ফার্মাসিউটিক্যাল শিল্প",
+  "title_en": "The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries",
+  "title_bn": "বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়",
+  "desc_en": "Explore how pharmaceutical supply chains connect suppliers, manufacturers, quality systems, regulators, logistics and patients—and how resilience is built.",
+  "desc_bn": "কাঁচামাল, উৎপাদন, মাননিয়ন্ত্রণ, নিয়ন্ত্রক সংস্থা ও পরিবহন কীভাবে যুক্ত হয়ে ওষুধ রোগীর কাছে পৌঁছায় এবং সরবরাহব্যবস্থা কীভাবে স্থিতিশীল রাখা যায় জানুন।",
+  "url_en": "/blog/global-pharmaceutical-supply-chain/",
+  "url_bn": "/blog/global-pharmaceutical-supply-chain-bangla/",
+  "img": "/assets/img/blog/global-pharma-supply-chain/supply-chain-cover.svg",
+  "img_bn": ""
+ },
+ {
   "slug": "paracetamol-safety-and-proper-use",
   "date": "2026-12-03",
   "tag_en": "Health Tips",
