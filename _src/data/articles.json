@@ -259,5 +259,14 @@
     "desc_en": "Learn how the best available research, clinical expertise, patient values and context work together in evidence-based medicine, with the five-step EBM cycle and evidence certainty.",
     "desc_bn": "Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।",
     "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg"
+  },
+  "global-pharmaceutical-supply-chain": {
+    "tag_en": "Pharmaceutical Industry",
+    "tag_bn": "ফার্মাসিউটিক্যাল শিল্প",
+    "title_en": "The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries",
+    "title_bn": "বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়",
+    "desc_en": "Explore how pharmaceutical supply chains connect suppliers, manufacturers, quality systems, regulators, logistics and patients—and how resilience is built.",
+    "desc_bn": "কাঁচামাল, উৎপাদন, মাননিয়ন্ত্রণ, নিয়ন্ত্রক সংস্থা ও পরিবহন কীভাবে যুক্ত হয়ে ওষুধ রোগীর কাছে পৌঁছায় এবং সরবরাহব্যবস্থা কীভাবে স্থিতিশীল রাখা যায় জানুন।",
+    "img": "/assets/img/blog/global-pharma-supply-chain/supply-chain-cover.svg"
   }
 }
