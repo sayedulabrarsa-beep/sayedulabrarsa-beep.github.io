@@ -1,5 +1,19 @@
 [
  {
+  "slug": "routes-of-drug-administration",
+  "date": "2026-12-05",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Routes of Drug Administration: Enteral, Parenteral, Topical & More",
+  "title_bn": "ওষুধ প্রয়োগের বিভিন্ন Route: মুখে, ইনজেকশন, ইনহেলার ও আরও",
+  "desc_en": "Learn the main routes of drug administration—oral, buccal, rectal, IV, IM, SC, inhaled, nasal,…",
+  "desc_bn": "মুখে খাওয়া, জিভের নিচে, ইনজেকশন (IV, IM, SC), ইনহেলার, নাকে, ত্বকে ও প্যাচ: ওষুধ প্রয়োগের…",
+  "url_en": "/blog/routes-of-drug-administration/",
+  "url_bn": "/blog/routes-of-drug-administration-bangla/",
+  "img": "/assets/img/blog/routes-of-administration/routes-of-administration-social-en.jpg",
+  "img_bn": ""
+ },
+ {
   "slug": "mpox-symptoms-transmission-prevention-bangladesh",
   "date": "2026-12-04",
   "tag_en": "Health Tips",

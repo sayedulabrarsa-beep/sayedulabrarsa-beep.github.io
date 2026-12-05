@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [ওষুধ প্রয়োগের Route: Oral, Injection, Inhalation ও অন্যান্য পদ্ধতি](https://sayedulabrar.site/blog/routes-of-drug-administration-bangla/): বাংলা, 2026-12-05. মুখে খাওয়া, জিভের নিচে, ইনজেকশন (IV, IM, SC), ইনহেলার, নাকে, ত্বকে ও প্যাচ: ওষুধ প্রয়োগের পথগুলোর পার্থক্য ও নিরাপত্তা-নিয়ম।
+- [Routes of Drug Administration: Enteral, Parenteral, Topical & More](https://sayedulabrar.site/blog/routes-of-drug-administration/): English, 2026-12-05. Learn the main routes of drug administration—oral, buccal, rectal, IV, IM, SC, inhaled, nasal, topical and transdermal—and key safety differences.
 - [বাংলাদেশে মাঙ্কিপক্স (Mpox): লক্ষণ, সংক্রমণ ও প্রতিরোধ](https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/): English, 2026-12-04. বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা, চিকিৎসা ও প্রতিরোধ সম্পর্কে সহজ ও নির্ভরযোগ্য নির্দেশনা।
 - [Mpox in Bangladesh: Symptoms, Transmission and Prevention](https://sayedulabrar.site/health-tips/mpox-symptoms-transmission-prevention-bangladesh/): English, 2026-12-04. A practical guide to Mpox symptoms, how it spreads, testing, treatment, vaccination and prevention, following a suspected case reported in Bangladesh.
 - [বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়](https://sayedulabrar.site/blog/global-pharmaceutical-supply-chain-bangla/): বাংলা, 2026-12-04. কাঁচামাল, উৎপাদন, মাননিয়ন্ত্রণ, নিয়ন্ত্রক সংস্থা ও পরিবহন কীভাবে যুক্ত হয়ে ওষুধ রোগীর কাছে পৌঁছায় এবং সরবরাহব্যবস্থা কীভাবে স্থিতিশীল রাখা যায় জানুন।
