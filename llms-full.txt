@@ -811,7 +811,7 @@ Summary: কাঁচামাল, উৎপাদন, মাননিয়ন�
 
 ৪ ডিসেম্বর ২০২৬
 
-## বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়
+### বিশ্বব্যাপী ওষুধ সরবরাহব্যবস্থা: এক দেশ থেকে অন্য দেশে ওষুধ কীভাবে পৌঁছায়
 
 একটি ওষুধের নকশা হতে পারে এক দেশে, কাঁচামাল ও প্যাকেজিং আসতে পারে একাধিক দেশ থেকে, উৎপাদন ও পরীক্ষা হতে পারে অন্য স্থানে—এরপর সীমান্ত পেরিয়ে ওষুধ পৌঁছায় রোগীর কাছে। এই সংযোগ এবং প্রতিটি ধাপে থাকা নিয়ন্ত্রণ বুঝলে বোঝা যায়, ওষুধ সরবরাহ আসলে একটি বৈশ্বিক ব্যবস্থা।
 
@@ -962,7 +962,7 @@ Summary: Explore how pharmaceutical supply chains connect raw-material suppliers
 
 4 December 2026
 
-## The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries
+### The Global Pharmaceutical Supply Chain: How Medicines Move Across Countries
 
 A medicine may be designed in one country, rely on ingredients and packaging from several others, be manufactured and tested at another site, then cross borders before reaching a patient. Understanding the connections—and the controls at each hand-off—helps explain why medicine supply is a global system.
 
