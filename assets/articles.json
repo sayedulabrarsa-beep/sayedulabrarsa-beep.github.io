@@ -24,8 +24,8 @@
   "desc_bn": "বাংলাদেশে Mpox-এর সন্দেহজনক রোগীর খবরের প্রেক্ষিতে মাঙ্কিপক্সের লক্ষণ, সংক্রমণ, পরীক্ষা,…",
   "url_en": "/health-tips/mpox-symptoms-transmission-prevention-bangladesh/",
   "url_bn": "/health-tips/mpox-symptoms-transmission-prevention-bangladesh-bangla/",
-  "img": "/assets/img/health/mpox-awareness/mpox-cover-og.jpg",
-  "img_bn": "/assets/img/health/mpox-awareness/mpox-cover-og.jpg"
+  "img": "/assets/img/thumbs/mpox-symptoms-transmission-prevention-bangladesh-en.jpg",
+  "img_bn": "/assets/img/thumbs/mpox-symptoms-transmission-prevention-bangladesh-bn.jpg"
  },
  {
   "slug": "global-pharmaceutical-supply-chain",
@@ -150,8 +150,8 @@
   "desc_bn": "Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।",
   "url_en": "/blog/evidence-based-medicine-guide/",
   "url_bn": "/blog/evidence-based-medicine-guide-bangla/",
-  "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/evidence-based-medicine-guide-en.jpg",
+  "img_bn": "/assets/img/thumbs/evidence-based-medicine-guide-bn.jpg"
  },
  {
   "slug": "do-you-need-vitamin-supplements-multivitamin",
@@ -206,8 +206,8 @@
   "desc_bn": "সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।",
   "url_en": "/blog/systematic-review-vs-meta-analysis/",
   "url_bn": "/blog/systematic-review-vs-meta-analysis-bangla/",
-  "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/systematic-review-vs-meta-analysis-en.jpg",
+  "img_bn": "/assets/img/thumbs/systematic-review-vs-meta-analysis-bn.jpg"
  },
  {
   "slug": "glucosamine-alzheimers-nature-metabolism-study",
@@ -220,8 +220,8 @@
   "desc_bn": "গবেষণার দাবি সতর্কভাবে পড়ার উপায়।",
   "url_en": "/blog/glucosamine-alzheimers-nature-metabolism-study/",
   "url_bn": "/blog/glucosamine-alzheimers-nature-metabolism-study-bangla/",
-  "img": "/assets/img/blog/glucosamine/glucosamine-and-alzheimers-nature-metabolism-study-cover.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/glucosamine-alzheimers-nature-metabolism-study-en.jpg",
+  "img_bn": "/assets/img/thumbs/glucosamine-alzheimers-nature-metabolism-study-bn.jpg"
  },
  {
   "slug": "winter-dry-skin-cracked-lips-scabies",
@@ -248,8 +248,8 @@
   "desc_bn": "Relative risk, absolute risk reduction ও NNT কীভাবে গবেষণার ফল বোঝায়—সহজ উদাহরণ ও সাধারণ ভুলসহ জানুন।",
   "url_en": "/blog/relative-risk-vs-absolute-risk/",
   "url_bn": "/blog/relative-risk-vs-absolute-risk-bangla/",
-  "img": "/assets/img/blog/relative-absolute-risk/rr-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/relative-risk-vs-absolute-risk-en.jpg",
+  "img_bn": "/assets/img/thumbs/relative-risk-vs-absolute-risk-bn.jpg"
  },
  {
   "slug": "nipah-virus-raw-date-palm-sap-khejur-rosh",
@@ -346,8 +346,8 @@
   "desc_bn": "ট্যাবলেট, ক্যাপসুল, সিরাপ, ক্রিম, ইনহেলার ও ইনজেকশন: ওষুধের ডোজেজ ফর্ম কী, কেন আলাদা, আর কখন…",
   "url_en": "/blog/different-types-of-medicine-dosage-forms/",
   "url_bn": "/blog/different-types-of-medicine-dosage-forms-bangla/",
-  "img": "/assets/img/blog/dosage-forms/dosage-forms-social-en.jpg",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/different-types-of-medicine-dosage-forms-en.jpg",
+  "img_bn": "/assets/img/thumbs/different-types-of-medicine-dosage-forms-bn.jpg"
  },
  {
   "slug": "dgda-bioequivalence-notice-2026-explained",
@@ -374,8 +374,8 @@
   "desc_bn": "সহজ ভাষায় ডেঙ্গু: লক্ষণ, কোন বিপদচিহ্নে হাসপাতালে যাবেন, বাড়িতে নিরাপদ যত্ন, কোন জ্বরের ওষুধ…",
   "url_en": "/health-tips/dengue-danger-signs-when-to-go-to-hospital/",
   "url_bn": "/health-tips/dengue-danger-signs-when-to-go-to-hospital-bangla/",
-  "img": "/assets/img/health/dengue-danger-signs-when-to-go-to-hospital/dengue-danger-signs-when-to-go-to-hospital-social.jpg",
-  "img_bn": "/assets/img/health/dengue-danger-signs-when-to-go-to-hospital/dengue-danger-signs-when-to-go-to-hospital-social-bn.jpg"
+  "img": "/assets/img/thumbs/dengue-danger-signs-when-to-go-to-hospital-en.jpg",
+  "img_bn": "/assets/img/thumbs/dengue-danger-signs-when-to-go-to-hospital-bn.jpg"
  },
  {
   "slug": "child-cold-or-pneumonia-danger-signs",
@@ -388,8 +388,8 @@
   "desc_bn": "শিশুর সাধারণ সর্দি আর নিউমোনিয়ার পার্থক্য: শ্বাস গোনা, বুক দেবে যাওয়া ও বিপদচিহ্ন চেনা,…",
   "url_en": "/health-tips/child-cold-or-pneumonia-danger-signs/",
   "url_bn": "/health-tips/child-cold-or-pneumonia-danger-signs-bangla/",
-  "img": "/assets/img/health/child-cold-or-pneumonia-danger-signs/child-cold-or-pneumonia-danger-signs-social.jpg",
-  "img_bn": "/assets/img/health/child-cold-or-pneumonia-danger-signs/child-cold-or-pneumonia-danger-signs-social-bn.jpg"
+  "img": "/assets/img/thumbs/child-cold-or-pneumonia-danger-signs-en.jpg",
+  "img_bn": "/assets/img/thumbs/child-cold-or-pneumonia-danger-signs-bn.jpg"
  },
  {
   "slug": "air-pollution-protect-your-lungs",
@@ -416,8 +416,8 @@
   "desc_bn": "Leadership, plants, IQVIA rank and an interactive top-brand explorer.",
   "url_en": "/blog/square-pharmaceuticals-company-profile-bangladesh/",
   "url_bn": "/blog/square-pharmaceuticals-company-profile-bangladesh/",
-  "img": "/assets/img/blog/square-profile/square-profile-card-w750.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/square-pharmaceuticals-company-profile-bangladesh-en.jpg",
+  "img_bn": "/assets/img/thumbs/square-pharmaceuticals-company-profile-bangladesh-bn.jpg"
  },
  {
   "slug": "how-to-read-medical-research-paper",
@@ -444,8 +444,8 @@
   "desc_bn": "Test ও reference product-এর তুলনা, AUC, Cmax, crossover design, ৮০–১২৫% confidence interval এবং বাংলাদেশের DGDA প্রেক্ষাপট সহজভাবে জানুন।",
   "url_en": "/blog/bioequivalence-studies-how-generic-medicines-compared/",
   "url_bn": "/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/",
-  "img": "/assets/img/blog/bioequivalence/bq-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/bioequivalence-studies-how-generic-medicines-compared-en.jpg",
+  "img_bn": "/assets/img/thumbs/bioequivalence-studies-how-generic-medicines-compared-bn.jpg"
  },
  {
   "slug": "pharmaceutical-regulatory-inspections-what-inspectors-check",
@@ -458,8 +458,8 @@
   "desc_bn": "ঝুঁকিভিত্তিক পরিদর্শন, DGDA-এর ক্ষমতা, নমুনা সংগ্রহ, finding ও CAPA সহজ ভাষায় জানুন।",
   "url_en": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/",
   "url_bn": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check-bangla/",
-  "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmaceutical-regulatory-inspections-what-inspectors-check-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmaceutical-regulatory-inspections-what-inspectors-check-bn.jpg"
  },
  {
   "slug": "out-of-specification-oos-results-pharma-investigation",
@@ -472,8 +472,8 @@
   "desc_bn": "Suspected ও confirmed OOS ফল, ল্যাব ও উৎপাদন তদন্ত, retesting, resampling এবং ব্যাচের সিদ্ধান্ত সহজভাবে জানুন।",
   "url_en": "/blog/out-of-specification-oos-results-pharma-investigation/",
   "url_bn": "/blog/out-of-specification-oos-results-pharma-investigation-bangla/",
-  "img": "/assets/img/blog/oos-investigation/oos-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/out-of-specification-oos-results-pharma-investigation-en.jpg",
+  "img_bn": "/assets/img/thumbs/out-of-specification-oos-results-pharma-investigation-bn.jpg"
  },
  {
   "slug": "onset-peak-duration-of-drug-action",
@@ -514,8 +514,8 @@
   "desc_bn": "তাপমাত্রা-সংবেদনশীল ওষুধ কীভাবে সংরক্ষণ, পর্যবেক্ষণ ও পরিবহন করা হয় এবং temperature excursion হলে কীভাবে মূল্যায়ন করা হয় জানুন।",
   "url_en": "/blog/pharmaceutical-cold-chain-medicines-storage-transport/",
   "url_bn": "/blog/pharmaceutical-cold-chain-medicines-storage-transport-bangla/",
-  "img": "/assets/img/blog/cold-chain/cold-chain-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmaceutical-cold-chain-medicines-storage-transport-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmaceutical-cold-chain-medicines-storage-transport-bn.jpg"
  },
  {
   "slug": "prescription-vs-otc-medicines-bangladesh",
@@ -542,8 +542,8 @@
   "desc_bn": "জিনের ভিন্নতা কীভাবে ওষুধের বিপাক, কার্যকারিতা ও পার্শ্বপ্রতিক্রিয়ার ঝুঁকিতে প্রভাব ফেলতে…",
   "url_en": "/blog/pharmacogenetics-how-genes-affect-medicine-response/",
   "url_bn": "/blog/pharmacogenetics-how-genes-affect-medicine-response-bangla/",
-  "img": "/assets/img/blog/pharmacogenetics/pharmacogenetics-social-en.jpg",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmacogenetics-how-genes-affect-medicine-response-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmacogenetics-how-genes-affect-medicine-response-bn.jpg"
  },
  {
   "slug": "pharmaceutical-marketing-strategy-bangladesh",
@@ -556,8 +556,8 @@
   "desc_bn": "বাজার বিশ্লেষণ, segmentation, positioning, নৈতিক যোগাযোগ ও ফলাফল পরিমাপের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-marketing-strategy-bangladesh/",
   "url_bn": "/blog/pharmaceutical-marketing-strategy-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmaceutical-marketing-strategy-bangladesh-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmaceutical-marketing-strategy-bangladesh-bn.jpg"
  },
  {
   "slug": "clinical-trial-phases-explained",
@@ -570,8 +570,8 @@
   "desc_bn": "Phase I–IV, ঐচ্ছিক Phase 0, অংশগ্রহণকারীর সুরক্ষা ও বাজার-পরবর্তী পর্যবেক্ষণ সহজ ভাষায় জানুন।",
   "url_en": "/blog/clinical-trial-phases-explained/",
   "url_bn": "/blog/clinical-trial-phases-explained-bangla/",
-  "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/clinical-trial-phases-explained-en.jpg",
+  "img_bn": "/assets/img/thumbs/clinical-trial-phases-explained-bn.jpg"
  },
  {
   "slug": "bioavailability-explained",
@@ -598,8 +598,8 @@
   "desc_bn": "বছরে প্রায় ৪,৯৮৩ কোটি টাকার অ্যাসিড কমানোর ওষুধ (PPI) বিক্রি হয় বাংলাদেশে।",
   "url_en": "/blog/ppi-acid-medicine-market-bangladesh/",
   "url_bn": "/blog/ppi-acid-medicine-market-bangladesh-bangla/",
-  "img": "/assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-en-card-w750.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/ppi-acid-medicine-market-bangladesh-en.jpg",
+  "img_bn": "/assets/img/thumbs/ppi-acid-medicine-market-bangladesh-bn.jpg"
  },
  {
   "slug": "pharmaceutical-product-management-bangladesh",
@@ -612,8 +612,8 @@
   "desc_bn": "বাজার বিশ্লেষণ, ব্র্যান্ড কৌশল, নৈতিক চিকিৎসক-যোগাযোগ ও KPI-সহ প্রোডাক্ট ম্যানেজমেন্টের ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-product-management-bangladesh/",
   "url_bn": "/blog/pharmaceutical-product-management-bangladesh-bangla/",
-  "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmaceutical-product-management-bangladesh-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmaceutical-product-management-bangladesh-bn.jpg"
  },
  {
   "slug": "biosimilars-explained",
@@ -626,8 +626,8 @@
   "desc_bn": "বায়োসিমিলার কী, কীভাবে তৈরি ও পরীক্ষা করা হয়, জেনেরিক ওষুধের সঙ্গে পার্থক্য এবং বাংলাদেশে…",
   "url_en": "/blog/biosimilars-explained/",
   "url_bn": "/blog/biosimilars-explained-bangla/",
-  "img": "/assets/img/blog/biosimilars/biosimilars-social-en.jpg",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/biosimilars-explained-en.jpg",
+  "img_bn": "/assets/img/thumbs/biosimilars-explained-bn.jpg"
  },
  {
   "slug": "pharmacovigilance-medicine-safety-monitoring",
@@ -640,8 +640,8 @@
   "desc_bn": "ADR রিপোর্টিং, safety signal, বাজার-পরবর্তী পর্যবেক্ষণ এবং DGDA-এর জাতীয় ব্যবস্থায় ওষুধের নিরাপত্তা পর্যবেক্ষণ জানুন।",
   "url_en": "/blog/pharmacovigilance-medicine-safety-monitoring/",
   "url_bn": "/blog/pharmacovigilance-medicine-safety-monitoring-bangla/",
-  "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/pharmacovigilance-medicine-safety-monitoring-en.jpg",
+  "img_bn": "/assets/img/thumbs/pharmacovigilance-medicine-safety-monitoring-bn.jpg"
  },
  {
   "slug": "drug-half-life-explained",
@@ -808,8 +808,8 @@
   "desc_bn": "ওষুধ কীভাবে তৈরি হয়ে রোগীর কাছে পৌঁছায়।",
   "url_en": "/blog/what-is-the-pharmaceutical-industry/",
   "url_bn": "/blog/what-is-the-pharmaceutical-industry-bangla/",
-  "img": "/assets/img/blog/pharma-industry/pharma-industry-cover-thumb.webp",
-  "img_bn": ""
+  "img": "/assets/img/thumbs/what-is-the-pharmaceutical-industry-en.jpg",
+  "img_bn": "/assets/img/thumbs/what-is-the-pharmaceutical-industry-bn.jpg"
  },
  {
   "slug": "when-to-take-ppi-before-meals",

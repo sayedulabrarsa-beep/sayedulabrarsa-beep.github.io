@@ -34,13 +34,16 @@ ICONS = {  # simple line icons, 24x24 viewBox
  "child": '<circle cx="12" cy="5" r="2.5"/><path d="M8 21l1-8-3-3M16 21l-1-8 3-3M9 13h6M12 8v5"/>',
 }
 
+def _ff(path):
+    import base64
+    return "data:font/woff2;base64," + base64.b64encode(open(path, "rb").read()).decode()
 def css(bn):
     f = HS_DIR
     return f"""
-@font-face{{font-family:HS;font-weight:500;src:url(file://{f}/hind-siliguri-bengali-500-normal.woff2)}}
-@font-face{{font-family:HS;font-weight:600;src:url(file://{f}/hind-siliguri-bengali-600-normal.woff2)}}
-@font-face{{font-family:HS;font-weight:700;src:url(file://{f}/hind-siliguri-bengali-700-normal.woff2)}}
-@font-face{{font-family:MR;font-weight:800;src:url(file://{f}/manrope-latin-800-normal.woff2)}}
+@font-face{{font-family:HS;font-weight:500;src:url({_ff(f + "/hind-siliguri-bengali-500-normal.woff2")})}}
+@font-face{{font-family:HS;font-weight:600;src:url({_ff(f + "/hind-siliguri-bengali-600-normal.woff2")})}}
+@font-face{{font-family:HS;font-weight:700;src:url({_ff(f + "/hind-siliguri-bengali-700-normal.woff2")})}}
+@font-face{{font-family:MR;font-weight:800;src:url({_ff(f + "/manrope-latin-800-normal.woff2")})}}
 *{{margin:0;box-sizing:border-box}}
 body{{font-family:{'HS,' if bn else ''}Poppins,Inter,sans-serif;-webkit-font-smoothing:antialiased}}
 .card{{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}}
