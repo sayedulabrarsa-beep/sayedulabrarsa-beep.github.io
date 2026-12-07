@@ -40,18 +40,57 @@ def css(bn):
 @font-face{{font-family:HS;font-weight:500;src:url(file://{f}/hind-siliguri-bengali-500-normal.woff2)}}
 @font-face{{font-family:HS;font-weight:600;src:url(file://{f}/hind-siliguri-bengali-600-normal.woff2)}}
 @font-face{{font-family:HS;font-weight:700;src:url(file://{f}/hind-siliguri-bengali-700-normal.woff2)}}
+@font-face{{font-family:MR;font-weight:800;src:url(file://{f}/manrope-latin-800-normal.woff2)}}
 *{{margin:0;box-sizing:border-box}}
 body{{font-family:{'HS,' if bn else ''}Poppins,Inter,sans-serif;-webkit-font-smoothing:antialiased}}
 .card{{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}}
 """
+
+# Per-article colour identity (Master Instruction V2.0): one dominant headline colour per article.
+THEME = {
+ "air-pollution-protect-your-lungs": "#4B5963",
+ "bronchiolitis-wheezing-baby-winter-when-to-worry": "#1B6E8A",
+ "child-fever-and-rash-measles-or-dengue-when-to-worry": "#98651F",
+ "cold-cough-do-antibiotics-work-cough-syrup-safety": "#454F91",
+ "do-you-need-vitamin-supplements-multivitamin": "#66743C",
+ "early-signs-of-diabetes": "#5E4A8C",
+ "food-poisoning-what-to-do-at-home": "#38734E",
+ "high-blood-pressure-in-simple-words": "#A8412D",
+ "how-to-make-and-give-ors-correctly": "#176C70",
+ "how-to-spot-fake-medicine-bangladesh": "#843D53",
+ "is-flu-a-winter-disease-in-bangladesh": "#79563B",
+ "measles-symptoms-mr-vaccine-bangladesh": "#A83F58",
+ "nipah-virus-raw-date-palm-sap-khejur-rosh": "#7A6A1F",
+ "weight-loss-injections-semaglutide-tirzepatide-safety": "#345B88",
+ "winter-diarrhoea-in-children-rotavirus-what-to-do": "#B8641A",
+ "winter-dry-skin-cracked-lips-scabies": "#96516F",
+}
+def _mix(a, b, t):
+    a = [int(a[i:i+2], 16) for i in (1, 3, 5)]; b = [int(b[i:i+2], 16) for i in (1, 3, 5)]
+    return "#%02X%02X%02X" % tuple(round(x * (1 - t) + y * t) for x, y in zip(a, b))
+def _cream_photo(path):
+    """Photo as JPEG data with its cream paper colour normalised to white, so it multiplies cleanly onto a tinted card."""
+    import io as _io, base64
+    from PIL import Image as _I
+    im = _I.open(path).convert("RGB"); w, h = im.size
+    px = [im.getpixel((x, y)) for x in range(4, 24, 4) for y in range(int(h*.3), int(h*.9), int(h*.1))]
+    cr = [sorted(p[i] for p in px)[len(px)//2] for i in range(3)]
+    lut = [[min(255, round(v * 255 / max(cr[i], 1))) for v in range(256)] for i in range(3)]
+    r, g, b = im.split(); im = _I.merge("RGB", (r.point(lut[0]), g.point(lut[1]), b.point(lut[2])))
+    bf = _io.BytesIO(); im.save(bf, "JPEG", quality=92)
+    return "data:image/jpeg;base64," + base64.b64encode(bf.getvalue()).decode()
 
 def cover_full_html(a, L, w, h):
     """Full-bleed cover from Abrar's illustration (empty left side holds the title)."""
     import base64, io as _io
     from PIL import Image as _I
     bn = L == "bn"; c = a[L]; sc = w / 1600; cv = a["img"]["cover"]
-    _b = _io.BytesIO(); _I.open(R / "_src/health_photo_src" / cv["photo"]).convert("RGB").save(_b, "JPEG", quality=92)
-    u = "data:image/jpeg;base64," + base64.b64encode(_b.getvalue()).decode()
+    A = THEME.get(a["slug"])
+    if A:
+        u = _cream_photo(R / "_src/health_photo_src" / cv["photo"]); BG = _mix("#FCF8F0", A, 0.075); BLEND = "mix-blend-mode:multiply;"
+    else:
+        _b = _io.BytesIO(); _I.open(R / "_src/health_photo_src" / cv["photo"]).convert("RGB").save(_b, "JPEG", quality=92)
+        u = "data:image/jpeg;base64," + base64.b64encode(_b.getvalue()).decode(); A = "#E98250"; BG = "#F7F1E6"; BLEND = ""
     by = "সাইয়্যেদুল আবরার · ফার্মাসিস্ট" if bn else "By Sayedul Abrar · Pharmacist"
     kick = "হেলথ টিপস · সহজ ভাষায়" if bn else "HEALTH TIPS · IN SIMPLE WORDS"
     cr = "ছবি: সাইয়্যেদুল আবরার · sayedulabrar.site" if bn else "Illustration: Sayedul Abrar · sayedulabrar.site"
@@ -60,21 +99,22 @@ def cover_full_html(a, L, w, h):
     tw = 640 * (1.04 if soc else 1)
     pw = cv.get("pw", 76)
     return f"""<html><head><style>{css(bn)}
-.card{{width:{w}px;height:{h}px;background:#F7F1E6;color:#253238;padding:{70*sc}px {80*sc}px}}
-.pic{{position:absolute;right:0;bottom:0;width:{pw}%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(180deg,transparent 0,#000 14%);-webkit-mask-composite:source-in;mask-composite:intersect}}
+.card{{width:{w}px;height:{h}px;background:{BG};color:#253238;padding:{70*sc}px {80*sc}px}}
+.pic{{{BLEND}position:absolute;right:0;bottom:0;width:{pw}%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(180deg,transparent 0,#000 14%);-webkit-mask-composite:source-in;mask-composite:intersect}}
 .card>div,.card>p{{position:relative}}
-.kick{{font-weight:700;letter-spacing:{0 if bn else 4*sc}px;font-size:{(34 if bn else 26)*sc*(1.15 if soc else 1)}px;color:#E98250}}
-h1{{font-weight:800;font-size:{fs}px;line-height:{1.24 if bn else 1.04};max-width:{tw*sc}px;margin-top:{16*sc}px}}
-h1 .a{{color:#E98250}} h1 .b{{color:#174F52}}
+.kick{{font-weight:700;letter-spacing:{0 if bn else 4*sc}px;font-size:{(34 if bn else 26)*sc*(1.15 if soc else 1)}px;color:{A}}}
+h1{{font-family:{"HS" if bn else "MR"},sans-serif;font-weight:{700 if bn else 800};font-size:{fs}px;line-height:{1.24 if bn else 1.06};max-width:{tw*sc}px;margin-top:{16*sc}px;color:{A}}}
+h1 .a,h1 .b{{color:{A}}}
 .sub{{font-size:{(38 if bn else 32)*sc*(1.12 if soc else 1)}px;font-weight:500;max-width:{(tw-40)*sc}px;margin-top:{20*sc}px;line-height:1.35;color:#3a4a50}}
-.by{{display:inline-flex;align-self:flex-start;background:#174F52;color:#F7F1E6;font-weight:700;font-size:{(30 if bn else 26)*sc*(1.12 if soc else 1)}px;padding:{12*sc}px {26*sc}px;border-radius:{40*sc}px}}
-.cr{{position:absolute!important;right:{28*sc}px;bottom:{24*sc}px;background:rgba(23,79,82,.88);color:#F7F1E6;font-weight:600;font-size:{(22 if bn else 19)*sc*(1.15 if soc else 1)}px;padding:{9*sc}px {18*sc}px;border-radius:{30*sc}px}}
+.by{{display:inline-flex;align-self:flex-start;background:{A};color:#FFF8EC;font-weight:700;font-size:{(30 if bn else 26)*sc*(1.12 if soc else 1)}px;padding:{12*sc}px {26*sc}px;border-radius:{40*sc}px}}
+.cr{{position:absolute!important;right:{28*sc}px;bottom:{24*sc}px;background:{A};color:#FFF8EC;font-weight:600;font-size:{(22 if bn else 19)*sc*(1.15 if soc else 1)}px;padding:{9*sc}px {18*sc}px;border-radius:{30*sc}px}}
 </style></head><body><div class="card"><img class="pic" src="{u}">
 <div><p class="kick">{kick}</p><h1>{c["cover_title"]}</h1><p class="sub">{c["cover_sub"]}</p></div><p class="by">{by}</p><p class="cr">{cr}</p></div></body></html>"""
 
 def cover_html(a, L, w, h):
     if a["img"]["cover"].get("full"): return cover_full_html(a, L, w, h)
     bn = L == "bn"; c = a[L]; bg, fg, acc, soft = PAL[a["pal"]]
+    if a["slug"] in THEME and a["img"]["cover"].get("photo"): acc = THEME[a["slug"]]; bg = _mix("#FCF8F0", acc, 0.075)
     sc = w / 1600
     icon = ICONS[a["icon"]]
     by = "সাইয়্যেদুল আবরার · ফার্মাসিস্ট" if bn else "By Sayedul Abrar · Pharmacist"
@@ -101,11 +141,11 @@ def cover_html(a, L, w, h):
 .ic{{position:absolute;right:{120*sc}px;top:{150*sc}px;width:{420*sc}px;height:{420*sc}px}}
 .ic svg{{width:100%;height:100%;fill:none;stroke:{acc};stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}}
 .kick{{font-weight:700;letter-spacing:{0 if bn else 4*sc}px;font-size:{(36 if bn else 30)*sc}px;color:{acc}}}
-h1{{font-weight:800;font-size:{fs}px;line-height:{1.22 if bn else 1.02};max-width:{tw*sc}px;margin-top:{18*sc}px}}
+h1{{color:{acc if a['slug'] in THEME else fg};font-weight:800;font-size:{fs}px;line-height:{1.22 if bn else 1.02};max-width:{tw*sc}px;margin-top:{18*sc}px}}
 .ph{{position:absolute;right:{70*sc}px;top:{70*sc}px;bottom:{70*sc}px;width:{640*sc}px;border-radius:{36*sc}px;overflow:hidden;box-shadow:0 {18*sc}px {50*sc}px rgba(23,79,82,.28);border:{8*sc}px solid #fff}}
 .phc{{position:absolute;left:0;right:0;bottom:0;padding:{10*sc}px {16*sc}px;background:rgba(23,79,82,.88);color:#F7F1E6;font-size:{(22 if bn else 18)*sc}px;font-weight:600;text-align:center}}
 .ph img{{width:100%;height:100%;object-fit:cover;object-position:{a['img']['cover'].get('photo_x','60%')} 50%}}
-h1 .a{{color:{acc}}} h1 .b{{color:{soft if a['pal'] in ('teal','char','steel') else '#526D82'}}}
+h1 .a{{color:{acc}}} h1 .b{{color:{acc if a['slug'] in THEME else (soft if a['pal'] in ('teal','char','steel') else '#526D82')}}}
 .sub{{font-size:{(46 if bn else 38)*sc*(0.86 if photo else 1)}px;font-weight:500;max-width:{tw*sc}px;opacity:.92;margin-top:{22*sc}px;line-height:1.35}}
 .by{{display:inline-flex;align-self:flex-start;gap:{12*sc}px;align-items:center;background:{acc};color:#1b2326;font-weight:700;font-size:{(32 if bn else 28)*sc}px;padding:{12*sc}px {26*sc}px;border-radius:{40*sc}px}}
 </style></head><body><div class="card"><div class="blob"></div><div class="blob2"></div>{art}

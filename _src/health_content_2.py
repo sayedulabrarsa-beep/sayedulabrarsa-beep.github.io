@@ -6,7 +6,7 @@ ARTICLES = [
 "slug": "measles-symptoms-mr-vaccine-bangladesh", "date": D, "mins": 6, "cover_scale": 0.86, "pal": "steel", "pal2": "sage", "icon": "shield",
 "about": "Measles", "related": ["child-cold-or-pneumonia-danger-signs", "how-to-make-and-give-ors-correctly", "dengue-danger-signs-when-to-go-to-hospital"],
 "img": {
- "cover": {"file": "measles-mr-vaccine-cover", "v": 2, "full": True, "fs": 0.9, "photo": "measles-cover.png",
+ "cover": {"file": "measles-mr-vaccine-cover", "v": 3, "full": True, "fs": 0.9, "photo": "measles-cover.png",
    "alt": "Health Tips cover: illustration of a mother with her toddler at a health centre while a health worker checks the vaccination card, with the title: Measles, symptoms and why the MR vaccine matters. By Sayedul Abrar, Pharmacist.",
    "cap": "Measles spreads very easily. Two doses of the MR vaccine protect children.",
    "alt_bn": "হেলথ টিপস কভার: স্বাস্থ্যকেন্দ্রে ছোট শিশুকে কোলে নিয়ে মা, স্বাস্থ্যকর্মী টিকার কার্ড দেখছেন; শিরোনাম: হাম, লক্ষণ ও এমআর টিকা কেন জরুরি। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
@@ -167,7 +167,7 @@ ARTICLES = [
 "slug": "winter-dry-skin-cracked-lips-scabies", "date": D, "mins": 6, "pal": "teal", "pal2": "cream", "icon": "hand",
 "about": "Dry skin", "related": ["air-pollution-protect-your-lungs", "nipah-virus-raw-date-palm-sap-khejur-rosh", "measles-symptoms-mr-vaccine-bangladesh"],
 "img": {
- "cover": {"file": "winter-dry-skin-scabies-cover", "v": 2, "full": True, "photo": "skin-cover.png",
+ "cover": {"file": "winter-dry-skin-scabies-cover", "v": 3, "full": True, "photo": "skin-cover.png",
    "alt": "Health Tips cover: illustration of a grandmother rubbing plain moisturiser on her granddaughter’s hand on a winter veranda, with the title: Dry skin, cracked lips and scabies in winter. By Sayedul Abrar, Pharmacist.",
    "cap": "Simple daily care for winter skin, and when itching needs a doctor.",
    "alt_bn": "হেলথ টিপস কভার: শীতের বারান্দায় নাতনির হাতে সাধারণ ময়েশ্চারাইজার লাগাচ্ছেন দাদি; শিরোনাম: শীতে শুষ্ক ত্বক, ফাটা ঠোঁট ও খোসপাঁচড়া। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
@@ -247,7 +247,7 @@ ARTICLES = [
 "slug": "high-blood-pressure-in-simple-words", "date": D, "mins": 7, "pal": "char", "pal2": "steel", "icon": "heart",
 "about": "Hypertension", "related": ["early-signs-of-diabetes", "air-pollution-protect-your-lungs", "food-poisoning-what-to-do-at-home"],
 "img": {
- "cover": {"file": "high-blood-pressure-cover", "v": 2, "full": True, "photo": "bp-cover.png",
+ "cover": {"file": "high-blood-pressure-cover", "v": 3, "full": True, "photo": "bp-cover.png",
    "alt": "Health Tips cover: illustration of a daughter measuring her smiling father’s blood pressure with a digital arm monitor at the dining table, with the title: High blood pressure in simple words. By Sayedul Abrar, Pharmacist.",
    "cap": "What the two numbers mean, and the daily habits that help.",
    "alt_bn": "হেলথ টিপস কভার: খাবার টেবিলে ডিজিটাল মেশিনে হাসিখুশি বাবার রক্তচাপ মাপছেন মেয়ে; শিরোনাম: উচ্চ রক্তচাপ সহজ ভাষায়। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",

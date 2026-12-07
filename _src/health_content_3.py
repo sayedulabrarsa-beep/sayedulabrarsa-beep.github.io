@@ -6,7 +6,7 @@ ARTICLES = [
 "slug": "early-signs-of-diabetes", "date": D, "mins": 7, "pal": "sage", "pal2": "char", "icon": "drop2",
 "about": "Diabetes mellitus", "related": ["high-blood-pressure-in-simple-words", "winter-dry-skin-cracked-lips-scabies", "how-to-make-and-give-ors-correctly"],
 "img": {
- "cover": {"file": "early-signs-of-diabetes-cover", "v": 2, "full": True, "photo": "diabetes-cover.png",
+ "cover": {"file": "early-signs-of-diabetes-cover", "v": 3, "full": True, "photo": "diabetes-cover.png",
    "alt": "Health Tips cover: illustration of a nurse doing a finger-prick blood sugar test for a woman at a clinic, with the title: Early signs of diabetes, when to get tested. By Sayedul Abrar, Pharmacist.",
    "cap": "Thirst, frequent urination and tiredness can be early signs. Many people have none.",
    "alt_bn": "হেলথ টিপস কভার: ক্লিনিকে এক নারীর আঙুলের রক্তে সুগার পরীক্ষা করছেন নার্স; শিরোনাম: ডায়াবেটিসের প্রাথমিক লক্ষণ, কখন পরীক্ষা করাবেন। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
@@ -88,7 +88,7 @@ ARTICLES = [
 "slug": "food-poisoning-what-to-do-at-home", "date": D, "mins": 6, "pal": "steel", "pal2": "teal", "icon": "bowl",
 "about": "Foodborne illness", "related": ["how-to-make-and-give-ors-correctly", "dengue-danger-signs-when-to-go-to-hospital", "early-signs-of-diabetes"],
 "img": {
- "cover": {"file": "food-poisoning-cover", "v": 2, "full": True, "photo": "food-poisoning-cover.png",
+ "cover": {"file": "food-poisoning-cover", "v": 3, "full": True, "photo": "food-poisoning-cover.png",
    "alt": "Illustration of a clean kitchen counter with a covered pot, a bowl of khichuri, fresh salad, a jug of safe water, soap and a clean cloth, each with a green tick. Title: Food poisoning, what to do at home. By Sayedul Abrar, Pharmacist.",
    "cap": "Fluids first, and know the signs that need a hospital.",
    "alt_bn": "পরিষ্কার রান্নাঘরের কাউন্টারের ছবি: ঢাকা হাঁড়ি, খিচুড়ির বাটি, তাজা সালাদ, নিরাপদ পানির জগ, সাবান ও পরিষ্কার কাপড়, প্রতিটিতে সবুজ টিক। শিরোনাম: ফুড পয়জনিং, বাড়িতে কী করবেন। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
@@ -168,7 +168,7 @@ ARTICLES = [
 "slug": "air-pollution-protect-your-lungs", "date": D, "mins": 6, "pal": "cream", "pal2": "char", "icon": "cloud",
 "about": "Air pollution", "related": ["child-cold-or-pneumonia-danger-signs", "high-blood-pressure-in-simple-words", "winter-dry-skin-cracked-lips-scabies"],
 "img": {
- "cover": {"file": "air-pollution-protect-lungs-cover", "v": 2, "full": True, "photo": "air-cover.png",
+ "cover": {"file": "air-pollution-protect-lungs-cover", "v": 3, "full": True, "photo": "air-cover.png",
    "alt": "Health Tips cover: illustration of a mother and her school-going son wearing fitted white masks on a hazy Dhaka street, with the title: Dust and air pollution, protect your lungs. By Sayedul Abrar, Pharmacist.",
    "cap": "Masks, timing and simple steps for winter air.",
    "alt_bn": "হেলথ টিপস কভার: ধোঁয়াশাভরা ঢাকার রাস্তায় ভালোভাবে বসানো সাদা মাস্ক পরে মা ও স্কুলপড়ুয়া ছেলে; শিরোনাম: ধুলা ও বায়ুদূষণ, ফুসফুস বাঁচান। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",

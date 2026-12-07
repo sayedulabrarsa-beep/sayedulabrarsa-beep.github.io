@@ -15,7 +15,7 @@ ARTICLES = [
 "slug": "winter-diarrhoea-in-children-rotavirus-what-to-do", "date": D, "mins": 7, "pal": "teal", "pal2": "sage", "icon": "child",
 "about": "Diarrhoea in children", "related": ["how-to-make-and-give-ors-correctly", "food-poisoning-what-to-do-at-home", "child-cold-or-pneumonia-danger-signs", "bronchiolitis-wheezing-baby-winter-when-to-worry"],
 "img": {
- "cover": {"file": "winter-diarrhoea-in-children-cover", "v": 2, "full": True, "fs": 0.86, "photo": "rotavirus-cover.png", "alt": "Illustration of a Bangladeshi mother giving her toddler small sips of clean water with a spoon, with a measuring jug of water beside them. Title: Winter diarrhoea in children. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "winter-diarrhoea-in-children-cover", "v": 3, "full": True, "fs": 0.86, "photo": "rotavirus-cover.png", "alt": "Illustration of a Bangladeshi mother giving her toddler small sips of clean water with a spoon, with a measuring jug of water beside them. Title: Winter diarrhoea in children. By Sayedul Abrar, Pharmacist.",
    "cap": "Fluids first, keep feeding, and know the danger signs.",
    "alt_bn": "এক বাংলাদেশি মা কোলে বসা শিশুকে চামচে অল্প অল্প পরিষ্কার পানি খাওয়াচ্ছেন, পাশে মাপার জগে পানি। শিরোনাম: শিশুর শীতকালীন ডায়রিয়া। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "আগে পানি ও স্যালাইন, খাওয়ানো চালু রাখুন, আর বিপদের লক্ষণ চিনুন।"},
@@ -101,7 +101,7 @@ ARTICLES = [
 "slug": "bronchiolitis-wheezing-baby-winter-when-to-worry", "date": D, "mins": 7, "pal": "sage", "pal2": "char", "icon": "lungs",
 "about": "Bronchiolitis", "related": ["child-cold-or-pneumonia-danger-signs", "winter-diarrhoea-in-children-rotavirus-what-to-do", "air-pollution-protect-your-lungs", "cold-cough-do-antibiotics-work-cough-syrup-safety"],
 "img": {
- "cover": {"file": "bronchiolitis-wheezing-baby-cover", "v": 2, "full": True, "fs": 0.86, "photo": "bronchiolitis-cover.png", "alt": "Illustration of a father holding his sleeping baby upright by a lamp at night while the mother watches closely. Title: Baby breathing fast or wheezing in winter. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "bronchiolitis-wheezing-baby-cover", "v": 3, "full": True, "fs": 0.86, "photo": "bronchiolitis-cover.png", "alt": "Illustration of a father holding his sleeping baby upright by a lamp at night while the mother watches closely. Title: Baby breathing fast or wheezing in winter. By Sayedul Abrar, Pharmacist.",
    "cap": "Fast breathing, wheeze and poor feeding in a baby need careful watching.",
    "alt_bn": "রাতে বাতির পাশে বাবা ঘুমন্ত শিশুকে সোজা করে কোলে ধরে আছেন, মা পাশে মনোযোগ দিয়ে দেখছেন। শিরোনাম: শীতে শিশুর দ্রুত শ্বাস বা ঘড়ঘড় শব্দ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "শিশুর দ্রুত শ্বাস, ঘড়ঘড় শব্দ ও খেতে না পারা খুব সতর্কভাবে দেখতে হয়।"},
@@ -189,7 +189,7 @@ ARTICLES = [
 "slug": "weight-loss-injections-semaglutide-tirzepatide-safety", "date": D, "mins": 8, "pal": "char", "pal2": "sage", "icon": "shield",
 "about": "Obesity", "related": ["early-signs-of-diabetes", "high-blood-pressure-in-simple-words", "how-to-spot-fake-medicine-bangladesh", "prescription-vs-otc-medicines-bangladesh"],
 "img": {
- "cover": {"file": "weight-loss-injections-cover", "v": 2, "full": True, "fs": 0.86, "photo": "glp1-cover.png", "alt": "Illustration of a woman talking with a doctor in a clinic, with a closed, unmarked pen-shaped device on the desk. Title: Weight-loss injections, what to know before you start. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "weight-loss-injections-cover", "v": 3, "full": True, "fs": 0.86, "photo": "glp1-cover.png", "alt": "Illustration of a woman talking with a doctor in a clinic, with a closed, unmarked pen-shaped device on the desk. Title: Weight-loss injections, what to know before you start. By Sayedul Abrar, Pharmacist.",
    "cap": "A prescription medicine for a doctor to decide, not a quick fix.",
    "alt_bn": "ক্লিনিকে এক নারী ডাক্তারের সঙ্গে কথা বলছেন, টেবিলে বন্ধ ও চিহ্নহীন একটি কলম-আকৃতির যন্ত্র। শিরোনাম: ওজন কমানোর ইনজেকশন, শুরুর আগে যা জানবেন। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "এটি ডাক্তারের সিদ্ধান্তের প্রেসক্রিপশন ওষুধ, ঝটপট সমাধান নয়।"},
@@ -277,7 +277,7 @@ ARTICLES = [
 "slug": "do-you-need-vitamin-supplements-multivitamin", "date": D, "mins": 7, "pal": "cream", "pal2": "teal", "icon": "bowl",
 "about": "Dietary supplement", "related": ["how-to-take-iron-tablets-properly", "iron-deficiency-vs-anemia", "how-to-spot-fake-medicine-bangladesh", "generic-name-vs-brand-name"],
 "img": {
- "cover": {"file": "vitamin-supplements-cover", "v": 2, "full": True, "fs": 0.86, "photo": "vitamins-cover.png", "alt": "Illustration of a smiling Bangladeshi family at a dining table with rice, dal, fish, vegetables, eggs and fruit. Title: Do you really need a multivitamin or supplement? By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "vitamin-supplements-cover", "v": 3, "full": True, "fs": 0.86, "photo": "vitamins-cover.png", "alt": "Illustration of a smiling Bangladeshi family at a dining table with rice, dal, fish, vegetables, eggs and fruit. Title: Do you really need a multivitamin or supplement? By Sayedul Abrar, Pharmacist.",
    "cap": "Food first. Supplements help some people, not everyone.",
    "alt_bn": "ভাত, ডাল, মাছ, সবজি, ডিম ও ফলসহ খাবারের টেবিলে হাসিমুখে বসা বাংলাদেশি পরিবার। শিরোনাম: মাল্টিভিটামিন বা সাপ্লিমেন্ট কি সত্যিই লাগে? লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "আগে খাবার। সাপ্লিমেন্ট কারও কারও কাজে লাগে, সবার নয়।"},

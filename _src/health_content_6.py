@@ -15,7 +15,7 @@ ARTICLES = [
 "slug": "child-fever-and-rash-measles-or-dengue-when-to-worry", "date": D, "mins": 6, "pal": "teal", "pal2": "sage", "icon": "thermo",
 "about": "Fever with rash in children", "related": ["measles-symptoms-mr-vaccine-bangladesh", "dengue-danger-signs-when-to-go-to-hospital", "paracetamol-safety-and-proper-use", "how-to-make-and-give-ors-correctly"],
 "img": {
- "cover": {"file": "child-fever-rash-measles-dengue-cover", "v": 2, "full": True, "photo": "fever-rash-cover.png", "alt": "Illustration of a mother at home touching her feverish daughter's forehead; the child has small red spots on her cheek and neck. Title: Fever and rash, measles or dengue. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "child-fever-rash-measles-dengue-cover", "v": 3, "full": True, "photo": "fever-rash-cover.png", "alt": "Illustration of a mother at home touching her feverish daughter's forehead; the child has small red spots on her cheek and neck. Title: Fever and rash, measles or dengue. By Sayedul Abrar, Pharmacist.",
    "cap": "Child with fever and rash: measles, dengue or something else?",
    "alt_bn": "ঘরে মা জ্বরে আক্রান্ত মেয়ের কপালে হাত রেখেছেন; শিশুটির গালে ও গলায় ছোট লালচে দাগ। শিরোনাম: জ্বর ও র‍্যাশ, হাম না ডেঙ্গু। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "শিশুর জ্বর ও র‍্যাশ: হাম, ডেঙ্গু না অন্য কিছু?"},

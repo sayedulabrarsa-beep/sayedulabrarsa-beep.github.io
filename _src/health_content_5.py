@@ -15,7 +15,7 @@ ARTICLES = [
 "slug": "how-to-spot-fake-medicine-bangladesh", "date": D, "mins": 6, "pal": "steel", "pal2": "cream", "icon": "hand",
 "about": "Substandard and falsified medicines", "related": ["expiry-date-vs-manufacturing-date-medicine", "how-to-read-a-medicine-label", "prescription-vs-otc-medicines-bangladesh", "weight-loss-injections-semaglutide-tirzepatide-safety"],
 "img": {
- "cover": {"file": "how-to-spot-fake-medicine-cover", "v": 2, "full": True, "photo": "fakemed-cover.png", "alt": "Illustration of a man comparing two plain medicine boxes at a pharmacy. Title: How to spot fake or substandard medicine. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "how-to-spot-fake-medicine-cover", "v": 3, "full": True, "photo": "fakemed-cover.png", "alt": "Illustration of a man comparing two plain medicine boxes at a pharmacy. Title: How to spot fake or substandard medicine. By Sayedul Abrar, Pharmacist.",
    "cap": "Buy from a licensed pharmacy, check the pack, and report doubts.",
    "alt_bn": "ফার্মেসিতে একজন পুরুষ দুটি সাদামাটা ওষুধের বাক্স তুলনা করে দেখছেন। শিরোনাম: নকল বা নিম্নমানের ওষুধ কীভাবে চিনবেন। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "লাইসেন্সপ্রাপ্ত ফার্মেসি থেকে কিনুন, প্যাক দেখুন, সন্দেহ হলে জানান।"},
@@ -105,7 +105,7 @@ ARTICLES = [
 "slug": "cold-cough-do-antibiotics-work-cough-syrup-safety", "date": D, "mins": 7, "pal": "teal", "pal2": "cream", "icon": "glass",
 "about": "Common cold", "related": ["why-complete-antibiotic-course-antibiotic-resistance", "child-cold-or-pneumonia-danger-signs", "bronchiolitis-wheezing-baby-winter-when-to-worry", "paracetamol-safety-and-proper-use"],
 "img": {
- "cover": {"file": "cold-cough-antibiotics-cover", "v": 2, "full": True, "photo": "cold-cough-cover.png", "alt": "Illustration of a virus and a bacterium in two circles with an antibiotic capsule and tablets in front. Title: Cold and cough, do antibiotics work, and cough syrup safety. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "cold-cough-antibiotics-cover", "v": 3, "full": True, "photo": "cold-cough-cover.png", "alt": "Illustration of a virus and a bacterium in two circles with an antibiotic capsule and tablets in front. Title: Cold and cough, do antibiotics work, and cough syrup safety. By Sayedul Abrar, Pharmacist.",
    "cap": "Colds are viral. Antibiotics do not help, and cough syrups need care.",
    "alt_bn": "দুটি গোল ঘরে একটি ভাইরাস ও একটি ব্যাকটেরিয়া, সামনে অ্যান্টিবায়োটিক ক্যাপসুল ও ট্যাবলেট। শিরোনাম: সর্দি-কাশিতে অ্যান্টিবায়োটিক কাজ করে কি, আর কাশির সিরাপ কতটা নিরাপদ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "সর্দি ভাইরাসজনিত। অ্যান্টিবায়োটিক কাজ করে না, আর কাশির সিরাপে সতর্কতা দরকার।"},
@@ -195,7 +195,7 @@ ARTICLES = [
 "slug": "is-flu-a-winter-disease-in-bangladesh", "date": D, "mins": 6, "pal": "sage", "pal2": "teal", "icon": "thermo",
 "about": "Influenza", "related": ["cold-cough-do-antibiotics-work-cough-syrup-safety", "child-cold-or-pneumonia-danger-signs", "air-pollution-protect-your-lungs", "winter-diarrhoea-in-children-rotavirus-what-to-do"],
 "img": {
- "cover": {"file": "flu-season-bangladesh-cover", "v": 2, "full": True, "photo": "flu-cover.png", "alt": "Illustration of a woman wrapped in a shawl blowing her nose by a rainy window while her husband comforts her. Title: Is flu really a winter disease in Bangladesh? By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "flu-season-bangladesh-cover", "v": 3, "full": True, "photo": "flu-cover.png", "alt": "Illustration of a woman wrapped in a shawl blowing her nose by a rainy window while her husband comforts her. Title: Is flu really a winter disease in Bangladesh? By Sayedul Abrar, Pharmacist.",
    "cap": "In Bangladesh, flu peaks in the monsoon months, not in winter.",
    "alt_bn": "বর্ষার জানালার পাশে শালে মোড়া এক নারী নাক মুছছেন, স্বামী তাঁকে সান্ত্বনা দিচ্ছেন। শিরোনাম: ফ্লু কি সত্যিই বাংলাদেশে শীতের অসুখ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "বাংলাদেশে ফ্লু বেশি হয় বর্ষার মাসগুলোয়, শীতে নয়।"},
