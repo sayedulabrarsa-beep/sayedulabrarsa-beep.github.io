@@ -1,5 +1,19 @@
 [
  {
+  "slug": "drug-interactions-explained",
+  "date": "2026-12-07",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Drug Interactions: Why Can One Medicine Affect Another?",
+  "title_bn": "Drug Interaction: একটি ওষুধ অন্য ওষুধকে কীভাবে প্রভাবিত করে?",
+  "desc_en": "How medicines interact with other medicines, food, alcohol, supplements and health conditions,…",
+  "desc_bn": "ওষুধের মিথস্ক্রিয়া (drug interaction) কী, ওষুধ, খাবার, অ্যালকোহল, সাপ্লিমেন্ট ও রোগ কীভাবে একে…",
+  "url_en": "/blog/drug-interactions-explained/",
+  "url_bn": "/blog/drug-interactions-explained-bangla/",
+  "img": "/assets/img/blog/drug-interactions/drug-interactions-social-en.jpg",
+  "img_bn": ""
+ },
+ {
   "slug": "routes-of-drug-administration",
   "date": "2026-12-05",
   "tag_en": "Pharma Blog",
