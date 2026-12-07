@@ -470,6 +470,19 @@
  "trainings": [
   {
    "logos": [
+    "/assets/img/logos/institutions/mednextor-logo.png"
+   ],
+   "name": "MedNextor",
+   "items": [
+    {
+     "t": "Artificial Intelligence for Healthcare Professionals, Advanced Medical Training (certificate of participation; 6 modules, 50 lessons) (6 h 52 min)",
+     "d": ""
+    }
+   ],
+   "skills": []
+  },
+  {
+   "logos": [
     "/assets/img/logos/opsonin-pharma-ltd-logo.png",
     "/assets/img/logos/briddhi-we-help-to-grow-logo.png"
    ],
