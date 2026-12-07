@@ -88,10 +88,10 @@ ARTICLES = [
 "slug": "food-poisoning-what-to-do-at-home", "date": D, "mins": 6, "pal": "steel", "pal2": "teal", "icon": "bowl",
 "about": "Foodborne illness", "related": ["how-to-make-and-give-ors-correctly", "dengue-danger-signs-when-to-go-to-hospital", "early-signs-of-diabetes"],
 "img": {
- "cover": {"file": "food-poisoning-cover",
-   "alt": "Health Tips cover in steel blue with a bowl icon and the title: Food poisoning, what to do at home. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "food-poisoning-cover", "v": 2, "full": True, "photo": "food-poisoning-cover.png",
+   "alt": "Illustration of a clean kitchen counter with a covered pot, a bowl of khichuri, fresh salad, a jug of safe water, soap and a clean cloth, each with a green tick. Title: Food poisoning, what to do at home. By Sayedul Abrar, Pharmacist.",
    "cap": "Fluids first, and know the signs that need a hospital.",
-   "alt_bn": "স্টিল ব্লু রঙের হেলথ টিপস কভার, বাটির আইকন ও শিরোনাম: ফুড পয়জনিং, বাড়িতে কী করবেন। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
+   "alt_bn": "পরিষ্কার রান্নাঘরের কাউন্টারের ছবি: ঢাকা হাঁড়ি, খিচুড়ির বাটি, তাজা সালাদ, নিরাপদ পানির জগ, সাবান ও পরিষ্কার কাপড়, প্রতিটিতে সবুজ টিক। শিরোনাম: ফুড পয়জনিং, বাড়িতে কী করবেন। সাইয়্যেদুল আবরার, ফার্মাসিস্ট।",
    "cap_bn": "আগে তরল, আর জেনে রাখুন কোন লক্ষণে হাসপাতালে যেতে হবে।"},
  "takeaways": {"file": "food-poisoning-key-takeaways",
    "alt": "Food poisoning key takeaways card: sip ORS and fluids often; eat light food when you can; no anti-diarrhoea medicine or antibiotics on your own; blood in stool, high fever or signs of dehydration need a doctor; keep food clean, cooked and covered.",

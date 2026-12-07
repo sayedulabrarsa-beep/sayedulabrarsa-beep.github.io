@@ -105,9 +105,9 @@ ARTICLES = [
 "slug": "cold-cough-do-antibiotics-work-cough-syrup-safety", "date": D, "mins": 7, "pal": "teal", "pal2": "cream", "icon": "glass",
 "about": "Common cold", "related": ["why-complete-antibiotic-course-antibiotic-resistance", "child-cold-or-pneumonia-danger-signs", "bronchiolitis-wheezing-baby-winter-when-to-worry", "paracetamol-safety-and-proper-use"],
 "img": {
- "cover": {"file": "cold-cough-antibiotics-cover", "alt": "Health Tips cover: glass icon with the title: Cold and cough, do antibiotics work, and cough syrup safety. By Sayedul Abrar, Pharmacist.",
+ "cover": {"file": "cold-cough-antibiotics-cover", "v": 2, "full": True, "photo": "cold-cough-cover.png", "alt": "Illustration of a virus and a bacterium in two circles with an antibiotic capsule and tablets in front. Title: Cold and cough, do antibiotics work, and cough syrup safety. By Sayedul Abrar, Pharmacist.",
    "cap": "Colds are viral. Antibiotics do not help, and cough syrups need care.",
-   "alt_bn": "হেলথ টিপস কভার: গ্লাসের আইকন ও শিরোনাম: সর্দি-কাশিতে অ্যান্টিবায়োটিক কাজ করে কি, আর কাশির সিরাপ কতটা নিরাপদ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
+   "alt_bn": "দুটি গোল ঘরে একটি ভাইরাস ও একটি ব্যাকটেরিয়া, সামনে অ্যান্টিবায়োটিক ক্যাপসুল ও ট্যাবলেট। শিরোনাম: সর্দি-কাশিতে অ্যান্টিবায়োটিক কাজ করে কি, আর কাশির সিরাপ কতটা নিরাপদ। লেখক ফার্মাসিস্ট সাইয়্যেদুল আবরার।",
    "cap_bn": "সর্দি ভাইরাসজনিত। অ্যান্টিবায়োটিক কাজ করে না, আর কাশির সিরাপে সতর্কতা দরকার।"},
  "takeaways": {"file": "cold-cough-antibiotics-key-takeaways", "alt": "Cold and cough key takeaways card: colds are caused by viruses, antibiotics do not help and can cause side effects, rest and fluids help, be careful with cough and cold medicines in children, no codeine or tramadol cough products for children.",
    "cap": "Five things to remember about colds and antibiotics.",
