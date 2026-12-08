@@ -19,7 +19,7 @@ main.awards-page .ar-rule{display:block;width:62px;height:3px;border-radius:3px;
 /* ===== HERO ===== */
 .ar-hero{position:relative;background:var(--teal);color:#fff;isolation:isolate;overflow:hidden}
 .ar-hero-media{position:relative;width:100%;aspect-ratio:1.45;overflow:hidden}
-.ar-stage{position:absolute;top:0;bottom:0;left:-25.6%;aspect-ratio:2016/864}
+.ar-stage{position:absolute;top:0;bottom:0;left:-31.7%;aspect-ratio:2016/864}
 .ar-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .ar-hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(9,51,39,0) 55%,rgba(9,51,39,.55))}
@@ -36,13 +36,13 @@ main.awards-page .ar-rule{display:block;width:62px;height:3px;border-radius:3px;
 .ar-btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px -8px rgba(0,0,0,.6),0 0 30px rgba(240,203,125,.45)}
 
 /* clickable hotspots on the trophies */
-.ar-hot{position:absolute;z-index:3;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;border-radius:50%;
+.ar-hot{position:absolute;z-index:3;width:32px;height:32px;margin:-16px 0 0 -16px;border:0;border-radius:50%;
   background:transparent;cursor:pointer;padding:0}
-.ar-hot::before{content:"";position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px;border-radius:50%;
+.ar-hot::before{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;
   background:#fff6d8;box-shadow:0 0 0 3px rgba(217,161,58,.9),0 0 18px 4px rgba(255,224,160,.9)}
 .ar-hot::after{content:"";position:absolute;inset:4px;border-radius:50%;border:2px solid rgba(255,224,160,.85);
   animation:ar-ping 2.4s ease-out infinite}
-.ar-hot-1{left:43.1%;top:50%}.ar-hot-2{left:50.4%;top:50%}
+.ar-hot-1{left:49.2%;top:41.5%}.ar-hot-2{left:52.4%;top:41%}
 .ar-hot-tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translate(-50%,6px);white-space:nowrap;
   padding:6px 12px;border-radius:8px;background:rgba(9,51,39,.94);color:#fff;font-size:12px;font-weight:600;
   border:1px solid rgba(240,203,125,.6);opacity:0;pointer-events:none;transition:.2s}
@@ -303,3 +303,18 @@ main.awards-page .ar-flash{animation:ar-flash 1.5s ease}
   main.awards-page .awards-timeline-item{padding:18px 14px}
   .ar-prev{left:-8px}.ar-next{right:-8px}
 }
+
+/* ===== hero v2: no copy panel, sentence scrolls right to left ===== */
+.ar-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ar-hero-media::after{background:linear-gradient(180deg,rgba(9,51,39,0) 70%,rgba(9,51,39,.35))}
+.ar-marquee{position:absolute;left:0;right:0;bottom:62px;z-index:4;overflow:hidden;padding:12px 0;
+  background:linear-gradient(90deg,rgba(9,51,39,.86),rgba(13,74,60,.78),rgba(9,51,39,.86));
+  border-block:1px solid rgba(240,203,125,.55);backdrop-filter:blur(3px);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ar-marquee-track{display:flex;width:max-content;align-items:center;animation:ar-marq 55s linear infinite}
+.ar-marquee:hover .ar-marquee-track{animation-play-state:paused}
+.ar-marquee span{flex:none;color:#fff;font:600 clamp(14px,1.5vw,18px)/1.2 var(--serif);letter-spacing:.02em;white-space:nowrap;padding:0 22px}
+.ar-marquee i{flex:none;color:var(--gold2);font-style:normal;font-size:12px}
+@keyframes ar-marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ar-marquee-track{animation:none!important}.ar-marquee{overflow-x:auto}}
+@media(min-width:700px){.ar-stage{left:0}.ar-marquee{bottom:70px}}
