@@ -1,0 +1,246 @@
+/* Achievements page: "trophy room" look. Loaded only on /achievements/.
+   Visual only: no text or markup of the page is changed by this file. */
+main.awards-page{
+  --gold:#f0cb7d;--gold-deep:#d9a13a;--ink:#0b0e17;--wall:#141828;
+  --txt:#cdd3e0;--mut:#9aa3b8;
+  position:relative;overflow-x:clip;color:var(--txt)!important;
+  background:
+    radial-gradient(ellipse 70% 38% at 50% 0,rgba(255,214,140,.16),transparent 72%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 150px),
+    linear-gradient(180deg,#0b0e17 0,#151a2b 38%,#0f1320 72%,#0a0c14 100%)!important;
+}
+/* every section sits on the same wall */
+main.awards-page>section:not(.cta){background:transparent!important;position:relative}
+main.awards-page .wrap{position:relative;z-index:2}
+
+/* ---------- shared type on the dark wall ---------- */
+main.awards-page h1,main.awards-page h2,main.awards-page h3{color:#fff!important}
+main.awards-page h1 em,main.awards-page h2 em{color:var(--gold)!important;
+  text-shadow:0 0 28px rgba(240,203,125,.35)}
+main.awards-page .awards-kicker,main.awards-page .awards-eyebrow,
+main.awards-page .awards-eyebrow span{color:var(--gold)!important}
+main.awards-page .awards-eyebrow i{background:var(--gold)}
+main.awards-page .awards-intro,main.awards-page .awards-section-heading>p,
+main.awards-page .awards-photo-heading>p{color:var(--mut)!important}
+main.awards-page .awards-photo-heading h2 span{color:var(--gold)!important}
+
+/* ---------- 1. HERO: ceiling track with three spotlights ---------- */
+main.awards-page .awards-hero{
+  padding:clamp(84px,11vw,140px) 0 46px;overflow:hidden;isolation:isolate}
+main.awards-page .awards-hero::before{ /* light cones */
+  content:"";position:absolute;inset:0 0 auto 0;height:100%;z-index:0;pointer-events:none;
+  background:
+    conic-gradient(from 180deg at 16% 0,transparent 163deg,rgba(255,224,160,.30) 171deg,rgba(255,224,160,.30) 189deg,transparent 197deg),
+    conic-gradient(from 180deg at 50% 0,transparent 160deg,rgba(255,224,160,.36) 170deg,rgba(255,224,160,.36) 190deg,transparent 200deg),
+    conic-gradient(from 180deg at 84% 0,transparent 163deg,rgba(255,224,160,.30) 171deg,rgba(255,224,160,.30) 189deg,transparent 197deg);
+  -webkit-mask-image:linear-gradient(#000 0,rgba(0,0,0,.55) 55%,transparent 100%);
+          mask-image:linear-gradient(#000 0,rgba(0,0,0,.55) 55%,transparent 100%);
+  animation:ar-breathe 7s ease-in-out infinite alternate}
+main.awards-page .awards-hero::after{ /* brass rail + lamp heads */
+  content:"";position:absolute;left:0;right:0;top:0;height:14px;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(circle at 16% 100%,#fff6d8 0 3px,rgba(255,224,160,.9) 4px,transparent 11px),
+    radial-gradient(circle at 50% 100%,#fff6d8 0 3px,rgba(255,224,160,.9) 4px,transparent 11px),
+    radial-gradient(circle at 84% 100%,#fff6d8 0 3px,rgba(255,224,160,.9) 4px,transparent 11px),
+    linear-gradient(180deg,#3a3320,#171409 70%,#000)}
+main.awards-page .awards-hero h1{text-shadow:0 4px 40px rgba(0,0,0,.55)}
+main.awards-page .awards-hero-foot{
+  color:var(--mut)!important;border-color:rgba(240,203,125,.22)}
+
+/* ---------- 2. ticker: lit name-plates ---------- */
+main.awards-page .aw2-ticker{
+  background:linear-gradient(180deg,#07090f,#0e1220)!important;
+  border-block:1px solid rgba(240,203,125,.35);
+  box-shadow:0 0 40px rgba(240,203,125,.10) inset}
+main.awards-page .aw2-chip{
+  background:linear-gradient(145deg,#1b2033,#12162a)!important;
+  border:1px solid rgba(240,203,125,.38);border-radius:10px;
+  box-shadow:0 6px 22px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.4) inset}
+main.awards-page .strip .aw2-chip img{
+  background:#fff;border-radius:7px;padding:4px 6px;height:46px;width:72px}
+main.awards-page .aw2-chip span{color:var(--gold)!important}
+main.awards-page .aw2-chip b{color:#fff!important}
+
+/* ---------- 3. the two main trophies: lit display cases ---------- */
+main.awards-page .awards-highlights{padding:84px 0 100px}
+main.awards-page .awards-professional-grid{gap:clamp(18px,3vw,34px)}
+main.awards-page .award-feature{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:34px 32px 28px;border-radius:10px;
+  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02) 55%,rgba(240,203,125,.05));
+  border:1px solid rgba(240,203,125,.34);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.75),0 0 0 1px rgba(0,0,0,.5) inset;
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+main.awards-page .award-feature::before{ /* spotlight falling on the trophy */
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:conic-gradient(from 180deg at 50% -4%,transparent 158deg,rgba(255,226,165,.28) 170deg,rgba(255,226,165,.28) 190deg,transparent 202deg);
+  -webkit-mask-image:linear-gradient(#000 0,transparent 78%);
+          mask-image:linear-gradient(#000 0,transparent 78%);
+  animation:ar-breathe 6s ease-in-out infinite alternate}
+main.awards-page .award-feature::after{ /* pedestal glow */
+  content:"";position:absolute;left:10%;right:10%;bottom:0;height:3px;z-index:1;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  box-shadow:0 0 22px 4px rgba(240,203,125,.55)}
+main.awards-page .award-feature:hover{
+  transform:translateY(-6px);border-color:rgba(240,203,125,.7);
+  box-shadow:0 40px 70px -22px rgba(0,0,0,.85),0 0 60px rgba(240,203,125,.18)}
+main.awards-page .award-feature-top{
+  color:var(--gold)!important;border-bottom-color:rgba(240,203,125,.22)}
+main.awards-page .aw2-org img{background:#fff;border-color:transparent}
+main.awards-page .aw2-org span{color:var(--mut)!important}
+main.awards-page .award-medallion{
+  width:92px;height:92px;margin:30px auto 20px;border:0;
+  color:#2a1b05;
+  background:radial-gradient(circle at 34% 28%,#fff1c2 0,#f0cb7d 38%,#c8922c 74%,#7a4f0e 100%);
+  box-shadow:0 0 0 6px rgba(240,203,125,.12),0 0 46px rgba(240,203,125,.5),0 10px 24px rgba(0,0,0,.55);
+  animation:ar-glow 4.5s ease-in-out infinite alternate}
+main.awards-page .award-medallion svg{width:48px;height:48px;stroke-width:1.9}
+main.awards-page .award-medallion-innovation{
+  background:radial-gradient(circle at 34% 28%,#ffe9d2 0,#f3b985 38%,#cf7f45 74%,#7c3f16 100%);
+  box-shadow:0 0 0 6px rgba(243,185,133,.12),0 0 46px rgba(243,185,133,.45),0 10px 24px rgba(0,0,0,.55);
+  color:#2e1406}
+main.awards-page .award-rank{
+  text-align:center;color:var(--gold)!important;font-size:12px;letter-spacing:.3em}
+main.awards-page .award-feature h3{text-align:center;font-size:clamp(28px,3.2vw,38px)}
+main.awards-page .award-feature h3 span{color:var(--gold)!important}
+main.awards-page .award-description{text-align:center;color:var(--mut)!important}
+main.awards-page .rf-chips{justify-content:center}
+main.awards-page .rf-chips li{
+  background:rgba(240,203,125,.08);border-color:rgba(240,203,125,.4);color:var(--gold)}
+main.awards-page .award-meta{
+  color:var(--mut)!important;border-top-color:rgba(240,203,125,.2)}
+
+/* ---------- 4. partner shelf ---------- */
+main.awards-page .rf-tiles-sec{padding:72px 0 80px}
+main.awards-page .rf-tiles-sec h2{color:#fff!important}
+main.awards-page .rf-tiles{
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}
+main.awards-page .rf-tiles a{
+  position:relative;background:linear-gradient(180deg,#1a2033,#121626)!important;
+  border:1px solid rgba(240,203,125,.22);border-radius:10px;color:#fff!important;
+  box-shadow:0 14px 0 -8px #2b2414,0 24px 28px -12px rgba(0,0,0,.7)}
+main.awards-page .rf-tiles a:hover{
+  border-color:rgba(240,203,125,.7);transform:translateY(-5px);
+  box-shadow:0 14px 0 -8px #3a301a,0 28px 40px -12px rgba(0,0,0,.8),0 0 36px rgba(240,203,125,.2)}
+main.awards-page .rf-tiles img{
+  background:#fff;border-radius:8px;padding:5px 10px;box-sizing:border-box;max-width:100%;height:auto;max-height:66px;width:auto}
+main.awards-page .rf-tiles b{color:#fff!important}
+main.awards-page .rf-tiles span{color:var(--mut)!important}
+main.awards-page .rf-tiles-sec a[href^="#academic"]:last-child{color:var(--gold)}
+main.awards-page .rf-tiles-sec>.wrap>a,main.awards-page .rf-tiles-sec>.wrap>p a{color:var(--gold)!important;border-bottom-color:var(--gold)!important}
+
+/* ---------- 5. gallery wall: framed pictures with picture lights ---------- */
+main.awards-page .awards-photo-section{padding:84px 0 100px}
+main.awards-page .awards-photo-section::before{ /* soft wash on the wall behind frames */
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 55% at 50% 45%,rgba(255,214,140,.09),transparent 70%)}
+main.awards-page .awards-photo-grid.aw2-gallery{
+  display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  gap:46px 26px!important;align-items:start}
+main.awards-page .aw2-gallery figure{grid-column:span 2}
+main.awards-page .aw2-gallery figure:nth-child(4){grid-column:2 / span 2}
+main.awards-page .aw2-gallery figure:nth-child(5){grid-column:4 / span 2}
+main.awards-page .aw2-gallery figure{
+  position:relative;display:flex;flex-direction:column;padding-top:20px}
+main.awards-page .aw2-gallery figure::before{ /* brass picture light */
+  content:"";position:absolute;top:0;left:50%;width:46%;height:7px;transform:translateX(-50%);
+  border-radius:4px;z-index:3;
+  background:linear-gradient(180deg,#f6dc9c,#a97b24);box-shadow:0 0 14px 3px rgba(255,224,160,.65)}
+main.awards-page .aw2-gallery figure::after{ /* its cone of light */
+  content:"";position:absolute;left:-4%;right:-4%;top:6px;height:46%;z-index:2;pointer-events:none;
+  background:conic-gradient(from 180deg at 50% 0,transparent 156deg,rgba(255,226,165,.30) 170deg,rgba(255,226,165,.30) 190deg,transparent 204deg);
+  -webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);
+  mix-blend-mode:screen}
+main.awards-page .aw2-gallery img{
+  flex:1 1 auto;width:100%;height:auto!important;min-height:0;aspect-ratio:4/5;
+  object-fit:cover!important;border:0;border-radius:2px;
+  padding:0;box-sizing:border-box;
+  outline:10px solid #2a1f0f;outline-offset:-1px;       /* frame */
+  box-shadow:0 0 0 11px #8a6420,0 0 0 13px #3a2a0e,0 26px 44px -8px rgba(0,0,0,.85);
+  margin:12px;width:calc(100% - 24px);
+  transition:transform .4s ease,box-shadow .4s ease,filter .4s ease;filter:saturate(1.04) contrast(1.02)}
+main.awards-page .aw2-gallery figure:first-child img{object-position:center 24%!important}
+main.awards-page .aw2-gallery figure:hover img{
+  transform:translateY(-4px) scale(1.012);
+  box-shadow:0 0 0 11px #b88a2c,0 0 0 13px #3a2a0e,0 0 44px 6px rgba(240,203,125,.3),0 34px 52px -8px rgba(0,0,0,.9)}
+main.awards-page .awards-photo-grid figcaption{
+  margin:16px 12px 0;padding:0;text-align:center;color:var(--txt)!important}
+main.awards-page .awards-photo-grid figcaption span{color:var(--gold)!important}
+
+/* ---------- 6. academic plaques ---------- */
+main.awards-page .awards-academic-section{padding:84px 0 100px}
+main.awards-page .awards-timeline{
+  position:relative;border-top:0;display:grid;gap:18px;padding-left:0}
+main.awards-page .awards-timeline-item{
+  border:1px solid rgba(240,203,125,.22);border-radius:10px;padding:24px 26px;
+  background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  box-shadow:0 18px 36px -18px rgba(0,0,0,.8);
+  transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+main.awards-page .awards-timeline-item::before{ /* brass screw-heads */
+  content:"";position:absolute;inset:8px;pointer-events:none;border-radius:6px;
+  background:
+    radial-gradient(circle,rgba(240,203,125,.75) 0 2px,transparent 3px) left top/auto no-repeat,
+    radial-gradient(circle,rgba(240,203,125,.75) 0 2px,transparent 3px) right top/auto no-repeat,
+    radial-gradient(circle,rgba(240,203,125,.75) 0 2px,transparent 3px) left bottom/auto no-repeat,
+    radial-gradient(circle,rgba(240,203,125,.75) 0 2px,transparent 3px) right bottom/auto no-repeat;
+  background-size:6px 6px}
+main.awards-page .awards-timeline-item:hover{
+  transform:translateX(6px);border-color:rgba(240,203,125,.6);
+  box-shadow:0 22px 44px -18px rgba(0,0,0,.85),0 0 38px rgba(240,203,125,.12)}
+main.awards-page .awards-timeline-year{
+  color:var(--gold)!important;text-shadow:0 0 18px rgba(240,203,125,.45)}
+main.awards-page .awards-org-logo{background:#fff;border-color:transparent;border-radius:8px}
+main.awards-page .awards-org-monogram{color:#5a4a1c!important}
+main.awards-page .awards-type{color:var(--gold)!important}
+main.awards-page .awards-timeline-content h3{color:#fff!important}
+main.awards-page .awards-org{color:#e7d6ab!important}
+main.awards-page .awards-timeline-content p:last-child{color:var(--mut)!important}
+main.awards-page .awards-timeline-mark{color:var(--gold)!important}
+
+/* ---------- 7. closing: one last spotlight ---------- */
+main.awards-page .awards-closing{padding:96px 0 104px;overflow:hidden;isolation:isolate}
+main.awards-page .awards-closing::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:conic-gradient(from 180deg at 50% -6%,transparent 158deg,rgba(255,226,165,.22) 170deg,rgba(255,226,165,.22) 190deg,transparent 202deg);
+  -webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%);
+  animation:ar-breathe 7s ease-in-out infinite alternate}
+main.awards-page .awards-closing a{
+  color:#1a1205!important;font-weight:700;padding:14px 28px;border:0;border-radius:999px;
+  background:linear-gradient(180deg,#f8dd9f,#d9a13a);
+  box-shadow:0 0 34px rgba(240,203,125,.4),0 10px 22px rgba(0,0,0,.5);
+  transition:transform .25s ease,box-shadow .25s ease}
+main.awards-page .awards-closing a:hover{transform:translateY(-3px);
+  box-shadow:0 0 50px rgba(240,203,125,.65),0 14px 26px rgba(0,0,0,.55)}
+main.awards-page>.cta{
+  background:linear-gradient(180deg,#0a0c14,#2a1c05)!important;color:#fff!important;
+  border-top:1px solid rgba(240,203,125,.3)}
+main.awards-page>.cta h2,main.awards-page>.cta p{color:#fff!important}
+main.awards-page>.cta a.btn{background:var(--gold)!important;color:#1a1205!important;border-radius:999px;font-weight:700}
+
+/* ---------- motion ---------- */
+@keyframes ar-breathe{from{opacity:.72}to{opacity:1}}
+@keyframes ar-glow{from{filter:brightness(.96)}to{filter:brightness(1.12)}}
+@media(prefers-reduced-motion:reduce){
+  main.awards-page *,main.awards-page *::before,main.awards-page *::after{animation:none!important;transition:none!important}}
+
+/* ---------- tablet / phone ---------- */
+@media(max-width:900px){
+  main.awards-page .awards-photo-grid.aw2-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:38px 16px!important}
+  main.awards-page .aw2-gallery figure,main.awards-page .aw2-gallery figure:nth-child(4),main.awards-page .aw2-gallery figure:nth-child(5){grid-column:auto}
+  main.awards-page .aw2-gallery figure:first-child{grid-column:1 / -1}
+  main.awards-page .aw2-gallery figure:first-child img{max-height:560px}
+  main.awards-page .rf-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+}
+@media(max-width:600px){
+  main.awards-page .awards-hero::before{background:
+    conic-gradient(from 180deg at 25% 0,transparent 160deg,rgba(255,224,160,.20) 170deg,rgba(255,224,160,.20) 190deg,transparent 200deg),
+    conic-gradient(from 180deg at 75% 0,transparent 160deg,rgba(255,224,160,.20) 170deg,rgba(255,224,160,.20) 190deg,transparent 200deg)}
+  main.awards-page .awards-hero::after{background:
+    radial-gradient(circle at 25% 100%,#fff6d8 0 3px,rgba(255,224,160,.9) 4px,transparent 11px),
+    radial-gradient(circle at 75% 100%,#fff6d8 0 3px,rgba(255,224,160,.9) 4px,transparent 11px),
+    linear-gradient(180deg,#3a3320,#171409 70%,#000)}
+  main.awards-page .award-feature{padding:28px 20px 24px}
+  main.awards-page .award-medallion{width:78px;height:78px}
+  main.awards-page .aw2-gallery img{margin:8px;width:calc(100% - 16px);outline-width:7px;box-shadow:0 0 0 8px #8a6420,0 0 0 10px #3a2a0e,0 20px 30px -8px rgba(0,0,0,.85)}
+  main.awards-page .awards-timeline-item{padding:20px 16px}
+}
