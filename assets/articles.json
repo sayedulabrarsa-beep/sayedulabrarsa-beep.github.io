@@ -1,5 +1,33 @@
 [
  {
+  "slug": "understanding-medical-research-and-evidence-guide",
+  "date": "2026-12-10",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Understanding Medical Research and Evidence: A Plain-English Guide",
+  "title_bn": "চিকিৎসা গবেষণা ও প্রমাণ বোঝা",
+  "desc_en": "How to judge health research: evidence-based medicine, reading a research paper, systematic…",
+  "desc_bn": "স্বাস্থ্য গবেষণা কীভাবে যাচাই করবেন: প্রমাণভিত্তিক চিকিৎসা, গবেষণাপত্র পড়া, সিস্টেমেটিক রিভিউ…",
+  "url_en": "/blog/understanding-medical-research-and-evidence-guide/",
+  "url_bn": "/blog/understanding-medical-research-and-evidence-guide-bangla/",
+  "img": "",
+  "img_bn": ""
+ },
+ {
+  "slug": "pharmaceutical-quality-and-manufacturing-guide",
+  "date": "2026-12-10",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Pharmaceutical Quality and Manufacturing: A Plain-English Guide",
+  "title_bn": "ওষুধের গুণমান ও উৎপাদন",
+  "desc_en": "How medicine quality is protected from raw material to patient: GMP, QA and QC, OOS…",
+  "desc_bn": "কাঁচামাল থেকে রোগী পর্যন্ত ওষুধের গুণমান কীভাবে রক্ষা হয়: GMP, QA ও QC, OOS তদন্ত, API,…",
+  "url_en": "/blog/pharmaceutical-quality-and-manufacturing-guide/",
+  "url_bn": "/blog/pharmaceutical-quality-and-manufacturing-guide-bangla/",
+  "img": "",
+  "img_bn": ""
+ },
+ {
   "slug": "side-effects-vs-adverse-drug-reactions",
   "date": "2026-12-09",
   "tag_en": "Pharma Blog",

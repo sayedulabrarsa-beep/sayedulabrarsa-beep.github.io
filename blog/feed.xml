@@ -6,8 +6,44 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>চিকিৎসা গবেষণা ও প্রমাণ বোঝা: সহজ ভাষায় গাইড</title>
+      <link>https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide-bangla/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>স্বাস্থ্য গবেষণা কীভাবে যাচাই করবেন: প্রমাণভিত্তিক চিকিৎসা, গবেষণাপত্র পড়া, সিস্টেমেটিক রিভিউ ও মেটা-অ্যানালাইসিস, আপেক্ষিক বনাম পরম ঝুঁকি, ক্লিনিক্যাল ট্রায়ালের ধাপ ও বায়োসিমিলার।</description>
+    </item>
+    <item>
+      <title>Understanding Medical Research and Evidence: A Plain-English Guide</title>
+      <link>https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>How to judge health research: evidence-based medicine, reading a research paper, systematic reviews and meta-analyses, relative vs absolute risk, clinical trial phases and biosimilars.</description>
+    </item>
+    <item>
+      <title>ওষুধের গুণমান ও উৎপাদন: সহজ ভাষায় গাইড</title>
+      <link>https://sayedulabrar.site/blog/pharmaceutical-quality-and-manufacturing-guide-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/pharmaceutical-quality-and-manufacturing-guide-bangla/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>কাঁচামাল থেকে রোগী পর্যন্ত ওষুধের গুণমান কীভাবে রক্ষা হয়: GMP, QA ও QC, OOS তদন্ত, API, স্থিতিশীলতা ও মেয়াদ, কোল্ড চেইন, পরিদর্শন, ফার্মাকোভিজিল্যান্স ও সাপ্লাই চেইন।</description>
+    </item>
+    <item>
+      <title>Pharmaceutical Quality and Manufacturing: A Plain-English Guide</title>
+      <link>https://sayedulabrar.site/blog/pharmaceutical-quality-and-manufacturing-guide/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/pharmaceutical-quality-and-manufacturing-guide/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>How medicine quality is protected from raw material to patient: GMP, QA and QC, OOS investigations, API, stability and shelf life, cold chain, inspections, pharmacovigilance and the supply chain.</description>
+    </item>
     <item>
       <title>Side Effect ও Adverse Drug Reaction: পার্থক্য কী?</title>
       <link>https://sayedulabrar.site/blog/side-effects-vs-adverse-drug-reactions-bangla/</link>
