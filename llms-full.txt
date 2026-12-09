@@ -282,6 +282,8 @@ Pharmacokinetic interaction-এ ওষুধের absorption, distribution, met
 
 Prescription medicine, OTC product, vitamin, mineral, herbal product ও supplement-এর হালনাগাদ তালিকা দিন। পাশাপাশি আপনার প্রাসঙ্গিক শারীরিক অবস্থা এবং খাবার বা alcohol বিষয়ে পাওয়া নির্দেশনাও জানান।
 
+সম্পর্কিত লেখা: আয়রন ট্যাবলেট খাওয়ার নিয়ম: কখন খেতে হয়, খাবারের আগে না পরে?। একটি বাস্তব উদাহরণ: চা, কফি, ক্যালসিয়াম ও অ্যাসিড কমানোর ওষুধ শরীরে আয়রনের শোষণ কমিয়ে দিতে পারে।
+
 ### তথ্যসূত্র
 
 - NHS Specialist Pharmacy Service. Understanding drug interactions. Published 15 January 2024; last updated 22 May 2024. SPS.
@@ -404,6 +406,8 @@ No. Do not stop or change a prescribed medicine on your own. Ask your pharmacist
 #### What information should I share with a pharmacist?
 
 Share a current list of prescription medicines, OTC products, vitamins, minerals, herbal products and supplements, along with relevant health conditions and any food or alcohol instructions you have been given.
+
+Related reading: Iron Tablets: Before or After Food? Best Time. A practical example: tea, coffee, calcium and acid-lowering medicines may reduce how much iron the body absorbs.
 
 ### References
 
@@ -1185,6 +1189,8 @@ Enterprise planning system, warehouse system, barcode বা DataMatrix identifi
 
 নির্ভরতার দৃশ্যমানতা, যোগ্য বিকল্প উৎস, কার্যকর quality system, নির্ভরযোগ্য record, বাস্তবসম্মত পরিকল্পনা, contingency arrangement এবং সমন্বিত যোগাযোগ—সবই এতে ভূমিকা রাখে।
 
+সম্পর্কিত লেখা: ফার্মাসিউটিক্যাল কোল্ড চেইন: ওষুধ সংরক্ষণ ও পরিবহন। তাপমাত্রা-সংবেদনশীল ওষুধ উৎপাদক থেকে রোগী পর্যন্ত লেবেলে নির্ধারিত শর্তে কীভাবে রাখা হয়, তা এখানে ব্যাখ্যা করা হয়েছে।
+
 ### তথ্যসূত্র ও আরও পড়ুন
 
 - World Health Organization. Good storage and distribution practices for medical products. WHO Technical Report Series 1025, Annex 7 (2020). WHO publication.
@@ -1335,6 +1341,8 @@ Not by itself. Inventory can buffer some delays, but excess stock can expire or 
 #### What makes a pharmaceutical supply chain resilient?
 
 Visibility of dependencies, qualified alternatives, effective quality systems, reliable records, realistic planning, contingency arrangements and coordinated communication all contribute.
+
+Related reading: Pharmaceutical Cold Chain: Storage & Transport Guide. It explains how temperature-sensitive medicines are kept within label conditions from manufacturer to patient.
 
 ### References and further reading
 
@@ -2619,6 +2627,7 @@ Some products allow the capsule shell to be opened while the pellets remain inta
 - Different Types of Medicine Dosage Forms
 - When to Take a PPI: Before Meals
 - Drug Absorption: How Does Medicine Enter the Bloodstream?
+- Iron Tablets: Before or After Food? Best Time
 
 ### References
 
@@ -13664,6 +13673,14 @@ The guideline summarizes section 17.1 of the Drugs and Cosmetics Act 2023 on fol
 
 ### 10. Frequently asked questions
 
+#### What is pharma cold chain management?
+
+Pharma cold chain management means planning, controlling and documenting the storage and transport of time- and temperature-sensitive medicines so they stay within the conditions set on the product label. It covers qualified storage equipment, calibrated temperature monitoring, trained staff, suitable packaging, records at every hand-off and a plan for what to do after a temperature excursion. WHO TRS 961, Annex 9 provides model guidance.
+
+#### What is pharmaceutical cold storage?
+
+Pharmaceutical cold storage means keeping a temperature-sensitive medicine within the range on its approved label. Some products are refrigerated at 2–8°C and some are frozen, but not every medicine needs cold storage. A refrigerator alone does not guarantee correct storage: equipment qualification, temperature mapping, calibrated monitoring, alarms and contingency plans are also needed.
+
 #### Do all medicines need 2–8°C storage?
 
 No. Some require refrigeration or freezing; many are labelled for controlled room temperature. Follow the exact product label.
@@ -14605,6 +14622,8 @@ In the U.S., the FDA requires approved generics to be bioequivalent to the refer
 - Generic Name vs Brand Name
 - Drug Metabolism: How Does the Body Process Medicines?
 - Drug Half-Life: How Long Does a Medicine Stay in the Body?
+- Iron Tablets: Before or After Food? Best Time
+- DGDA Bioequivalence Notice 2026: What It Says and What Comes Next
 Next in the pharmacokinetics picture: Drug excretion explains how the body removes medicines after they enter the bloodstream.
 
 ### References and further reading
@@ -16010,6 +16029,8 @@ API retest period ও finished medicine-এর expiry date কি একই?
 
 ওষুধ উৎপাদন ও মানব্যবস্থার বৃহত্তর প্রেক্ষাপট বুঝতে বাংলাদেশের ওষুধশিল্প কী? পড়ুন—এখানে stability testing-এর অবস্থানও বুঝতে পারবেন।
 
+সম্পর্কিত লেখা: ফার্মাসিউটিক্যাল কোল্ড চেইন: ওষুধ সংরক্ষণ ও পরিবহন। স্থিতিশীলতা পরীক্ষার ভিত্তিতে নির্ধারিত সংরক্ষণ শর্ত সংরক্ষণ ও পরিবহনের সময় কীভাবে রক্ষা করা হয়, তা এখানে দেখুন।
+
 ### তথ্যসূত্র ও আরও পড়ুন
 
 - World Health Organization. TRS 1010, Annex 10: Stability testing of active pharmaceutical ingredients and finished pharmaceutical products. 2018.
@@ -16145,6 +16166,8 @@ Is an API retest period the same as a finished medicine expiry date?
 No. An API may be retested before use when a retest period applies. A finished medicine's shelf life supports its expiry date; it should not be used after that date.
 
 For the wider industry context, read What is the pharmaceutical industry? to understand where stability testing fits within pharmaceutical manufacturing and quality systems.
+
+Related reading: Pharmaceutical Cold Chain: Storage & Transport Guide. It shows how the storage conditions set by stability data are protected during storage and transport.
 
 ### References and further reading
 
@@ -18631,7 +18654,7 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ### আরও পড়ুন
 
-Drug vs Medicineফার্মেসির দুটি গুরুত্বপূর্ণ শব্দের পার্থক্য জানুন।Generic Name vs Brand Nameসক্রিয় উপাদানের নাম ও ব্র্যান্ড নামের পার্থক্য।When to Take a PPIওষুধের লেবেল ও লিফলেট পড়ার একটি বাস্তব উদাহরণ।Expiry Date vs Manufacturing Dateওষুধের প্যাকেটের তারিখ কীভাবে পড়বেন।
+Drug vs Medicineফার্মেসির দুটি গুরুত্বপূর্ণ শব্দের পার্থক্য জানুন।Generic Name vs Brand Nameসক্রিয় উপাদানের নাম ও ব্র্যান্ড নামের পার্থক্য।When to Take a PPIওষুধের লেবেল ও লিফলেট পড়ার একটি বাস্তব উদাহরণ।Expiry Date vs Manufacturing Dateওষুধের প্যাকেটের তারিখ কীভাবে পড়বেন।DGDA বায়োইকুইভ্যালেন্স বিজ্ঞপ্তি ২০২৬: কী বলা হয়েছে, সামনে কী?২৯ নভেম্বর ২০২৬-এর DGDA বিজ্ঞপ্তিতে নতুন molecule ও জেনেরিক পণ্যে BE study report বাধ্যতামূলক।
 
 ---
 
