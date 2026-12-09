@@ -297,6 +297,7 @@ Severe সাধারণত উপসর্গের তীব্রতা ব�
 
 - World Health Organization. The WHO Programme for International Drug Monitoring. WHO.
 
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে। এই সিরিজে আরও পড়ুন: ফার্মাকোজেনেটিক্স: আপনার জিন কি ওষুধের প্রতিক্রিয়া বদলে দিতে পারে?।
 শিক্ষামূলক সতর্কতা: এই লেখা সাধারণ শিক্ষার জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা dose পরিবর্তনের আগে চিকিৎসক বা pharmacist-এর পরামর্শ নিন।
 
 
@@ -428,6 +429,7 @@ Yes. Bangladesh's national pharmacovigilance guideline allows patients, consumer
 
 - World Health Organization. The WHO Programme for International Drug Monitoring. WHO.
 
+This article is part of our complete guide: How Medicines Work in the Body. Related in this series: how genes change medicine response.
 Educational disclaimer: This article is for general education, not personal medical advice. Consult a qualified healthcare professional before changing a medicine or dose.
 
 
@@ -553,6 +555,7 @@ Prescription medicine, OTC product, vitamin, mineral, herbal product ও supplem
 - MedlinePlus. Drug Reactions. U.S. National Library of Medicine. MedlinePlus.
 - U.S. Food and Drug Administration. Mixing Medications and Dietary Supplements Can Endanger Your Health. FDA.
 - U.S. Food and Drug Administration. Examples of Drugs that Interact with CYP Enzymes and Transporter Systems. FDA.
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে। এই সিরিজে আরও পড়ুন: Immediate-Release, Sustained-Release ও Enteric-Coated ওষুধের পার্থক্য।
 শিক্ষামূলক সতর্কতা: এই লেখা সাধারণ শিক্ষার জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা dose পরিবর্তনের আগে চিকিৎসক বা pharmacist-এর পরামর্শ নিন।
 
 
@@ -683,6 +686,7 @@ Related reading: Iron Tablets: Before or After Food? Best Time. A practical exam
 
 - U.S. Food and Drug Administration. Examples of Drugs that Interact with CYP Enzymes and Transporter Systems. FDA.
 
+This article is part of our complete guide: How Medicines Work in the Body. Related in this series: immediate vs sustained vs enteric-coated medicines.
 Educational disclaimer: This article is for general education, not personal medical advice. Consult a qualified healthcare professional before changing a medicine or dose.
 
 
@@ -907,6 +911,7 @@ No. Use only the route stated in the prescription and product instructions. A di
 
 - OpenStax. Pharmacology for Nurses: 2.3 Drug Administration Routes, Preparation, and Administration. OpenStax.
 
+Related in this series: onset, peak and duration of a medicine.
 Educational disclaimer: This article is for general education, not personal medical advice. Consult a qualified healthcare professional before changing a medicine or dose.
 
 
@@ -8493,6 +8498,7 @@ Usually not. Visit the nearest EPI centre with the card. Health workers will adv
 - U.S. Centers for Disease Control and Prevention (CDC). Measles: symptoms and complications.
 Editorial note: This article explains, in simple words, the published guidance of the organisations below. Guidance can change, so check their official publications for the latest version.
 
+Related: is flu a winter disease in Bangladesh.
 Educational disclaimer: This article is for general awareness and is not personal medical advice. Ask a registered doctor or pharmacist before starting, stopping or changing any medicine. In an emergency, go to the nearest hospital without delay.
 
 
@@ -8583,6 +8589,7 @@ Usually not. Visit the nearest EPI centre with the card. Health workers will adv
 - U.S. Centers for Disease Control and Prevention (CDC). Measles: symptoms and complications.
 Editorial note: This article explains, in simple words, the published guidance of the organisations below. Guidance can change, so check their official publications for the latest version.
 
+Related: is flu a winter disease in Bangladesh.
 Educational disclaimer: This article is for general awareness and is not personal medical advice. Ask a registered doctor or pharmacist before starting, stopping or changing any medicine. In an emergency, go to the nearest hospital without delay.
 
 
@@ -12313,6 +12320,8 @@ Do not change treatment based on one paper or a blog summary. Decisions require 
 Scientific and editorial references checked on 29 November 2026. Reporting guidance is identified by study design; it does not replace critical appraisal.
 Educational disclaimer: This article is for general learning. It is not medical advice, a formal critical-appraisal certification or a recommendation to start, stop or change any treatment.
 
+Related: what evidence-based medicine is.
+
 ### About the author
 
 Sayedul Abrar is a pharmacist and pharmaceutical product professional in Bangladesh who writes about medicines, pharmacology, research and pharmaceutical quality.Read author profile
@@ -12461,6 +12470,8 @@ GMP, batch testing, stability, labelling এবং বাজার-পরবর�
 
 বৈজ্ঞানিক ও নিয়ন্ত্রক তথ্যসূত্র ২৯ নভেম্বর ২০২৬ তারিখে যাচাই করা হয়েছে। নির্দিষ্ট পণ্য ও দেশের জন্য সর্বশেষ guideline অনুসরণ করুন।
 শিক্ষামূলক সতর্কতা: এটি সাধারণ pharmaceutical education; আইনি মতামত, regulatory submission checklist বা প্রেসক্রিপশনের ওষুধ পরিবর্তনের পরামর্শ নয়।
+
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে। এই সিরিজে আরও পড়ুন: ফার্মাকোজেনেটিক্স: আপনার জিন কি ওষুধের প্রতিক্রিয়া বদলে দিতে পারে?।
 
 ### লেখক পরিচিতি
 
@@ -12611,6 +12622,8 @@ No. It supports comparable exposure under the tested conditions and does not rep
 
 Scientific and regulatory references checked on 29 November 2026. Always verify the current guidance for the product and jurisdiction.
 Educational disclaimer: This article is general pharmaceutical education, not legal advice, a regulatory submission checklist or advice to switch a prescribed medicine.
+
+This article is part of our complete guide: How Medicines Work in the Body. Related in this series: how genes change medicine response.
 
 ### About the author
 
@@ -14540,6 +14553,7 @@ CYP2C19-এর ভিন্নতা কয়েকটি proton pump inhibitor
 
 - PharmVar. Pharmacogene Variation Consortium database.
 
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে। এই সিরিজে আরও পড়ুন: বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?।
 শিক্ষামূলক সতর্কতা: এই লেখা বৈজ্ঞানিক ধারণা বোঝানোর জন্য; ব্যক্তিগত চিকিৎসা পরামর্শ নয়। জেনেটিক রিপোর্ট দেখে যোগ্য স্বাস্থ্যসেবা পেশাজীবীর সঙ্গে আলোচনা না করে কোনো ওষুধ বা ডোজ শুরু, বন্ধ বা পরিবর্তন করবেন না।
 
 ### সাইয়্যেদুল আবরার
@@ -14704,6 +14718,7 @@ No. Do not change, stop or start a medicine based only on a report. A qualified 
 
 - PharmVar. Pharmacogene Variation Consortium database.
 
+This article is part of our complete guide: How Medicines Work in the Body. Related in this series: how generic medicines are compared.
 Educational note: This article explains a scientific field and is not personal medical advice. Do not start, stop or change a medicine or dose based on a genetic report without discussing it with a qualified healthcare professional.
 
 
@@ -14897,6 +14912,7 @@ Next in the pharmacokinetics picture: Drug excretion explains how the body remov
 - U.S. FDA. Generic Drug Facts. fda.gov
 - U.S. FDA. Guidance for Industry: Statistical Approaches to Establishing Bioequivalence (2001). fda.gov
 - U.S. FDA. Grapefruit Juice and Some Drugs Don't Mix. fda.gov
+This article is part of our complete guide: How Medicines Work in the Body.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without talking to a doctor or pharmacist. In an emergency, get medical help quickly.
 
 
@@ -15879,6 +15895,7 @@ Continue learning: Bioavailability explains how much of a dose reaches systemic 
 - StatPearls. Ibuprofen Toxicity. NCBI Bookshelf. ncbi.nlm.nih.gov
 - StatPearls. Digoxin. statpearls.com
 - StatPearls. Amiodarone. statpearls.com
+This article is part of our complete guide: How Medicines Work in the Body. Related in this series: onset, peak and duration of a medicine.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without talking to a doctor or pharmacist. In an emergency, get medical help quickly.
 
 
@@ -16520,6 +16537,7 @@ Excretion শরীর থেকে ওষুধ ও metabolite বের কর
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 সম্পাদকীয় নোট: এটি সাধারণ শিক্ষামূলক ব্যাখ্যা। নির্দিষ্ট ওষুধের ক্ষেত্রে অনুমোদিত product information অনুসরণ করুন।
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা ডোজ পরিবর্তনের আগে চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।
 
 
@@ -16601,6 +16619,7 @@ Related pharmacokinetics topic: Drug bioavailability explains how much of a dose
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 Editorial note: This is a general educational explanation. Consult approved product information for medicine-specific details.
+This article is part of our complete guide: How Medicines Work in the Body.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without consulting a qualified healthcare professional.
 
 
@@ -17253,6 +17272,7 @@ ADME সিরিজটি চালিয়ে যান: ওষুধের �
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 সম্পাদকীয় নোট: এটি সাধারণ শিক্ষামূলক ব্যাখ্যা। নির্দিষ্ট ওষুধের ক্ষেত্রে অনুমোদিত product information অনুসরণ করুন।
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা ডোজ পরিবর্তনের আগে চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।
 
 
@@ -17331,6 +17351,7 @@ Continue the ADME series: review Drug Distribution to understand how medicines m
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 Editorial note: This is a general educational explanation. Consult approved product information for medicine-specific details.
+This article is part of our complete guide: How Medicines Work in the Body. Related: how genes change medicine response.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without consulting a qualified healthcare professional.
 
 
@@ -17400,6 +17421,7 @@ ADME সিরিজটি ধারাবাহিকভাবে পড়ু�
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 সম্পাদকীয় নোট: এটি সাধারণ শিক্ষামূলক ব্যাখ্যা। নির্দিষ্ট ওষুধের ক্ষেত্রে অনুমোদিত product information অনুসরণ করুন।
 এই সিরিজের পরের লেখাওষুধের বিপাক: শরীর কীভাবে ওষুধকে পরিবর্তন করে? →
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা ডোজ পরিবর্তনের আগে চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।
 
 
@@ -17469,6 +17491,7 @@ Continue the ADME series: start with Drug Absorption to see how a medicine enter
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
 Editorial note: This is a general educational explanation. Consult approved product information for medicine-specific details.
 Next in this seriesDrug Metabolism: How Does the Body Process Medicines? →
+This article is part of our complete guide: How Medicines Work in the Body.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without consulting a qualified healthcare professional.
 
 
@@ -18120,6 +18143,7 @@ ADME সিরিজটি চালিয়ে যান: মানবদে�
 
 সম্পাদকীয় নোট: এটি একটি প্রাথমিক ধারণা দেওয়ার জন্য লেখা। প্রতিটি ওষুধের শোষণ সম্পর্কিত নির্দিষ্ট তথ্য অনুমোদিত product information থেকে যাচাই করা উচিত।
 
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা সাধারণ শিক্ষার জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। শুধু এই লেখা পড়ে কোনো ওষুধ বা ডোজ পরিবর্তন করবেন না। যোগ্য স্বাস্থ্যসেবা পেশাজীবীর পরামর্শ নিন।
 
 ### সাইয়্যেদুল আবরার
@@ -18255,6 +18279,7 @@ Continue the ADME series: after How do medicines work in the body?, read Drug Di
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. www.merckmanuals.com — general overview.
 Editorial note: This article gives a simplified introduction. Absorption characteristics should be checked in the approved product information for each medicine.
 
+This article is part of our complete guide: How Medicines Work in the Body.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose based only on this article. Consult a qualified healthcare professional.
 
 
@@ -18452,6 +18477,7 @@ PK কার্যস্থলে সময়ের সঙ্গে ওষু�
 
 সম্পাদকীয় নোট: এটি শিক্ষামূলক প্রাথমিক আলোচনা। বাস্তবে ওষুধের কার্যপদ্ধতি ও ব্যবহার আরও জটিল হতে পারে। সর্বশেষ অনুমোদিত product information ও নির্ভরযোগ্য clinical guidance দেখুন।
 
+এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা সাধারণ জ্ঞানের জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। এই লেখার ভিত্তিতে নিজে থেকে ওষুধ শুরু, বন্ধ বা ডোজ পরিবর্তন করবেন না। যোগ্য স্বাস্থ্যসেবা পেশাজীবীর পরামর্শ নিন।
 
 ### সাইয়্যেদুল আবরার
@@ -18653,6 +18679,7 @@ The kidneys and liver contribute to the elimination or metabolism of many medici
 
 Editorial note: This is a general educational introduction. Drug mechanisms and clinical use can be more complex than the simplified examples shown here. Always check current product information and trusted clinical guidance.
 
+This article is part of our complete guide: How Medicines Work in the Body.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not start, stop or change a medicine or dose based only on this article. Consult a qualified healthcare professional.
 
 
@@ -19186,6 +19213,7 @@ The pharmaceutical industry depends on more than the finished product. These gui
 
 Editorial note: This article is an educational overview, not a regulatory or legal opinion. Requirements differ by product type and jurisdiction. Always consult current local laws, regulator guidance and product-specific approvals.
 
+Related: read the Square Pharmaceuticals company profile.
 Educational disclaimer: This article is for general learning. It does not provide personal medical advice, establish the quality of any specific product or replace current regulatory guidance. For decisions about a medicine, consult a qualified healthcare professional and the approved product information.
 
 
