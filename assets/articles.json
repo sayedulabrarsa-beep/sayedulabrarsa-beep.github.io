@@ -1,5 +1,19 @@
 [
  {
+  "slug": "side-effects-vs-adverse-drug-reactions",
+  "date": "2026-12-09",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Side Effects vs Adverse Drug Reactions: What Is the Difference?",
+  "title_bn": "Side Effect ও Adverse Drug Reaction: পার্থক্য কী?",
+  "desc_en": "Side effects vs adverse drug reactions (ADRs) vs adverse events: the difference, warning signs…",
+  "desc_bn": "ওষুধের পার্শ্বপ্রতিক্রিয়া (side effect), প্রতিকূল ওষুধ প্রতিক্রিয়া (ADR) ও adverse event-এর…",
+  "url_en": "/blog/side-effects-vs-adverse-drug-reactions/",
+  "url_bn": "/blog/side-effects-vs-adverse-drug-reactions-bangla/",
+  "img": "/assets/img/blog/side-effects-adr/side-effects-adr-social-en.jpg",
+  "img_bn": ""
+ },
+ {
   "slug": "drug-interactions-explained",
   "date": "2026-12-07",
   "tag_en": "Pharma Blog",

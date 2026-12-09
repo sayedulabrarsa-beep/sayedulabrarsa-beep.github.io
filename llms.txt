@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [Side Effect ও Adverse Drug Reaction: পার্থক্য কী?](https://sayedulabrar.site/blog/side-effects-vs-adverse-drug-reactions-bangla/): বাংলা, 2026-12-09. ওষুধের পার্শ্বপ্রতিক্রিয়া (side effect), প্রতিকূল ওষুধ প্রতিক্রিয়া (ADR) ও adverse event-এর পার্থক্য, জরুরি লক্ষণ এবং বাংলাদেশে রিপোর্ট করার উপায়।
+- [Side Effects vs Adverse Drug Reactions: What Is the Difference?](https://sayedulabrar.site/blog/side-effects-vs-adverse-drug-reactions/): English, 2026-12-09. Side effects vs adverse drug reactions (ADRs) vs adverse events: the difference, warning signs that need urgent care, and how to report in Bangladesh.
 - [Drug Interaction: একটি ওষুধ অন্য ওষুধকে কীভাবে প্রভাবিত করে?](https://sayedulabrar.site/blog/drug-interactions-explained-bangla/): বাংলা, 2026-12-07. ওষুধের মিথস্ক্রিয়া (drug interaction) কী, ওষুধ, খাবার, অ্যালকোহল, সাপ্লিমেন্ট ও রোগ কীভাবে একে অপরকে প্রভাবিত করে এবং ঝুঁকি কমানোর সহজ উপায়।
 - [Drug Interactions: Why Can One Medicine Affect Another?](https://sayedulabrar.site/blog/drug-interactions-explained/): English, 2026-12-07. How medicines interact with other medicines, food, alcohol, supplements and health conditions, why it happens, and simple steps to lower the risk.
 - [ওষুধ প্রয়োগের Route: Oral, Injection, Inhalation ও অন্যান্য পদ্ধতি](https://sayedulabrar.site/blog/routes-of-drug-administration-bangla/): বাংলা, 2026-12-05. মুখে খাওয়া, জিভের নিচে, ইনজেকশন (IV, IM, SC), ইনহেলার, নাকে, ত্বকে ও প্যাচ: ওষুধ প্রয়োগের পথগুলোর পার্থক্য ও নিরাপত্তা-নিয়ম।
