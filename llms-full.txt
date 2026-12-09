@@ -12822,6 +12822,41 @@ Summary: শরীরে ওষুধ কীভাবে কাজ করে, �
 শেষ তিনটি লেখা এই যাত্রা দিয়ে রোজকার প্রশ্নের উত্তর দেয়: ওষুধ কতক্ষণ থাকে (হাফ-লাইফ), ডোজের কতটুকু আসলে পৌঁছায় (বায়োঅ্যাভেইলেবিলিটি), আর কখন কাজ শুরু ও শেষ হয় (অনসেট, পিক ও ডিউরেশন)।
 বিষয়টি নতুন হলে বড় চিত্রের জন্য শুরু করুন ওষুধ শরীরে কীভাবে কাজ করে? লেখা দিয়ে।
 
+### ADME-এর বাইরে: সম্পূর্ণ গাইডের আরও লেখা
+
+ওপরের সাতটি লেখা ওষুধের শরীরের ভেতরের যাত্রা অনুসরণ করে। নিচের আটটি লেখায় আছে ওষুধ কীভাবে দেওয়া হয়, মিথস্ক্রিয়া, মানুষভেদে সাড়ার পার্থক্য এবং জেনেরিক ওষুধের তুলনা। সিরিজের সঙ্গে মিলে এগুলো সম্পূর্ণ গাইড।
+- বড় ছবি: শরীরে ওষুধ কীভাবে কাজ করে।
+- পথ: ওষুধ দেওয়ার পথ। পথ ওষুধ কত দ্রুত কাজ করে ও কতটা রক্তে পৌঁছায় তা বদলায়।
+- ডোজ ফর্ম: ওষুধের বিভিন্ন ডোজ ফর্ম। ট্যাবলেট, ক্যাপসুল, সিরাপ, ইনজেকশন, ক্রিম, ইনহেলার ও প্যাচ প্রতিটি এক একটি উদ্দেশ্যে তৈরি।
+- মুক্তির ধরন: দ্রুত, ধীর ও এন্টেরিক-কোটেড ওষুধ। কিছু ট্যাবলেট আস্ত গিলতে হয়; গুঁড়ো বা চিবালে মুক্তির ধরন বদলাতে পারে, তাই আগে ফার্মাসিস্টকে জিজ্ঞেস করুন।
+- মিথস্ক্রিয়া: ওষুধের মিথস্ক্রিয়া। অন্য ওষুধ, খাবার, ভেষজ পণ্য বা মদ ওষুধের প্রভাব বদলাতে পারে। যা খান সব চিকিৎসক বা ফার্মাসিস্টকে জানান।
+- নিরাপত্তা: পার্শ্বপ্রতিক্রিয়া বনাম ক্ষতিকর ওষুধ প্রতিক্রিয়া।
+- মানুষ কেন আলাদা: জিন কীভাবে ওষুধের সাড়া বদলায়। পরীক্ষা কেবল কিছু ওষুধের জন্য ব্যবহৃত হয়, বেশির ভাগ মানুষের নিয়মিত চিকিৎসার অংশ নয়।
+- জেনেরিক ওষুধ: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়।
+সব লেখার মধ্যে দুটি ধারণা কাজ করে। ফার্মাকোকাইনেটিক্স হলো শরীর ওষুধের সঙ্গে কী করে (ADME)। ফার্মাকোডায়নামিক্স হলো ওষুধ শরীরের সঙ্গে কী করে, যেমন কোনো রিসেপ্টরকে আটকানো বা সক্রিয় করা।
+
+### সংক্ষিপ্ত তুলনা
+|
+| ধারণা | কী প্রশ্নের উত্তর | মনে রাখার সহজ উপায়
+| শোষণ | রক্তে কীভাবে ঢোকে? | প্রবেশের পথ
+| বণ্টন | কোথায় যায়? | পৌঁছে দেওয়া
+| বিপাক | কীভাবে বদলায়? | প্রক্রিয়াকরণ
+| নিঃসরণ | কীভাবে বেরোয়? | বেরোনোর পথ
+| জৈব-প্রাপ্যতা | কতটা সক্রিয় অবস্থায় রক্তে পৌঁছায়? | যে অংশ পৌঁছায়
+| হাফ-লাইফ | মাত্রা কত দ্রুত কমে? | ঘড়ি
+| মিথস্ক্রিয়া | একসাথে খেলে কী বদলায়? | ওভারল্যাপ
+| ফার্মাকোজেনেটিক্স | মানুষ কেন আলাদা? | ব্যক্তিগত কারণ
+| বায়োইকুইভ্যালেন্স | জেনেরিক কি ব্র্যান্ডের সঙ্গে তুলনীয়? | ন্যায্য তুলনা
+
+### নিরাপদ ব্যবহারের মনে রাখার বিষয়
+
+- ওষুধ ঠিক প্রেসক্রিপশন বা লেবেল অনুযায়ী খান।
+- পেশাদার অনুমতি না দিলে ট্যাবলেট গুঁড়ো, ভাঙা বা চিবাবেন না।
+- নিজের সব ওষুধের তালিকা রাখুন এবং প্রতিবার দেখানোর সময় জানান।
+- নতুন ওষুধ, ভেষজ পণ্য বা সাপ্লিমেন্ট যোগ করার আগে ফার্মাসিস্টকে জিজ্ঞেস করুন।
+- গুরুতর বা অপ্রত্যাশিত প্রতিক্রিয়ায় দ্রুত চিকিৎসা সহায়তা নিন।
+গর্ভবতী, গর্ভধারণের পরিকল্পনায় বা বুকের দুধ খাওয়ালে, কিডনি-যকৃৎ-হৃদরোগ থাকলে, অথবা ওষুধ কীভাবে খাবেন নিশ্চিত না হলে ফার্মাসিস্ট বা চিকিৎসকের সঙ্গে কথা বলুন। এটি সাধারণ শিক্ষামূলক তথ্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়।
+
 ### সাধারণ প্রশ্ন
 
 #### ADME মানে কী?
@@ -12868,6 +12903,77 @@ Onset, Peak and Duration of Drug Action ExplainedThe time curve, the therapeutic
 The first four articles follow the medicine itself: it enters the blood (absorption), spreads through the body (distribution), is changed, mostly in the liver (metabolism), and leaves, mostly through the kidneys (excretion). Together these are called ADME.
 The last three use that journey to answer everyday questions: how long a medicine stays (half-life), how much of a dose actually arrives (bioavailability), and when it starts and stops working (onset, peak and duration).
 If you are new to the topic, start with How Do Medicines Work Inside the Human Body? for the big picture.
+
+### Beyond ADME: more guides in the complete series
+
+The seven articles above follow a medicine through the body. These eight guides cover how medicines are given, how they interact, why people respond differently and how generics are compared. Together with the series, they make up the complete guide.
+- The big picture: how medicines work in the body, including what a medicine does to its target (pharmacodynamics).
+- Routes: routes of drug administration. The route changes how fast a medicine acts and how much reaches the blood.
+- Dosage forms: types of medicine dosage forms. Tablets, capsules, syrups, injections, creams, inhalers and patches are each designed for a purpose.
+- Release systems: immediate vs sustained vs enteric-coated medicines. Some tablets should be swallowed whole; crushing or chewing can change how the medicine is released, so ask a pharmacist first.
+- Interactions: how drug interactions happen. Another medicine, a food, a herbal product or alcohol can change a medicine's effect. Tell your doctor or pharmacist about everything you take.
+- Safety: side effects vs adverse drug reactions. A side effect is a known effect other than the intended one; an adverse drug reaction is a harmful or unintended response at normal doses.
+- Why people differ: how genes change medicine response. Testing is used for only some medicines and is not routine for most people.
+- Generics: how generic medicines are compared. Regulators ask manufacturers to show a generic delivers the active ingredient at a similar rate and extent.
+Two ideas sit across all of these. Pharmacokinetics is what the body does to the medicine (ADME). Pharmacodynamics is what the medicine does to the body, such as blocking or activating a receptor.
+
+### One tablet, step by step
+
+This is a general illustration, not dosing advice. Imagine an adult takes a paracetamol tablet for a headache.
+- Route and form: it is swallowed as an immediate-release oral tablet, designed to break up soon after it reaches the stomach.
+- Absorption: the tablet disintegrates and the active ingredient dissolves. Most absorption takes place in the small intestine. A heavy meal can slow this step, so the effect may start a little later.
+- Distribution: the medicine enters the blood and spreads into body water and tissues, including the brain, where it acts on pain and fever pathways.
+- Metabolism: the liver converts most of the medicine into forms that are easier to remove. This is why liver disease, heavy alcohol use or taking more than the labelled amount matters for this medicine.
+- Excretion: the changed forms leave mainly in the urine.
+- Timing: the effect begins (onset), is strongest after a period (peak) and then fades (duration), as the level in the blood falls (half-life).
+Every step can be influenced by the dosage form, an empty or full stomach, another medicine, a liver or kidney problem, or a difference in genes.
+
+### Quick comparison table
+|
+| Concept | What it answers | A simple way to remember it
+| Absorption | How does the medicine get into the blood? | The way in
+| Distribution | Where does it go? | The delivery
+| Metabolism | How is it changed? | The processing
+| Excretion | How does it leave? | The way out
+| Bioavailability | How much reaches the blood in active form? | The share that arrives
+| Half-life | How fast does the level fall? | The clock
+| Onset, peak, duration | When does the effect start, top out and end? | The timeline of the effect
+| Interaction | What changes when two things are taken together? | The overlap
+| Pharmacogenetics | Why do people differ? | The personal factor
+| Bioequivalence | Is a generic comparable to the brand? | The fair comparison
+
+### Why the same medicine acts differently in different people
+
+Age matters because the liver and kidneys of babies and older adults handle medicines differently from those of young adults. Body size and composition change how a dose is spread. Illness, especially of the kidneys, liver or heart, changes metabolism and excretion. Other medicines, foods and herbal products can add to or reduce an effect, and genes can change enzyme activity. For these reasons doses are individualised by doctors, and a dose that suits one person should not be copied by another.
+
+### Common myths
+
+- "If one tablet helps, two will help twice as much." More is not always better. Many medicines have a dose beyond which there is little extra benefit and a higher chance of harm.
+- "Natural products cannot interact with medicines." Herbal products and foods contain active chemicals and can interact. Tell your pharmacist about them.
+- "A medicine that works fast is better." Speed is only one feature. Some conditions need steady, controlled release, which is why sustained-release products exist.
+- "Generics are weaker." Approved generics must show equivalence to the reference product in studies. Quality still depends on the manufacturer, so buy from licensed pharmacies.
+- "Side effects mean the medicine is not working or is dangerous." Side effects are common and often mild, but any severe or unusual reaction should be reported to a health professional.
+
+### Glossary
+
+- Active ingredient: the part of a medicine that produces the effect.
+- ADME: absorption, distribution, metabolism, excretion.
+- Adverse drug reaction (ADR): a harmful, unintended response at normal doses.
+- Bioavailability: the fraction of a dose reaching the blood in active form.
+- Enzyme: a protein that speeds up a chemical reaction, such as the breakdown of a medicine.
+- Half-life: the time for the blood level to fall by half.
+- Pharmacokinetics: what the body does to a medicine.
+- Pharmacodynamics: what a medicine does to the body.
+- Receptor: a protein on or in a cell to which a medicine can bind.
+
+### Safe-use reminders
+
+- Take medicines exactly as prescribed or labelled.
+- Do not crush, split or chew a tablet unless a professional says it is allowed.
+- Keep a list of all your medicines and share it at every visit.
+- Ask your pharmacist when you add a new medicine, a herbal product or a supplement.
+- Seek medical help promptly for severe or unexpected reactions.
+Speak to a pharmacist or doctor if you are pregnant, planning pregnancy or breastfeeding, have kidney, liver or heart disease, or are unsure how to take a medicine. This guide is general education, not personal medical advice.
 
 ### Frequently asked questions
 
