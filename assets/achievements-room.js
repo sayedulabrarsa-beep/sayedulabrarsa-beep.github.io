@@ -25,6 +25,7 @@
       k: 'Hands-on experience', t: 'Specialized trainings and workshops',
       p: 'A selection of the trainings and workshops listed on the Learning page.',
       list: [
+        'Strategic AI for Pharma Marketing Professionals, organised by Opsonin Pharma Limited, facilitated by myAi (8 & 9 Dec 2026)',
         'AI for Healthcare Professionals, MedNextor (certificate of participation)',
         'Mastering Presentation Skills for Effective Brand Communication (Briddhi, organised by Opsonin Pharma)',
         'Strategic Marketing and Brand Management Workshop, Navana Pharmaceuticals PLC & TOSS (19–20 Oct 2024)',
@@ -32,6 +33,13 @@
         'Training on Herbal Medicine and Innovative Packaging, Universitas Airlangga (16 Jul 2021)'
       ],
       href: ['/learning/', 'Open the full Learning record']
+    },
+    'cert-myai': {
+      k: 'Certificate of participation', t: 'Strategic AI for Pharma Marketing Professionals',
+      p: 'Two-day training on using AI strategically in pharma marketing.',
+      rows: [['Organised by', 'Opsonin Pharma Limited'], ['Facilitated by', 'myAi'], ['Date', '8 & 9 December 2026'], ['Venue', 'Dhaka, Bangladesh'], ['Format', '2-day training']],
+      img: ['/assets/img/certificates/myai-strategic-ai-for-pharma-marketing-certificate-sayedul-abrar-w900.webp', 'Certificate of participation for the two-day training Strategic AI for Pharma Marketing Professionals, organised by Opsonin Pharma Limited and facilitated by myAi, awarded to Sayedul Abrar', 900, 639],
+      href: ['/assets/img/certificates/myai-strategic-ai-for-pharma-marketing-certificate-sayedul-abrar.webp', 'Open the full-size certificate']
     },
     'cert-mednextor': {
       k: 'Certificate of participation', t: 'Artificial Intelligence for Healthcare Professionals',
