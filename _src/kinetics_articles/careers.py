@@ -14,10 +14,10 @@ REFS = [
 ]
 REL_EN = [("/blog/what-is-the-pharmaceutical-industry/", "Pharmaceutical Industry in Bangladesh: How Does It Work?"),
           ("/blog/pharmaceutical-product-management-bangladesh/", "Pharmaceutical Product Management in Bangladesh"),
-          ("/blog/quality-assurance-vs-quality-control-pharmaceuticals/", "Quality Assurance vs Quality Control")]
+          ("/blog/quality-assurance-vs-quality-control/", "Quality Assurance vs Quality Control")]
 REL_BN = [("/blog/what-is-the-pharmaceutical-industry-bangla/", "বাংলাদেশের ওষুধ শিল্প কীভাবে কাজ করে?"),
           ("/blog/pharmaceutical-product-management-bangladesh-bangla/", "বাংলাদেশে ফার্মাসিউটিক্যাল প্রোডাক্ট ম্যানেজমেন্ট"),
-          ("/blog/quality-assurance-vs-quality-control-pharmaceuticals-bangla/", "Quality Assurance ও Quality Control-এর পার্থক্য")]
+          ("/blog/quality-assurance-vs-quality-control-bangla/", "Quality Assurance ও Quality Control-এর পার্থক্য")]
 EN = dict(
     title="Pharmacy Careers in Bangladesh: Where a B.Pharm Can Go",
     h1="Pharmacy Careers in Bangladesh: Where a B.Pharm Can Take You",
@@ -35,8 +35,8 @@ EN = dict(
 <p>Rules and procedures can change after a law is passed. Before you apply, ask PCB for the current documents, fees and renewal rules, and check that your university programme is recognised.</p>""",
              figs=[("pharmacy-careers-registration-steps", "Three steps: recognised pharmacy degree, application to the Pharmacy Council of Bangladesh, registered pharmacist", "From degree to registration.")]),
         dict(h2="1. Pharmaceutical industry", html="""<p>Pharmaceutical companies are a major employer of pharmacy graduates. Common areas include:</p>
-<ul><li><strong>Production and production planning:</strong> making medicines in batches under <a href="/blog/good-manufacturing-practices-pharmaceutical-quality/">Good Manufacturing Practices (GMP)</a>.</li>
-<li><strong>Quality assurance and quality control:</strong> building quality into the process and testing the product. See <a href="/blog/quality-assurance-vs-quality-control-pharmaceuticals/">QA vs QC</a>.</li>
+<ul><li><strong>Production and production planning:</strong> making medicines in batches under <a href="/blog/good-manufacturing-practices-gmp-pharmaceutical-quality/">Good Manufacturing Practices (GMP)</a>.</li>
+<li><strong>Quality assurance and quality control:</strong> building quality into the process and testing the product. See <a href="/blog/quality-assurance-vs-quality-control/">QA vs QC</a>.</li>
 <li><strong>Research and development:</strong> formulation and analytical method work.</li>
 <li><strong>Regulatory affairs:</strong> preparing registration documents and keeping products compliant.</li>
 <li><strong>Marketing, product management and sales:</strong> linking medicine knowledge with ethical communication. See <a href="/blog/pharmaceutical-product-management-bangladesh/">product management</a>.</li>
@@ -46,7 +46,7 @@ EN = dict(
         dict(h2="3. Drug regulation and government work", html="""<p>The Directorate General of Drug Administration (DGDA) is responsible for the quality, efficacy and safety of medicines. Its work includes drug licences and inspection of pharmaceutical establishments. The Drug and Cosmetics Act, 2023 is a key law to read if this path interests you.</p>
 <p>East West University's pharmacy department also lists the Pharmacy Council and BCSIR (Bangladesh Council of Scientific and Industrial Research) among government bodies that recruit pharmacy graduates. Posts, eligibility and exams depend on each circular.</p>"""),
         dict(h2="4. Research, teaching and further study", html="""<p>Graduates who enjoy questions and writing can move towards research or university teaching. This usually means a master's degree and, for many academic careers, a PhD. Others study abroad.</p>
-<p>Useful areas to explore include <a href="/blog/clinical-trial-phases-explained/">clinical trials</a>, <a href="/blog/pharmacovigilance-drug-safety-after-approval/">pharmacovigilance</a> (drug safety monitoring) and <a href="/blog/bioequivalence-studies-how-generic-medicines-compared/">bioequivalence studies</a>.</p>"""),
+<p>Useful areas to explore include <a href="/blog/clinical-trial-phases-explained/">clinical trials</a>, <a href="/blog/pharmacovigilance-medicine-safety-monitoring/">pharmacovigilance</a> (drug safety monitoring) and <a href="/blog/bioequivalence-studies-how-generic-medicines-compared/">bioequivalence studies</a>.</p>"""),
         dict(h2="How to choose your path", html="""<p>These are practical suggestions, not rules:</p>
 <ol><li>Ask what you enjoy most: laboratory work, patients, rules and documents, communication or research.</li>
 <li>Do an industrial or hospital placement before deciding.</li>
@@ -82,8 +82,8 @@ BN = dict(
 <p>নিয়ম পরে বদলাতে পারে। আবেদনের আগে PCB থেকে বর্তমান কাগজপত্র, ফি ও নবায়নের নিয়ম জেনে নিন, এবং আপনার বিশ্ববিদ্যালয়ের প্রোগ্রাম স্বীকৃত কি না যাচাই করুন।</p>""",
              figs=[("pharmacy-careers-registration-steps", "তিনটি ধাপ: স্বীকৃত ফার্মেসি ডিগ্রি, ফার্মেসি কাউন্সিলে আবেদন, রেজিস্টার্ড ফার্মাসিস্ট", "ডিগ্রি থেকে রেজিস্ট্রেশন।")]),
         dict(h2="১. ওষুধ শিল্প", html="""<p>ওষুধ কোম্পানি ফার্মেসি গ্র্যাজুয়েটদের বড় কর্মক্ষেত্র। সাধারণ বিভাগগুলো:</p>
-<ul><li><strong>প্রোডাকশন ও প্রোডাকশন প্ল্যানিং:</strong> <a href="/blog/good-manufacturing-practices-pharmaceutical-quality-bangla/">GMP</a> মেনে ব্যাচে ওষুধ তৈরি।</li>
-<li><strong>Quality Assurance ও Quality Control:</strong> প্রক্রিয়ায় মান নিশ্চিত করা ও পণ্য পরীক্ষা। পড়ুন <a href="/blog/quality-assurance-vs-quality-control-pharmaceuticals-bangla/">QA বনাম QC</a>।</li>
+<ul><li><strong>প্রোডাকশন ও প্রোডাকশন প্ল্যানিং:</strong> <a href="/blog/good-manufacturing-practices-gmp-pharmaceutical-quality-bangla/">GMP</a> মেনে ব্যাচে ওষুধ তৈরি।</li>
+<li><strong>Quality Assurance ও Quality Control:</strong> প্রক্রিয়ায় মান নিশ্চিত করা ও পণ্য পরীক্ষা। পড়ুন <a href="/blog/quality-assurance-vs-quality-control-bangla/">QA বনাম QC</a>।</li>
 <li><strong>গবেষণা ও উন্নয়ন (R&amp;D):</strong> ফর্মুলেশন ও অ্যানালিটিক্যাল পদ্ধতির কাজ।</li>
 <li><strong>রেগুলেটরি অ্যাফেয়ার্স:</strong> রেজিস্ট্রেশনের নথি তৈরি ও নিয়ম মেনে চলা।</li>
 <li><strong>মার্কেটিং, প্রোডাক্ট ম্যানেজমেন্ট ও সেলস:</strong> ওষুধের জ্ঞান ও নৈতিক যোগাযোগ। পড়ুন <a href="/blog/pharmaceutical-product-management-bangladesh-bangla/">প্রোডাক্ট ম্যানেজমেন্ট</a>।</li>
@@ -93,7 +93,7 @@ BN = dict(
         dict(h2="৩. ওষুধ নিয়ন্ত্রণ ও সরকারি চাকরি", html="""<p>ঔষধ প্রশাসন অধিদপ্তর (DGDA) ওষুধের মান, কার্যকারিতা ও নিরাপত্তার দায়িত্বে। ড্রাগ লাইসেন্স ও ওষুধ প্রতিষ্ঠান পরিদর্শনও তাদের কাজ। এই পথে আগ্রহ থাকলে ঔষধ ও কসমেটিকস আইন, ২০২৩ পড়ুন।</p>
 <p>ইস্ট ওয়েস্ট ইউনিভার্সিটির ফার্মেসি বিভাগের তালিকায় ফার্মেসি কাউন্সিল ও BCSIR-ও ফার্মেসি গ্র্যাজুয়েট নিয়োগ দেয় এমন সরকারি প্রতিষ্ঠান। পদ, যোগ্যতা ও পরীক্ষা প্রতিটি বিজ্ঞপ্তি অনুযায়ী ভিন্ন।</p>"""),
         dict(h2="৪. গবেষণা, শিক্ষকতা ও উচ্চশিক্ষা", html="""<p>প্রশ্ন খুঁজতে ও লিখতে ভালো লাগলে গবেষণা বা বিশ্ববিদ্যালয়ে শিক্ষকতা বেছে নিতে পারেন। সাধারণত মাস্টার্স লাগে, আর অনেক একাডেমিক ক্যারিয়ারে PhD। কেউ কেউ বিদেশে পড়তে যান।</p>
-<p>আগ্রহের বিষয় হতে পারে <a href="/blog/clinical-trial-phases-explained-bangla/">ক্লিনিক্যাল ট্রায়াল</a>, <a href="/blog/pharmacovigilance-drug-safety-after-approval-bangla/">ফার্মাকোভিজিল্যান্স</a> (ওষুধের নিরাপত্তা পর্যবেক্ষণ) এবং <a href="/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/">বায়োইকুইভ্যালেন্স স্টাডি</a>।</p>"""),
+<p>আগ্রহের বিষয় হতে পারে <a href="/blog/clinical-trial-phases-explained-bangla/">ক্লিনিক্যাল ট্রায়াল</a>, <a href="/blog/pharmacovigilance-medicine-safety-monitoring-bangla/">ফার্মাকোভিজিল্যান্স</a> (ওষুধের নিরাপত্তা পর্যবেক্ষণ) এবং <a href="/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/">বায়োইকুইভ্যালেন্স স্টাডি</a>।</p>"""),
         dict(h2="নিজের পথ কীভাবে বেছে নেবেন", html="""<p>এগুলো বাস্তব পরামর্শ, বাধ্যতামূলক নিয়ম নয়:</p>
 <ol><li>ভাবুন কোনটা বেশি ভালো লাগে: ল্যাবের কাজ, রোগী, নিয়ম ও নথি, যোগাযোগ, নাকি গবেষণা।</li>
 <li>সিদ্ধান্তের আগে শিল্প বা হাসপাতালে ইন্টার্নশিপ করুন।</li>
