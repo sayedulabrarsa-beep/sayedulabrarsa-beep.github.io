@@ -25,3 +25,10 @@
 .cx-note{max-width:760px;margin:24px auto 0;padding:16px 18px;border:1px solid #e6d4ad;border-radius:16px;background:#fffdf8;color:#1f2a26}
 .cx-note p{margin:0}
 .cx-more-skills{margin-top:26px}.cx-more-skills p{margin:0;font-weight:600;font-size:14px}.cx-more-skills a{text-decoration:underline;color:inherit}
+.cx-moments .cx-shots{display:grid;gap:18px;grid-template-columns:1fr 1fr;margin-top:20px}
+.cx-moments figure{margin:0;background:#fffdf8;border:1px solid #e6d4ad;border-radius:16px;padding:10px;box-shadow:0 12px 28px rgba(70,45,5,.14)}
+.cx-moments .cx-wide{grid-column:1/-1}
+.cert-link.cx-photo{display:block;width:100%;margin:0;padding:0;border:0;background:none;box-shadow:none}
+.cert-link.cx-photo img{width:100%!important;height:auto!important;border-radius:10px;display:block}
+.cx-moments figcaption{padding:10px 4px 2px;font-size:14px;font-weight:600;color:#0d4a3c}
+@media (max-width:760px){.cx-moments .cx-shots{grid-template-columns:1fr}}

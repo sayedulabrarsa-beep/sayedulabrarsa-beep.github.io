@@ -94,6 +94,51 @@ function start() {
   });
   const glowM = basic({ map: glowT, transparent: true, blending: AdditiveBlending, depthWrite: false });
 
+  /* trophy alcove: lit from both sides, the trophy standing on a brass plinth in the middle */
+  const wash = tex(256, 256, (g, w, h) => {
+    g.fillStyle = '#1a0d07'; g.fillRect(0, 0, w, h);
+    const r = g.createRadialGradient(w / 2, h * .42, 6, w / 2, h * .45, w * .62);
+    r.addColorStop(0, '#8a5a2c'); r.addColorStop(.55, '#46240f'); r.addColorStop(1, '#1a0d07');
+    g.fillStyle = r; g.fillRect(0, 0, w, h);
+  });
+  const sideT = tex(128, 8, (g, w, h) => {
+    const l = g.createLinearGradient(0, 0, w, 0);
+    l.addColorStop(0, 'rgba(255,205,130,0)'); l.addColorStop(.5, 'rgba(255,214,145,.75)'); l.addColorStop(1, 'rgba(255,205,130,0)');
+    g.fillStyle = l; g.fillRect(0, 0, w, h);
+  });
+  const sideM = basic({ map: sideT, transparent: true, blending: AdditiveBlending, depthWrite: false });
+  const niche = (d, z) => {
+    const w = 2.1, h = 2.8;
+    const gr = new Group(); gr.position.set(WALL - .02, FY, z); gr.rotation.y = -Math.PI / 2; scene.add(gr);
+    const box = (bw, bh, bd, col, x, y, bz) => add(new BoxGeometry(bw, bh, bd), basic({ color: col }), x, y, bz, 0, 0, gr);
+    add(new PlaneGeometry(w * 2.5, h * 1.9), glowM, 0, .1, .004, 0, 0, gr);
+    add(new PlaneGeometry(w - .3, h - .3), basic({ map: wash }), 0, 0, .03, 0, 0, gr);
+    [-1, 1].forEach(k => {
+      box(.18, h, .46, '#d9c7a3', k * (w / 2 - .09), 0, .23);
+      box(.03, h - .34, .44, '#7a5a33', k * (w / 2 - .195), 0, .22);
+      add(new PlaneGeometry(.55, h - .4), sideM, k * (w / 2 - .34), 0, .1, 0, 0, gr);
+      add(new BoxGeometry(.045, h - .62, .045), basic({ color: '#fff3d2', fog: false }), k * (w / 2 - .235), .02, .43, 0, 0, gr);
+    });
+    box(w, .18, .48, '#ece0c6', 0, h / 2 - .09, .24);
+    box(w + .14, .24, .6, '#e2d2b0', 0, -h / 2 + .12, .3);
+    add(new BoxGeometry(.7, .03, .08), basic({ color: '#fff3d2', fog: false }), 0, h / 2 - .2, .36, 0, 0, gr);
+    box(.95, .14, .38, '#b08a4e', 0, -h / 2 + .31, .23);
+    const plate = tex(768, 96, (g, W, H) => {
+      g.fillStyle = '#c9a24d'; g.fillRect(0, 0, W, H); g.fillStyle = '#2b1e10'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.font = '700 44px Georgia, serif'; g.fillText(d.plate, W / 2, H / 2, W - 30);
+    });
+    add(new PlaneGeometry(1.5, .1875), basic({ map: plate }), 0, -h / 2 + .12, .604, 0, 0, gr);
+    const cup = new Image();
+    cup.onload = () => {
+      const th = 2.02, tw = th * cup.naturalWidth / cup.naturalHeight;
+      const ct = tex(cup.naturalWidth, cup.naturalHeight, g => g.drawImage(cup, 0, 0));
+      add(new PlaneGeometry(tw, th), basic({ map: ct, transparent: true }), 0, -h / 2 + .38 + th / 2, .3, 0, 0, gr);
+      dirty();
+    };
+    cup.src = d.img;
+    return { z, w: w + .14, h, t: plate };
+  };
+
   /* exhibits */
   const ins = {};
   const image = (src, done) => {
@@ -104,14 +149,16 @@ function start() {
 
   const stations = cards.map((card, i) => {
     const d = card.dataset, wide = d.shape === 'wide';
-    const w = wide ? 2.9 : 1.9, h = wide ? 2.15 : 2.55, z = -(FIRST + i * GAP);
+    const z = -(FIRST + i * GAP);
+    if (d.shape === 'niche') return niche(d, z);
+    const w = wide ? 2.9 : 1.9, h = wide ? 2.15 : 2.55;
     const pw = wide ? 1024 : 760, ph = wide ? Math.round(1024 * (h - .36) / (w - .36)) : Math.round(760 * (h - .36) / (w - .36));
     let img = null, logoI = null;
     const t = tex(pw, ph, (g, W, H) => {
       g.fillStyle = '#f6efdf'; g.fillRect(0, 0, W, H);
       if (d.img) {                       // real certificate or photograph, never cropped for certificates
         if (!img || !img.naturalWidth) return;
-        const m = 34, bw = W - m * 2, bh = H - m * 2, s = (wide ? Math.min : Math.max)(bw / img.naturalWidth, bh / img.naturalHeight);
+        const m = 34, bw = W - m * 2, bh = H - m * 2, s = (wide || d.fit === 'contain' ? Math.min : Math.max)(bw / img.naturalWidth, bh / img.naturalHeight);
         const sw = Math.min(img.naturalWidth, bw / s), sh = Math.min(img.naturalHeight, bh / s);
         const dw = sw * s, dh = sh * s;
         g.drawImage(img, (img.naturalWidth - sw) / 2, (img.naturalHeight - sh) * .3, sw, sh, (W - dw) / 2, (H - dh) / 2, dw, dh);

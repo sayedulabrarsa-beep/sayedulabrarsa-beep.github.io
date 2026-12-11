@@ -9,6 +9,48 @@
 
   var LL = 'LinkedIn Learning';
   var ITEMS = {
+    'tro-pr': {
+      k: 'Trophy', t: 'Best Productive, 1st (General-A)',
+      p: 'Trophy from the Annual PMD Iconic Award 2025.',
+      rows: [['Award', 'Annual PMD Iconic Award 2025'], ['Position', '1st, General-A'], ['Company', 'Opsonin Pharma Ltd.']],
+      img: ['/assets/img/certificates/pmd-iconic-award-2025-best-productive-trophy-sayedul-abrar.webp', 'PMD Iconic Award 2025 Best Productive 1st trophy of Sayedul Abrar', 1086, 1448],
+      href: ['/assets/img/certificates/pmd-iconic-award-2025-best-productive-trophy-sayedul-abrar.webp', 'Open full size']
+    },
+    'awd-pr': {
+      k: 'Award certificate', t: 'Best Productive, 1st (General-A)',
+      p: 'Award certificate. The signature section is not shown.',
+      rows: [['Award', 'Annual PMD Iconic Award 2025'], ['Position', '1st, General-A'], ['Company', 'Opsonin Pharma Ltd.']],
+      img: ['/assets/img/certificates/pmd-iconic-award-2025-best-productive-award-sayedul-abrar-w900.webp', 'Annual PMD Iconic Award 2025 Best Productive certificate of Sayedul Abrar', 900, 525],
+      href: ['/assets/img/certificates/pmd-iconic-award-2025-best-productive-award-sayedul-abrar.webp', 'Open full size']
+    },
+    'tro-in': {
+      k: 'Trophy', t: 'Best Innovative, 1st (General-A)',
+      p: 'Trophy from the Annual PMD Iconic Award 2025.',
+      rows: [['Award', 'Annual PMD Iconic Award 2025'], ['Position', '1st, General-A'], ['Company', 'Opsonin Pharma Ltd.']],
+      img: ['/assets/img/certificates/pmd-iconic-award-2025-best-innovative-trophy-sayedul-abrar.webp', 'PMD Iconic Award 2025 Best Innovative 1st trophy of Sayedul Abrar', 1086, 1448],
+      href: ['/assets/img/certificates/pmd-iconic-award-2025-best-innovative-trophy-sayedul-abrar.webp', 'Open full size']
+    },
+    'awd-in': {
+      k: 'Award certificate', t: 'Best Innovative, 1st (General-A)',
+      p: 'Award certificate. The signature section is not shown.',
+      rows: [['Award', 'Annual PMD Iconic Award 2025'], ['Position', '1st, General-A'], ['Company', 'Opsonin Pharma Ltd.']],
+      img: ['/assets/img/certificates/pmd-iconic-award-2025-best-innovative-award-sayedul-abrar-w900.webp', 'Annual PMD Iconic Award 2025 Best Innovative certificate of Sayedul Abrar', 900, 525],
+      href: ['/assets/img/certificates/pmd-iconic-award-2025-best-innovative-award-sayedul-abrar.webp', 'Open full size']
+    },
+    'cert-jobutsob': {
+      k: 'Certificate of appreciation', t: 'Futurenation-DIU Job Utsob 2022',
+      p: 'For leading volunteers as an active Team Leader.',
+      rows: [['Role', 'Team Leader of Volunteers'], ['Date', '1–3 December 2022'], ['Venue', 'Daffodil International University']],
+      img: ['/assets/img/certificates/futurenation-diu-job-utsob-2022-team-leader-sayedul-abrar.webp', 'Certificate of appreciation, Job Utsob 2022, awarded to Sayedul Abrar', 1086, 1448],
+      href: ['/assets/img/certificates/futurenation-diu-job-utsob-2022-team-leader-sayedul-abrar.webp', 'Open full size']
+    },
+    'cert-publication': {
+      k: 'Academic recognition', t: 'Scholarly Publication Recognition',
+      p: 'For publication in reputed indexed journals.',
+      rows: [['Issuer', 'Faculty of Graduate Studies, DIU'], ['Year', '2022']],
+      img: ['/assets/img/certificates/diu-scholarly-publication-2022-sayedul-abrar.webp', 'Scholarly publication recognition certificate awarded to Sayedul Abrar', 1448, 1086],
+      href: ['/assets/img/certificates/diu-scholarly-publication-2022-sayedul-abrar.webp', 'Open full size']
+    },
     'award-productive': {
       k: 'Annual PMD Iconic Award · 2025', t: 'Best Productive – 1st (General-A)',
       p: 'Recognising outstanding performance in product management.',

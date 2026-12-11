@@ -10,6 +10,9 @@ ITEMS = {  # key: upload id, slug, title
  'job': ('b79223c7','futurenation-diu-job-utsob-2022-team-leader','Futurenation-DIU Job Utsob 2022'),
  'pub': ('ab48b38e','diu-scholarly-publication-2022','DIU Scholarly Publication Recognition 2022'),
  'brid': ('ee3d7b1f','briddhi-presentation-skill-opsonin-2025','Mastering Presentation Skill for Effective Brand Communication'),
+ 'nav': ('66443516','navana-strategic-marketing-brand-management-2024','Strategic Marketing and Brand Management Workshop'),
+ 'bshrm': ('3da06213','bshrm-unleash-your-true-potential-2022','Unleash Your True Potential'),
+ 'dricm': ('d0160e40','dricm-chemical-metrology-olympiad-2019','Chemical Metrology Olympiad 2019'),
  'tin': ('fbe8844f','pmd-iconic-award-2025-best-innovative-trophy','PMD Iconic Award 2025 Best Innovative trophy'),
  'tpr': ('7f8dc91e','pmd-iconic-award-2025-best-productive-trophy','PMD Iconic Award 2025 Best Productive trophy'),
 }
@@ -51,9 +54,9 @@ def once(s, anchor, new, mark, after=True):
 
 def assets(s):
     if 'cert-view.css' not in s:
-        s = s.replace('</head>','<link rel="stylesheet" href="/assets/cert-view.css?v=c2">\n</head>',1)
+        s = s.replace('</head>','<link rel="stylesheet" href="/assets/cert-view.css?v=c3">\n</head>',1)
         s = s.replace('</body>','<script src="/assets/cert-view.js?v=c1" defer></script>\n</body>',1)
-    return s.replace('cert-view.css?v=c1','cert-view.css?v=c2')
+    return s.replace('cert-view.css?v=c1','cert-view.css?v=c3').replace('cert-view.css?v=c2','cert-view.css?v=c3')
 
 def edit(p, fn):
     s = open(p, encoding='utf-8').read(); n = assets(fn(s))
@@ -78,15 +81,35 @@ def community(s):
     return once(s, '<article class="entry"><time>2022 – 2023</time><div><div class="org-heading"><img width="900" height="848"', new, name('job'), after=False)
 
 def publications(s):
+    s = after_each(s, r'(Workshop conducted by Toss, organised by Navana Pharma\.</p>)(</div>)', 'nav')
+    s = after_each(s, r'(Training session organised by Bangladesh Society for Human Resources Management \(BSHRM\)\.</p>)(</div>)', 'bshrm')
+    if name('dricm') not in s:
+        i = s.index('<h3>Unleash Your True Potential</h3>'); i = s.rindex('<div class="card">', 0, i)
+        s = s[:i] + '<div class="card"><h3>Chemical Metrology Olympiad 2019</h3><p>Participation, DRiCM, BCSIR, 17 May 2019.</p>' + link('dricm') + '</div>\n' + s[i:]
     s = once(s, 'Conducted by Briddhi, organised by Opsonin Pharma.', ' 20–21 December 2025, Barishal.</p>' + link('brid') + '<p hidden>', name('brid'))
     s = s.replace('<p hidden></p>', '')
     box = '<div class="cx-note"><p><strong>Scholarly Publication Recognition, 2022</strong> · Daffodil International University</p>' + link('pub') + '</div>\n'
     return once(s, '<section class="band" id="workshops">', box, name('pub'), after=False)
 
+def after_each(s, pattern, k):
+    return re.sub(pattern, lambda m: m[0] if name(k) in s else m[1] + link(k) + m[2], s, count=1, flags=re.S)
+
 def education(s):
+    s = after_each(s, r'(<b>Navana Pharmaceuticals PLC &amp; TOSS</b><ul>.*?</ul>)(</li>)', 'nav')
+    s = after_each(s, r'(<b>BSHRM</b><span>Training: Unleash Your True Potential</span></a>)(</li>)', 'bshrm')
     return once(s, '<span>Mastering Presentation Skills for Effective Brand Communication</span></a>', link('brid'), name('brid'))
 
+OLY = ('<li class="hg-cell"><div class="hg-card hg-card--uni" style="--len:30px;--d:2.40s;--r:0.6deg;--k:0.8"><i class="hg-peg" aria-hidden="true"></i>'
+       '<h4>DRiCM, BCSIR</h4><ul class="hg-courses"><li><span>Chemical Metrology Olympiad 2019 (certificate of participation)</span><em>17 May 2019</em></li></ul>')
+
 def learning(s):
+    s = after_each(s, r'(Strategic Marketing and Brand Management Workshop \(certificate of participation\)</span><em>[^<]*</em></li></ul>)(</div></li>)', 'nav')
+    s = after_each(s, r'(<span>Unleash Your True Potential, training session</span><em>)(</em>)', 'bshrm') if False else s
+    s = s.replace('<span>Unleash Your True Potential, training session</span><em></em>', '<span>Unleash Your True Potential, training session</span><em>26 Aug 2022</em>')
+    s = after_each(s, r'(Unleash Your True Potential, training session</span><em>[^<]*</em></li></ul>)(</div></li>)', 'bshrm')
+    if name('dricm') not in s:
+        i = s.index('<h4>Bangladesh Society for Human Resources Management'); i = s.rindex('<li class="hg-cell">', 0, i)
+        s = s[:i] + OLY + link('dricm') + '</div></li>' + s[i:]
     return once(s, '(conducted by Briddhi, organised by Opsonin Pharma)</span>', link('brid'), name('brid'))
 
 SKILLS = ['Presentation skills','Brand communication','Volunteer leadership','Event coordination','Student ambassadorship','Debate','Scientific writing']
@@ -100,8 +123,23 @@ def about(s):
     s = s[:k] + box + s[k:]
     return re.sub(r'("knowsAbout":\[[^\]]*)\]', lambda m: m.group(1) + ''.join(f',"{x}"' for x in SKILLS) + ']', s, count=1)
 
+P = '/assets/img/training/strategic-ai-pharma-marketing-'
+def shot(slug, alt, cap, cls=''):
+    return (f'<figure class="cx-shot{cls}"><a class="cert-link cx-photo" href="{P}{slug}-sayedul-abrar.webp" data-cert="{cap}">'
+            f'<img src="{P}{slug}-sayedul-abrar-w800.webp" srcset="{P}{slug}-sayedul-abrar-w800.webp 800w, {P}{slug}-sayedul-abrar.webp 1800w" sizes="(max-width:760px) 92vw, 560px" alt="{alt}" loading="lazy"></a><figcaption>{cap}</figcaption></figure>')
+
+PHOTOS = ('<section class="cx-wall cx-moments" id="strategic-ai-training"><div class="wrap"><p class="cx-kicker">Recent course · 8–9 December 2026 · Dhaka</p>'
+  '<h2>Strategic AI for Pharma Marketing: the training in pictures</h2><p>Organised by Opsonin Pharma Limited and facilitated by myAi.</p><div class="cx-shots">'
+  + shot('certificate-handover', 'Sayedul Abrar receiving his certificate of participation at the Strategic AI for Pharma Marketing training', 'Certificate handover', ' cx-wide')
+  + shot('strategy-simulation-speaking', 'Sayedul Abrar speaking with a microphone during a strategy simulation at the training', 'Presenting in the strategy simulation')
+  + shot('team-group-photo', 'Group photo of participants and facilitators of the Strategic AI for Pharma Marketing training', 'The whole group')
+  + '</div></div></section>\n')
+
+def photos(s):
+    return once(s, '<section class="hg hg--x" id="learningParts"', PHOTOS, 'id="strategic-ai-training"', after=False)
+
 if __name__ == '__main__':
     if len(sys.argv) > 1: images(sys.argv[1])
     for p, fn in (('achievements',achievements),('community',community),('publications',publications),
-                  ('education',education),('learning',learning),('about',about)):
+                  ('education',education),('learning',lambda s: photos(learning(s))),('about',about)):
         edit(p + '/index.html', fn)
