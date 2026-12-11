@@ -57,18 +57,21 @@
       k: 'Learning path', t: 'Master Microsoft PowerPoint',
       p: 'PowerPoint design, storytelling and data visualisation.',
       rows: [['Platform', LL], ['Affiliation', 'Microsoft'], ['Completed', 'Sep 2025'], ['Duration', '9 h 32 min']],
+      img: ['/assets/img/certificates/master-microsoft-powerpoint-certificate-sayedul-abrar-w900.webp', 'Master Microsoft PowerPoint certificate awarded to Sayedul Abrar', 900, 695],
       href: ['/learning/data-microsoft-office/', 'See Data & Microsoft Office courses']
     },
     'cert-excel': {
       k: 'Learning path', t: 'Master Microsoft Excel',
       p: 'Excel from formulas to dashboards, Power Query and VBA.',
       rows: [['Platform', LL], ['Affiliation', 'Microsoft'], ['Completed', 'Sep 2025'], ['Duration', '14 h 54 min']],
+      img: ['/assets/img/certificates/master-microsoft-excel-certificate-sayedul-abrar-w900.webp', 'Master Microsoft Excel certificate awarded to Sayedul Abrar', 900, 695],
       href: ['/learning/data-microsoft-office/', 'See Data & Microsoft Office courses']
     },
     'cert-speaking': {
       k: 'Learning path', t: 'Public Speaking Skills Professional Certificate',
       p: 'Public speaking skills path by Toastmasters International.',
       rows: [['Platform', LL], ['Affiliation', 'Toastmasters International'], ['Completed', 'Sep 2025']],
+      img: ['/assets/img/certificates/public-speaking-toastmasters-certificate-sayedul-abrar-w900.webp', 'Public Speaking Skills certificate awarded to Sayedul Abrar', 900, 695],
       href: ['/learning/leadership-communication/', 'See Leadership & Communication courses']
     },
     'cert-pharmaai': {
@@ -80,6 +83,7 @@
       k: 'Course', t: 'Introduction to Marketing',
       p: 'Marketing foundations from Wharton Online.',
       rows: [['Platform', 'Coursera'], ['Affiliation', 'Wharton Online, University of Pennsylvania']],
+      img: ['/assets/img/certificates/introduction-to-marketing-certificate-sayedul-abrar-w900.webp', 'Introduction to Marketing certificate awarded to Sayedul Abrar', 900, 695],
       href: ['/learning/marketing-brand-strategy/', 'See Marketing & Brand Strategy courses']
     }
   };
