@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="/assets/nav-pill.css?v=sa-20261122"><link rel="stylesheet" href="/assets/page-fade.css?v=sa-20261122">
 <link rel="stylesheet" href="/assets/site-polish.css?v=sa-20261122">
 <link rel="stylesheet" href="/assets/achievements-room.css?v=r5">
+<link rel="stylesheet" href="/assets/achievements-hall.css?v=h2">
 
 <link rel="icon" href="/favicon.ico?v=sa-logo-20261114" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png?v=sa-logo-20261114"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/favicon-96x96.png?v=sa-logo-20261114"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=sa-logo-20261114"><link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=sa-logo-20261114"><link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=sa-logo-20261114"><link rel="manifest" href="/site.webmanifest?v=sa-logo-20261114"><style id="logo-mark-css">.logo-mark{display:inline-block;width:1.3em;height:1.3em;border-radius:50%;vertical-align:-.28em;margin-right:.38em;box-shadow:0 0 0 1px rgba(194,140,30,.35)}@media (max-width:420px){.logo-mark{width:1.15em;height:1.15em}}</style></head>
 <body>
@@ -41,22 +42,28 @@
   </div>
 </header>
 <main id="main" class="awards-page">
-<section class="ar-hero" aria-labelledby="awards-title">
-  <h1 id="awards-title" class="ar-sr">Achievements &amp; Recognition: A Journey of Learning, Leadership &amp; Impact</h1>
-  <div class="ar-hero-media">
-    <div class="ar-stage">
-      <img class="ar-hero-img" src="/assets/img/achievements/home-cabinet-1400.webp" srcset="/assets/img/achievements/home-cabinet-900.webp 900w, /assets/img/achievements/home-cabinet-1400.webp 1400w, /assets/img/achievements/home-cabinet-2016.webp 2016w" sizes="100vw" width="2016" height="864" alt="Illustration of a warm living room with a walnut display cabinet lit from inside, holding two gold star trophies, framed diplomas and books" fetchpriority="high" decoding="async">
-      <button type="button" class="ar-hot ar-hot-1" data-open="award-productive" aria-label="Open details: Best Productive, 1st place"><span class="ar-hot-tip">Best Productive · 1st</span></button>
-      <button type="button" class="ar-hot ar-hot-2" data-open="award-innovative" aria-label="Open details: Best Innovative, 1st place"><span class="ar-hot-tip">Best Innovative · 1st</span></button>
+<section class="ah" id="hall" aria-labelledby="awards-title">
+  <div class="ah-stick">
+    <canvas aria-hidden="true"></canvas>
+    <div class="ah-intro">
+      <h1 id="awards-title" class="ah-sr">Achievements &amp; Recognition: A Journey of Learning, Leadership &amp; Impact</h1>
+      <p class="ah-head" aria-hidden="true">Every certificate<br>hangs in the hall</p>
+      <p class="ah-sub">Trainings, courses and learning paths that keep my pharma marketing and product management work current.</p>
+      <p class="ah-hint" aria-hidden="true">Scroll to walk in ↓</p>
     </div>
-    <div class="ar-marquee" role="group" aria-label="Milestones that reflect continuous learning, brand growth, innovation and professional excellence in the pharmaceutical industry.">
-      <div class="ar-marquee-track" aria-hidden="true">
-        <span>Milestones that reflect continuous learning, brand growth, innovation and professional excellence in the pharmaceutical industry.</span><i>◆</i>
-        <span>Milestones that reflect continuous learning, brand growth, innovation and professional excellence in the pharmaceutical industry.</span><i>◆</i>
-        <span>Milestones that reflect continuous learning, brand growth, innovation and professional excellence in the pharmaceutical industry.</span><i>◆</i>
-        <span>Milestones that reflect continuous learning, brand growth, innovation and professional excellence in the pharmaceutical industry.</span><i>◆</i>
-      </div>
-    </div>
+    <button type="button" class="ah-latest" data-open="cert-myai"><span class="ah-latest-k">Latest certificate</span><img src="/assets/img/certificates/myai-strategic-ai-for-pharma-marketing-certificate-sayedul-abrar-w360.webp" alt="" width="360" height="255"><span class="ah-latest-t">Strategic AI for Pharma Marketing</span></button>
+    <ol class="ah-cards">
+      <li class="ah-card" data-shape="wide" data-kind="Training" data-title="Strategic AI for Pharma Marketing" data-by="Opsonin Pharma Limited" data-img="/assets/img/certificates/myai-strategic-ai-for-pharma-marketing-certificate-sayedul-abrar-w900.webp"><p class="ah-k">Training · AI in pharma marketing</p><h2>Strategic AI for Pharma Marketing</h2><p class="ah-from">Opsonin Pharma Limited · facilitated by myAi</p><ul class="ah-chips" aria-label="Details"><li class=on>8 &amp; 9 Dec 2026</li><li>2 days</li><li>Dhaka</li></ul><button type="button" data-open="cert-myai">View certificate</button><a class="ah-more" href="/assets/img/certificates/myai-strategic-ai-for-pharma-marketing-certificate-sayedul-abrar.webp" target="_blank" rel="noopener">Open full size</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Training" data-title="AI for Healthcare Professionals" data-by="MedNextor" data-img="/assets/img/certificates/mednextor-ai-for-healthcare-professionals-certificate-sayedul-abrar-w900.webp"><p class="ah-k">Training · AI in healthcare</p><h2>AI for Healthcare Professionals</h2><p class="ah-from">MedNextor</p><ul class="ah-chips" aria-label="Details"><li class=on>6 modules</li><li>50 lessons</li><li>6 h 52 min</li></ul><button type="button" data-open="cert-mednextor">View certificate</button><a class="ah-more" href="/assets/img/certificates/mednextor-ai-for-healthcare-professionals-certificate-sayedul-abrar.webp" target="_blank" rel="noopener">Open full size</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Course" data-title="Generative AI in Healthcare" data-by="LinkedIn Learning" data-logo="/assets/img/linkedin-learning-mark.svg"><p class="ah-k">Course · AI</p><h2>Generative AI in Healthcare</h2><p class="ah-from">LinkedIn Learning</p><ul class="ah-chips" aria-label="Details"><li class=on>Apr 2026</li></ul><button type="button" data-open="cert-genai">View details</button><a class="ah-more" href="/learning/ai-emerging-technology/">See the course list</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Course" data-title="How AI Is Transforming Pharma" data-by="LinkedIn Learning" data-logo="/assets/img/linkedin-learning-mark.svg"><p class="ah-k">Course · AI</p><h2>How AI Is Transforming Pharma</h2><p class="ah-from">LinkedIn Learning</p><ul class="ah-chips" aria-label="Details"><li class=on>Sep 2025</li></ul><button type="button" data-open="cert-pharmaai">View details</button><a class="ah-more" href="/learning/ai-emerging-technology/">See the course list</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Learning path" data-title="Master Microsoft PowerPoint" data-by="LinkedIn Learning" data-logo="/assets/img/logos/institutions/microsoft-logo.png"><p class="ah-k">Learning path · Microsoft Office</p><h2>Master Microsoft PowerPoint</h2><p class="ah-from">LinkedIn Learning</p><ul class="ah-chips" aria-label="Details"><li class=on>Sep 2025</li><li>9 h 32 min</li></ul><button type="button" data-open="cert-ppt">View details</button><a class="ah-more" href="/learning/data-microsoft-office/">See the course list</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Learning path" data-title="Master Microsoft Excel" data-by="LinkedIn Learning" data-logo="/assets/img/logos/institutions/microsoft-logo.png"><p class="ah-k">Learning path · Microsoft Office</p><h2>Master Microsoft Excel</h2><p class="ah-from">LinkedIn Learning</p><ul class="ah-chips" aria-label="Details"><li class=on>Sep 2025</li><li>14 h 54 min</li></ul><button type="button" data-open="cert-excel">View details</button><a class="ah-more" href="/learning/data-microsoft-office/">See the course list</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Learning path" data-title="Public Speaking Skills" data-by="LinkedIn Learning" data-logo="/assets/img/logos/institutions/toastmasters-international-logo.png"><p class="ah-k">Learning path · Communication</p><h2>Public Speaking Skills</h2><p class="ah-from">LinkedIn Learning · Toastmasters International</p><ul class="ah-chips" aria-label="Details"><li class=on>Sep 2025</li></ul><button type="button" data-open="cert-speaking">View details</button><a class="ah-more" href="/learning/leadership-communication/">See the course list</a></li>
+      <li class="ah-card" data-shape="wide" data-kind="Course" data-title="Introduction to Marketing" data-by="Coursera" data-logo="/assets/img/logos/universities/wharton-online-university-of-pennsylvania-logo.png"><p class="ah-k">Course · Marketing</p><h2>Introduction to Marketing</h2><p class="ah-from">Coursera · Wharton Online</p><ul class="ah-chips" aria-label="Details"><li class=on>Coursera</li></ul><button type="button" data-open="cert-marketing">View details</button><a class="ah-more" href="/learning/marketing-brand-strategy/">See the course list</a></li>
+    </ol>
+    <ul class="ah-rail" aria-label="Jump to an exhibit"><li><button type="button" aria-label="Entrance">00</button></li><li><button type="button" aria-label="Strategic AI for Pharma Marketing">01</button></li><li><button type="button" aria-label="AI for Healthcare Professionals">02</button></li><li><button type="button" aria-label="Generative AI in Healthcare">03</button></li><li><button type="button" aria-label="How AI Is Transforming Pharma">04</button></li><li><button type="button" aria-label="Master Microsoft PowerPoint">05</button></li><li><button type="button" aria-label="Master Microsoft Excel">06</button></li><li><button type="button" aria-label="Public Speaking Skills">07</button></li><li><button type="button" aria-label="Introduction to Marketing">08</button></li></ul>
+    <a class="ah-skip" href="#certs">Skip the hall ↓</a>
   </div>
 </section>
 
@@ -160,6 +167,7 @@
   <section class="cta"><div class="wrap"><h2>Get in touch</h2><p>For brand management, pharma marketing, campus programmes or collaboration, write to me by email or on LinkedIn.</p><a class="btn" href="/contact/">Contact Sayedul</a></div></section>
 </main>
 <script src="/assets/achievements-room.js?v=r6" defer></script>
+<script src="/assets/achievements-hall.js?v=h2" defer></script>
 <footer>
   <div class="wrap">
     <div class="fc">

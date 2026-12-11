@@ -1,0 +1,76 @@
+/* Achievements gallery hall. Without JavaScript/WebGL (or with reduced motion) it is a plain card grid. */
+main.awards-page>section#hall.ah{position:relative;background:#0d0906!important;color:#fff;padding:32px 16px 44px}
+.ah-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ah canvas,.ah-rail,.ah-skip,.ah-hint{display:none}
+.ah-intro{max-width:1260px;margin:0 auto 22px}
+.ah-head{margin:0;font:400 clamp(32px,8vw,76px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:.01em;text-transform:uppercase;color:#f7efdc}
+.ah-sub{margin:12px 0 0;max-width:34em;font-size:14px;line-height:1.6;color:#d8cbb0}
+.ah-cards{list-style:none;margin:0 auto;padding:0;max-width:1260px;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.ah-card{background:#f7f1e4;color:#1d2b26;padding:18px 20px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
+.ah-k{margin:0 0 6px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#7a6b4c}
+main.awards-page .ah-card h2{margin:0 0 8px;font:400 22px/1.15 Georgia,"Times New Roman",serif;text-transform:uppercase;color:#0d4a3c!important}
+.ah-from{margin:0 0 2px;font-size:13.5px;font-weight:600;line-height:1.45}
+.ah-when{margin:0 0 14px;font-size:13px;color:#5d6b64}
+.ah-card button{width:100%;border:0;padding:11px 14px;background:#0d4a3c;color:#fff;font:600 13.5px/1 Poppins,sans-serif;cursor:pointer}
+.ah-card button:hover{background:#126b52}
+.ah-card button:focus-visible,.ah-rail button:focus-visible,.ah-skip:focus-visible{outline:3px solid #f0cb7d;outline-offset:2px}
+
+/* ===== 3D hall ===== */
+main.awards-page>section#hall.ah.ah-on{--ah-top:0px;--ah-units:11;padding:0;height:calc((var(--ah-units) * 78vh) + 100vh)}
+.ah-on .ah-stick{position:sticky;top:var(--ah-top);height:calc(100vh - var(--ah-top));height:calc(100svh - var(--ah-top));overflow:hidden}
+.ah-on canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+.ah-on .ah-intro{position:absolute;left:0;right:0;bottom:0;margin:0;padding:60px 20px 56px 5vw;pointer-events:none;
+  background:linear-gradient(180deg,rgba(13,9,6,0),rgba(13,9,6,.85) 55%)}
+.ah-on .ah-head{max-width:13em}
+.ah-on .ah-hint{display:block;margin:16px 0 0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#f0cb7d}
+.ah-on .ah-cards{position:absolute;inset:0;display:block;max-width:none;pointer-events:none}
+.ah-on .ah-card{position:absolute;right:6vw;top:50%;width:min(330px,28vw);min-width:250px;opacity:0;transform:translateY(calc(-50% + 16px));transition:opacity .35s,transform .35s}
+.ah-on .ah-card.is-on,.ah-on .ah-card:focus-within{opacity:1;transform:translateY(-50%);pointer-events:auto}
+.ah-on .ah-rail{display:flex;flex-direction:column;gap:2px;position:absolute;left:12px;top:50%;transform:translateY(-50%);margin:0;padding:8px 6px;list-style:none;
+  background:rgba(13,9,6,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.ah-on.ah-in .ah-rail,.ah-rail:focus-within{opacity:1;pointer-events:auto}
+.ah-rail button{display:flex;align-items:center;gap:8px;border:0;background:none;color:#cdbf9f;font:500 11px/1 Poppins,sans-serif;letter-spacing:.1em;padding:7px 4px;cursor:pointer}
+.ah-rail button::before{content:"";width:12px;height:1px;background:currentColor;transition:width .3s}
+.ah-rail button[aria-current="true"]{color:#ffd98f}
+.ah-rail button[aria-current="true"]::before{width:28px;height:2px}
+.ah-on .ah-skip{display:block;position:absolute;right:14px;top:12px;padding:8px 14px;border:1px solid rgba(240,203,125,.55);border-radius:99px;
+  background:rgba(13,9,6,.6);color:#f7efdc!important;font-size:12px;font-weight:600;text-decoration:none}
+@media (max-aspect-ratio:85/100){
+  .ah-on .ah-card,.ah-on .ah-card.is-on,.ah-on .ah-card:focus-within{right:14px;left:52px;width:auto;min-width:0;top:auto;bottom:16px}
+  .ah-on .ah-card{transform:translateY(16px);padding:14px 16px}
+  .ah-on .ah-card.is-on,.ah-on .ah-card:focus-within{transform:none}
+  .ah-on .ah-rail{left:6px;top:auto;bottom:16px;transform:none;padding:4px 3px}
+  .ah-on .ah-rail button{padding:4px 2px;font-size:10px}
+  .ah-rail button::before{width:6px}
+  .ah-rail button[aria-current="true"]::before{width:12px}
+  main.awards-page .ah-on .ah-card h2{font-size:18px}
+}
+main.awards-page .ar-stats{margin-top:28px}
+
+/* ===== certificate "product" card, styled after the reference video ===== */
+main.awards-page>section#hall.ah{background:#120805!important}
+.ah-card{background:#f8f3ea;border-radius:2px}
+.ah-k{color:#7d6a55}
+main.awards-page .ah-card h2{font:400 24px/1.12 Georgia,"Times New Roman",serif;letter-spacing:.01em;color:#5a2f1c!important}
+.ah-from{margin:0 0 12px;font-size:13.5px;font-weight:600;color:#2b1d14}
+.ah-chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0}
+.ah-chips li{padding:7px 10px;border:1px solid #d9cbb6;font-size:12px;line-height:1;color:#3b2a1e;background:#fffdf8}
+.ah-chips li.on{background:#5a2f1c;border-color:#5a2f1c;color:#fff}
+.ah-card button{background:#5a2f1c;font-size:14px;padding:13px 14px}
+.ah-card button:hover{background:#7a3f24}
+.ah-more{display:block;width:max-content;margin:10px auto 0;font-size:13px;color:#3b2a1e!important;text-decoration:underline;text-underline-offset:3px}
+.ah-latest{display:none}
+.ah-on .ah-latest{display:flex;flex-direction:column;gap:6px;position:absolute;right:5vw;bottom:44px;width:170px;padding:10px 10px 12px;border:0;cursor:pointer;
+  background:#f8f3ea;color:#5a2f1c;text-align:left;font:inherit;box-shadow:0 18px 40px -14px rgba(0,0,0,.8);transition:opacity .3s}
+.ah-latest-k{font:400 12px/1 Georgia,serif;letter-spacing:.06em;text-transform:uppercase}
+.ah-latest img{width:100%;height:auto;display:block}
+.ah-latest-t{font-size:11.5px;font-weight:600;line-height:1.3;color:#2b1d14}
+.ah-on.ah-walk .ah-latest{opacity:0;pointer-events:none}
+.ah-latest:focus-visible{outline:3px solid #f0cb7d;outline-offset:2px}
+@media (max-aspect-ratio:85/100){
+  .ah-on .ah-latest{display:none}
+  main.awards-page .ah-on .ah-card h2{font-size:19px}
+  .ah-on .ah-card{padding:14px 16px 12px}
+  .ah-chips{margin-bottom:10px}
+  .ah-more{margin-top:8px}
+}
