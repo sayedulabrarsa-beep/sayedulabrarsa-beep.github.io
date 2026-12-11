@@ -74,3 +74,14 @@ main.awards-page .ah-card h2{font:400 24px/1.12 Georgia,"Times New Roman",serif;
   .ah-chips{margin-bottom:10px}
   .ah-more{margin-top:8px}
 }
+
+/* ===== instant entrance picture while the 3D loads (class ah-pre is set by a tiny inline script) ===== */
+main.awards-page>section#hall.ah.ah-pre{padding:0;background:#120805 url(/assets/img/achievements/hall-poster-desktop.webp) center/cover no-repeat!important}
+main.awards-page>section#hall.ah.ah-pre:not(.ah-on){height:calc(100vh - 72px);height:calc(100svh - 72px);min-height:430px;position:relative}
+.ah-pre:not(.ah-on) .ah-stick{position:absolute;inset:0}
+.ah-pre:not(.ah-on) .ah-cards,.ah-pre:not(.ah-on) .ah-skip{display:none}
+.ah-pre:not(.ah-on) .ah-intro{position:absolute;left:0;right:0;bottom:0;margin:0;padding:60px 20px 56px 5vw;background:linear-gradient(180deg,rgba(18,8,5,0),rgba(18,8,5,.85) 55%)}
+.ah-pre .ah-hint{font-size:0}
+.ah-pre .ah-hint::before{content:"Loading the hall\2026";font-size:12px}
+.ah-pre.ah-on .ah-hint::before{content:"Scroll to walk in \2193"}
+@media (max-aspect-ratio:1/1){main.awards-page>section#hall.ah.ah-pre{background-image:url(/assets/img/achievements/hall-poster-mobile.webp)!important}}

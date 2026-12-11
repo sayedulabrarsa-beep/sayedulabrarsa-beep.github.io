@@ -5,15 +5,28 @@ import {Scene,PerspectiveCamera,WebGLRenderer,Color,Fog,Group,Mesh,PlaneGeometry
   AdditiveBlending,CircleGeometry} from 'three';
 
 const root = document.getElementById('hall');
-if (root) start();
+let renderer = null, dead = false;
+if (root) { try { start(); } catch (e) { bail(e); } }
+
+/* Any failure (no WebGL, lost context, script error, all-black picture) turns the hall back into the plain card list. */
+function bail(e) {
+  if (dead) return; dead = true;
+  try { if (e && window.console) console.warn('Achievements hall disabled:', e); } catch (x) {}
+  root.classList.remove('ah-on', 'ah-in', 'ah-walk', 'ah-pre');
+  try { if (renderer) { renderer.dispose(); renderer.forceContextLoss(); } } catch (x) {}
+  root.querySelectorAll('.ah-card').forEach(c => c.classList.remove('is-on'));
+  const intro = root.querySelector('.ah-intro'); if (intro) { intro.style.opacity = ''; intro.style.visibility = ''; }
+}
 
 function start() {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;                       // the plain card grid stays
   const canvas = root.querySelector('canvas');
-  let renderer;
+  let cur = 0, goal = 0, need = true, raf = 0, active = -2;   // declared first: image callbacks can fire at once when cached
   try { renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
   catch (e) { return; }
+  if (!renderer.getContext || renderer.getContext().isContextLost()) { bail('no WebGL'); return; }
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); bail('context lost'); });
   root.classList.add('ah-on');
 
   const cards = [...root.querySelectorAll('.ah-card')];
@@ -21,7 +34,7 @@ function start() {
   const END = FIRST + (n - 1) * GAP + 12;
   const scene = new Scene(); scene.background = new Color('#120805'); scene.fog = new Fog('#120805', 12, 44);
   const camera = new PerspectiveCamera(50, 1, 0.1, 120);
-  const dirty = () => { need = true; kick(); };
+  const dirty = () => { if (dead) return; need = true; kick(); };
 
   const tex = (w, h, draw) => {
     const c = document.createElement('canvas'); c.width = w; c.height = h;
@@ -136,7 +149,7 @@ function start() {
     top = header ? Math.round(header.getBoundingClientRect().height) : 0;
     root.style.setProperty('--ah-top', top + 'px');
     const W = stick.clientWidth, H = stick.clientHeight, a = W / H;
-    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setSize(W, H, false);
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, innerWidth < 800 ? 1.5 : 2)); renderer.setSize(W, H, false);
     camera.aspect = a; camera.updateProjectionMatrix(); portrait = a < .85;
     const k = 2 * Math.tan(25 * Math.PI / 180);
     keys = [
@@ -153,7 +166,6 @@ function start() {
   }
   const ease = t => t * t * (3 - 2 * t);
   const pos = new Vector3(), look = new Vector3();
-  let cur = 0, goal = 0, need = true, raf = 0, active = -2;
   function read() {
     const r = root.getBoundingClientRect(), range = r.height - stick.offsetHeight;
     goal = Math.max(0, Math.min(1, (top - r.top) / (range || 1))) * units;
@@ -177,14 +189,26 @@ function start() {
     }
     rail.forEach((b, k) => b.setAttribute('aria-current', k === (cur < 1 ? 0 : Math.max(1, near + 1)) ? 'true' : 'false'));
   }
+  let checked = 0;
+  function looksBlack() {
+    const gl = renderer.getContext(), w = gl.drawingBufferWidth, h = gl.drawingBufferHeight, px = new Uint8Array(4);
+    for (let i = 1; i < 8; i++) for (let j = 1; j < 8; j++) {
+      gl.readPixels((w * i / 8) | 0, (h * j / 8) | 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+      if (px[0] + px[1] + px[2] > 90) return false;
+    }
+    return true;
+  }
   function frame() {
-    raf = 0;
+    raf = 0; if (dead) return;
+    try { step(); } catch (e) { bail(e); }
+  }
+  function step() {
     const gap = goal - cur;
     if (Math.abs(gap) > .001) { cur += gap * .16; need = true; } else if (cur !== goal) { cur = goal; need = true; }
-    if (need) { need = false; render(); }
+    if (need) { need = false; render(); if (checked < 3 && ++checked) { if (looksBlack()) { bail('blank picture'); return; } } if (checked === 1) requestAnimationFrame(() => root.classList.remove('ah-pre')); }
     if (cur !== goal) kick();
   }
-  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function kick() { if (!raf && !dead) raf = requestAnimationFrame(frame); }
   function jump(u) {
     const range = root.offsetHeight - stick.offsetHeight;
     scrollTo({ top: scrollY + root.getBoundingClientRect().top - top + range * u / units, behavior: 'smooth' });
