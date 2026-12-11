@@ -39,7 +39,7 @@ function start() {
   const tex = (w, h, draw) => {
     const c = document.createElement('canvas'); c.width = w; c.height = h;
     const g = c.getContext('2d'); draw(g, w, h);
-    const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; t.anisotropy = 4;
+    const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; t.anisotropy = 8;
     t.redraw = () => { g.clearRect(0, 0, w, h); draw(g, w, h); t.needsUpdate = true; dirty(); };
     return t;
   };
@@ -154,11 +154,13 @@ function start() {
     const w = wide ? 2.9 : 1.9, h = wide ? 2.15 : 2.55;
     const pw = wide ? 1024 : 760, ph = wide ? Math.round(1024 * (h - .36) / (w - .36)) : Math.round(760 * (h - .36) / (w - .36));
     let img = null, logoI = null;
-    const t = tex(pw, ph, (g, W, H) => {
+    const k2 = d.img ? 1.5 : 1;          // real certificates get a sharper texture
+    const t = tex(Math.round(pw * k2), Math.round(ph * k2), (g, W, H) => {
       g.fillStyle = '#f6efdf'; g.fillRect(0, 0, W, H);
       if (d.img) {                       // real certificate or photograph, never cropped for certificates
         if (!img || !img.naturalWidth) return;
-        const m = 34, bw = W - m * 2, bh = H - m * 2, s = (wide || d.fit === 'contain' ? Math.min : Math.max)(bw / img.naturalWidth, bh / img.naturalHeight);
+        g.imageSmoothingQuality = 'high';
+        const m = Math.round(34 * k2), bw = W - m * 2, bh = H - m * 2, s = (wide || d.fit === 'contain' ? Math.min : Math.max)(bw / img.naturalWidth, bh / img.naturalHeight);
         const sw = Math.min(img.naturalWidth, bw / s), sh = Math.min(img.naturalHeight, bh / s);
         const dw = sw * s, dh = sh * s;
         g.drawImage(img, (img.naturalWidth - sw) / 2, (img.naturalHeight - sh) * .3, sw, sh, (W - dw) / 2, (H - dh) / 2, dw, dh);

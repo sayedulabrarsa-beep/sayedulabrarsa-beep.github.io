@@ -24,8 +24,8 @@ def images(src):
         if k == 'debate':  # hide a family member's name on the public copy
             box = (470, 410, 810, 458)
             im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(11)), box)
-        for suf, edge in (('', 1500), ('-w600', 600)):
-            x = im.copy(); x.thumbnail((edge, edge), Image.LANCZOS); x.save(name(k, suf), 'WEBP', quality=86, method=6)
+        for suf, edge in (('', 1600), ('-w600', 900)):
+            x = im.copy(); x.thumbnail((edge, edge), Image.LANCZOS); x.save(name(k, suf), 'WEBP', quality=95, method=6)
 
 def link(k, label='View certificate'):
     return (f'<a class="cert-link" href="/{name(k)}" data-cert="{ITEMS[k][2]}">'
@@ -43,7 +43,7 @@ SECTION = ('<section class="cx-wall" id="certificates-of-appreciation"><div clas
  + card('job','1–3 December 2022','Job Utsob 2022: Team Leader of Volunteers','Futurenation · Daffodil International University','Appreciation for leading volunteers at the job festival.',['Volunteer leadership','Event coordination'])
  + card('pub','2022','Scholarly Publication Recognition','Faculty of Graduate Studies · Daffodil International University','For publication in reputed indexed journals.',['Research','Scientific writing'])
  + card('cucas','21 June 2022','Student Ambassador: Study in China Exhibition','CUCAS · Admission.ac','Appreciation for service at the online education exhibition.',['Student ambassadorship','Education exhibitions'])
- + card('debate','Tamirul Millat Kamil Madrasah','Debate Competition','Debate Bangladesh','Certificate of participation.',['Debate','Public speaking'])
+ + card('debate','Student years','Debate Competition','Debate Bangladesh','Certificate of participation, as a student of Tamirul Millat Kamil Madrasah.',['Debate','Public speaking'])
  + '</div></div></section>')
 
 def once(s, anchor, new, mark, after=True):
@@ -81,7 +81,7 @@ def community(s):
     return once(s, '<article class="entry"><time>2022 – 2023</time><div><div class="org-heading"><img width="900" height="848"', new, name('job'), after=False)
 
 def publications(s):
-    s = after_each(s, r'(Workshop conducted by Toss, organised by Navana Pharma\.</p>)(</div>)', 'nav')
+    s = after_each(s, r'(Workshop conducted by TOSS, organised by Navana Pharma\.</p>)(</div>)', 'nav')
     s = after_each(s, r'(Training session organised by Bangladesh Society for Human Resources Management \(BSHRM\)\.</p>)(</div>)', 'bshrm')
     if name('dricm') not in s:
         i = s.index('<h3>Unleash Your True Potential</h3>'); i = s.rindex('<div class="card">', 0, i)
@@ -97,7 +97,7 @@ def after_each(s, pattern, k):
 def education(s):
     s = after_each(s, r'(<b>Navana Pharmaceuticals PLC &amp; TOSS</b><ul>.*?</ul>)(</li>)', 'nav')
     s = after_each(s, r'(<b>BSHRM</b><span>Training: Unleash Your True Potential</span></a>)(</li>)', 'bshrm')
-    return once(s, '<span>Mastering Presentation Skills for Effective Brand Communication</span></a>', link('brid'), name('brid'))
+    return once(s, '<span>Mastering Presentation Skill for Effective Brand Communication</span></a>', link('brid'), name('brid'))
 
 OLY = ('<li class="hg-cell"><div class="hg-card hg-card--uni" style="--len:30px;--d:2.40s;--r:0.6deg;--k:0.8"><i class="hg-peg" aria-hidden="true"></i>'
        '<h4>DRiCM, BCSIR</h4><ul class="hg-courses"><li><span>Chemical Metrology Olympiad 2019 (certificate of participation)</span><em>17 May 2019</em></li></ul>')
@@ -126,13 +126,13 @@ def about(s):
 P = '/assets/img/training/strategic-ai-pharma-marketing-'
 def shot(slug, alt, cap, cls=''):
     return (f'<figure class="cx-shot{cls}"><a class="cert-link cx-photo" href="{P}{slug}-sayedul-abrar.webp" data-cert="{cap}">'
-            f'<img src="{P}{slug}-sayedul-abrar-w800.webp" srcset="{P}{slug}-sayedul-abrar-w800.webp 800w, {P}{slug}-sayedul-abrar.webp 1800w" sizes="(max-width:760px) 92vw, 560px" alt="{alt}" loading="lazy"></a><figcaption>{cap}</figcaption></figure>')
+            f'<img src="{P}{slug}-sayedul-abrar-w800.webp" srcset="{P}{slug}-sayedul-abrar-w800.webp 1200w, {P}{slug}-sayedul-abrar.webp 2576w" sizes="(max-width:760px) 92vw, 560px" alt="{alt}" loading="lazy"></a><figcaption>{cap}</figcaption></figure>')
 
 PHOTOS = ('<section class="cx-wall cx-moments" id="strategic-ai-training"><div class="wrap"><p class="cx-kicker">Recent course · 8–9 December 2026 · Dhaka</p>'
-  '<h2>Strategic AI for Pharma Marketing: the training in pictures</h2><p>Organised by Opsonin Pharma Limited and facilitated by myAi.</p><div class="cx-shots">'
-  + shot('certificate-handover', 'Sayedul Abrar receiving his certificate of participation at the Strategic AI for Pharma Marketing training', 'Certificate handover', ' cx-wide')
+  '<h2>Strategic AI for Pharma Marketing Professionals: the training in pictures</h2><p>Organised by Opsonin Pharma Limited and facilitated by myAi.</p><div class="cx-shots">'
+  + shot('certificate-handover', 'Sayedul Abrar receiving his certificate of participation at the Strategic AI for Pharma Marketing Professionals training', 'Certificate handover', ' cx-wide')
   + shot('strategy-simulation-speaking', 'Sayedul Abrar speaking with a microphone during a strategy simulation at the training', 'Presenting in the strategy simulation')
-  + shot('team-group-photo', 'Group photo of participants and facilitators of the Strategic AI for Pharma Marketing training', 'The whole group')
+  + shot('team-group-photo', 'Group photo of participants and facilitators of the Strategic AI for Pharma Marketing Professionals training', 'The whole group')
   + '</div></div></section>\n')
 
 def photos(s):

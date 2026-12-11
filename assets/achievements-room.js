@@ -69,7 +69,7 @@
       list: [
         'Strategic AI for Pharma Marketing Professionals, organised by Opsonin Pharma Limited, facilitated by myAi (8 & 9 Dec 2026)',
         'AI for Healthcare Professionals, MedNextor (certificate of participation)',
-        'Mastering Presentation Skills for Effective Brand Communication (Briddhi, organised by Opsonin Pharma)',
+        'Mastering Presentation Skill for Effective Brand Communication (Briddhi, organised by Opsonin Pharma)',
         'Strategic Marketing and Brand Management Workshop, Navana Pharmaceuticals PLC & TOSS (19–20 Oct 2024)',
         'Setting and Achieving Focus, Goals and Targets, GoEdu.ac with Skill.jobs & HRDI (28 Jan 2021)',
         'Training on Herbal Medicine and Innovative Packaging, Universitas Airlangga (16 Jul 2021)'

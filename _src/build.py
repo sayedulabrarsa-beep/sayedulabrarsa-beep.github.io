@@ -515,8 +515,8 @@ pub_body = f"""<main id="main">
     <div class="wrap">
       <h2 class="sec-h">Seminars &amp; workshops</h2>
       <div class="cards">
-{card("Mastering Presentation Skills for Effective Brand Communication", "Conducted by Briddhi, organised by Opsonin Pharma.")}
-{card("Strategic Marketing &amp; Brand Management", "Workshop conducted by Toss, organised by Navana Pharma.")}
+{card("Mastering Presentation Skill for Effective Brand Communication", "Conducted by Briddhi, organised by Opsonin Pharma.")}
+{card("Strategic Marketing &amp; Brand Management", "Workshop conducted by TOSS, organised by Navana Pharma.")}
 {card("Unleash Your True Potential", "Training session organised by Bangladesh Society for Human Resources Management (BSHRM).")}
 {card("Failures Talk DIU Edition", "Learning session, as organiser and volunteer.")}
 {card("Road To Corporate", "Learning workshop, as organiser and volunteer, by the Career Development Center (CDC).")}
