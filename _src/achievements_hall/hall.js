@@ -24,7 +24,7 @@ function start() {
   const canvas = root.querySelector('canvas');
   let cur = 0, goal = 0, need = true, raf = 0, active = -2;   // declared first: image callbacks can fire at once when cached
   try { renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
-  catch (e) { return; }
+  catch (e) { bail(e); return; }
   if (!renderer.getContext || renderer.getContext().isContextLost()) { bail('no WebGL'); return; }
   canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); bail('context lost'); });
   root.classList.add('ah-on');
