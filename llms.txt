@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [ওষুধের Label কীভাবে পড়বেন: Strength, Dose, Expiry ও সংরক্ষণ](https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label-bangla/): বাংলা, 2026-12-12. ওষুধের লেবেল পড়ার নিয়ম: জেনেরিক নাম, শক্তি (strength), ডোজ, সতর্কতা, মেয়াদ (EXP), ব্যাচ নম্বর ও সংরক্ষণের নির্দেশনা সহজ ভাষায়।
+- [How to Read a Medicine Label: Strength, Dose, Expiry and Storage](https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label/): English, 2026-12-12. Learn how to read a medicine label in Bangladesh: generic name, strength, dose, warnings, expiry date, batch number and storage instructions.
 - [চিকিৎসা গবেষণা ও প্রমাণ বোঝা: সহজ ভাষায় গাইড](https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide-bangla/): বাংলা, 2026-12-10. স্বাস্থ্য গবেষণা কীভাবে যাচাই করবেন: প্রমাণভিত্তিক চিকিৎসা, গবেষণাপত্র পড়া, সিস্টেমেটিক রিভিউ ও মেটা-অ্যানালাইসিস, আপেক্ষিক বনাম পরম ঝুঁকি, ক্লিনিক্যাল ট্রায়ালের ধাপ ও বায়োসিমিলার।
 - [Understanding Medical Research and Evidence: A Plain-English Guide](https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide/): English, 2026-12-10. How to judge health research: evidence-based medicine, reading a research paper, systematic reviews and meta-analyses, relative vs absolute risk, clinical trial phases and biosimilars.
 - [বাংলাদেশে ফার্মেসি ক্যারিয়ার: B.Pharm-এর পর কোথায় যাবেন](https://sayedulabrar.site/blog/pharmacy-careers-in-bangladesh-b-pharm-bangla/): বাংলা, 2026-12-10. B.Pharm-এর পর ক্যারিয়ার: ফার্মাসিস্ট রেজিস্ট্রেশন, ওষুধ শিল্প, হাসপাতাল, রেগুলেটরি, গবেষণা ও উচ্চশিক্ষা, নির্ভরযোগ্য সূত্রসহ।

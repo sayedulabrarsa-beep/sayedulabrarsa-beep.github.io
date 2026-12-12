@@ -1,5 +1,19 @@
 [
  {
+  "slug": "how-to-read-a-medicine-label",
+  "date": "2026-12-12",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "How to Read a Medicine Label: Strength, Dose, Expiry and Storage",
+  "title_bn": "ওষুধের Label কীভাবে পড়বেন: Strength, Dose, Expiry ও সংরক্ষণ",
+  "desc_en": "Learn how to read a medicine label in Bangladesh: generic name, strength, dose, warnings,…",
+  "desc_bn": "ওষুধের লেবেল পড়ার নিয়ম: জেনেরিক নাম, শক্তি (strength), ডোজ, সতর্কতা, মেয়াদ (EXP), ব্যাচ…",
+  "url_en": "/health-tips/how-to-read-a-medicine-label/",
+  "url_bn": "/health-tips/how-to-read-a-medicine-label-bangla/",
+  "img": "/assets/img/blog/medicine-label/medicine-label-social-en.jpg",
+  "img_bn": "/assets/img/blog/medicine-label/medicine-label-social-bn.jpg"
+ },
+ {
   "slug": "understanding-medical-research-and-evidence-guide",
   "date": "2026-12-10",
   "tag_en": "Pharma Blog",

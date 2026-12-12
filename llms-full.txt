@@ -180,6 +180,250 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### ওষুধের লেবেল পড়ার নিয়ম: Strength, Dose ও Expiry
+URL: https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label-bangla/ · Language: Bangla · Published: 2026-12-12T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: ওষুধের লেবেল পড়ার নিয়ম: জেনেরিক নাম, শক্তি (strength), ডোজ, সতর্কতা, মেয়াদ (EXP), ব্যাচ নম্বর ও সংরক্ষণের নির্দেশনা সহজ ভাষায়।
+
+By Sayedul Abrar, pharmacist · ১২ ডিসেম্বর ২০২৬
+
+দ্রুত নির্দেশিকা: ওষুধ ব্যবহারের আগে নাম ও active ingredient, strength, dosage form, route, ব্যবহারের নির্দেশনা, সতর্কতা, expiry date, batch number এবং সংরক্ষণের নিয়ম যাচাই করুন। কিছু বুঝতে অসুবিধা হলে pharmacist-কে জিজ্ঞেস করুন—কখনো dose অনুমান করবেন না।
+
+### ১. কোন লেবেল বা তথ্যপত্র পড়ছেন তা বুঝুন
+
+একটি ওষুধের সঙ্গে একাধিক তথ্যের উৎস থাকতে পারে: বাইরের carton, সরাসরি ওষুধের সংস্পর্শে থাকা প্যাক (যেমন blister, strip, bottle বা vial), package leaflet এবং ফার্মেসি থেকে লাগানো dispensing label। বাইরের carton-এ সাধারণত product ও প্রস্তুতকারকের বেশি তথ্য থাকে; ছোট blister-এ জায়গার সীমাবদ্ধতার কারণে কিছু তথ্যই থাকতে পারে। Patient information leaflet-এ ব্যবহারবিধি ও গুরুত্বপূর্ণ নিরাপত্তা-তথ্য থাকে। ফার্মেসির label-এ নির্দিষ্ট রোগী ও prescription অনুযায়ী নির্দেশনা দেওয়া হয়।
+
+ওষুধ প্রথম পাওয়ার সময় carton ও leaflet পড়ুন এবং প্রতিবার ব্যবহারের আগে immediate pack যাচাই করুন। ফার্মেসির নির্দেশনা আপনার প্রত্যাশার সঙ্গে না মিললে থেমে dispensing pharmacist বা prescriber-এর কাছে নিশ্চিত হয়ে নিন।
+
+### ২. ব্র্যান্ড নাম ও জেনেরিক নাম যাচাই করুন
+
+Brand name হলো বাজারজাত product-এর নাম। Generic name বা active ingredient/INN হলো যে ঔষধি উপাদানটি মূল চিকিৎসাগত কাজ করে তার নাম। বাংলাদেশের DGDA-এর packaging guidance অনুযায়ী packaging-এ brand name-এর সঙ্গে generic name এবং গুরুত্বপূর্ণ product তথ্য থাকা উচিত।
+
+এটি গুরুত্বপূর্ণ, কারণ কাছাকাছি brand name-এর product-এ ভিন্ন ingredient থাকতে পারে, আবার ভিন্ন brand-এ একই active ingredient থাকতে পারে। বিশেষ করে prescription medicine-এর পাশাপাশি সর্দি, ব্যথা বা জ্বরের ওষুধ নিলে প্রতিটি product-এর ingredient list দেখুন। একই active ingredient থাকা দুটি product একসঙ্গে নিলে অজান্তে অতিরিক্ত dose হয়ে যেতে পারে। দুটি product একই কি না বুঝতে না পারলে pharmacist-কে জিজ্ঞেস করুন।
+
+### ৩. শক্তি (strength), ডোজের ধরন ও ডোজের পার্থক্য বুঝুন
+
+Strength বোঝায় একটি unit বা নির্দিষ্ট পরিমাণে কত active ingredient আছে। যেমন প্রতি tablet-এ 500 mg অথবা প্রতি 5 mL liquid-এ 125 mg। Dosage form হলো ওষুধের ধরন—tablet, capsule, oral liquid, cream, inhaler, injection, eye drop ইত্যাদি। Dose হলো একজন ব্যক্তিকে একবারে যতটুকু নিতে বলা হয়েছে।
+
+এই শব্দগুলো একে অপরের বিকল্প নয়। 500 mg tablet লেখা থাকলেই প্রত্যেক রোগীকে একটি tablet খেতে হবে, এমন নয়। সঠিক dose নির্ভর করে prescription, product information, বয়স, রোগ এবং রোগীর অন্যান্য বৈশিষ্ট্যের ওপর। Liquid medicine-এর concentration ভালোভাবে পড়ুন: 5 mL হলো আয়তন, সবার জন্য নির্দিষ্ট dose নয়। রান্নার চামচ নয়, সরবরাহ করা oral syringe বা measuring cup ব্যবহার করুন।
+
+শিশুর ক্ষেত্রে কখনো প্রাপ্তবয়স্কের নির্দেশনা দেখে dose হিসাব করবেন না। শিশুর বয়স/ওজন অনুযায়ী নির্দেশনা এবং liquid-এর সঠিক concentration pharmacist বা prescriber-এর কাছে নিশ্চিত করুন।
+
+### ৪. নির্দেশনা অনুসরণ করুন: কতটুকু, কতবার, কোন পথে ও কতদিন
+
+প্রতি dose-এর পরিমাণ, কতক্ষণ পরপর বা দিনে কতবার, কোন route-এ এবং কতদিন ব্যবহার করতে হবে—এসব দেখুন। “Once daily”, “twice daily”, “after food” বা “as needed”-এর নির্দিষ্ট অর্থ আছে। কোনো abbreviation বুঝতে না পারলে pharmacist-কে ব্যাখ্যা করতে বলুন। Tablet-এর মতো দেখতে বলেই ওষুধ মুখে খেতে হবে—এমন ধরে নেবেন না।
+
+প্যাকেট বা leaflet-এ থাকা বিশেষ নির্দেশনা খেয়াল করুন—যেমন “shake well before use”, “do not chew”, “do not crush”, “for external use only” বা “read the leaflet before use”। Modified-release ও enteric-coated product ভেঙে বা গুঁড়ো করলে ওষুধ ছাড়ার ধরন নষ্ট হতে পারে। পেশাগত পরামর্শ ছাড়া route, formulation বা schedule পরিবর্তন করবেন না।
+
+Dose মিস হলে leaflet অনুসরণ করুন অথবা pharmacist-কে জিজ্ঞেস করুন। স্বাস্থ্যপেশাজীবী নির্দিষ্টভাবে না বললে পরের dose দ্বিগুণ করবেন না।
+
+### ৫. সতর্কতা ও বিশেষ সাবধানতা পড়ুন
+
+Warning অংশে কারা ওষুধটি ব্যবহার করবেন না, কখন চিকিৎসকের পরামর্শ দরকার, সম্ভাব্য side effect, interaction এবং কোন কাজে সতর্ক থাকতে হবে—এসব থাকতে পারে। Allergy, pregnancy বা breastfeeding, kidney বা liver disease, alcohol, driving, খাবার এবং অন্য ওষুধ-সংক্রান্ত নির্দেশনা দেখুন। “Prescription Only” লেখা থাকলে যথাযথ prescription ও পেশাগত তত্ত্বাবধানে ওষুধটি ব্যবহার করতে হবে।
+
+কিছু ওষুধে ঘুম ঘুম ভাব হতে পারে বা মনোযোগ কমে যেতে পারে। কিছু ওষুধ সংরক্ষণ বা ব্যবহারে বিশেষ সতর্কতা চায়। Eye, ear বা nasal drop-এর ক্ষেত্রে সঠিক product ও route নিশ্চিত করুন; cream বা lotion-এর ক্ষেত্রে “for external use only” লেখা আছে কি না দেখুন। Warning বুঝতে অসুবিধা হলে বা prescription-এর সঙ্গে না মিললে ব্যবহার করার আগে জিজ্ঞেস করুন।
+
+### ৬. উৎপাদনের তারিখ (MFG), মেয়াদ (EXP) ও ব্যাচ নম্বর দেখুন
+
+MFG বা “Mfg. Date” হলো উৎপাদনের তারিখ। EXP বা “Expiry Date” হলো যে তারিখের পর label-এ উল্লেখিত শর্তে product-এর নির্ধারিত quality, safety ও performance প্রস্তুতকারক আর নিশ্চয়তা দেয় না। দুটি তারিখ এক নয়। কোনো ওষুধ expiry-এর মধ্যে থাকলেও ভুলভাবে সংরক্ষণ করা হলে বা প্যাকেট ক্ষতিগ্রস্ত হলে ব্যবহার অনুপযুক্ত হতে পারে।
+
+বাংলাদেশের DGDA-এর ২০২৩ সালের labelling guideline অনুযায়ী expiry date-এ শুধু মাস ও বছর লেখা থাকলে সেটি ওই মাসের শেষ দিন বোঝায়। উদাহরণ: “EXP 08/2027” মানে guideline অনুযায়ী ২০২৭ সালের আগস্ট মাসের শেষ দিন। নির্দিষ্ট product information অনুসরণ করুন এবং expiry পার হওয়া ওষুধ ব্যবহার করবেন না।
+
+Batch number বা lot number একটি নির্দিষ্ট উৎপাদন batch শনাক্ত করে। Product quality concern বা recall তদন্তে এটি কাজে লাগে। কোনো সমস্যা রিপোর্ট করতে হলে batch number-সহ প্যাকেটটি সংরক্ষণ করুন।
+
+### ৭. সংরক্ষণ, প্যাকেটের অবস্থা ও খোলার পরের নির্দেশনা যাচাই করুন
+
+Label বা leaflet-এ দেওয়া storage condition অনুসরণ করুন। “নির্দিষ্ট তাপমাত্রার নিচে রাখুন” আর “refrigerate করুন”—এক কথা নয়; নির্দেশনা না থাকলে নিজে থেকে refrigerator-এ রাখবেন না। নির্দেশনা অনুযায়ী তাপ, আর্দ্রতা বা আলো থেকে ওষুধ রক্ষা করুন এবং সব ওষুধ শিশুদের দৃষ্টি ও নাগালের বাইরে রাখুন।
+
+কিছু liquid, eye drop, cream বা তৈরি করা suspension খোলার/প্রস্তুতের পর সীমিত সময় ব্যবহারযোগ্য থাকে। বন্ধ প্যাকেটের expiry date এবং খোলার বা reconstitution-এর পর ব্যবহারযোগ্য সময় এক নাও হতে পারে। নির্দেশনা থাকলে খোলার বা প্রস্তুতের তারিখ লিখে রাখুন এবং নির্ধারিত সময় শেষে ফেলে দিন। Dry powder-এ পানি মেশাতে হলে leaflet বা pharmacist-এর বলা সঠিক পদ্ধতি ও পানির পরিমাণ অনুসরণ করুন।
+
+ব্যবহারের আগে seal ও packaging অক্ষত কি না এবং ওষুধের চেহারা স্বাভাবিক কি না দেখুন। সন্দেহজনকভাবে ক্ষতিগ্রস্ত প্যাকেট, মুছে যাওয়া printing, অনুপস্থিত তারিখ, অস্পষ্ট label, অস্বাভাবিক রং, গন্ধ বা চেহারার ওষুধ ব্যবহার করবেন না। Pharmacist-কে দেখান এবং product quality concern হলে DGDA-এর official reporting channel ব্যবহার করুন।
+
+### ৮. ওষুধের লেবেল যাচাইয়ের সহজ চেকলিস্ট
+
+- সঠিক রোগী ও product: brand name এবং generic/active ingredient
+- সঠিক strength, dosage form ও route
+- পরিষ্কার dose, frequency, timing ও duration
+- Warning, allergy ও গুরুত্বপূর্ণ interaction যাচাই
+- MFG, EXP ও batch number স্পষ্ট ও উপযুক্ত
+- Storage এবং খোলার/প্রস্তুতের পর ব্যবহারবিধি বোঝা
+- প্যাকেট অক্ষত এবং ওষুধের চেহারা স্বাভাবিক
+
+Label পড়া না গেলে, নির্দেশনা পরস্পরবিরোধী হলে বা ওষুধটি আগের product-এর মতো না দেখালে অনুমান করবেন না। প্যাকেটটি registered pharmacist-কে দেখান অথবা prescriber-এর সঙ্গে যোগাযোগ করুন।
+
+### মূল কথা
+
+- Strength ও dose এক বিষয় নয়।
+- ভিন্ন brand-এর একই ingredient যেন ভুল করে একসঙ্গে না খেয়ে ফেলেন, তাই generic name যাচাই করুন।
+- সঠিক route, নির্দেশনা, warning ও বিশেষ handling instruction অনুসরণ করুন।
+- EXP ও MFG আলাদা; batch number এবং প্যাকেটের অবস্থাও দেখুন।
+- খোলার বা reconstitution-এর পর ব্যবহারযোগ্য সময় বন্ধ প্যাকেটের expiry থেকে আলাদা হতে পারে।
+- Label বা prescription বুঝতে অসুবিধা হলে pharmacist-কে জিজ্ঞেস করুন।
+
+সম্পর্কিত লেখা: ওষুধের বিভিন্ন Dosage Form · ওষুধ প্রয়োগের বিভিন্ন Route · Drug Interaction: ওষুধ, খাবার ও Supplement কীভাবে একে অপরকে প্রভাবিত করে?
+আরও পড়ুন: Generic Name ও Brand Name · Expiry Date ও Manufacturing Date
+আগের লেখা: পার্শ্বপ্রতিক্রিয়া বনাম Adverse Drug Reaction · সিরিজের শুরু: How Medicines Work in the Body
+
+### সাধারণ প্রশ্ন
+
+#### ওষুধের label-এ প্রথমে কোন তথ্যগুলো দেখব?
+
+Brand ও generic name, strength, dosage form, route, ব্যবহারের নির্দেশনা, সতর্কতা, expiry date, batch number এবং storage instruction দেখুন। Package leaflet ও ফার্মেসির নির্দেশনাও পড়ুন।
+
+#### Strength ও dose-এর পার্থক্য কী?
+
+Strength হলো tablet, capsule বা নির্দিষ্ট পরিমাণ liquid-এ active ingredient-এর পরিমাণ। Dose হলো একজন ব্যক্তিকে একবারে যতটুকু নিতে বলা হয়েছে। শুধু strength দেখে সঠিক dose নির্ধারণ করা যায় না।
+
+#### MFG ও EXP-এর অর্থ কী?
+
+MFG হলো উৎপাদনের তারিখ। EXP হলো expiry date বা মেয়াদ শেষ হওয়ার তারিখ। বাংলাদেশের DGDA-এর ২০২৩ সালের labelling guideline অনুযায়ী শুধু মাস ও বছর লেখা expiry date ওই মাসের শেষ দিন বোঝায়।
+
+#### Expiry date পার না হলেও প্যাকেট খোলার পর ওষুধ ব্যবহার করা যাবে?
+
+সব সময় নয়। কিছু product খোলা, dilution বা reconstitution-এর পর কম সময়ের জন্য ব্যবহারযোগ্য। Leaflet বা pharmacist-এর নির্দেশনা অনুসরণ করুন এবং প্রয়োজন হলে খোলার বা প্রস্তুতের তারিখ লিখে রাখুন।
+
+#### Brand name-এর পাশাপাশি generic name কেন দেখব?
+
+ভিন্ন brand-এ একই active ingredient থাকতে পারে, আবার কাছাকাছি brand name-এ ভিন্ন ingredient থাকতে পারে। Generic name যাচাই করলে একই ingredient অনিচ্ছাকৃতভাবে দুইবার নেওয়ার ঝুঁকি কমে।
+
+#### Label নষ্ট বা নির্দেশনা অস্পষ্ট হলে কী করব?
+
+অনুমান করে ওষুধ ব্যবহার করবেন না। প্যাকেটটি রেখে dispensing pharmacist বা prescriber-এর কাছে ওষুধ ও নির্দেশনা নিশ্চিত করুন।
+
+### তথ্যসূত্র
+
+- Directorate General of Drug Administration (DGDA), Bangladesh. Guideline on Medical Information for Summary Product Characteristics, Patient Information Leaflet, Packaging and Labeling in Bangladesh, Version 01, issued 3 September 2023. Official DGDA guideline (PDF).
+
+- Directorate General of Drug Administration (DGDA), Bangladesh. Informations Regarding Packaging Material of Medicinal Products. DGDA document (PDF).
+
+- U.S. Food and Drug Administration. The Over-the-Counter Drug Facts Label. এটি যুক্তরাষ্ট্রের OTC label format; label-এর তথ্য বোঝার জন্য উপকারী হলেও বাংলাদেশে ব্যবহৃত format একই—এমন ধরে নেওয়া যাবে না। FDA.
+
+শিক্ষামূলক সতর্কতা: এই লেখা সাধারণ শিক্ষার জন্য, ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা dose পরিবর্তনের আগে চিকিৎসক বা pharmacist-এর পরামর্শ নিন।
+
+
+---
+
+### How to Read a Medicine Label: Strength, Dose and Expiry
+URL: https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label/ · Language: English · Published: 2026-12-12T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: Learn how to read a medicine label in Bangladesh: generic name, strength, dose, warnings, expiry date, batch number and storage instructions.
+
+By Sayedul Abrar, pharmacist · 12 December 2026
+
+Quick guide: Before using a medicine, confirm its name and active ingredient, strength, dosage form, route, directions, warnings, expiry date, batch number and storage instructions. If anything is unclear, ask a pharmacist—never guess a dose.
+
+### 1. Know which label you are reading
+
+A medicine may come with several information sources: the outer carton, the immediate pack (such as a blister, strip, bottle or vial), a package leaflet and a dispensing label added by the pharmacy. The outer carton usually carries more product and manufacturer details; a small blister may show only the information that fits. The patient information leaflet explains how to use the medicine and important safety information. The pharmacy label gives directions for the particular patient and prescription.
+
+Read the carton and leaflet when you first receive a medicine, then check the immediate pack before each use. If the pharmacy directions differ from what you expected, pause and confirm them with the dispensing pharmacist or prescriber.
+
+### 2. Check the brand name and generic name
+
+The brand name identifies the marketed product. The generic name (active ingredient or INN) identifies the medicine substance responsible for its intended action. In Bangladesh, DGDA packaging guidance places the generic name with the brand name and requires key product details on packaging.
+
+This matters because products with similar brand names may contain different ingredients, while different brands may contain the same active ingredient. Check the ingredient list on every product—especially when using a cold, pain or fever medicine alongside a prescription. Taking two products with the same active ingredient can unintentionally duplicate a dose. If you are unsure whether two products are equivalent, ask a pharmacist.
+
+### 3. Understand strength, dosage form and dose
+
+Strength tells you how much active ingredient is in a unit or measured quantity. Examples include 500 mg per tablet or 125 mg per 5 mL of liquid. Dosage form describes how the medicine is supplied—tablet, capsule, oral liquid, cream, inhaler, injection, eye drop or another form. Dose is the amount a person is instructed to take at one time.
+
+These terms are not interchangeable. A 500 mg tablet does not automatically mean every patient should take one tablet. The correct dose depends on the prescription, product information, age, condition and other patient factors. For liquids, read the concentration carefully: 5 mL is a volume, not a universal dose. Use the supplied oral syringe or measuring cup, not a kitchen spoon.
+
+For children, never calculate a dose by copying an adult instruction. Confirm the child's age/weight-based directions and the exact liquid concentration with a pharmacist or prescriber.
+
+### 4. Follow the directions: how much, how often, by which route and for how long
+
+Look for the amount per dose, interval or frequency, route of administration and duration. Terms such as “once daily”, “twice daily”, “after food” or “as needed” have specific meanings; if an abbreviation is unfamiliar, ask the pharmacist to explain it. Do not assume that a medicine is taken by mouth just because it is a tablet-like product.
+
+Pay attention to special instructions printed on the pack or leaflet, such as “shake well before use”, “do not chew”, “do not crush”, “for external use only” or “read the leaflet before use”. Modified-release and enteric-coated products may be damaged if crushed or split. Do not change the route, formulation or schedule without professional advice.
+
+For a missed dose, follow the leaflet or ask a pharmacist. Do not double the next dose unless a healthcare professional specifically tells you to.
+
+### 5. Read warnings and special precautions
+
+Warnings may explain who should avoid the medicine, when medical advice is needed, possible side effects, interactions and activities that require caution. Check for instructions related to allergies, pregnancy or breastfeeding, kidney or liver disease, alcohol, driving, food and other medicines. “Prescription only” means the medicine should be used under the appropriate prescription and professional supervision.
+
+Some medicines can cause drowsiness or affect alertness. Some must be stored or handled carefully. For eye, ear or nasal drops, confirm the correct product and route; for creams and lotions, check whether the label says “for external use only”. If the warning is unclear or seems inconsistent with your prescription, ask before using the product.
+
+### 6. Check MFG, EXP and the batch number
+
+MFG or “Mfg. Date” is the manufacturing date. EXP or “Expiry Date” is the date after which the manufacturer does not guarantee the product's stated quality, safety and performance under the labelled conditions. Do not confuse the two. A medicine can be within its expiry period but still be unsuitable if it has been stored incorrectly or the pack is damaged.
+
+The Bangladesh DGDA's 2023 labelling guideline states that when an expiry date is printed using only month and year, it means the last day of that month. For example, “EXP 08/2027” means the end of August 2027 under that guideline. Always follow the exact product information and do not use a medicine beyond its expiry date.
+
+The batch number (lot number) identifies a manufacturing batch and is useful if a product quality concern or recall needs to be investigated. Keep the batch details and packaging if you need to report a problem.
+
+### 7. Check storage, pack integrity and after-opening instructions
+
+Follow the storage conditions printed on the label or leaflet. “Store below” a stated temperature is not the same as “refrigerate”; do not place a medicine in the refrigerator unless its instructions require it. Protect products from heat, moisture or light when directed, and keep all medicines out of the sight and reach of children.
+
+Some liquids, eye drops, creams or reconstituted suspensions have a limited usable period after opening or preparation. The expiry date on the unopened pack may not be the same as the in-use expiry after opening or reconstitution. Record the opening or preparation date when instructed and follow the stated discard date. For dry powders that need water added, use the exact preparation method and water quantity in the leaflet or from the pharmacist.
+
+Before use, check that the seal and packaging are intact and that the medicine looks as expected. Do not use a pack with suspicious damage, altered printing, missing dates, an unreadable label, unusual colour, smell or appearance. Ask a pharmacist to check it and use the official DGDA channel for suspected product-quality concerns.
+
+### 8. A simple medicine-label checklist
+
+- Correct patient and product: brand name plus generic/active ingredient
+- Correct strength, dosage form and route
+- Clear dose, frequency, timing and duration
+- Warnings, allergies and important interactions reviewed
+- MFG, EXP and batch number readable and appropriate
+- Storage and after-opening/reconstitution instructions understood
+- Packaging intact and medicine appearance as expected
+
+If you cannot read the label, the instructions conflict, or the medicine looks different from what you normally receive, do not guess. Take the pack to a registered pharmacist or contact the prescriber.
+
+### Key takeaways
+
+- Strength is not the same as dose.
+- Check the generic ingredient to avoid accidentally taking the same medicine twice under different brand names.
+- Follow the exact route, directions, warnings and special handling instructions.
+- EXP is different from MFG; check batch number and pack integrity too.
+- Storage and in-use expiry after opening or reconstitution may differ from the unopened pack expiry.
+- Ask a pharmacist whenever the label or prescription is unclear.
+
+Related reading: Different Types of Medicine Dosage Forms · Routes of Drug Administration · Drug Interactions: Why Can One Medicine Affect Another?
+See also: Generic Name vs Brand Name · Expiry Date vs Manufacturing Date
+Previous in series: Side Effects vs Adverse Drug Reactions · Start the series: How Medicines Work in the Body
+
+### Frequently asked questions
+
+#### What information should I check first on a medicine label?
+
+Check the brand and generic names, strength, dosage form, route, directions, warnings, expiry date, batch number and storage instructions. Also read the package leaflet and pharmacy directions.
+
+#### What is the difference between strength and dose?
+
+Strength is the amount of active ingredient in a tablet, capsule or measured volume. Dose is the amount a particular person is instructed to take at one time. A product's strength does not tell you the correct dose by itself.
+
+#### What do MFG and EXP mean?
+
+MFG means manufacturing date. EXP means expiry date. Under Bangladesh DGDA's 2023 labelling guideline, an expiry date printed as month and year refers to the last day of that month.
+
+#### Can I use a medicine after opening if the expiry date has not passed?
+
+Not always. Some products have a shorter in-use period after opening, dilution or reconstitution. Follow the leaflet or pharmacist's instructions and record the opening or preparation date when required.
+
+#### Why should I check the generic name as well as the brand name?
+
+Different brands can contain the same active ingredient, and similar brand names can contain different ingredients. Checking the generic name helps prevent accidental duplication and confusion.
+
+#### What should I do if the label is damaged or the directions are unclear?
+
+Do not guess or use an unreadable product. Keep the packaging and ask the dispensing pharmacist or prescriber to confirm the medicine and instructions before use.
+
+### References
+
+- Directorate General of Drug Administration (DGDA), Bangladesh. Guideline on Medical Information for Summary Product Characteristics, Patient Information Leaflet, Packaging and Labeling in Bangladesh, Version 01, issued 3 September 2023. Official DGDA guideline (PDF).
+
+- Directorate General of Drug Administration (DGDA), Bangladesh. Informations Regarding Packaging Material of Medicinal Products. DGDA document (PDF).
+
+- U.S. Food and Drug Administration. The Over-the-Counter Drug Facts Label. This is a US-specific OTC label format; the section explanations are useful for understanding label information but should not be assumed to be the exact format used in Bangladesh. FDA.
+
+Educational disclaimer: This article is for general education, not personal medical advice. Consult a qualified healthcare professional before changing a medicine or dose.
+
+
+---
+
 ### বাংলাদেশে নিরাপদে ওষুধ ব্যবহার: একটি ব্যবহারিক গাইড
 URL: https://sayedulabrar.site/health-tips/using-medicines-safely-in-bangladesh-bangla/ · Language: Bangla · Published: 2026-12-10T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: বাংলাদেশে নিরাপদে ওষুধ ব্যবহারের ব্যবহারিক গাইড: লেবেল ও মেয়াদ পড়া, জেনেরিক ও ব্র্যান্ড নাম, প্রেসক্রিপশন বনাম OTC, নকল ওষুধ, অ্যান্টিবায়োটিক ও প্রতিদিনের ওষুধ।
