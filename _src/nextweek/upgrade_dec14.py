@@ -19,7 +19,7 @@ PLAN = {
     "চিত্র: অ্যালার্জির কারণে শরীর হিস্টামিন ছাড়ে, হিস্টামিনে হাঁচি ও চুলকানি হয়, সেটিরিজিন হিস্টামিন আটকে উপসর্গ কমায়",
     "সেটিরিজিন কীভাবে কাজ করে: হিস্টামিন আটকায়; অ্যালার্জি সারায় না।"),
    ("s7", "cetirizine-side-effects-when-to-act",
-    "Cetirizine side effects in three levels: common effects to mention to a doctor, signs to call a doctor now, and emergency signs such as face swelling",
+    "Cetirizine side effects in three levels: common effects to mention to a doctor, signs to call a doctor now, and emergency signs such as mouth or tongue swelling",
     "Cetirizine side effects: common, call your doctor now, or get emergency help.",
     "সেটিরিজিনের পার্শ্বপ্রতিক্রিয়া তিন স্তরে: সাধারণ, সঙ্গে সঙ্গে ডাক্তারকে জানানোর লক্ষণ, আর মুখ ফোলার মতো জরুরি লক্ষণ",
     "সেটিরিজিনের পার্শ্বপ্রতিক্রিয়া: সাধারণ, এখনই ডাক্তারকে জানান, নাকি জরুরি সাহায্য।")]),

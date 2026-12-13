@@ -112,7 +112,7 @@ FIGS.append(("cetirizine", "cetirizine-side-effects-when-to-act", {
   "en": ("Side effects", "When to <i>act</i>", tiers([
       ("Common", GREEN, "Tell your doctor if severe or lasting", ["Drowsiness", "Excessive tiredness", "Dry mouth"]),
       ("Call now", AMBER, "Call your doctor immediately", ["Rash", "Difficulty breathing", "Difficulty swallowing"]),
-      ("Emergency", RED, "Get emergency help", ["Swelling of face or tongue", "Wheezing or drooling", "Dizziness or fainting"])]) +
+      ("Emergency", RED, "Get emergency help", ["Swelling of mouth or tongue", "Wheezing or drooling", "Dizziness or fainting"])]) +
       note("Cetirizine is not a substitute for an epinephrine injector.")),
   "bn": ("পার্শ্বপ্রতিক্রিয়া", "কখন <i>ব্যবস্থা নেবেন</i>", tiers([
       ("সাধারণ", GREEN, "তীব্র হলে বা না কমলে ডাক্তারকে জানান", ["ঘুম ঘুম ভাব", "অতিরিক্ত ক্লান্তি", "মুখ শুকিয়ে যাওয়া"]),
