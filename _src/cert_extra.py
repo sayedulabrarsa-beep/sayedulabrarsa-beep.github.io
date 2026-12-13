@@ -141,5 +141,5 @@ def photos(s):
 if __name__ == '__main__':
     if len(sys.argv) > 1: images(sys.argv[1])
     for p, fn in (('achievements',achievements),('community',community),('publications',publications),
-                  ('education',education),('learning',lambda s: photos(learning(s))),('about',about)):
+                  ('education',education),('learning',learning),('about',about)):
         edit(p + '/index.html', fn)
