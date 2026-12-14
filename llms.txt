@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [বাংলাদেশের ওষুধ রপ্তানি: বাজার, মানদণ্ড ও প্রধান চ্যালেঞ্জ](https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh-bangla/): বাংলা, 2026-12-14. বাংলাদেশের ওষুধ রপ্তানির সাম্প্রতিক তথ্য, রপ্তানি লাইসেন্স, আন্তর্জাতিক বাজারে প্রবেশ, WHO prequalification, মানের শর্ত ও ভবিষ্যৎ চ্যালেঞ্জ জানুন।
+- [Pharmaceutical Exports from Bangladesh: Markets, Standards and Challenges](https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh/): English, 2026-12-14. Explore Bangladesh’s pharmaceutical export performance, export licensing, international market access, WHO prequalification, quality expectations and the challenges ahead.
 - [ওষুধের Label কীভাবে পড়বেন: Strength, Dose, Expiry ও সংরক্ষণ](https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label-bangla/): বাংলা, 2026-12-12. ওষুধের লেবেল পড়ার নিয়ম: জেনেরিক নাম, শক্তি (strength), ডোজ, সতর্কতা, মেয়াদ (EXP), ব্যাচ নম্বর ও সংরক্ষণের নির্দেশনা সহজ ভাষায়।
 - [How to Read a Medicine Label: Strength, Dose, Expiry and Storage](https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label/): English, 2026-12-12. Learn how to read a medicine label in Bangladesh: generic name, strength, dose, warnings, expiry date, batch number and storage instructions.
 - [চিকিৎসা গবেষণা ও প্রমাণ বোঝা: সহজ ভাষায় গাইড](https://sayedulabrar.site/blog/understanding-medical-research-and-evidence-guide-bangla/): বাংলা, 2026-12-10. স্বাস্থ্য গবেষণা কীভাবে যাচাই করবেন: প্রমাণভিত্তিক চিকিৎসা, গবেষণাপত্র পড়া, সিস্টেমেটিক রিভিউ ও মেটা-অ্যানালাইসিস, আপেক্ষিক বনাম পরম ঝুঁকি, ক্লিনিক্যাল ট্রায়ালের ধাপ ও বায়োসিমিলার।

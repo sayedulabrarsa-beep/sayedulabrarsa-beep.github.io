@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>বাংলাদেশের ওষুধ রপ্তানি: বাজার, মানদণ্ড ও প্রধান চ্যালেঞ্জ</title>
+      <link>https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh-bangla/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>বাংলাদেশের ওষুধ রপ্তানির সাম্প্রতিক তথ্য, রপ্তানি লাইসেন্স, আন্তর্জাতিক বাজারে প্রবেশ, WHO prequalification, মানের শর্ত ও ভবিষ্যৎ চ্যালেঞ্জ জানুন।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg" type="image/svg+xml" length="3476"/>
+    </item>
+    <item>
+      <title>Pharmaceutical Exports from Bangladesh: Markets, Standards and Challenges</title>
+      <link>https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Explore Bangladesh’s pharmaceutical export performance, export licensing, international market access, WHO prequalification, quality expectations and the challenges ahead.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg" type="image/svg+xml" length="3476"/>
+    </item>
     <item>
       <title>ওষুধের Label কীভাবে পড়বেন: Strength, Dose, Expiry ও সংরক্ষণ</title>
       <link>https://sayedulabrar.site/health-tips/how-to-read-a-medicine-label-bangla/</link>
