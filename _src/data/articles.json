@@ -268,5 +268,14 @@
     "desc_en": "Explore how pharmaceutical supply chains connect suppliers, manufacturers, quality systems, regulators, logistics and patients—and how resilience is built.",
     "desc_bn": "কাঁচামাল, উৎপাদন, মাননিয়ন্ত্রণ, নিয়ন্ত্রক সংস্থা ও পরিবহন কীভাবে যুক্ত হয়ে ওষুধ রোগীর কাছে পৌঁছায় এবং সরবরাহব্যবস্থা কীভাবে স্থিতিশীল রাখা যায় জানুন।",
     "img": "/assets/img/blog/global-pharma-supply-chain/supply-chain-thumb.jpg"
+  },
+  "pharmaceutical-exports-from-bangladesh": {
+    "tag_en": "Bangladesh Pharmaceutical Industry",
+    "tag_bn": "বাংলাদেশের ওষুধশিল্প",
+    "title_en": "Pharmaceutical Exports from Bangladesh: Markets, Standards and Challenges",
+    "title_bn": "বাংলাদেশের ওষুধ রপ্তানি: বাজার, মানদণ্ড ও প্রধান চ্যালেঞ্জ",
+    "desc_en": "Explore Bangladesh’s pharmaceutical export performance, export licensing, international market access, WHO prequalification, quality expectations and the challenges ahead.",
+    "desc_bn": "বাংলাদেশের ওষুধ রপ্তানির সাম্প্রতিক তথ্য, রপ্তানি লাইসেন্স, আন্তর্জাতিক বাজারে প্রবেশ, WHO prequalification, মানের শর্ত ও ভবিষ্যৎ চ্যালেঞ্জ জানুন।",
+    "img": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg"
   }
 }
