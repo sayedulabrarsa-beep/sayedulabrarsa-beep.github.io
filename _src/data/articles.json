@@ -249,7 +249,7 @@
     "title_bn": "সিস্টেম্যাটিক রিভিউ বনাম মেটা-অ্যানালাইসিস: পার্থক্য কী?",
     "desc_en": "A systematic review searches and appraises evidence using a planned method; a meta-analysis statistically combines compatible results. Learn when pooling is useful and how to read the findings.",
     "desc_bn": "সিস্টেম্যাটিক রিভিউ পরিকল্পিত পদ্ধতিতে গবেষণা খুঁজে ও মূল্যায়ন করে; মেটা-অ্যানালাইসিস উপযুক্ত ফল পরিসংখ্যানের মাধ্যমে একত্র করে। কখন ফল একত্র করা যায় এবং কীভাবে বুঝবেন জানুন।",
-    "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg"
+    "img": "/assets/img/thumbs/systematic-review-vs-meta-analysis-en.jpg"
   },
   "evidence-based-medicine-guide": {
     "tag_en": "Research Literacy",
@@ -258,7 +258,7 @@
     "title_bn": "Evidence-Based Medicine কী? গবেষণা, চিকিৎসকের অভিজ্ঞতা ও রোগীর পছন্দের সমন্বয়",
     "desc_en": "Learn how the best available research, clinical expertise, patient values and context work together in evidence-based medicine, with the five-step EBM cycle and evidence certainty.",
     "desc_bn": "Evidence-Based Medicine কীভাবে সেরা গবেষণা-প্রমাণ, স্বাস্থ্যপেশাজীবীর দক্ষতা, রোগীর পছন্দ ও বাস্তব পরিস্থিতিকে একত্র করে—পাঁচ ধাপ, PICO ও GRADE সহজ ভাষায় জানুন।",
-    "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg"
+    "img": "/assets/img/thumbs/evidence-based-medicine-guide-en.jpg"
   },
   "global-pharmaceutical-supply-chain": {
     "tag_en": "Pharmaceutical Industry",
@@ -276,6 +276,6 @@
     "title_bn": "বাংলাদেশের ওষুধ রপ্তানি: বাজার, মানদণ্ড ও প্রধান চ্যালেঞ্জ",
     "desc_en": "Explore Bangladesh’s pharmaceutical export performance, export licensing, international market access, WHO prequalification, quality expectations and the challenges ahead.",
     "desc_bn": "বাংলাদেশের ওষুধ রপ্তানির সাম্প্রতিক তথ্য, রপ্তানি লাইসেন্স, আন্তর্জাতিক বাজারে প্রবেশ, WHO prequalification, মানের শর্ত ও ভবিষ্যৎ চ্যালেঞ্জ জানুন।",
-    "img": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg"
+    "img": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-social-en.jpg"
   }
 }
