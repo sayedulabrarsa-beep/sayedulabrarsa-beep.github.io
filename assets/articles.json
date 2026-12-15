@@ -11,7 +11,7 @@
   "url_en": "/blog/pharmaceutical-exports-from-bangladesh/",
   "url_bn": "/blog/pharmaceutical-exports-from-bangladesh-bangla/",
   "img": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-cover.svg"
  },
  {
   "slug": "cetirizine-uses-side-effects-how-to-take",
@@ -95,7 +95,7 @@
   "url_en": "/blog/side-effects-vs-adverse-drug-reactions/",
   "url_bn": "/blog/side-effects-vs-adverse-drug-reactions-bangla/",
   "img": "/assets/img/blog/side-effects-adr/side-effects-adr-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/side-effects-adr/side-effects-adr-social-bn.jpg"
  },
  {
   "slug": "drug-interactions-explained",
@@ -109,7 +109,7 @@
   "url_en": "/blog/drug-interactions-explained/",
   "url_bn": "/blog/drug-interactions-explained-bangla/",
   "img": "/assets/img/blog/drug-interactions/drug-interactions-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/drug-interactions/drug-interactions-social-bn.jpg"
  },
  {
   "slug": "routes-of-drug-administration",
@@ -123,7 +123,7 @@
   "url_en": "/blog/routes-of-drug-administration/",
   "url_bn": "/blog/routes-of-drug-administration-bangla/",
   "img": "/assets/img/blog/routes-of-administration/routes-of-administration-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/routes-of-administration/routes-of-administration-social-bn.jpg"
  },
  {
   "slug": "mpox-symptoms-transmission-prevention-bangladesh",
@@ -151,7 +151,7 @@
   "url_en": "/blog/global-pharmaceutical-supply-chain/",
   "url_bn": "/blog/global-pharmaceutical-supply-chain-bangla/",
   "img": "/assets/img/blog/global-pharma-supply-chain/supply-chain-thumb.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/global-pharma-supply-chain/supply-chain-thumb-bn.jpg"
  },
  {
   "slug": "paracetamol-safety-and-proper-use",
@@ -235,7 +235,7 @@
   "url_en": "/blog/immediate-sustained-enteric-coated-medicines/",
   "url_bn": "/blog/immediate-sustained-enteric-coated-medicines-bangla/",
   "img": "/assets/img/blog/release-designs/release-designs-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/release-designs/release-designs-social-bn.jpg"
  },
  {
   "slug": "how-to-spot-fake-medicine-bangladesh",
@@ -263,7 +263,7 @@
   "url_en": "/blog/evidence-based-medicine-guide/",
   "url_bn": "/blog/evidence-based-medicine-guide-bangla/",
   "img": "/assets/img/blog/evidence-based-medicine/ebm-cover.svg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/evidence-based-medicine/ebm-social-bn.jpg"
  },
  {
   "slug": "do-you-need-vitamin-supplements-multivitamin",
@@ -319,7 +319,7 @@
   "url_en": "/blog/systematic-review-vs-meta-analysis/",
   "url_bn": "/blog/systematic-review-vs-meta-analysis-bangla/",
   "img": "/assets/img/blog/systematic-review-meta-analysis/srma-cover.svg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/systematic-review-meta-analysis/srma-social-bn.jpg"
  },
  {
   "slug": "glucosamine-alzheimers-nature-metabolism-study",
@@ -333,7 +333,7 @@
   "url_en": "/blog/glucosamine-alzheimers-nature-metabolism-study/",
   "url_bn": "/blog/glucosamine-alzheimers-nature-metabolism-study-bangla/",
   "img": "/assets/img/blog/glucosamine/glucosamine-and-alzheimers-nature-metabolism-study-cover.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/glucosamine-alzheimers-social.jpg"
  },
  {
   "slug": "winter-dry-skin-cracked-lips-scabies",
@@ -361,7 +361,7 @@
   "url_en": "/blog/relative-risk-vs-absolute-risk/",
   "url_bn": "/blog/relative-risk-vs-absolute-risk-bangla/",
   "img": "/assets/img/blog/relative-absolute-risk/rr-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/relative-absolute-risk/rr-social-bn.jpg"
  },
  {
   "slug": "nipah-virus-raw-date-palm-sap-khejur-rosh",
@@ -459,7 +459,7 @@
   "url_en": "/blog/different-types-of-medicine-dosage-forms/",
   "url_bn": "/blog/different-types-of-medicine-dosage-forms-bangla/",
   "img": "/assets/img/thumbs/different-types-of-medicine-dosage-forms-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/dosage-forms/dosage-forms-social-bn.jpg"
  },
  {
   "slug": "dgda-bioequivalence-notice-2026-explained",
@@ -473,7 +473,7 @@
   "url_en": "/blog/dgda-bioequivalence-notice-2026-explained/",
   "url_bn": "/blog/dgda-bioequivalence-notice-2026-explained-bangla/",
   "img": "/assets/img/blog/dgda-be-notice/dn-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/dgda-be-notice/dn-social-bn.jpg"
  },
  {
   "slug": "dengue-danger-signs-when-to-go-to-hospital",
@@ -543,7 +543,7 @@
   "url_en": "/blog/how-to-read-medical-research-paper/",
   "url_bn": "/blog/how-to-read-medical-research-paper-bangla/",
   "img": "/assets/img/blog/read-medical-research/rp-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/read-medical-research/rp-social-bn.jpg"
  },
  {
   "slug": "bioequivalence-studies-how-generic-medicines-compared",
@@ -557,7 +557,7 @@
   "url_en": "/blog/bioequivalence-studies-how-generic-medicines-compared/",
   "url_bn": "/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/",
   "img": "/assets/img/blog/bioequivalence/bq-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/bioequivalence/bq-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-regulatory-inspections-what-inspectors-check",
@@ -571,7 +571,7 @@
   "url_en": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check/",
   "url_bn": "/blog/pharmaceutical-regulatory-inspections-what-inspectors-check-bangla/",
   "img": "/assets/img/blog/regulatory-inspections/regulatory-inspections-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/regulatory-inspections/regulatory-inspections-social-bn.jpg"
  },
  {
   "slug": "out-of-specification-oos-results-pharma-investigation",
@@ -585,7 +585,7 @@
   "url_en": "/blog/out-of-specification-oos-results-pharma-investigation/",
   "url_bn": "/blog/out-of-specification-oos-results-pharma-investigation-bangla/",
   "img": "/assets/img/blog/oos-investigation/oos-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/oos-investigation/oos-social-bn.jpg"
  },
  {
   "slug": "onset-peak-duration-of-drug-action",
@@ -599,7 +599,7 @@
   "url_en": "/blog/onset-peak-duration-of-drug-action/",
   "url_bn": "/blog/onset-peak-duration-of-drug-action-bangla/",
   "img": "/assets/img/blog/onset-peak-duration/onset-peak-duration-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/onset-peak-duration/onset-peak-duration-social-bn.jpg"
  },
  {
   "slug": "how-medicines-work-in-the-body-series",
@@ -613,7 +613,7 @@
   "url_en": "/blog/how-medicines-work-in-the-body-series/",
   "url_bn": "/blog/how-medicines-work-in-the-body-series-bangla/",
   "img": "/assets/img/blog/how-medicines-work-series/how-medicines-work-series-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/how-medicines-work-series/how-medicines-work-series-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-cold-chain-medicines-storage-transport",
@@ -627,7 +627,7 @@
   "url_en": "/blog/pharmaceutical-cold-chain-medicines-storage-transport/",
   "url_bn": "/blog/pharmaceutical-cold-chain-medicines-storage-transport-bangla/",
   "img": "/assets/img/blog/cold-chain/cold-chain-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/cold-chain/cold-chain-social-bn.jpg"
  },
  {
   "slug": "prescription-vs-otc-medicines-bangladesh",
@@ -655,7 +655,7 @@
   "url_en": "/blog/pharmacogenetics-how-genes-affect-medicine-response/",
   "url_bn": "/blog/pharmacogenetics-how-genes-affect-medicine-response-bangla/",
   "img": "/assets/img/thumbs/pharmacogenetics-how-genes-affect-medicine-response-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharmacogenetics/pharmacogenetics-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-marketing-strategy-bangladesh",
@@ -669,7 +669,7 @@
   "url_en": "/blog/pharmaceutical-marketing-strategy-bangladesh/",
   "url_bn": "/blog/pharmaceutical-marketing-strategy-bangladesh-bangla/",
   "img": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharma-marketing-strategy/pharma-marketing-strategy-social-bn.jpg"
  },
  {
   "slug": "clinical-trial-phases-explained",
@@ -683,7 +683,7 @@
   "url_en": "/blog/clinical-trial-phases-explained/",
   "url_bn": "/blog/clinical-trial-phases-explained-bangla/",
   "img": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/clinical-trial-phases/clinical-trial-phases-social-bn.jpg"
  },
  {
   "slug": "bioavailability-explained",
@@ -697,7 +697,7 @@
   "url_en": "/blog/bioavailability-explained/",
   "url_bn": "/blog/bioavailability-explained-bangla/",
   "img": "/assets/img/blog/bioavailability/bioavailability-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/bioavailability/bioavailability-social-bn.jpg"
  },
  {
   "slug": "ppi-acid-medicine-market-bangladesh",
@@ -711,7 +711,7 @@
   "url_en": "/blog/ppi-acid-medicine-market-bangladesh/",
   "url_bn": "/blog/ppi-acid-medicine-market-bangladesh-bangla/",
   "img": "/assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-en-card-w750.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/ppi-market/ppi-market-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-product-management-bangladesh",
@@ -725,7 +725,7 @@
   "url_en": "/blog/pharmaceutical-product-management-bangladesh/",
   "url_bn": "/blog/pharmaceutical-product-management-bangladesh-bangla/",
   "img": "/assets/img/blog/pharma-product-management/pharma-product-management-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharma-product-management/pharma-product-management-social-bn.jpg"
  },
  {
   "slug": "biosimilars-explained",
@@ -739,7 +739,7 @@
   "url_en": "/blog/biosimilars-explained/",
   "url_bn": "/blog/biosimilars-explained-bangla/",
   "img": "/assets/img/thumbs/biosimilars-explained-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/biosimilars/biosimilars-social-bn.jpg"
  },
  {
   "slug": "pharmacovigilance-medicine-safety-monitoring",
@@ -753,7 +753,7 @@
   "url_en": "/blog/pharmacovigilance-medicine-safety-monitoring/",
   "url_bn": "/blog/pharmacovigilance-medicine-safety-monitoring-bangla/",
   "img": "/assets/img/blog/pharmacovigilance/pharmacovigilance-card.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharmacovigilance/pharmacovigilance-social-bn.jpg"
  },
  {
   "slug": "drug-half-life-explained",
@@ -767,7 +767,7 @@
   "url_en": "/blog/drug-half-life-explained/",
   "url_bn": "/blog/drug-half-life-explained-bangla/",
   "img": "/assets/img/blog/drug-half-life/drug-half-life-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/drug-half-life/drug-half-life-social-bn.jpg"
  },
  {
   "slug": "medicine-stability-testing-how-shelf-life-is-established",
@@ -781,7 +781,7 @@
   "url_en": "/blog/medicine-stability-testing-how-shelf-life-is-established/",
   "url_bn": "/blog/medicine-stability-testing-how-shelf-life-is-established-bangla/",
   "img": "/assets/img/blog/stability/stability-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/stability/stability-social-bn.jpg"
  },
  {
   "slug": "quality-assurance-vs-quality-control",
@@ -795,7 +795,7 @@
   "url_en": "/blog/quality-assurance-vs-quality-control/",
   "url_bn": "/blog/quality-assurance-vs-quality-control-bangla/",
   "img": "/assets/img/blog/qaqc/qaqc-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/qaqc/qaqc-social-bn.jpg"
  },
  {
   "slug": "drug-excretion-how-medicines-leave-the-body",
@@ -809,7 +809,7 @@
   "url_en": "/blog/drug-excretion-how-medicines-leave-the-body/",
   "url_bn": "/blog/drug-excretion-how-medicines-leave-the-body-bangla/",
   "img": "/assets/img/blog/excretion/excretion-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/excretion/excretion-social-bn.jpg"
  },
  {
   "slug": "good-manufacturing-practices-gmp-pharmaceutical-quality",
@@ -823,7 +823,7 @@
   "url_en": "/blog/good-manufacturing-practices-gmp-pharmaceutical-quality/",
   "url_bn": "/blog/good-manufacturing-practices-gmp-pharmaceutical-quality-bangla/",
   "img": "/assets/img/blog/gmp/gmp-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/gmp/gmp-social-bn.jpg"
  },
  {
   "slug": "drug-metabolism-how-the-body-processes-medicines",
@@ -837,7 +837,7 @@
   "url_en": "/blog/drug-metabolism-how-the-body-processes-medicines/",
   "url_bn": "/blog/drug-metabolism-how-the-body-processes-medicines-bangla/",
   "img": "/assets/img/blog/drug-metabolism/drug-metabolism-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/drug-metabolism/drug-metabolism-social-bn.jpg"
  },
  {
   "slug": "active-pharmaceutical-ingredient-api-from-raw-material-to-medicine",
@@ -851,7 +851,7 @@
   "url_en": "/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine/",
   "url_bn": "/blog/active-pharmaceutical-ingredient-api-from-raw-material-to-medicine-bangla/",
   "img": "/assets/img/blog/api/api-social-en.jpg",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/api/api-social-bn.jpg"
  },
  {
   "slug": "drug-distribution-how-medicines-reach-their-target",
@@ -865,7 +865,7 @@
   "url_en": "/blog/drug-distribution-how-medicines-reach-their-target/",
   "url_bn": "/blog/drug-distribution-how-medicines-reach-their-target-bangla/",
   "img": "/assets/img/blog/drug-distribution/drug-distribution-cover-cinematic.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/drug-distribution/drug-distribution-social-bn.jpg"
  },
  {
   "slug": "why-complete-antibiotic-course-antibiotic-resistance",
@@ -893,7 +893,7 @@
   "url_en": "/blog/drug-absorption-how-medicine-enters-bloodstream/",
   "url_bn": "/blog/drug-absorption-how-medicine-enters-bloodstream-bangla/",
   "img": "/assets/img/blog/drug-absorption/drug-absorption-cover-cinematic-thumb.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/drug-absorption/drug-absorption-social-bn.jpg"
  },
  {
   "slug": "how-do-medicines-work-in-the-body",
@@ -907,7 +907,7 @@
   "url_en": "/blog/how-do-medicines-work-in-the-body/",
   "url_bn": "/blog/how-do-medicines-work-in-the-body-bangla/",
   "img": "/assets/img/blog/how-medicines-work/how-do-medicines-work-inside-the-human-body-cover.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/how-medicines-work/how-do-medicines-work-social-bn.jpg"
  },
  {
   "slug": "what-is-the-pharmaceutical-industry",
@@ -921,7 +921,7 @@
   "url_en": "/blog/what-is-the-pharmaceutical-industry/",
   "url_bn": "/blog/what-is-the-pharmaceutical-industry-bangla/",
   "img": "/assets/img/blog/pharma-industry/pharma-industry-cover-thumb.webp",
-  "img_bn": ""
+  "img_bn": "/assets/img/blog/pharma-industry/pharma-industry-social-bn.jpg"
  },
  {
   "slug": "when-to-take-ppi-before-meals",
