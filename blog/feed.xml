@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>ডিসেম্বরেও ডেঙ্গু বাড়ছে: শিশুর বিপদচিহ্ন ও করণীয়</title>
+      <link>https://sayedulabrar.site/health-tips/dengue-still-rising-december-bangladesh-children-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/dengue-still-rising-december-bangladesh-children-bangla/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>২০২৬ সালের ডিসেম্বরেও ডেঙ্গু রোগী বেশি। কেন, শিশুর বিপদচিহ্ন কী, জ্বরের সাথে র‍্যাশ হলে কেন ডাক্তার দেখাবেন, আর মশা কীভাবে ঠেকাবেন।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/dengue-december/dengue-december-social-bn.jpg" type="image/jpeg" length="28420"/>
+    </item>
+    <item>
+      <title>Dengue Still Rising in December: Danger Signs in Children</title>
+      <link>https://sayedulabrar.site/health-tips/dengue-still-rising-december-bangladesh-children/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/dengue-still-rising-december-bangladesh-children/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Dengue cases are still high in December 2026. See why, the warning signs in children, why fever with rash needs a doctor, and how to cut mosquito breeding.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/dengue-december/dengue-december-social-en.jpg" type="image/jpeg" length="28420"/>
+    </item>
     <item>
       <title>বাংলাদেশের ওষুধ রপ্তানি: বাজার, মানদণ্ড ও প্রধান চ্যালেঞ্জ</title>
       <link>https://sayedulabrar.site/blog/pharmaceutical-exports-from-bangladesh-bangla/</link>
