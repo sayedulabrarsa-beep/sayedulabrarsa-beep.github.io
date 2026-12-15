@@ -91,7 +91,7 @@ for d in sorted((R / "blog").iterdir()):
         "url_en": f"/blog/{slug}/",
         "url_bn": f"/blog/{slug}-bangla/" if bn_s else (f"/blog/{slug}/#bn" if 'id="pane-bn"' in s else f"/blog/{slug}/"),
         "img": c.get("img") or local_img(meta(s, "og:image")),
-        "img_bn": (local_img(meta(bn_s, "og:image")) if bn_s else "") if slug in HT else "",
+        "img_bn": (local_img(meta(bn_s, "og:image")) if bn_s else ""),
     })
 
 arts.sort(key=lambda a: (a["date"], a["slug"]), reverse=True)
