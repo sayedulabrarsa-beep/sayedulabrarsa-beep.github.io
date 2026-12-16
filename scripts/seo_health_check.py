@@ -70,7 +70,9 @@ def main():
  out=Path("seo-audit-output"); out.mkdir(exist_ok=True); stamp=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H-%M-%SZ")
  status,_,_,xml,error=get(SITEMAP)
  if status!=200: raise SystemExit(f"Sitemap unavailable: HTTP {status} {error or ''}")
- urls=list(dict.fromkeys((e.text or "").strip() for e in ET.fromstring(xml).findall(".//{*}loc") if (e.text or "").strip().startswith(BASE)))
+ raw_urls=[(e.text or "").strip() for e in ET.fromstring(xml).findall(".//{*}loc")]
+    asset_ext={".jpg",".jpeg",".png",".gif",".webp",".svg",".ico",".pdf",".xml",".json",".css",".js",".woff",".woff2",".ttf",".mp4",".webm"}
+    urls=list(dict.fromkeys(u for u in raw_urls if u.startswith(BASE) and not Path(urllib.parse.urlparse(u).path).suffix.lower() in asset_ext))
  priority=[BASE+"/",BASE+"/about/",BASE+"/blog/",BASE+"/health-tips/"]; ordered=[u for u in priority if u in urls]+[u for u in urls if u not in priority]; selected=ordered[:MAX_PAGES]
  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex: rows=list(ex.map(audit,selected))
  counts={s:sum(1 for r in rows for i in r["issues"] if i["severity"]==s) for s in ("critical","warning","notice")}
