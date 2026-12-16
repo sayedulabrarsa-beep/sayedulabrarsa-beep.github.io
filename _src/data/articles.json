@@ -322,5 +322,14 @@
     "desc_en": "Understand the process-validation lifecycle: process design, process qualification, PPQ, continued process verification, CQAs, CPPs and change control.",
     "desc_bn": "Process validation lifecycle, process design, process qualification, PPQ, continued process verification, CQA, CPP ও change control সহজভাবে জানুন।",
     "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  },
+  "pharmaceutical-change-control-management-gmp-guide": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Change Control Management: A Practical GMP Guide",
+    "title_bn": "ফার্মাসিউটিক্যাল চেঞ্জ কন্ট্রোল ম্যানেজমেন্ট: GMP-এর ব্যবহারিক গাইড",
+    "desc_en": "A practical GMP guide to pharmaceutical change control: risk assessment, cross-functional review, regulatory impact, approval, implementation and effectiveness checks.",
+    "desc_bn": "ফার্মাসিউটিক্যাল change control-এর ব্যবহারিক GMP গাইড: risk assessment, cross-functional review, regulatory impact, approval, implementation ও effectiveness check।",
+    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
   }
 }
