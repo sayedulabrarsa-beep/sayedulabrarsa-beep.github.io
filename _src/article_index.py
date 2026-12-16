@@ -14,7 +14,7 @@ import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from related_links import load_relationships, validate_relationship_targets, select_related_articles
 
-RELATED_V = "ae13-20261130"  # keep in sync with assets/blog-related.js
+RELATED_V = "ae14-20261217"  # keep in sync with assets/blog-related.js
 
 R = pathlib.Path(__file__).resolve().parent.parent
 CUR = json.loads((R / "_src/data/articles.json").read_text(encoding="utf-8"))
@@ -105,7 +105,7 @@ validate_relationship_targets(RELATIONSHIPS, arts)
 js_path = R / "assets/blog-related.js"
 js_text = js_path.read_text(encoding="utf-8")
 js_map = "var R=" + json.dumps(RELATIONSHIPS, ensure_ascii=False, indent=4) + ";"
-js_text, js_count = re.subn(r"var R=\{[\s\S]*?\n  \};", js_map, js_text, count=1)
+js_text, js_count = re.subn(r"var R=\{[\s\S]*?\n\s*\};", js_map, js_text, count=1)
 if js_count != 1:
     raise RuntimeError("Could not synchronise curated relationships into assets/blog-related.js")
 js_path.write_text(js_text, encoding="utf-8")
