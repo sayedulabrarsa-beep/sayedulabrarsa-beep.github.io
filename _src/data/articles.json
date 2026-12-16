@@ -358,5 +358,14 @@
     "desc_en": "A practical guide to ICH Q9(R1) quality risk management: risk assessment, control, communication, review, formality, FMEA and other tools.",
     "desc_bn": "ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।",
     "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  },
+  "pharmaceutical-technology-transfer-manufacturing-process-guide": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Technology Transfer: A Practical Guide to Process, Product and Analytical Method Transfer",
+    "title_bn": "ফার্মাসিউটিক্যাল টেকনোলজি ট্রান্সফার: Process, Product ও Analytical Method Transfer-এর ব্যবহারিক গাইড",
+    "desc_en": "A practical WHO-aligned guide to pharmaceutical technology transfer: sending and receiving units, gap assessment, knowledge packages, process and analytical method transfer, validation and handover.",
+    "desc_bn": "ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।",
+    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
   }
 }
