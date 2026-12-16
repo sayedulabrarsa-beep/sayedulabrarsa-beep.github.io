@@ -349,5 +349,14 @@
     "desc_en": "A practical guide to pharmaceutical quality complaints, defect investigations, risk assessment, product recalls, recall effectiveness and Bangladesh reporting pathways.",
     "desc_bn": "ফার্মাসিউটিক্যাল quality complaint, defect investigation, risk assessment, product recall, recall effectiveness ও বাংলাদেশের reporting pathway-এর ব্যবহারিক গাইড।",
     "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+  },
+  "pharmaceutical-quality-risk-management-ich-q9-r1-guide": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Quality Risk Management: ICH Q9(R1), Tools and Practical Application",
+    "title_bn": "ফার্মাসিউটিক্যাল কোয়ালিটি রিস্ক ম্যানেজমেন্ট: ICH Q9(R1), Tool ও ব্যবহারিক প্রয়োগ",
+    "desc_en": "A practical guide to ICH Q9(R1) quality risk management: risk assessment, control, communication, review, formality, FMEA and other tools.",
+    "desc_bn": "ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।",
+    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
   }
 }
