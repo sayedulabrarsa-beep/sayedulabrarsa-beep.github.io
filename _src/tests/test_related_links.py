@@ -29,4 +29,10 @@ class RelatedLinkTests(unittest.TestCase):
         got=select_related_articles(articles,articles[0],set(),{"source":["curated"]},"en")
         self.assertEqual([x["slug"] for x in got],["curated"])
 
+    def test_repository_relationship_data_resolves(self):
+        root = Path(__file__).resolve().parents[2]
+        relationships = load_relationships(root / "_src/data/related_articles.json")
+        articles = json.loads((root / "assets/articles.json").read_text(encoding="utf-8"))
+        validate_relationship_targets(relationships, articles)
+
 if __name__ == "__main__": unittest.main()
