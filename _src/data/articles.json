@@ -313,5 +313,14 @@
     "desc_en": "A risk-based guide to cleaning validation, residue limits, worst-case selection, swab and rinse sampling, recovery studies and lifecycle controls.",
     "desc_bn": "Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।",
     "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  },
+  "pharmaceutical-process-validation-lifecycle-guide": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Process Validation: Process Design, Qualification and Continued Verification",
+    "title_bn": "ফার্মাসিউটিক্যাল প্রসেস ভ্যালিডেশন: Process Design, Qualification ও Continued Verification",
+    "desc_en": "Understand the process-validation lifecycle: process design, process qualification, PPQ, continued process verification, CQAs, CPPs and change control.",
+    "desc_bn": "Process validation lifecycle, process design, process qualification, PPQ, continued process verification, CQA, CPP ও change control সহজভাবে জানুন।",
+    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
   }
 }
