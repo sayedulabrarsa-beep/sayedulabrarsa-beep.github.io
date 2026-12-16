@@ -1,5 +1,19 @@
 [
  {
+  "slug": "pharmaceutical-technology-transfer-manufacturing-process-guide",
+  "date": "2026-12-17",
+  "tag_en": "Pharmaceutical Quality",
+  "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+  "title_en": "Pharmaceutical Technology Transfer: A Practical Guide to Process, Product and Analytical Method Transfer",
+  "title_bn": "ফার্মাসিউটিক্যাল টেকনোলজি ট্রান্সফার: Process, Product ও Analytical Method Transfer-এর ব্যবহারিক গাইড",
+  "desc_en": "A practical WHO-aligned guide to pharmaceutical technology transfer: sending and receiving units, gap assessment, knowledge packages, process and analytical method transfer, validation and handover.",
+  "desc_bn": "ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।",
+  "url_en": "/blog/pharmaceutical-technology-transfer-manufacturing-process-guide/",
+  "url_bn": "/blog/pharmaceutical-technology-transfer-manufacturing-process-guide-bangla/",
+  "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+ },
+ {
   "slug": "pharmaceutical-quality-risk-management-ich-q9-r1-guide",
   "date": "2026-12-17",
   "tag_en": "Pharmaceutical Quality",
