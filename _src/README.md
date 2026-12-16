@@ -1,7 +1,13 @@
 # How this site is built
 
-`_src/build.py` writes every page, `sitemap.xml`, `sitemap.xsl`, `robots.txt` and `404.html`.
-Run it from the repository root: `python3 _src/build.py`
+The current website is maintained through its existing page sources, article generators and GitHub Actions workflows. **Do not run `_src/build.py`.** It is a retired generator and intentionally exits unless `ALLOW_OLD_GENERATOR=1` is set; enabling that flag can overwrite current homepage, navigation and article pages.
+
+For article and discovery-data changes, follow the active workflow in `.github/workflows/featured-stacks.yml`. It restores Health Tips pages to the generator working directory, runs the specific generators, then moves Health Tips pages back to `/health-tips/` and leaves compatibility pages at the former `/blog/` URLs. Preserve this order. Do not run a partial sequence unless you understand its effects.
+
+For scheduled article releases, use `.github/workflows/scheduled-articles.yml`. It is manual-dispatch only and requires the author-approval input to be explicitly checked. A scheduled date or ordinary repository push is not publishing approval.
+
+Make changes on a feature branch and open a pull request. Run the relevant tests and inspect the generated diff before merging. Never push directly to `main` or manually trigger a publishing workflow without explicit author approval.
+
 Folders that start with an underscore are not published by GitHub Pages.
 
 Styles: `assets/style.css`. Scripts: `assets/site.js`. Images: `assets/img/`.
