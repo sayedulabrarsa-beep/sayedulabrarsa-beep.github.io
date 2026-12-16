@@ -277,5 +277,41 @@
     "desc_en": "Explore Bangladesh’s pharmaceutical export performance, export licensing, international market access, WHO prequalification, quality expectations and the challenges ahead.",
     "desc_bn": "বাংলাদেশের ওষুধ রপ্তানির সাম্প্রতিক তথ্য, রপ্তানি লাইসেন্স, আন্তর্জাতিক বাজারে প্রবেশ, WHO prequalification, মানের শর্ত ও ভবিষ্যৎ চ্যালেঞ্জ জানুন।",
     "img": "/assets/img/blog/pharma-exports-bangladesh/pharma-exports-social-en.jpg"
+  },
+  "pharmaceutical-deviation-root-cause-analysis-capa": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Deviations, Root Cause Analysis and CAPA: A Practical GMP Guide",
+    "title_bn": "ফার্মাসিউটিক্যাল ডেভিয়েশন, মূল কারণ বিশ্লেষণ ও CAPA: GMP-এর ব্যবহারিক গাইড",
+    "desc_en": "Learn how pharmaceutical deviations are recorded, risk-assessed and investigated, and how root cause analysis and CAPA help prevent recurrence.",
+    "desc_bn": "ফার্মাসিউটিক্যাল deviation কীভাবে নথিভুক্ত, ঝুঁকি মূল্যায়ন ও তদন্ত করা হয় এবং root cause analysis ও CAPA কীভাবে পুনরাবৃত্তি প্রতিরোধ করে জানুন।",
+    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+  },
+  "pharmaceutical-data-integrity-alcoa-plus": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Data Integrity: ALCOA+ Principles, GMP Documentation and Compliance",
+    "title_bn": "ফার্মাসিউটিক্যাল ডেটা ইন্টেগ্রিটি: ALCOA+ নীতি, GMP ডকুমেন্টেশন ও কমপ্লায়েন্স",
+    "desc_en": "A practical guide to ALCOA+, paper and electronic records, metadata, audit trails, data governance and pharmaceutical GMP data integrity.",
+    "desc_bn": "ALCOA+, কাগজ ও electronic record, metadata, audit trail, data governance এবং pharmaceutical GMP data integrity-এর ব্যবহারিক গাইড।",
+    "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+  },
+  "pharmaceutical-equipment-qualification-dq-iq-oq-pq": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Equipment Qualification: DQ, IQ, OQ and PQ Explained",
+    "title_bn": "ফার্মাসিউটিক্যাল ইকুইপমেন্ট কোয়ালিফিকেশন: DQ, IQ, OQ ও PQ সহজভাবে",
+    "desc_en": "Understand design, installation, operational and performance qualification, URS, risk-based testing and maintaining qualified equipment status.",
+    "desc_bn": "Design, installation, operational ও performance qualification, URS, risk-based testing এবং equipment-এর qualified status বজায় রাখার পদ্ধতি জানুন।",
+    "img": "/assets/img/blog/gmp/gmp-premises-equipment-and-contamination-control.webp"
+  },
+  "pharmaceutical-cleaning-validation-gmp-guide": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Cleaning Validation: Procedures, Residue Limits, Sampling and GMP",
+    "title_bn": "ফার্মাসিউটিক্যাল ক্লিনিং ভ্যালিডেশন: Cleaning Procedure, Residue Limit, Sampling ও GMP",
+    "desc_en": "A risk-based guide to cleaning validation, residue limits, worst-case selection, swab and rinse sampling, recovery studies and lifecycle controls.",
+    "desc_bn": "Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।",
+    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
   }
 }
