@@ -340,5 +340,14 @@
     "desc_en": "A practical guide to BMR and BPR content, good documentation practices, batch-record review, material reconciliation, deviations and batch disposition.",
     "desc_bn": "BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।",
     "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+  },
+  "pharmaceutical-product-quality-complaints-recalls-management": {
+    "tag_en": "Pharmaceutical Quality",
+    "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+    "title_en": "Pharmaceutical Product Complaints and Quality Recalls: A Practical GMP Guide",
+    "title_bn": "ফার্মাসিউটিক্যাল প্রোডাক্ট কমপ্লেইন্ট ও কোয়ালিটি রিকল: GMP-এর ব্যবহারিক গাইড",
+    "desc_en": "A practical guide to pharmaceutical quality complaints, defect investigations, risk assessment, product recalls, recall effectiveness and Bangladesh reporting pathways.",
+    "desc_bn": "ফার্মাসিউটিক্যাল quality complaint, defect investigation, risk assessment, product recall, recall effectiveness ও বাংলাদেশের reporting pathway-এর ব্যবহারিক গাইড।",
+    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
   }
 }
