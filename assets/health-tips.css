@@ -1,0 +1,29 @@
+/* Health Tips section: mirrors the Pharma Blog layout, with a warmer cream/sage tone (Universal Medical Editorial Palette). */
+.health-tips-main{--ht-teal:#174F52;--ht-char:#253238;--ht-coral:#E98250;--ht-cream:#F7F1E6;--ht-sage:#DCEBE7;--ht-gold:#D8A84E;--ht-steel:#526D82}
+.ht-hero{background:linear-gradient(160deg,#F7F1E6 0%,#EEF5F2 60%,#DCEBE7 100%)}
+.ht-hero .bh-title em{color:var(--ht-coral)}
+.ht-stage{grid-column:1/-1;margin:18px 0 8px;padding:22px clamp(16px,3vw,32px);border-radius:24px;background:#fff;box-shadow:0 14px 40px rgba(23,79,82,.10);border:1px solid rgba(23,79,82,.10)}
+.ht-stage-h{margin:0 0 14px;font:600 .8rem/1.2 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ht-steel)}
+.ht-chips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.ht-chip{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;font:600 .98rem/1.3 Poppins,sans-serif;color:var(--ht-char);background:var(--ht-cream)}
+.ht-chip svg{flex:0 0 34px;width:34px;height:34px;padding:7px;border-radius:12px;color:#fff;background:var(--ht-teal)}
+.ht-chip.ht-coral svg{background:#c2452f}.ht-chip.ht-gold svg{background:#8a6418}.ht-chip.ht-steel svg{background:var(--ht-steel)}.ht-chip.ht-sage svg{background:#2f6b5e}
+.ht-stage-bn{margin:14px 0 0;font:600 1.05rem/1.4 "Hind Siliguri",sans-serif;color:var(--ht-teal)}
+.ht-cross{padding:18px 20px;border-radius:20px;background:var(--ht-teal);color:#fff}
+.ht-cross-h{margin:0 0 4px;font:700 1.05rem/1.3 Poppins,sans-serif;color:#fff}
+.ht-cross p{color:rgba(255,255,255,.9)}
+.ht-cross .pb-contact-button{margin-top:10px}
+.ht-card .ht-cover{display:flex;align-items:center;justify-content:center;aspect-ratio:1200/630;position:relative;overflow:hidden}
+.ht-card .ht-cover svg{width:34%;max-width:120px;height:auto;color:#fff;opacity:.95}
+.ht-teal .ht-cover{background:linear-gradient(135deg,#174F52,#2f6b6e)}
+.ht-coral .ht-cover{background:linear-gradient(135deg,#c2452f,#E98250)}
+.ht-gold .ht-cover{background:linear-gradient(135deg,#8a6418,#D8A84E)}
+.ht-steel .ht-cover{background:linear-gradient(135deg,#3b5263,#526D82)}
+.ht-sage .ht-cover{background:linear-gradient(135deg,#2f6b5e,#7fae9f)}
+.ht-soon{display:inline-block;margin-top:6px;padding:6px 12px;border-radius:999px;background:var(--ht-sage);color:var(--ht-teal);font-weight:600;text-decoration:none;cursor:default}
+.health-tips-main .pb-bangla{font-family:"Hind Siliguri",sans-serif}
+@media (max-width:640px){.ht-chips{grid-template-columns:1fr 1fr}.ht-chip{font-size:.88rem;padding:12px}.ht-chip svg{flex-basis:30px;width:30px;height:30px}}
+/* place the topic panel where the Pharma Blog ring sits (after the title) */
+.ht-hero .ht-stage{order:3;align-self:center;box-sizing:border-box;width:calc(100% - 2*max(16px,calc((100vw - 1320px)/2)));margin:22px 0 0;background:#fffaf0}
+.ht-hero .bh-title{white-space:normal;font-size:clamp(34px,5.6vw,110px)}
+@media (max-width:640px){.ht-hero .bh-title{font-size:11vw}}

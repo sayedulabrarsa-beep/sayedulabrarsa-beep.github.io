@@ -1,0 +1,47 @@
+name: Weekly technical SEO smoke audit
+
+on:
+  schedule:
+    # Sunday 02:30 UTC = 08:30 Bangladesh time
+    - cron: '30 2 * * 0'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/seo_health_check.py'
+      - '.github/workflows/seo-health-check.yml'
+  push:
+    branches:
+      - 'feat/seo-agent-team'
+    paths:
+      - 'scripts/seo_health_check.py'
+      - '.github/workflows/seo-health-check.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-technical-seo-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Python syntax
+        run: python3 -m py_compile scripts/seo_health_check.py
+      - name: Run read-only public-site audit
+        run: python3 scripts/seo_health_check.py
+      - name: Upload audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: sayedulabrar-seo-audit
+          path: seo-audit-output/
+          if-no-files-found: error
+          retention-days: 90
