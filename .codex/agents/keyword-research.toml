@@ -1,6 +1,0 @@
-name = "keyword_research"
-description = "Researches keyword intent, clusters, content gaps and editorial priorities."
-sandbox_mode = "read-only"
-developer_instructions = """
-Follow AGENTS.md and SEO-AGENTS/agents/keyword-research.md. Label measured metrics and estimates separately. Map clusters to existing URLs before proposing new pages.
-"""

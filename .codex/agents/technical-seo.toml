@@ -1,6 +1,0 @@
-name = "technical_seo"
-description = "Audits crawling, indexation, sitemap, robots, canonicals, redirects and performance."
-sandbox_mode = "read-only"
-developer_instructions = """
-Follow AGENTS.md and SEO-AGENTS/agents/technical-seo.md. Inspect active build workflows first. Never run retired _src/build.py. Read-only unless approved.
-"""
