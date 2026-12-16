@@ -180,6 +180,726 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### ফার্মাসিউটিক্যাল কোয়ালিটি রিস্ক ম্যানেজমেন্ট: ICH Q9(R1), Tool ও ব্যবহারিক প্রয়োগ
+URL: https://sayedulabrar.site/blog/pharmaceutical-quality-risk-management-ich-q9-r1-guide-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।
+
+লেখক: Sayedul Abrar · ফার্মাসিস্ট · প্রকাশিত ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল quality decision নিতে হয় অনেক সময় অসম্পূর্ণ তথ্য, পরিবর্তনশীল process এবং সীমিত resource-এর মধ্যে। Supplier-এর material source বদলাতে পারে, investigation-এ contamination-এর সম্ভাব্য পথ পাওয়া যেতে পারে, process trend ধীরে ধীরে পরিবর্তিত হতে পারে অথবা নতুন product-এর manufacturing risk আগে থেকে অজানা থাকতে পারে। তখন প্রতিষ্ঠানকে নির্ধারণ করতে হয় কী ভুল হতে পারে, সম্ভাব্য consequence কতটা গুরুতর, কী control দরকার এবং সিদ্ধান্তটি কীভাবে review হবে।
+
+Quality Risk Management (QRM) এসব সিদ্ধান্ত নেওয়ার systematic ও science-based পদ্ধতি। ২০২৩ সালের জানুয়ারিতে Step 4-এ গৃহীত ICH Q9(R1) pharmaceutical development, manufacturing, distribution এবং regulatory activity-তে risk management-এর principle ও tool ব্যবহারের নির্দেশনা দেয়। EU-তে এটি ২৬ জুলাই ২০২৩ থেকে কার্যকর।
+
+QRM সব uncertainty দূর করার পদ্ধতি নয় এবং compliance requirement-এর বিকল্পও নয়। এটি নিশ্চিত করতে সাহায্য করে যে assessment, control ও documentation-এর মাত্রা risk অনুযায়ী proportionate হয় এবং সিদ্ধান্ত transparent, explainable ও নতুন তথ্য অনুযায়ী review করা যায়।
+
+### ১. Quality Risk Management কী?
+
+Quality Risk Management হলো medicinal product-এর পুরো lifecycle জুড়ে quality risk-এর assessment, control, communication ও review-এর systematic process।
+
+এর focus হলো product quality এবং শেষ পর্যন্ত patient protection-এর ওপর সম্ভাব্য প্রভাব। QRM কাজে লাগে:
+
+- Product ও process development।
+- Raw material, supplier ও outsourced activity।
+- Manufacturing, packaging ও storage।
+- Facility, utility ও equipment।
+- Laboratory testing ও data integrity।
+- Deviation, OOS/OOT result, complaint ও recall।
+- Validation, qualification ও change control।
+- Distribution ও supply continuity।
+- Regulatory inspection ও quality-system improvement।
+
+QRM-এ scientific knowledge-কে practical decision-এর সঙ্গে যুক্ত করতে হয়। এটি শুধু numerical score, পূরণ করা form বা meeting record নয়।
+
+### ২. ICH Q9(R1): কী পরিবর্তন হয়েছে এবং কেন গুরুত্বপূর্ণ?
+
+Quality risk management ধারাবাহিকভাবে প্রয়োগের কিছু সমস্যা সমাধানে ICH Q9 সংশোধন করে Q9(R1) করা হয়েছে। বিশেষ গুরুত্ব দেওয়া হয়েছে:
+
+- Risk assessment-এর subjectivity: একই evidence দেখে ভিন্ন team ভিন্ন rating দিতে পারে। Rationale, assumption ও uncertainty স্পষ্ট করতে হবে।
+- QRM-এর formality: প্রতিটি decision-এর জন্য বড় cross-functional FMEA বা আলাদা report দরকার হয় না। Risk ও complexity অনুযায়ী formality নির্ধারণ করতে হবে।
+- Risk-based decision-making: Tool বেছে নেওয়ার আগে কত effort, documentation ও review দরকার তা নির্ধারণ করা উচিত।
+- Product availability risk: Manufacturing quality problem ও supply interruption—দুটিই patient-কে প্রভাবিত করতে পারে। Action ও inaction-এর consequence বিবেচনা করতে হবে।
+- Uncertainty management: Data gap, সীমিত knowledge ও assumption লুকিয়ে না রেখে স্বীকার করতে হবে।
+
+Q9(R1) কোনো একটিমাত্র universal risk tool বা risk-scoring matrix বাধ্যতামূলক করে না। যে প্রশ্ন assess করা হচ্ছে, তার উপযোগী method বেছে নিতে হবে।
+
+### ৩. QRM Process: পাঁচটি সংযুক্ত কার্যক্রম
+
+একটি সাধারণ QRM process-এ নিচের কার্যক্রম থাকে। Communication পুরো process জুড়ে চলে এবং initial decision-এর পরেও review চলতে থাকে।
+
+#### ১. Process Initiate
+
+Quality problem বা risk question নির্ধারণ করুন। Product, process, site, event বা decision বর্ণনা করুন। Decision owner, participant, available evidence, assumption, timeline ও expected output নির্ধারণ করুন।
+
+“Process-এ risk আছে কি?”—এমন অস্পষ্ট প্রশ্ন assess করা কঠিন। এর চেয়ে ভালো প্রশ্ন: “Drying temperature পরিবর্তন করলে commercial tablet process-এ residual moisture ও dissolution প্রভাবিত হতে পারে কি?”
+
+#### ২. Risk Assessment
+
+Risk assessment-এর তিনটি অংশ:
+
+- Hazard identification: কী ভুল হতে পারে এবং কী consequence হতে পারে তা শনাক্ত।
+- Risk analysis: Available knowledge ও evidence দিয়ে identified hazard-এর সঙ্গে সম্পর্কিত risk estimate।
+- Risk evaluation: Analysed risk নির্ধারিত criterion-এর সঙ্গে তুলনা করে অতিরিক্ত control দরকার কি না সিদ্ধান্ত।
+
+তিনটি পরিচিত প্রশ্ন: ১. কী ভুল হতে পারে? ২. এটি ঘটার সম্ভাবনা কত? ৩. এর consequence কী হতে পারে?
+
+নির্বাচিত method অনুযায়ী detectability বিবেচনা করা যেতে পারে। প্রতিটি assessment-এ একই তিন বা চারটি scoring factor ব্যবহার করা universal requirement নয়।
+
+#### ৩. Risk Control
+
+Risk control-এর দুটি অংশ:
+
+- Risk reduction: Harm-এর likelihood বা severity কমানো, অথবা প্রাসঙ্গিক ক্ষেত্রে detection উন্নত করার action নির্ধারণ ও বাস্তবায়ন।
+- Risk acceptance: অবশিষ্ট risk প্রতিষ্ঠানের criterion ও applicable requirement অনুযায়ী গ্রহণযোগ্য কি না সিদ্ধান্ত।
+
+Risk acceptance স্পষ্ট ও justified হতে হবে। Low numerical score দেখেই risk গ্রহণযোগ্য বলা যায় না, বিশেষ করে evidence দুর্বল বা সম্ভাব্য consequence গুরুতর হলে।
+
+#### ৪. Risk Communication
+
+যাদের তথ্য দরকার তাদের কাছে risk, assumption, evidence, decision, action ও residual uncertainty communicate করুন। Issue অনুযায়ী Production, QA, QC, Engineering, Regulatory Affairs, Management, supplier, contract partner ও regulator থাকতে পারে।
+
+Communication এমন হতে হবে, যাতে অন্য reviewer বুঝতে পারেন কেন সিদ্ধান্ত নেওয়া হয়েছে এবং পরবর্তী কাজ কী।
+
+#### ৫. Risk Review
+
+নতুন তথ্য এলে অথবা risk অনুযায়ী নির্ধারিত সময়ে decision review করুন। নতুন deviation, adverse trend, complaint, audit finding, supplier change, process change, stability result, recall বা নতুন scientific knowledge review trigger হতে পারে।
+
+Risk management চলমান। একবার approval পেয়েছে বলেই assessment চিরদিনের জন্য valid—এমন নয়।
+
+### ৪. Hazard, Risk ও Harm: গুরুত্বপূর্ণ পার্থক্য
+
+পরিভাষাগুলো সম্পর্কিত, তবে এক নয়।
+
+- Hazard: সম্ভাব্য harm-এর উৎস।
+- Harm: Health-এর ক্ষতি, যেমন injury বা illness; অথবা এমন product-quality damage যা patient-কে প্রভাবিত করতে পারে।
+- Risk: Available information অনুযায়ী harm ঘটার probability ও severity-এর সমন্বয়।
+- Risk control: Risk কমানো বা manage করার action।
+- Residual risk: Control বাস্তবায়নের পর অবশিষ্ট risk।
+
+উদাহরণ: Microbial contamination একটি hazard। Risk নির্ভর করে product, route of administration, organism, contamination level, patient population, exposure likelihood এবং সম্ভাব্য consequence-এর ওপর। Sterile injectable এবং non-sterile topical product-এর assessment এক রকম হবে না।
+
+Hazard, risk ও severity-কে একই অর্থে ব্যবহার করবেন না।
+
+### ৫. কতটুকু Formality দরকার?
+
+Q9(R1) formality-কে একটি spectrum হিসেবে দেখে। কিছু assessment existing quality-system process-এর মধ্যে করা যায়; অন্যগুলোর জন্য formal, documented, cross-functional study দরকার।
+
+নিচের বিষয়গুলো formality বাড়াতে পারে:
+
+- Serious patient harm-এর সম্ভাবনা।
+- Complex বা poorly understood process।
+- Limited বা conflicting data।
+- High uncertainty বা significant assumption।
+- Novel technology, material বা manufacturing approach।
+- Multiple site, product বা outsourced partner।
+- Significant regulatory বা supply implication।
+- এমন decision যা পরে reverse করা কঠিন।
+- Previous failure বা repeated quality event।
+
+Well-understood low-risk issue-এর জন্য deviation বা change-control record-এ concise documented rationale যথেষ্ট হতে পারে। Complex contamination risk বা major process change-এর জন্য facilitated cross-functional assessment এবং আলাদা report যুক্তিসংগত হতে পারে।
+
+বেশি paperwork মানেই ভালো risk management নয়। Decision বোঝা ও future review support করার মতো documentation থাকা দরকার।
+
+### ৬. সাধারণ QRM Tool ও কখন ব্যবহার করবেন
+
+সব risk question-এর জন্য এক tool উপযুক্ত নয়। Problem define করার পর method বেছে নিন।
+
+#### Basic Facilitation Method
+
+Flowchart, check sheet, process map, brainstorming ও cause-and-effect diagram তথ্য সাজাতে এবং সম্ভাব্য hazard শনাক্ত করতে সাহায্য করে।
+
+#### Failure Mode and Effects Analysis (FMEA)
+
+FMEA সম্ভাব্য failure mode, তার effect ও cause শনাক্ত করে; এরপর existing control ও action বিবেচনা করে। Process step, equipment, packaging operation, laboratory workflow এবং নতুন product introduction-এ কাজে লাগে।
+
+একটি সাধারণ FMEA table-এ থাকে:
+
+- Process step বা function।
+- Potential failure mode।
+- Potential effect।
+- Potential cause।
+- Existing control।
+- Risk assessment।
+- Recommended action ও owner।
+- Action-এর পর residual risk।
+
+#### Failure Mode, Effects and Criticality Analysis (FMECA)
+
+FMECA-তে criticality-এর আরও explicit assessment থাকে। Consequence ও relative importance তুলনা করে failure mode prioritise করতে এটি সহায়ক।
+
+#### Fault Tree Analysis (FTA)
+
+FTA undesired top event থেকে পিছনের দিকে সম্ভাব্য cause combination বিশ্লেষণ করে। Complex failure, contamination event বা system-level problem-এ ব্যবহার হতে পারে।
+
+#### Hazard Analysis and Critical Control Points (HACCP)
+
+HACCP hazard এবং এমন control point শনাক্ত করে, যেখানে control জরুরি। Manufacturing ও contamination-control question-এ এটি adapt করা যেতে পারে।
+
+#### Hazard Operability Analysis (HAZOP)
+
+HAZOP structured guide word ব্যবহার করে intended process condition থেকে deviation পরীক্ষা করে। Complex process system, utility ও equipment operation-এ কাজে লাগতে পারে।
+
+#### Preliminary Hazard Analysis (PHA)
+
+Detailed design বা process information পাওয়ার আগে early-stage broad assessment হিসেবে PHA ব্যবহার করা যায়। এটি major hazard শনাক্ত করে further evaluation-এ সাহায্য করে।
+
+#### Risk Ranking and Filtering
+
+Defined factor ব্যবহার করে risk rank করে গুরুত্বপূর্ণ concern-এ attention দেওয়া হয়। অনেক issue prioritise করতে কাজে লাগে; তবে ranking-এর basis ও limitation স্পষ্ট করতে হবে।
+
+#### Statistical Tool
+
+Data উপযুক্ত হলে trend analysis, control chart, capability analysis এবং অন্যান্য statistical method risk assessment-এ সাহায্য করতে পারে। Statistics process knowledge বা unusual result-এর investigation-এর বিকল্প নয়।
+
+### ৭. Risk Scoring: False Precision এড়িয়ে চলুন
+
+কিছু প্রতিষ্ঠান severity, occurrence ও detectability-এর scoring scale ব্যবহার করে। এগুলো discussion consistent করতে পারে, তবে subjectivity-ও তৈরি করতে পারে।
+
+ভালো practice:
+
+- প্রতিটি rating category practical example দিয়ে define করুন।
+- Intended system-এর মধ্যে একই scale consistent রাখুন।
+- প্রতিটি rating-এর evidence record করুন।
+- Assumption ও data limitation ব্যাখ্যা করুন।
+- Evidence-এর strength ও reliability বিবেচনা করুন।
+- Risk Priority Number (RPN)-কে universal acceptance rule ভাববেন না।
+- Low average score-এর আড়ালে high-severity hazard লুকাতে দেবেন না।
+- Control বা knowledge বদলালে score পুনর্মূল্যায়ন করুন।
+
+একই numerical score পাওয়া দুটি assessment-এর implication ভিন্ন হতে পারে। Risk score decision-making aid; decision নিজে নয়।
+
+### ৮. Subjectivity, Uncertainty ও Data Quality
+
+Q9(R1) subjectivity manage করার ওপর গুরুত্ব দেয়। সাধারণ উৎস:
+
+- Assessor-দের experience-এর পার্থক্য।
+- অস্পষ্ট rating definition।
+- সীমিত historical data।
+- Expert opinion-এর ওপর অতিরিক্ত নির্ভরতা।
+- Incomplete বা unreliable record।
+- Project approval বা delay এড়ানোর চাপ।
+- Group discussion-এ ভিন্নমত প্রকাশ না করা।
+- Evidence না থাকাকে evidence of absence মনে করা।
+
+Subjectivity কমাতে: ১. Risk question পরিষ্কারভাবে define করুন। ২. Current ও reliable data ব্যবহার করুন। ৩. Relevant subject-matter expert যুক্ত করুন। ৪. Complex assessment-এ trained facilitator ব্যবহার করুন। ৫. Rating-এর আগে scoring criteria নির্ধারণ করুন। ৬. ভিন্নমত ও গুরুত্বপূর্ণ assumption record করুন। ৭. Fact, inference ও uncertainty আলাদা করুন। ৮. নতুন তথ্য এলে decision review করুন।
+
+Uncertainty বেশি হলে আরও data সংগ্রহ, interim control বা decision defer করা যুক্তিসংগত হতে পারে; জোর করে precise score দেওয়া নয়।
+
+### ৯. Risk-Based Decision-Making ও Residual Risk
+
+Risk-based decision-making নির্ধারণ করে কত assessment, control, formality ও documentation প্রয়োজন। Proposed action-এর quality risk এবং consequence—দুটিই বিবেচনা করা উচিত।
+
+উদাহরণ: কোনো action manufacturing risk কমালেও critical medicine unavailable হওয়ার supply risk তৈরি করতে পারে। শুধু local process metric নয়; overall patient impact বিবেচনা করতে হবে।
+
+Risk control বাস্তবায়নের পর residual risk মূল্যায়ন করুন। নথিভুক্ত করুন:
+
+- কোন control বাস্তবায়িত হয়েছে।
+- Control কার্যকর—এমন evidence।
+- কী risk অবশিষ্ট আছে।
+- Residual risk কেন acceptable অথবা আরও কী action দরকার।
+- কে decision authorise করেছেন।
+- আবার কখন review হবে।
+
+Risk acceptance specification, GMP বা legal requirement মানার বাধ্যবাধকতা দূর করে না।
+
+### ১০. Pharmaceutical Industry-র ব্যবহারিক উদাহরণ
+
+#### উদাহরণ A — নতুন API Supplier
+
+নতুন API source নেওয়ার প্রস্তাব এসেছে। Supplier quality history, manufacturing-process knowledge, impurity profile, material attribute, transport, change notification, testing এবং finished-product quality-তে impact assess করুন। Additional qualification, comparability, validation বা stability study দরকার কি না নির্ধারণ করুন। শুধু passing Certificate of Analysis সম্পূর্ণ risk assessment নয়।
+
+#### উদাহরণ B — Process Parameter Drift
+
+Tablet process-এ blend uniformity বা dissolution ধীরে ধীরে পরিবর্তিত হচ্ছে। Material variability, equipment condition, operator practice, environmental condition, sampling বা analytical method performance সম্ভাব্য cause হতে পারে। Trend data ও process knowledge ব্যবহার করে immediate containment, investigation, additional monitoring বা process change দরকার কি না নির্ধারণ করুন।
+
+#### উদাহরণ C — Cross-Contamination Risk
+
+একই facility-তে ভিন্ন hazard profile-এর product তৈরি হয়। Product characteristic, equipment design, cleaning effectiveness, exposure limit, personnel ও material flow, cleaning verification, analytical sensitivity এবং সম্ভাব্য consequence assess করুন। Control product ও process-specific knowledge দিয়ে justify করতে হবে।
+
+#### উদাহরণ D — Packaging Material Change
+
+Primary packaging component পরিবর্তন করা হচ্ছে। Product compatibility, moisture/oxygen protection, প্রাসঙ্গিক ক্ষেত্রে container-closure integrity, supplier qualification, transport, stability এবং regulatory commitment বিবেচনা করুন। Routine use-এর আগে কী testing ও approval দরকার তা নির্ধারণ করুন।
+
+#### উদাহরণ E — Electronic System Upgrade
+
+Laboratory বা manufacturing system upgrade করা হচ্ছে। Data integrity, audit trail, access control, interface, calculation, migration, backup, security, validation ও business continuity assess করুন। Critical data বা production record-এ access হারানোর risk-ও বিবেচনা করতে হবে।
+
+### ১১. Pharmaceutical Quality System-এ QRM Integration
+
+QRM আলাদা department বা annual exercise হওয়া উচিত নয়। এটি routine quality-system process-কে support করে:
+
+- Deviation ও investigation management।
+- CAPA prioritisation ও effectiveness।
+- Change control।
+- Supplier qualification ও monitoring।
+- Equipment qualification ও maintenance।
+- Cleaning ও process validation।
+- Data integrity ও computerised-system governance।
+- Product quality review ও management review।
+- Complaint, defect ও recall assessment।
+- Audit planning ও inspection readiness।
+- Supply-chain ও product-availability risk।
+
+কখন formal QRM assessment দরকার এবং কখন অন্য process-এর মধ্যে proportionate risk assessment করা যায়—তা quality system-এ স্পষ্ট থাকতে হবে।
+
+### ১২. Roles ও Responsibilities
+
+Effective QRM-এর জন্য appropriate expertise ও decision authority দরকার।
+
+- Decision owner: কী decision নিতে হবে define করেন এবং output ব্যবহার হচ্ছে কি না নিশ্চিত করেন।
+- QRM facilitator: প্রয়োজন অনুযায়ী structured process ও discussion পরিচালনা করেন।
+- Subject-matter expert: Relevant technical, scientific ও operational knowledge দেন।
+- Quality Assurance/Quality Unit: Assessment quality system-এ integrated ও appropriately reviewed হচ্ছে তা নিশ্চিত করে।
+- Regulatory Affairs: Applicable regulatory commitment ও authority interaction assess করে।
+- Management: Resource দেয় এবং significant escalation সমাধান করে।
+- Action owner: Risk control বাস্তবায়ন করে evidence দেয়।
+
+Team problem অনুযায়ী proportionate হবে। ছোট issue-তে বড় committee দরকার নাও হতে পারে; complex বা high-impact issue-তে broader expertise দরকার হতে পারে।
+
+### ১৩. QRM Report বা Worksheet-এ কী থাকবে?
+
+একটি ব্যবহারিক worksheet-এ থাকতে পারে: ১. Unique reference, date ও process owner। ২. Problem statement ও risk question। ৩. Product, process, site, batch বা system scope। ৪. Background information ও source data। ৫. Assumption, limitation ও uncertainty। ৬. Team member ও relevant expertise। ৭. Hazard ও possible consequence। ৮. Risk analysis method ও rationale। ৯. Risk evaluation criterion ও decision। ১০. Existing control ও তার evidence। ১১. Additional risk-reduction action। ১২. Action owner, due date ও acceptance criteria। ১৩. Residual risk ও acceptance rationale। ১৪. Communication plan ও decision authority। ১৫. Review trigger ও review date। ১৬. Deviation, CAPA, change control বা অন্য record-এর link।
+
+Worksheet-এ শুধু final score নয়, reasoning সংরক্ষণ করতে হবে।
+
+### ১৪. QRM-এর সাধারণ ভুল
+
+- Problem define না করে scoring matrix দিয়ে শুরু।
+- প্রতিটি risk-এর জন্য FMEA দরকার মনে করা।
+- সব product ও process-এ একই generic risk matrix ব্যবহার।
+- Hazard, risk ও harm গুলিয়ে ফেলা।
+- Evidence বা clear definition ছাড়া score দেওয়া।
+- Uncertainty ও data quality উপেক্ষা।
+- Low RPN-এর আড়ালে severe consequence লুকানো।
+- Patient impact ও product availability বিবেচনা না করা।
+- Risk acceptance-কে specification বা legal requirement উপেক্ষার অনুমতি মনে করা।
+- Risk control implement বা verify না করা।
+- নতুন তথ্যের পর assessment review না করা।
+- Decision-এ প্রভাব ফেলে না এমন দীর্ঘ paperwork তৈরি।
+
+### ১৫. বাংলাদেশের Regulatory Context
+
+ICH Q9(R1) একটি internationally harmonised technical guideline, তবে এর legal বা regulatory implementation প্রতিটি jurisdiction নির্ধারণ করে। ICH-এ প্রকাশিত হলেই এর প্রতিটি provision বাংলাদেশে আইন হিসেবে adopted—এমন ধরে নেওয়া যাবে না। বাংলাদেশের manufacturer-দের current DGDA requirement, applicable national legislation, licence condition, product-registration commitment এবং approved site procedure অনুসরণ করতে হবে। QRM-এর scientific framework হিসেবে ICH Q9(R1) উপকারী; local regulatory obligation আলাদাভাবে যাচাই করতে হবে।
+
+### ব্যবহারিক QRM Checklist
+
+- Quality problem ও decision পরিষ্কারভাবে define করা হয়েছে?
+- Product, process, site বা system scope নির্ধারিত?
+- Hazard ও সম্ভাব্য patient impact শনাক্ত?
+- Data set reliable ও যথেষ্ট complete?
+- Assumption ও uncertainty নথিভুক্ত?
+- নির্বাচিত tool প্রশ্নের জন্য উপযুক্ত?
+- Formality risk অনুযায়ী proportionate?
+- Scoring definition পরিষ্কার ও consistent?
+- Relevant expert অংশ নিয়েছেন?
+- Existing control evidence দ্বারা সমর্থিত?
+- Risk-reduction action owner-কে assign করা হয়েছে?
+- Residual risk justified ও authorised?
+- Output relevant stakeholder-কে communicate করা হয়েছে?
+- Review trigger ও date নির্ধারিত?
+
+### মূল কথা
+
+- QRM হলো product-quality risk assess, control, communicate ও review করার lifecycle process।
+- ICH Q9(R1) বর্তমান harmonised guideline; EU-তে ২৬ জুলাই ২০২৩ থেকে কার্যকর।
+- QRM process-এ risk assessment, risk control, communication ও review থাকে।
+- Tool selection ও formality problem এবং risk অনুযায়ী হওয়া উচিত।
+- Numerical score scientific judgement-এর বিকল্প নয়।
+- Uncertainty ও data quality স্পষ্টভাবে নথিভুক্ত করতে হবে।
+- Risk control implement, verify ও review করতে হবে।
+- Local regulatory requirement প্রযোজ্য থাকবে; ICH guidance স্বয়ংক্রিয়ভাবে national law নয়।
+
+### তথ্যসূত্র
+
+১. International Council for Harmonisation (ICH). ICH Q9(R1): Quality Risk Management (Step 4 adopted 18 January 2023)। https://ich.org/guidelines/q9/ ২. European Medicines Agency. ICH Q9(R1) on Quality Risk Management — current effective version (effective 26 July 2023)। https://www.ema.europa.eu/en/scientific-guidelines/ich-q9-quality-risk-management ৩. U.S. Food and Drug Administration. Q9(R1) Quality Risk Management (May 2023)। https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q9r1-quality-risk-management ৪. ICH. Q9(R1) Training Materials (updated 2024–2026 briefing packs ও tool-specific material)। https://ich.org/training-materials/q9-r1-training/ ৫. ICH. ICH Q10: Pharmaceutical Quality System। https://ich.org/guidelines/q10/
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, বর্তমান regulatory instruction, প্রতিষ্ঠানের অনুমোদিত procedure অথবা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, বর্তমান DGDA নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন
+
+---
+
+### Pharmaceutical Quality Risk Management: ICH Q9(R1), Tools and Practical Application
+URL: https://sayedulabrar.site/blog/pharmaceutical-quality-risk-management-ich-q9-r1-guide/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: A practical guide to ICH Q9(R1) quality risk management: risk assessment, control, communication, review, formality, FMEA and other tools.
+
+By Sayedul Abrar · Pharmacist · Published 17 December 2026
+The short answer: A practical guide to ICH Q9(R1) quality risk management: risk assessment, control, communication, review, formality, FMEA and other tools.
+
+### Introduction
+
+Pharmaceutical quality decisions are made with incomplete information, changing processes and finite resources. A supplier may change a material source, an investigation may identify a possible contamination pathway, a process trend may begin to drift or a new product may introduce unfamiliar manufacturing risks. The organisation must decide what could go wrong, how serious the consequences may be, what controls are justified and how the decision will be reviewed.
+
+Quality Risk Management (QRM) provides a systematic, science-based approach to these decisions. ICH Q9(R1), adopted at Step 4 in January 2023 and effective in the EU from 26 July 2023, describes principles and tools that can be applied across pharmaceutical development, manufacturing, distribution and regulatory activities.
+
+QRM is not a way to eliminate every uncertainty or replace compliance requirements. It helps ensure that the level of assessment, control and documentation is proportionate to the risk and that decisions are transparent, explainable and revisited when new knowledge emerges.
+
+### 1. What is Quality Risk Management?
+
+Quality Risk Management is a systematic process for the assessment, control, communication and review of risks to the quality of a medicinal product across its lifecycle.
+
+The focus is the potential impact on product quality and, ultimately, patient protection. QRM supports decisions involving:
+
+- Product and process development.
+- Raw materials, suppliers and outsourced activities.
+- Manufacturing, packaging and storage.
+- Facilities, utilities and equipment.
+- Laboratory testing and data integrity.
+- Deviations, OOS/OOT results, complaints and recalls.
+- Validation, qualification and change control.
+- Distribution and supply continuity.
+- Regulatory inspections and quality-system improvement.
+
+QRM should connect scientific knowledge with practical decisions. It is not merely a numerical score, a completed form or a meeting record.
+
+### 2. ICH Q9(R1): what changed and why does it matter?
+
+ICH Q9 was revised as Q9(R1) to address several challenges in applying quality risk management consistently. The revision places particular emphasis on:
+
+- Subjectivity in risk assessments: different teams may assign different ratings to the same evidence. The rationale, assumptions and uncertainty should be made visible.
+- Formality of QRM: not every decision requires a large cross-functional FMEA or a stand-alone report. The degree of formality should match the risk and complexity.
+- Risk-based decision-making: the organisation should decide how much effort, documentation and review are needed before selecting a tool.
+- Product availability risks: manufacturing quality problems and supply interruptions can affect patients. Risk assessment should consider the consequences of both action and inaction.
+- Managing uncertainty: data gaps, limited knowledge and assumptions should be recognised rather than hidden behind a score.
+
+Q9(R1) does not require one universal risk tool or one universal risk-scoring matrix. The method should suit the question being assessed.
+
+### 3. The QRM process: five connected activities
+
+A typical QRM process contains the following activities. Communication occurs throughout, and review continues after the initial decision.
+
+#### 1. Initiate the process
+
+Define the quality problem or risk question. Describe the product, process, site, event or decision that needs assessment. Identify the decision owner, participants, available evidence, assumptions, timeline and expected output.
+
+A vague question such as “Is the process risky?” is difficult to assess. A more useful question might be: “Could the proposed change in drying temperature affect residual moisture and dissolution in the commercial tablet process?”
+
+#### 2. Risk assessment
+
+Risk assessment has three parts:
+
+- Hazard identification: identify what could go wrong and the possible consequences.
+- Risk analysis: estimate the risk associated with the identified hazards, using available knowledge and evidence.
+- Risk evaluation: compare the analysed risk with defined criteria to decide whether further control is needed.
+
+The three familiar questions are:
+
+- What might go wrong?
+- How likely is it to happen?
+- What could the consequences be?
+
+Detectability may also be considered where it is relevant to the chosen method. It is not a universal requirement to use the same three or four scoring factors for every assessment.
+
+#### 3. Risk control
+
+Risk control includes:
+
+- Risk reduction: identify and implement actions that reduce the likelihood or severity of harm, or improve detection where appropriate.
+- Risk acceptance: decide whether the remaining risk is acceptable under the organisation's criteria and applicable requirements.
+
+Risk acceptance should be explicit and justified. A low numerical score does not automatically make a risk acceptable, especially when evidence is weak or the possible consequence is severe.
+
+#### 4. Risk communication
+
+Communicate the risk, assumptions, evidence, decisions, actions and residual uncertainty to the people who need the information. This may include Production, QA, QC, Engineering, Regulatory Affairs, management, suppliers, contract partners and regulators, depending on the issue.
+
+Communication should be clear enough that another reviewer can understand why the decision was made and what must happen next.
+
+#### 5. Risk review
+
+Review the decision when new information appears or at a frequency proportionate to the risk. Triggers may include new deviations, adverse trends, complaints, audit findings, supplier changes, process changes, stability results, recalls or new scientific knowledge.
+
+Risk management is ongoing. A risk assessment should not be treated as permanently valid simply because it was approved once.
+
+### 4. Hazard, risk and harm: important distinctions
+
+These terms are related but not identical.
+
+- Hazard: a potential source of harm.
+- Harm: damage to health, including injury or illness, or damage to product quality that may lead to patient impact.
+- Risk: a combination of the probability of occurrence of harm and the severity of that harm, considered in the context of the available information.
+- Risk control: actions that reduce or manage the risk.
+- Residual risk: the risk that remains after controls are implemented.
+
+For example, microbial contamination is a hazard. The risk depends on the product, route of administration, organism, level of contamination, patient population, likelihood of exposure and severity of potential consequences. A sterile injectable and a non-sterile topical product may require very different assessments.
+
+Avoid treating “hazard”, “risk” and “severity” as interchangeable labels.
+
+### 5. How to choose the right level of formality
+
+Q9(R1) recognises a spectrum of formality. Some assessments can be handled within an existing quality-system process; others need a formal, documented, cross-functional study.
+
+Factors that may increase the required formality include:
+
+- Potential for serious patient harm.
+- Complex or poorly understood process.
+- Limited or conflicting data.
+- High uncertainty or significant assumptions.
+- Novel technology, material or manufacturing approach.
+- Multiple sites, products or outsourced partners.
+- Significant regulatory or supply implications.
+- A decision that is difficult to reverse.
+- Previous failures or repeated quality events.
+
+A lower-risk, well-understood issue may need a concise documented rationale within a deviation or change-control record. A complex contamination risk or major process change may justify a facilitated cross-functional assessment with a stand-alone report.
+
+More paperwork does not automatically mean better risk management. The documentation should be sufficient to explain the decision and support future review.
+
+### 6. Common QRM tools and when to use them
+
+No single tool is suitable for every question. Select the method after defining the problem.
+
+#### Basic facilitation methods
+
+Flowcharts, check sheets, process maps, brainstorming and cause-and-effect diagrams help organise information and identify possible hazards. They are useful for initial assessment and communication.
+
+#### Failure Mode and Effects Analysis (FMEA)
+
+FMEA identifies possible failure modes, their effects and potential causes, then considers controls and actions. It is useful for process steps, equipment, packaging operations, laboratory workflows and new product introduction.
+
+A typical FMEA table includes:
+
+- Process step or function.
+- Potential failure mode.
+- Potential effect.
+- Potential cause.
+- Existing controls.
+- Risk assessment.
+- Recommended action and owner.
+- Residual risk after action.
+
+#### Failure Mode, Effects and Criticality Analysis (FMECA)
+
+FMECA extends FMEA by including a more explicit assessment of criticality. It can help prioritise failure modes where the consequences and relative importance need closer comparison.
+
+#### Fault Tree Analysis (FTA)
+
+FTA starts with an undesired top event and works backwards to identify combinations of causes that could lead to it. It can be useful for complex failures, contamination events or system-level problems.
+
+#### Hazard Analysis and Critical Control Points (HACCP)
+
+HACCP identifies hazards and points where controls are essential to prevent, eliminate or reduce them to acceptable levels. It can be adapted to relevant manufacturing and contamination-control questions.
+
+#### Hazard Operability Analysis (HAZOP)
+
+HAZOP uses structured guide words to examine deviations from intended process conditions. It can be useful for complex process systems, utilities and equipment operations.
+
+#### Preliminary Hazard Analysis (PHA)
+
+PHA is an early, broad assessment used when detailed design or process information is not yet available. It helps identify major hazards that need further evaluation.
+
+#### Risk ranking and filtering
+
+This method ranks risks using defined factors and filters attention toward the most important concerns. It can help prioritise a large number of issues, but the basis and limitations of the ranking must be clear.
+
+#### Statistical tools
+
+Trend analysis, control charts, capability analysis and other statistical methods can support risk assessment when the data are suitable. Statistics do not replace process knowledge or investigation of unusual results.
+
+### 7. Risk scoring: avoid false precision
+
+Some organisations use scoring scales for severity, occurrence and detectability. These can support consistent discussion, but they also introduce subjectivity.
+
+Good practice includes:
+
+- Define each rating category with practical examples.
+- Use the same scale consistently within the intended system.
+- Record the evidence behind each rating.
+- Explain assumptions and data limitations.
+- Consider the strength and reliability of the evidence.
+- Avoid treating a Risk Priority Number (RPN) as a universal acceptance rule.
+- Do not allow a low average score to hide a high-severity hazard.
+- Reassess the score when controls or knowledge change.
+
+Two assessments with the same numerical score may have very different implications. A risk score is an aid to decision-making, not the decision itself.
+
+### 8. Subjectivity, uncertainty and data quality
+
+Q9(R1) highlights the need to manage subjectivity. Common sources include:
+
+- Different experience levels among assessors.
+- Ambiguous rating definitions.
+- Limited historical data.
+- Overconfidence in expert opinion.
+- Incomplete or unreliable records.
+- Pressure to approve a project or avoid delay.
+- Group dynamics that discourage disagreement.
+- Confusion between absence of evidence and evidence of absence.
+
+Ways to reduce subjectivity:
+
+- Define the risk question clearly.
+- Use current and reliable data.
+- Include relevant subject-matter experts.
+- Use a trained facilitator for complex assessments.
+- Define scoring criteria before rating.
+- Record dissenting views and key assumptions.
+- Distinguish fact, inference and uncertainty.
+- Review decisions when new information appears.
+
+Where uncertainty is high, the correct response may be to collect more data, introduce interim controls or defer a decision—not to force a precise score.
+
+### 9. Risk-based decision-making and residual risk
+
+Risk-based decision-making determines how much assessment, control, formality and documentation are appropriate. It should consider both the quality risk and the consequences of the proposed action.
+
+For example, an action that reduces one manufacturing risk may create a new supply risk if it makes a critical medicine unavailable. The decision should consider the overall patient impact, not only the local process metric.
+
+After risk controls are implemented, evaluate residual risk. The organisation should document:
+
+- Which controls were implemented.
+- Evidence that controls are effective.
+- What risk remains.
+- Why the residual risk is acceptable or what further action is needed.
+- Who authorised the decision.
+- When the risk will be reviewed again.
+
+Risk acceptance does not remove the obligation to meet specifications, GMP or legal requirements.
+
+### 10. Practical pharmaceutical examples
+
+#### Example A — New API supplier
+
+A new API source is proposed. Assess supplier quality history, manufacturing process knowledge, impurity profile, material attributes, transport, change notification, testing and impact on finished-product quality. Decide whether additional qualification, comparability, validation or stability work is needed. A passing certificate of analysis alone is not a complete risk assessment.
+
+#### Example B — Process parameter drift
+
+A tablet process shows a gradual change in blend uniformity or dissolution. Identify possible causes such as material variability, equipment condition, operator practice, environmental conditions, sampling or analytical method performance. Use trend data and process knowledge to determine whether immediate containment, investigation, additional monitoring or process change is justified.
+
+#### Example C — Cross-contamination risk
+
+A shared facility manufactures products with different hazard profiles. Assess product characteristics, equipment design, cleaning effectiveness, exposure limits, personnel and material flows, cleaning verification, analytical sensitivity and the potential severity of cross-contamination. Controls should be justified by product- and process-specific knowledge.
+
+#### Example D — Change to packaging material
+
+A primary packaging component is replaced. Consider product compatibility, moisture or oxygen protection, container-closure integrity where relevant, supplier qualification, transport, stability and regulatory commitments. Determine what testing and approval are needed before routine use.
+
+#### Example E — Electronic system upgrade
+
+A laboratory or manufacturing system is upgraded. Assess data integrity, audit trails, access controls, interfaces, calculations, migration, backup, security, validation and business continuity. The assessment should consider both quality risks and the risk of losing access to critical data or production records.
+
+### 11. Integrating QRM into the pharmaceutical quality system
+
+QRM should not be an isolated department or annual exercise. It supports routine quality-system processes, including:
+
+- Deviation and investigation management.
+- CAPA prioritisation and effectiveness.
+- Change control.
+- Supplier qualification and monitoring.
+- Equipment qualification and maintenance.
+- Cleaning and process validation.
+- Data integrity and computerised-system governance.
+- Product quality review and management review.
+- Complaint, defect and recall assessment.
+- Audit planning and inspection readiness.
+- Supply-chain and product-availability risk.
+
+The quality system should make it clear when a formal QRM assessment is required and when a proportionate risk assessment can be embedded in another process.
+
+### 12. Roles and responsibilities
+
+Effective QRM requires appropriate expertise and decision authority.
+
+- Decision owner: defines the decision to be made and ensures the output is used.
+- QRM facilitator: supports a structured process and manages discussion, where needed.
+- Subject-matter experts: provide relevant technical, scientific and operational knowledge.
+- Quality Assurance/Quality Unit: ensures the assessment is integrated into the quality system and appropriately reviewed.
+- Regulatory Affairs: assesses applicable regulatory commitments and authority interactions.
+- Management: provides resources and resolves significant escalations.
+- Action owners: implement risk controls and provide evidence.
+
+The team should be proportionate to the problem. A small, well-defined issue may not need a large committee; a complex or high-impact issue may require broader expertise.
+
+### 13. What should a QRM report or worksheet contain?
+
+A practical worksheet may include:
+
+- Unique reference, date and process owner.
+- Problem statement and risk question.
+- Product, process, site, batch or system in scope.
+- Background information and source data.
+- Assumptions, limitations and uncertainty.
+- Team members and relevant expertise.
+- Hazards and possible consequences.
+- Risk analysis method and rationale.
+- Risk evaluation criteria and decision.
+- Existing controls and their evidence.
+- Additional risk-reduction actions.
+- Action owner, due date and acceptance criteria.
+- Residual risk and acceptance rationale.
+- Communication plan and decision authority.
+- Review triggers and review date.
+- Links to deviation, CAPA, change control or other records.
+
+The worksheet should preserve the reasoning, not just the final score.
+
+### 14. Common QRM mistakes
+
+- Starting with a scoring matrix before defining the problem.
+- Treating every risk as requiring FMEA.
+- Using one generic risk matrix for every product and process.
+- Confusing hazard, risk and harm.
+- Assigning scores without evidence or clear definitions.
+- Ignoring uncertainty and data quality.
+- Allowing a low RPN to hide a severe consequence.
+- Failing to consider patient impact and product availability.
+- Treating risk acceptance as permission to ignore specifications or legal requirements.
+- Failing to implement or verify risk controls.
+- Not reviewing the assessment after new information appears.
+- Creating lengthy paperwork that does not influence decisions.
+
+### 15. Bangladesh regulatory context
+
+ICH Q9(R1) is an internationally harmonised technical guideline, but its legal or regulatory implementation is determined by each jurisdiction. Do not assume that publication by ICH automatically means every provision has been adopted as Bangladesh law. Manufacturers in Bangladesh should follow current DGDA requirements, applicable national legislation, licence conditions, product-registration commitments and approved site procedures. ICH Q9(R1) can provide a useful scientific framework for QRM, while local regulatory obligations must be verified separately.
+
+### Practical QRM checklist
+
+- Is the quality problem and decision clearly defined?
+- Is the product, process, site or system in scope?
+- Are hazards and possible patient impacts identified?
+- Is the data set reliable and sufficiently complete?
+- Are assumptions and uncertainties documented?
+- Is the selected tool appropriate for the question?
+- Is the degree of formality proportionate to risk?
+- Are scoring definitions clear and consistently applied?
+- Have relevant experts contributed?
+- Are existing controls supported by evidence?
+- Are risk-reduction actions assigned to owners?
+- Is residual risk justified and authorised?
+- Are outputs communicated to relevant stakeholders?
+- Are review triggers and dates defined?
+
+### Key takeaways
+
+- QRM is a lifecycle process for assessing, controlling, communicating and reviewing risks to product quality.
+- ICH Q9(R1) is the current harmonised guideline, effective in the EU from 26 July 2023.
+- The QRM process includes risk assessment, risk control, communication and review.
+- Tool selection and formality should fit the problem and risk.
+- Numerical scores support decisions but do not replace scientific judgement.
+- Uncertainty and data quality should be made explicit.
+- Risk controls must be implemented, verified and reviewed.
+- Local regulatory requirements remain applicable; ICH guidance is not automatically national law.
+
+### References
+
+- International Council for Harmonisation (ICH). ICH Q9(R1): Quality Risk Management (Step 4 adopted 18 January 2023). https://ich.org/guidelines/q9/
+- European Medicines Agency. ICH Q9(R1) on Quality Risk Management — current effective version (effective 26 July 2023). https://www.ema.europa.eu/en/scientific-guidelines/ich-q9-quality-risk-management
+- U.S. Food and Drug Administration. Q9(R1) Quality Risk Management (May 2023). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q9r1-quality-risk-management
+- ICH. Q9(R1) Training Materials (including updated 2024–2026 briefing packs and tool-specific materials). https://ich.org/training-materials/q9-r1-training/
+- ICH. ICH Q10: Pharmaceutical Quality System. https://ich.org/guidelines/q10/
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, current regulatory instructions, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general educational purposes. It does not replace applicable law, current DGDA instructions, a site's approved procedures or decisions by its authorised quality unit.
+
+
+---
+
 ### ফার্মাসিউটিক্যাল প্রোডাক্ট কমপ্লেইন্ট ও কোয়ালিটি রিকল: GMP-এর ব্যবহারিক গাইড
 URL: https://sayedulabrar.site/blog/pharmaceutical-product-quality-complaints-recalls-management-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
 Summary: ফার্মাসিউটিক্যাল quality complaint, defect investigation, risk assessment, product recall, recall effectiveness ও বাংলাদেশের reporting pathway-এর ব্যবহারিক গাইড।
