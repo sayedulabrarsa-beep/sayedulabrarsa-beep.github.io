@@ -131,9 +131,8 @@
   ORDER=ORDER.filter(function(k){return isHT(k)===HT});
   var me=A[slug],rel=[];
   function add(k){if(k!==slug&&A[k]&&isHT(k)===HT&&rel.indexOf(k)<0&&rel.length<5)rel.push(k)}
-  (R[slug]||[]).forEach(add);
-  ORDER.forEach(function(k){if(A[k][0]===me[0])add(k)});
-  ORDER.forEach(add);
+  if(R[slug]&&R[slug].length){R[slug].forEach(add)}
+  else{ORDER.forEach(function(k){if(A[k][0]===me[0])add(k)});ORDER.forEach(add)}
   var more=ORDER.filter(function(k){return k!==slug&&k!=='how-do-medicines-work-in-the-body'&&rel.indexOf(k)<0});
   if(more.length<4)more=ORDER.filter(function(k){return k!==slug});
   if(more.length<2)more=ORDER.filter(function(k){return k!==slug});
@@ -212,7 +211,8 @@
     all.textContent=HT?(bn?'সব স্বাস্থ্য টিপস ↗':'All health tips ↗'):(bn?'সব আর্টিকেল ↗':'All articles ↗');
     cards.forEach(function(x){
       var a=x.a;
-      x.c.href=bn?a[7]:a[6];
+      x.c.hidden=!!(bn&&(!a[7]||a[7]===a[6]));
+      x.c.href=bn?(a[7]||"#"):a[6];
       x.im.alt=bn?a[3]:a[2];
       var src=(bn&&a[9])?a[9]:a[8];if(x.im.getAttribute('src')!==src)x.im.src=src;
       x.tag.textContent=bn?a[1]:a[0];
