@@ -180,6 +180,2095 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### ফার্মাসিউটিক্যাল ইকুইপমেন্ট কোয়ালিফিকেশন: DQ, IQ, OQ ও PQ সহজভাবে
+URL: https://sayedulabrar.site/blog/pharmaceutical-equipment-qualification-dq-iq-oq-pq-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: Design, installation, operational ও performance qualification, URS, risk-based testing এবং equipment-এর qualified status বজায় রাখার পদ্ধতি জানুন।
+
+লেখক: Sayedul Abrar · ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: Design, installation, operational ও performance qualification, URS, risk-based testing এবং equipment-এর qualified status বজায় রাখার পদ্ধতি জানুন।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল উৎপাদন ও পরীক্ষার নির্ভরযোগ্যতা এমন equipment-এর ওপর নির্ভর করে, যা নির্ধারিত কাজের উপযোগী এবং নির্দিষ্ট সীমার মধ্যে ধারাবাহিকভাবে কাজ করতে পারে। Tablet press, autoclave, HVAC system, purified-water system, filling line, refrigerator, analytical instrument কিংবা weighing balance—সবই পণ্যের গুণমান বা পরীক্ষার ফলকে প্রভাবিত করতে পারে।
+
+Equipment qualification হলো নথিভুক্ত প্রমাণ, যার মাধ্যমে দেখানো হয় যে equipment এবং সংশ্লিষ্ট system যথাযথভাবে design, install করা হয়েছে এবং নির্ধারিত উদ্দেশ্য অনুযায়ী কাজ করে। এটি validation ও quality risk management-এর বৃহত্তর lifecycle-এর অংশ। Qualification শুধু একবারের certificate নয়, কিংবা installation-এর দিন একটি test pass করাও নয়। এর মধ্যে planning, acceptance criteria, test execution, deviation management, approval, qualified status বজায় রাখা এবং প্রাসঙ্গিক পরিবর্তনের পর reassessment অন্তর্ভুক্ত।
+
+পরিচিত চারটি ধাপ হলো Design Qualification (DQ), Installation Qualification (IQ), Operational Qualification (OQ) এবং Performance Qualification (PQ)। Equipment, intended use, complexity, risk এবং প্রযোজ্য regulatory requirement অনুযায়ী পদ্ধতি নির্ধারণ করতে হবে।
+
+### ১. Equipment Qualification কী নিশ্চিত করে?
+
+একটি qualification programme-এর মাধ্যমে নথিভুক্তভাবে নিশ্চিত করা উচিত যে:
+
+- Equipment নির্ধারিত process বা analytical use-এর উপযোগী।
+- গুরুত্বপূর্ণ design ও user requirement বিবেচনা করা হয়েছে।
+- Installation অনুমোদিত specification ও প্রাসঙ্গিক supplier recommendation অনুযায়ী হয়েছে।
+- Utility, instrument, control ও safety feature উপযুক্ত।
+- Operating range ও alarm প্রত্যাশামতো কাজ করে।
+- নির্ধারিত অবস্থায় equipment ধারাবাহিকভাবে কাজ করতে পারে।
+- Procedure, training, maintenance ও calibration ব্যবস্থা প্রস্তুত।
+- Risk ও deviation মূল্যায়ন করে routine use-এর আগে সমাধান বা যথাযথভাবে justified করা হয়েছে।
+
+Qualification একাই প্রমাণ করে না যে ওই equipment দিয়ে তৈরি প্রতিটি product বা process validated। ব্যবহারের ধরন অনুযায়ী process validation, cleaning validation, analytical method validation এবং computerised-system assurance আলাদা বা সংযুক্ত কার্যক্রম হতে পারে।
+
+### ২. DQ, IQ, OQ ও PQ: চারটি পরিচিত ধাপ
+
+#### Design Qualification (DQ)
+
+DQ নথিভুক্ত করে যে প্রস্তাবিত design নির্ধারিত কাজের উপযোগী এবং user ও regulatory requirement পূরণ করে।
+
+সম্ভাব্য কার্যক্রম:
+
+- User Requirements Specification (URS) তৈরি।
+- Product, process, capacity, environment ও operational need নির্ধারণ।
+- প্রাসঙ্গিক ক্ষেত্রে product-contact material ও cleanability মূল্যায়ন।
+- Utility, instrumentation, automation, alarm ও safety feature পর্যালোচনা।
+- Installation location, access, maintenance ও calibration-এর প্রয়োজন বিবেচনা।
+- Documented design-risk assessment।
+- Supplier drawing, specification ও design document review।
+- Procurement বা fabrication-এর নির্ধারিত পর্যায় অতিক্রমের আগে design approval।
+
+DQ মানে শুধু vendor brochure-এ sign করা নয়। Requirement কীভাবে পূরণ হচ্ছে এবং কোথায় gap বা justified exception আছে—তা দেখাতে হবে।
+
+#### Installation Qualification (IQ)
+
+IQ নথিভুক্তভাবে যাচাই করে equipment ও supporting system অনুমোদিত drawing, specification এবং requirement অনুযায়ী install হয়েছে কি না।
+
+সম্ভাব্য check:
+
+- Equipment identity, model, serial number ও location।
+- Approved drawing, manual ও technical document।
+- সঠিক installation, orientation, connection ও component।
+- Utility connection ও প্রয়োজনীয় service।
+- প্রাসঙ্গিক ক্ষেত্রে material of construction ও product-contact component।
+- Instrument ও sensor identification এবং calibration status।
+- প্রাসঙ্গিক ক্ষেত্রে software/firmware identification ও configuration baseline।
+- Safety device, label এবং প্রয়োজনীয় environmental condition।
+- Operating, cleaning ও maintenance procedure-এর availability।
+- Installation-সংক্রান্ত অসম্পূর্ণ বিষয় এবং তার সমাধান।
+
+IQ record-এ কী পরীক্ষা করা হয়েছে, acceptance criteria, actual result, evidence এবং reviewer approval উল্লেখ থাকা উচিত।
+
+#### Operational Qualification (OQ)
+
+OQ নথিভুক্তভাবে প্রমাণ করে যে equipment নির্ধারিত operating range-এ, প্রাসঙ্গিক control, alarm ও challenging condition-সহ, প্রত্যাশামতো কাজ করে।
+
+সম্ভাব্য কার্যক্রম:
+
+- Operating function ও control sequence পরীক্ষা।
+- Setpoint, operating range ও parameter limit যাচাই।
+- Alarm, interlock ও safety function challenge করা।
+- প্রাসঙ্গিক ক্ষেত্রে control panel function ও user access পরীক্ষা।
+- Temperature, pressure, speed, flow, time বা অন্যান্য critical parameter যাচাই।
+- বৈজ্ঞানিকভাবে প্রাসঙ্গিক হলে empty-chamber বা no-load condition পরীক্ষা।
+- Instrument ও data output প্রত্যাশামতো কাজ করছে কি না দেখা।
+- Test failure, deviation, correction ও retesting নথিভুক্ত করা।
+
+OQ-এর acceptance criteria test শুরু হওয়ার আগেই অনুমোদিত হতে হবে। শুধু equipment চালু হয় কি না দেখলেই হবে না; প্রাসঙ্গিক operating limit-ও পরীক্ষা করতে হবে।
+
+#### Performance Qualification (PQ)
+
+PQ নথিভুক্তভাবে দেখায় যে equipment তার intended routine-use condition-এ কার্যকর ও পুনরাবৃত্তিযোগ্যভাবে কাজ করে। যুক্তিসংগত ক্ষেত্রে actual material, representative load, routine operator, product-contact condition বা process simulation ব্যবহার করা যেতে পারে।
+
+সম্ভাব্য কার্যক্রম:
+
+- Representative বা worst-case load ও operating condition নির্ধারণ।
+- যুক্তিসংগত run বা cycle জুড়ে performance নিশ্চিত করা।
+- প্রাসঙ্গিক critical parameter ও output পর্যবেক্ষণ।
+- Reproducibility ও variability মূল্যায়ন।
+- সংশ্লিষ্ট system এবং routine procedure-এর সঙ্গে equipment-এর কার্যকারিতা যাচাই।
+- Acceptance criteria, result, deviation ও conclusion নথিভুক্ত করা।
+
+PQ-এর design equipment-specific। কোনো equipment-এর ক্ষেত্রে PQ process validation বা routine monitoring-এর সঙ্গে যুক্ত হতে পারে; অন্য system-এ আলাদা study উপযুক্ত হতে পারে। এ বিষয়ে rationale নথিভুক্ত করতে হবে।
+
+### ৩. Calibration, Qualification, Validation ও Maintenance এক নয়
+
+এগুলো সম্পর্কিত হলেও উদ্দেশ্য আলাদা।
+
+- Calibration: Instrument-এর indication এবং measurement standard-এর সম্পর্ক নির্ধারণ করে; প্রাসঙ্গিক ক্ষেত্রে error বা uncertainty-ও মূল্যায়ন করা হয়। এটি পুরো equipment system intended use-এর উপযোগী কি না তা প্রমাণ করে না।
+- Qualification: Equipment, facility বা system যথাযথভাবে design, install এবং নির্ধারিত উদ্দেশ্য অনুযায়ী কাজ বা perform করে—তার নথিভুক্ত প্রমাণ।
+- Validation: কোনো process, method, procedure বা system ধারাবাহিকভাবে নির্ধারিত ফল অর্জন করে—তার নথিভুক্ত প্রমাণ।
+- Preventive Maintenance: পরিকল্পিত inspection, servicing ও component replacement-এর মাধ্যমে equipment-কে উপযুক্ত operating condition-এ রাখে।
+
+উদাহরণ: Temperature sensor calibrate করলেই storage cabinet-এর পুরো জায়গায় সমান তাপমাত্রা বজায় থাকে—তা প্রমাণ হয় না। এর জন্য temperature mapping ও performance evidence দরকার হতে পারে; sensor calibration measurement-এর নির্ভরযোগ্যতা সমর্থন করে।
+
+### ৪. Risk-based Qualification: সব Equipment-এর Protocol এক নয়
+
+Qualification-এর পরিধি equipment-এর risk ও intended use অনুযায়ী নির্ধারণ করতে হবে। বিবেচ্য বিষয়:
+
+- Product quality বা patient safety-তে সরাসরি বা পরোক্ষ প্রভাব।
+- Equipment critical process parameter measure, control বা record করে কি না।
+- Complexity, automation ও software involvement।
+- Product-contact surface ও contamination risk।
+- Operating range, load pattern ও environmental condition।
+- Failure শনাক্ত করার সক্ষমতা এবং affected batch চিহ্নিত করার সুযোগ।
+- Supplier knowledge, design maturity ও service history।
+- আগের deviation, repair এবং performance trend।
+
+একটি সাধারণ non-product-contact utility-এর approach, steriliser, aseptic filling line বা critical laboratory instrument-এর মতো হবে না। Equipment classification, qualification scope এবং justified exclusion-এর rationale নথিভুক্ত করতে হবে। Risk assessment ব্যবহার করে কোনো বাধ্যতামূলক requirement এড়ানো যাবে না।
+
+### ৫. User Requirements Specification (URS)
+
+URS process-এর প্রয়োজনকে testable requirement-এ রূপান্তর করে। একটি ভালো URS-এ থাকতে পারে:
+
+- Intended use ও process description।
+- Capacity, throughput ও operating range।
+- Critical quality ও process requirement।
+- Material of construction ও cleanability।
+- প্রযোজ্য ক্ষেত্রে product-contact requirement।
+- Utility ও environmental need।
+- Instrumentation, control, alarm ও interlock function।
+- প্রাসঙ্গিক computerised function-এর data capture, access ও audit-trail requirement।
+- Safety, ergonomics, maintenance ও calibration access।
+- Applicable standard ও regulatory requirement।
+- Required documentation, training ও supplier support।
+
+Requirement স্পষ্ট, সম্ভব হলে measurable এবং design review ও qualification test পর্যন্ত traceable হওয়া উচিত।
+
+### ৬. Protocol, Acceptance Criteria ও Traceability
+
+Test execution-এর আগে qualification পরিকল্পনা করতে হবে। একটি protocol-এ সাধারণত থাকবে: ১. Purpose, scope ও equipment/system boundary। ২. Role ও responsibility। ৩. Reference document ও approved requirement। ৪. Prerequisite ও readiness check। ৫. Test method ও ধাপে ধাপে instruction। ৬. আগে থেকে অনুমোদিত acceptance criteria। ৭. Data-recording form ও evidence requirement। ৮. Deviation ও change management process। ৯. Review, approval ও final-report requirement।
+
+Requirements-to-test traceability matrix-এর মাধ্যমে প্রতিটি গুরুত্বপূর্ণ URS requirement-কে design evidence, IQ/OQ/PQ test এবং final status-এর সঙ্গে যুক্ত করা যায়। Result দেখার পর acceptance criteria তৈরি করা যাবে না। কোনো exception যুক্তিসহ নথিভুক্ত ও quality system অনুযায়ী অনুমোদিত হতে হবে।
+
+### ৭. Deviation, Failure ও Retesting
+
+Test fail করলে বা অপ্রত্যাশিত ফল এলে:
+
+- দ্রুত ঘটনা নথিভুক্ত করুন এবং original data সংরক্ষণ করুন।
+- তাৎক্ষণিক safety ও product/process impact মূল্যায়ন করুন।
+- প্রমাণের ভিত্তিতে কারণ তদন্ত করুন।
+- Failure equipment, installation, test method, operator, utility, software নাকি অন্য কারণে হয়েছে তা নির্ধারণ করুন।
+- প্রয়োজন অনুযায়ী correction ও CAPA নিন।
+- অন্য test বা system প্রভাবিত হয়েছে কি না দেখুন।
+- Procedure অনুযায়ী বৈজ্ঞানিকভাবে justified retest বা repeat অনুমোদন করুন।
+- চূড়ান্ত impact ও release decision নথিভুক্ত করুন।
+
+শুধু pass না হওয়া পর্যন্ত test repeat করা, failed data বাদ দেওয়া বা acceptance criteria পরে পরিবর্তন করা যাবে না। Failed qualification test গুরুত্বপূর্ণ evidence; এটি traceable রাখতে হবে।
+
+### ৮. Documentation ও Final Qualification Report
+
+Final report-এ scope ও execution-এর সারাংশ, equipment ও protocol version, সম্পন্ন test ও result, deviation ও disposition, requirement traceability, unresolved action বা justified exception এবং নির্ধারিত intended use-এর জন্য system গ্রহণযোগ্য কি না—তা উল্লেখ থাকা উচিত।
+
+Site quality system অনুযায়ী দায়িত্বপ্রাপ্ত বিভাগ, প্রয়োজন অনুযায়ী Quality-সহ, report review ও approve করবে। প্রয়োজনীয় qualification activity ও approval শেষ না হওয়া পর্যন্ত equipment-কে routine GxP use-এর জন্য release করা উচিত নয়—যদি না প্রযোজ্য requirement ও procedure কোনো আনুষ্ঠানিকভাবে justified ও authorised arrangement অনুমোদন করে।
+
+### ৯. Qualified Status বজায় রাখা
+
+Final report sign হওয়ার পর qualification শেষ হয়ে যায় না। Equipment-এর পুরো lifecycle জুড়ে qualified state বজায় রাখতে হয়।
+
+চলমান control-এর মধ্যে থাকতে পারে:
+
+- Preventive maintenance ও calibration।
+- Performance, alarm ও deviation-এর periodic review।
+- Routine monitoring ও trend analysis।
+- Controlled access এবং software/configuration management।
+- Spare-parts ও supplier-service control।
+- Training ও competency।
+- প্রাসঙ্গিক ক্ষেত্রে cleaning ও sanitisation।
+- Computerised equipment-এর backup, data review ও archival।
+- গুরুত্বপূর্ণ change বা failure-এর পর requalification অথবা targeted verification।
+
+Periodic review-এ equipment এখনও intended use-এর উপযোগী কি না এবং প্রাথমিক qualification-এর assumption বহাল আছে কি না মূল্যায়ন করা উচিত।
+
+### ১০. Change Control ও Requalification
+
+কিছু পরিবর্তন qualified status-এ প্রভাব ফেলতে পারে। যেমন relocation, major repair, critical component replacement, software/firmware upgrade, operating range change, নতুন product বা load configuration, utility modification অথবা intended use পরিবর্তন।
+
+পরিবর্তন বাস্তবায়নের আগে মূল্যায়ন করুন:
+
+- কোন requirement বা function প্রভাবিত হচ্ছে?
+- Product quality, data integrity বা safety-তে প্রভাব পড়তে পারে কি?
+- কোন qualification test বা validation activity পুনরায় করতে হবে?
+- Supplier input বা regulatory assessment দরকার কি?
+- কোন documentation, training ও SOP update দরকার?
+- পুনরায় service-এ ফেরানোর আগে কী evidence লাগবে?
+
+প্রতিটি change-এর জন্য সম্পূর্ণ requalification দরকার হয় না। Documented impact ও risk assessment অনুযায়ী scope নির্ধারণ করতে হবে এবং যুক্তিসংগত হলে targeted test করতে হবে।
+
+### ১১. ব্যবহারিক উদাহরণ: Pharmaceutical Storage Cabinet
+
+পরিস্থিতি: একটি temperature-controlled cabinet অনুমোদিত temperature range-এর মধ্যে material সংরক্ষণের জন্য ব্যবহৃত হবে।
+
+- DQ: Capacity, temperature range, load configuration, alarm, monitoring, access, recovery expectation এবং intended material নির্ধারণ।
+- IQ: Cabinet identity, location, power supply, sensor, monitoring device, calibration status, manual ও installation যাচাই।
+- OQ: Control, alarm, setpoint, door-open response এবং নির্ধারিত operating limit পরীক্ষা।
+- PQ: Representative load ও routine-use condition-এ temperature mapping বা performance assessment, justified protocol ও acceptance criteria অনুযায়ী।
+- Ongoing control: Temperature record ও alarm review, calibration বজায় রাখা, excursion quality system অনুযায়ী manage করা এবং change বাস্তবায়নের আগে মূল্যায়ন।
+
+সুনির্দিষ্ট study design ও acceptance criteria material, equipment, applicable requirement এবং documented risk assessment-এর ওপর নির্ভর করে। সব product বা storage unit-এর জন্য একই temperature limit বা mapping protocol ধরে নেওয়া যাবে না।
+
+### ১২. Qualification-এর সাধারণ ভুল
+
+- User requirement নির্ধারণের আগে equipment কেনা।
+- Assessment ছাড়া supplier-এর factory test বা certificate-কে site qualification-এর বিকল্প ধরা।
+- Calibration-কে qualification মনে করা।
+- Intended use-এর সঙ্গে সম্পর্কহীন generic protocol ব্যবহার।
+- Test-এর পরে acceptance criteria নির্ধারণ।
+- Alarm, interlock বা operating limit পরীক্ষা না করা।
+- Software, data integrity ও audit-trail implication উপেক্ষা করা।
+- Investigation বা traceability ছাড়া failed test repeat করা।
+- Critical deviation অমীমাংসিত রেখে report close করা।
+- Change, repair বা relocation-এর প্রভাব মূল্যায়ন না করা।
+- Qualification-কে lifecycle activity না ভেবে একবারের কাজ মনে করা।
+
+### ১৩. ব্যবহারিক Qualification Checklist
+
+Equipment ও approved quality system অনুযায়ী checklist পরিবর্তন করে ব্যবহার করুন:
+
+- Intended use ও system boundary নির্ধারিত?
+- Equipment impact ও risk classification নথিভুক্ত?
+- URS অনুমোদিত এবং testable?
+- Supplier ও design documentation review করা হয়েছে?
+- প্রযোজ্য ক্ষেত্রে DQ সম্পন্ন?
+- Installation ও utility যাচাই?
+- Instrument ও sensor শনাক্ত এবং calibration status পরীক্ষা?
+- OQ-তে range, alarm, interlock ও function challenge করা হয়েছে?
+- PQ condition routine use-এর representative?
+- Test-এর আগে acceptance criteria অনুমোদিত?
+- Deviation তদন্ত ও সমাধান বা justified?
+- Requirements-to-test traceability সম্পূর্ণ?
+- Procedure, maintenance ও training প্রস্তুত?
+- Final report review ও approve করা হয়েছে?
+- Change control ও periodic review ব্যবস্থা প্রতিষ্ঠিত?
+
+### ১৪. বাংলাদেশের প্রেক্ষাপট
+
+বাংলাদেশের pharmaceutical organisation-কে equipment qualification-এর প্রত্যাশা নির্ধারণ করতে হবে প্রযোজ্য DGDA requirement, বর্তমান জাতীয় বিধি, licence condition এবং অনুমোদিত quality system অনুযায়ী। EU GMP Annex 15, PIC/S GMP guidance ও WHO guidance-এর মতো আন্তর্জাতিক reference technical practice উন্নত করতে সহায়ক হতে পারে; তবে বাংলাদেশে এগুলোর আইনগত অবস্থান ও প্রযোজ্যতা যাচাই করতে হবে। স্পষ্ট legal basis ছাড়া বিদেশি requirement-কে বাংলাদেশের আইন হিসেবে উপস্থাপন করবেন না।
+
+### মূল কথা
+
+- Qualification intended use-এর উপযোগিতার নথিভুক্ত প্রমাণ দেয়।
+- DQ, IQ, OQ ও PQ lifecycle-এর ভিন্ন প্রশ্নের উত্তর দেয়।
+- Calibration এবং equipment qualification এক নয়।
+- URS ও risk assessment protocol এবং acceptance criteria নির্ধারণে সহায়তা করে।
+- Failed test ও deviation নথিভুক্ত ও তদন্ত করতে হবে।
+- Maintenance, calibration, monitoring ও change control-এর মাধ্যমে qualified status বজায় রাখতে হয়।
+- প্রযোজ্য requirement মেনে requalification-এর scope risk-based হওয়া উচিত।
+
+### তথ্যসূত্র
+
+১. European Commission. EudraLex Volume 4, EU Guidelines for Good Manufacturing Practice, Annex 15: Qualification and Validation (2015). https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en ২. PIC/S. PE 009: Guide to Good Manufacturing Practice for Medicinal Products, Annex 15: Qualification and Validation. https://picscheme.org/en/publications ৩. ICH. Q9(R1): Quality Risk Management (2023). https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2023_0126.pdf ৪. WHO. WHO good manufacturing practices: main principles for pharmaceutical products, WHO Technical Report Series No. 986, Annex 2 (2014). https://www.who.int/publications/m/item/trs986-annex2
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, regulatory advice, প্রতিষ্ঠানের অনুমোদিত SOP অথবা অনুমোদিত Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, DGDA-এর বর্তমান নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা যোগ্য পেশাজীবীর পরামর্শের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন →
+
+---
+
+### Pharmaceutical Equipment Qualification: DQ, IQ, OQ and PQ Explained
+URL: https://sayedulabrar.site/blog/pharmaceutical-equipment-qualification-dq-iq-oq-pq/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: Understand design, installation, operational and performance qualification, URS, risk-based testing and maintaining qualified equipment status.
+
+By Sayedul Abrar · 17 December 2026
+The simple answer: Understand design, installation, operational and performance qualification, URS, risk-based testing and maintaining qualified equipment status.
+
+### Introduction
+
+Pharmaceutical manufacturing and testing depend on equipment that is suitable for its intended use and performs consistently within defined limits. A tablet press, autoclave, HVAC system, purified-water system, filling line, refrigerator, analytical instrument or weighing balance can affect product quality or the reliability of test results.
+
+Equipment qualification is documented evidence that equipment and its associated systems are appropriately designed, installed and operate as intended. It is part of the wider validation and quality-risk-management lifecycle. Qualification is not simply a one-time certificate or a successful test on installation day. It includes planning, defined acceptance criteria, execution, deviation handling, approval, maintenance of qualified status and reassessment after relevant changes.
+
+The familiar stages are Design Qualification (DQ), Installation Qualification (IQ), Operational Qualification (OQ) and Performance Qualification (PQ). The precise approach should be risk-based and appropriate to the equipment, intended use, complexity and applicable regulatory requirements.
+
+### 1. What does equipment qualification establish?
+
+A qualification programme should provide documented confidence that:
+
+- The equipment is suitable for its intended process or analytical use.
+- Critical design and user requirements have been considered.
+- Installation matches approved specifications and supplier recommendations, where relevant.
+- Utilities, instruments, controls and safety features are appropriate.
+- Operating ranges and alarms work as intended.
+- The equipment can perform consistently under defined conditions.
+- Relevant procedures, training, maintenance and calibration arrangements are in place.
+- Risks and deviations have been assessed and resolved or justified before release for routine use.
+
+Qualification does not, by itself, prove that every product or process made using the equipment is validated. Process validation, cleaning validation, analytical method validation and computerised-system assurance may be separate or linked activities depending on the application.
+
+### 2. DQ, IQ, OQ and PQ: the four familiar stages
+
+#### Design Qualification (DQ)
+
+DQ documents that the proposed design is suitable for the intended purpose and meets defined user and regulatory requirements.
+
+Typical activities:
+
+- Define the User Requirements Specification (URS).
+- Identify product, process, capacity, environmental and operational needs.
+- Assess product-contact materials and cleanability where relevant.
+- Review utilities, instrumentation, automation, alarms and safety features.
+- Consider installation location, access, maintenance and calibration needs.
+- Perform a documented design-risk assessment.
+- Review supplier drawings, specifications and design documents.
+- Approve the design before procurement or fabrication progresses beyond the agreed control point.
+
+DQ is not simply signing a vendor brochure. The review should show how requirements are addressed and identify any gaps or justified exceptions.
+
+#### Installation Qualification (IQ)
+
+IQ documents and verifies that equipment and supporting systems are installed according to approved drawings, specifications and requirements.
+
+Typical checks may include:
+
+- Equipment identity, model, serial number and location.
+- Approved drawings, manuals and technical documentation.
+- Correct installation, orientation, connections and components.
+- Utility connections and required services.
+- Materials of construction and product-contact components, where relevant.
+- Instrument and sensor identification and calibration status.
+- Software/firmware identification and configuration baseline, where relevant.
+- Safety devices, labels and required environmental conditions.
+- Availability of operating, cleaning and maintenance procedures.
+- Outstanding installation issues and their resolution.
+
+IQ records should identify what was checked, the acceptance criteria, actual results, evidence and reviewer approval.
+
+#### Operational Qualification (OQ)
+
+OQ provides documented evidence that the equipment operates as intended throughout specified operating ranges, including relevant controls, alarms and challenging conditions.
+
+Typical activities may include:
+
+- Test operating functions and control sequences.
+- Verify setpoints, operating ranges and parameter limits.
+- Challenge alarms, interlocks and safety functions.
+- Test control-panel functions and user access where relevant.
+- Verify temperature, pressure, speed, flow, time or other critical parameters.
+- Assess empty-chamber or no-load conditions where scientifically appropriate.
+- Confirm that instruments and data outputs function as intended.
+- Document test failures, deviations, corrections and retesting.
+
+OQ acceptance criteria should be approved before execution. Testing should challenge relevant operating limits rather than only demonstrate that the equipment can be switched on.
+
+#### Performance Qualification (PQ)
+
+PQ demonstrates that the equipment performs effectively and reproducibly under the conditions of its intended routine use. It may involve actual materials, representative loads, operating personnel, product-contact conditions or process simulations, as justified.
+
+Typical activities may include:
+
+- Define representative or worst-case loads and operating conditions.
+- Confirm equipment performance over justified runs or cycles.
+- Monitor relevant critical parameters and outputs.
+- Evaluate reproducibility and variability.
+- Verify the equipment works with associated systems and routine procedures.
+- Document acceptance criteria, results, deviations and conclusions.
+
+PQ design is equipment-specific. For some equipment, PQ may be integrated with process validation or routine monitoring. For other systems, separate qualification studies may be appropriate. The rationale should be documented.
+
+### 3. Calibration, qualification, validation and maintenance are not the same
+
+These activities are related but serve different purposes.
+
+- Calibration establishes the relationship between an instrument's indication and a measurement standard, including error or uncertainty where applicable. It does not establish that the complete equipment system is suitable for its intended use.
+- Qualification provides documented evidence that equipment or a facility/system is appropriately designed, installed and operates or performs as intended.
+- Validation provides documented evidence that a process, method, procedure or system consistently achieves its intended outcome.
+- Preventive maintenance keeps equipment in an appropriate operating condition through planned inspection, servicing and replacement of components.
+
+For example, calibrating a temperature sensor does not prove that a storage cabinet maintains a uniform temperature throughout its usable space. Qualification may require mapping and performance evidence, while the sensor calibration supports the reliability of the measurements.
+
+### 4. Risk-based qualification: not every asset needs the same protocol
+
+The extent of qualification should be proportionate to the risk and intended use. Consider:
+
+- Direct or indirect impact on product quality or patient safety.
+- Whether the equipment measures, controls or records a critical process parameter.
+- Complexity, automation and software involvement.
+- Product-contact surfaces and contamination risks.
+- Operating range, load patterns and environmental conditions.
+- Detectability of failure and ability to identify affected batches.
+- Supplier knowledge, design maturity and service history.
+- Previous deviations, repairs and performance trends.
+
+A simple non-product-contact utility may require a different approach from a steriliser, aseptic filling line or critical laboratory instrument. A documented rationale should explain equipment classification, qualification scope and any justified exclusions. Risk assessment should not be used to bypass applicable mandatory requirements.
+
+### 5. User Requirements Specification (URS)
+
+The URS translates the process need into testable requirements. A useful URS can cover:
+
+- Intended use and process description.
+- Capacity, throughput and operating range.
+- Critical quality and process requirements.
+- Materials of construction and cleanability.
+- Product-contact requirements, if applicable.
+- Utility and environmental needs.
+- Instrumentation, control, alarm and interlock functions.
+- Data capture, access and audit-trail requirements for relevant computerised functions.
+- Safety, ergonomics, maintenance and calibration access.
+- Applicable standards and regulatory requirements.
+- Required documentation, training and supplier support.
+
+Requirements should be clear, measurable where possible and traceable through design review and qualification testing.
+
+### 6. Protocols, acceptance criteria and traceability
+
+Qualification should be planned before execution. A protocol normally identifies:
+
+- Purpose, scope and equipment/system boundary.
+- Roles and responsibilities.
+- Reference documents and approved requirements.
+- Prerequisites and readiness checks.
+- Test methods and step-by-step instructions.
+- Pre-approved acceptance criteria.
+- Data-recording forms and evidence requirements.
+- Deviation and change-handling process.
+- Review, approval and final-report requirements.
+
+A requirements-to-test traceability matrix can link each critical URS requirement to design evidence, IQ/OQ/PQ tests and final status. Acceptance criteria must not be invented after seeing the results. Any justified exception should be documented and approved through the quality system.
+
+### 7. Deviations, failures and retesting
+
+When a test fails or an unexpected result occurs:
+
+- Record the event promptly and preserve original data.
+- Assess immediate safety and product/process impact.
+- Investigate the cause using evidence.
+- Determine whether the failure is due to equipment, installation, test method, operator, utility, software or another factor.
+- Define correction and CAPA where needed.
+- Assess whether other tests or systems are affected.
+- Approve a scientifically justified retest or repeat only under the procedure.
+- Document the final impact and release decision.
+
+Do not repeat a test simply until it passes, discard failed data or change acceptance criteria retrospectively. A failed qualification test is useful evidence and must remain traceable.
+
+### 8. Documentation and final qualification report
+
+The final report should summarise the scope and execution, identify the equipment and protocol version, list tests performed and results, describe deviations and their disposition, confirm traceability to requirements, identify unresolved actions or justified exceptions, and state whether the system is acceptable for its defined intended use.
+
+The report should be reviewed and approved by the responsible functions, including Quality as required by the site's quality system. Equipment should not be released for routine GxP use until required qualification activities and approvals are complete, unless a formally justified and authorised arrangement is permitted by applicable requirements and procedures.
+
+### 9. Maintaining qualified status
+
+Qualification is not finished when the final report is signed. The qualified state must be maintained throughout the equipment lifecycle.
+
+Ongoing controls may include:
+
+- Preventive maintenance and calibration.
+- Periodic review of performance, alarms and deviations.
+- Routine monitoring and trend analysis.
+- Controlled access and software/configuration management.
+- Spare-parts and supplier-service controls.
+- Training and competency.
+- Cleaning and sanitisation, where relevant.
+- Backup, data review and archival for computerised equipment.
+- Requalification or targeted verification after significant changes or failures.
+
+A periodic review should consider whether the equipment remains fit for intended use and whether its original qualification assumptions remain valid.
+
+### 10. Change control and requalification
+
+Changes can affect qualified status. Examples include relocation, major repair, replacement of a critical component, software or firmware upgrade, change to operating range, new product or load configuration, utility modification or a change in intended use.
+
+Before implementation, assess:
+
+- What requirement or function is affected?
+- Could product quality, data integrity or safety be affected?
+- Which qualification tests or validation activities need repeating?
+- Is supplier input or regulatory assessment required?
+- What documentation, training and SOP updates are needed?
+- What evidence is required before return to service?
+
+Not every change requires complete requalification. The scope should be based on documented impact and risk assessment, with targeted testing where justified.
+
+### 11. Practical example: pharmaceutical storage cabinet
+
+Scenario: A temperature-controlled cabinet is intended to store materials within an approved temperature range.
+
+- DQ: Define capacity, temperature range, load configuration, alarm requirements, monitoring, access, recovery expectations and intended materials.
+- IQ: Verify cabinet identity, location, power supply, sensors, monitoring devices, calibration status, manuals and installation.
+- OQ: Test controls, alarms, setpoints, door-open response and relevant operating limits under defined conditions.
+- PQ: Conduct temperature mapping or performance assessment with representative loading and routine-use conditions, using a justified protocol and acceptance criteria.
+- Ongoing control: Review temperature records and alarms, maintain calibration, manage excursions through the quality system and assess changes before implementation.
+
+The exact study design and acceptance criteria depend on the material, equipment, applicable requirements and documented risk assessment. A universal temperature limit or mapping protocol should not be assumed for every product or storage unit.
+
+### 12. Common qualification mistakes
+
+- Buying equipment before defining user requirements.
+- Treating a supplier's factory test or certificate as complete site qualification without assessment.
+- Confusing calibration with qualification.
+- Using generic protocols that do not reflect intended use.
+- Defining acceptance criteria after testing.
+- Failing to test alarms, interlocks or relevant operating limits.
+- Ignoring software, data integrity and audit-trail implications.
+- Repeating failed tests without investigation or traceability.
+- Closing reports with unresolved critical deviations.
+- Failing to assess changes, repairs or relocation.
+- Treating qualification as a one-time event rather than a lifecycle activity.
+
+### 13. Practical qualification checklist
+
+Adapt this checklist to the equipment and approved quality system:
+
+- Intended use and system boundaries defined?
+- Equipment impact and risk classification documented?
+- URS approved and testable?
+- Supplier and design documentation reviewed?
+- DQ completed where applicable?
+- Installation and utilities verified?
+- Instruments and sensors identified and calibration status checked?
+- OQ ranges, alarms, interlocks and functions challenged?
+- PQ conditions representative of routine use?
+- Acceptance criteria approved before execution?
+- Deviations investigated and resolved or justified?
+- Requirements-to-test traceability complete?
+- Procedures, maintenance and training ready?
+- Final report reviewed and approved?
+- Change control and periodic review arrangements established?
+
+### 14. Bangladesh context
+
+Pharmaceutical organisations in Bangladesh should determine equipment qualification expectations from applicable DGDA requirements, current national rules, licence conditions and their approved quality system. International references such as EU GMP Annex 15, PIC/S GMP guidance and WHO guidance can inform technical practice, but their legal status and applicability in Bangladesh should be checked. Do not describe a foreign requirement as Bangladesh law without a clear legal basis.
+
+### Key takeaways
+
+- Qualification demonstrates documented fitness for intended use.
+- DQ, IQ, OQ and PQ answer different questions across the lifecycle.
+- Calibration is not the same as equipment qualification.
+- The URS and risk assessment should drive the protocol and acceptance criteria.
+- Failed tests and deviations must remain documented and investigated.
+- Qualified status must be maintained through maintenance, calibration, monitoring and change control.
+- Requalification should be targeted and risk-based, while meeting applicable requirements.
+
+### References
+
+- European Commission. EudraLex Volume 4, EU Guidelines for Good Manufacturing Practice, Annex 15: Qualification and Validation (2015). https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en
+- PIC/S. PE 009: Guide to Good Manufacturing Practice for Medicinal Products, Annex 15: Qualification and Validation. https://picscheme.org/en/publications
+- ICH. Q9(R1): Quality Risk Management (2023). https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2023_0126.pdf
+- WHO. WHO good manufacturing practices: main principles for pharmaceutical products, WHO Technical Report Series No. 986, Annex 2 (2014). https://www.who.int/publications/m/item/trs986-annex2
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, regulatory advice, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general education. It does not replace applicable law, current DGDA directions, a site's approved procedures or advice from a qualified professional.
+
+
+---
+
+### ফার্মাসিউটিক্যাল ডেভিয়েশন, মূল কারণ বিশ্লেষণ ও CAPA: GMP-এর ব্যবহারিক গাইড
+URL: https://sayedulabrar.site/blog/pharmaceutical-deviation-root-cause-analysis-capa-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: ফার্মাসিউটিক্যাল deviation কীভাবে নথিভুক্ত, ঝুঁকি মূল্যায়ন ও তদন্ত করা হয় এবং root cause analysis ও CAPA কীভাবে পুনরাবৃত্তি প্রতিরোধ করে জানুন।
+
+লেখক: Sayedul Abrar · ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: ফার্মাসিউটিক্যাল deviation কীভাবে নথিভুক্ত, ঝুঁকি মূল্যায়ন ও তদন্ত করা হয় এবং root cause analysis ও CAPA কীভাবে পুনরাবৃত্তি প্রতিরোধ করে জানুন।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল কার্যক্রমে অনুমোদিত নির্দেশনা, প্রতিষ্ঠিত পদ্ধতি, নির্ধারিত specification, process parameter অথবা প্রত্যাশিত অবস্থার বাইরে কোনো ঘটনা ঘটলে তাকে সাধারণভাবে deviation বলা হয়। Dispensing, manufacturing, packaging, laboratory testing, storage, utility কিংবা distribution—বিভিন্ন পর্যায়ে deviation ঘটতে পারে।
+
+Deviation report কেবল একটি ফর্ম পূরণ বা বন্ধ করার বিষয় নয়। এটি pharmaceutical quality system-এর গুরুত্বপূর্ণ অংশ। এর মাধ্যমে কী ঘটেছে, পণ্যের গুণমানে প্রভাব পড়েছে কি না, তাৎক্ষণিকভাবে কী নিয়ন্ত্রণ দরকার এবং একই ঘটনা পুনরায় ঠেকাতে কী ব্যবস্থা নেওয়া উচিত—এসব নির্ধারণ করা হয়। ICH Q10 অনুযায়ী deviation, nonconformance, complaint, recall, audit, inspection finding এবং quality trend থেকে CAPA কার্যক্রম শুরু হতে পারে। তদন্তের গভীরতা ও নথিপত্রের মাত্রা ঝুঁকির সঙ্গে সামঞ্জস্যপূর্ণ হওয়া উচিত।
+
+### ১. Deviation, Nonconformance ও Change-এর পার্থক্য
+
+Deviation হলো অনুমোদিত বা প্রত্যাশিত অবস্থার বাইরে অনিয়োজিত বিচ্যুতি। Nonconformance হলো নির্দিষ্ট কোনো requirement পূরণ না হওয়া; এটি deviation, test, audit বা inspection-এর মাধ্যমে শনাক্ত হতে পারে। অন্যদিকে planned change হলো এমন পরিবর্তন, যা বাস্তবায়নের আগে change control-এর মাধ্যমে মূল্যায়ন ও অনুমোদন করা হয়।
+
+কোনো পরিবর্তন ঘটার পর সেটিকে retroactively approved change হিসেবে দেখানো উচিত নয়। প্রতিষ্ঠানের অনুমোদিত SOP এবং প্রযোজ্য নিয়ন্ত্রক শর্ত অনুযায়ী পরিভাষা ও classification নির্ধারণ করতে হবে।
+
+### ২. ফার্মাসিউটিক্যাল কার্যক্রমে Deviation-এর উদাহরণ
+
+- Production: অনুমোদিত process parameter নির্ধারিত সীমার বাইরে চলে যাওয়া।
+- Packaging: অপ্রত্যাশিত mix-up, reconciliation discrepancy অথবা line-clearance সমস্যা।
+- QC laboratory: যন্ত্র, পরিবেশ বা পরীক্ষাপদ্ধতির কোনো ঘটনা পরীক্ষার ফলকে প্রভাবিত করতে পারে।
+- Warehouse: temperature excursion বা অনুমোদিত storage condition-এর বাইরে চলে যাওয়া।
+- Documentation: প্রয়োজনীয় contemporaneous record অসম্পূর্ণ থাকা বা ভুলভাবে entry সংশোধন করা।
+- Utility: water, HVAC বা compressed-air system-এর alarm থেকে নিয়ন্ত্রণ হারানোর আশঙ্কা তৈরি হওয়া।
+
+এসব উদাহরণ থেকেই batch-এর চূড়ান্ত সিদ্ধান্ত নেওয়া যায় না। প্রকৃত তথ্য, process knowledge এবং অনুমোদিত procedure অনুযায়ী প্রতিটি ঘটনা মূল্যায়ন করতে হয়।
+
+### ৩. Deviation শনাক্ত হলে প্রথম করণীয়
+
+প্রথম লক্ষ্য হওয়া উচিত মানুষ, পণ্য এবং প্রমাণ সুরক্ষিত রাখা—কাউকে দোষারোপ করা নয়।
+
+১. পরিস্থিতি নিরাপদ করুন। অনুমোদিত পদ্ধতি অনুযায়ী প্রয়োজন হলে সংশ্লিষ্ট কার্যক্রম বন্ধ বা isolate করুন। ২. সম্ভাব্য প্রভাবিত উপকরণ নিয়ন্ত্রণ করুন। অনুমোদিত ব্যক্তির মূল্যায়ন না হওয়া পর্যন্ত প্রয়োজন অনুযায়ী segregation বা quarantine করুন। ৩. সংশ্লিষ্ট বিভাগকে দ্রুত জানান। প্রতিষ্ঠানের SOP অনুযায়ী Quality Unit এবং সংশ্লিষ্ট operational owner-কে অবহিত করুন। ৪. প্রমাণ সংরক্ষণ করুন। সংশ্লিষ্ট record, electronic audit trail, sample, equipment data এবং process information অক্ষত রাখুন। ৫. সময়মতো বাস্তব তথ্য লিখুন। কী দেখা গেছে, কোথায় ও কখন ঘটেছে, কে শনাক্ত করেছেন, কোন process বা batch জড়িত এবং তাৎক্ষণিক কী ব্যবস্থা নেওয়া হয়েছে—তা লিখুন। ৬. অনুমানকে সত্য হিসেবে লিখবেন না। পর্যবেক্ষণ ও সম্ভাব্য কারণ আলাদা রাখুন। রেকর্ড backdate, alter বা reconstruct করে ঘটনাকে অন্যভাবে দেখানো যাবে না।
+
+নোটিফিকেশন, containment ও escalation-এর সুনির্দিষ্ট ধাপ প্রতিষ্ঠানের অনুমোদিত SOP-তে থাকতে হবে।
+
+### ৪. Classification ও Risk Assessment
+
+অনেক প্রতিষ্ঠান minor, major ও critical-এর মতো শ্রেণি ব্যবহার করে। তবে সংজ্ঞা ও সীমা প্রতিষ্ঠান এবং SOP অনুযায়ী ভিন্ন হতে পারে। শুধু একটি label দিয়ে প্রকৃত ঝুঁকি বোঝা যায় না। মূল্যায়নে প্রাসঙ্গিকভাবে বিবেচনা করতে হবে:
+
+- পণ্যের identity, strength, quality, purity বা safety-তে সম্ভাব্য প্রভাব।
+- Batch বা product ইতিমধ্যে release বা distribute হয়েছে কি না।
+- একটি process, একাধিক batch, product, equipment train, site বা supplier জড়িত কি না।
+- সমস্যাটি শনাক্ত হওয়ার সম্ভাবনা এবং অশনাক্ত থেকে যাওয়ার ঝুঁকি।
+- ঘটনার স্থায়িত্ব, পুনরাবৃত্তি এবং পূর্বের অনুরূপ ঘটনা।
+- Data integrity এবং প্রমাণের নির্ভরযোগ্যতা।
+- রোগী বা ব্যবহারকারীর সম্ভাব্য ঝুঁকি।
+
+ঝুঁকি অনুযায়ী তদন্তের পরিধি, আনুষ্ঠানিকতা ও documentation নির্ধারণ করা উচিত। প্রয়োজনে Production, Engineering, QC, QA, Supply Chain, Regulatory Affairs এবং অন্যান্য বিশেষজ্ঞকে যুক্ত করতে হবে। Batch disposition বা বাজার-সংক্রান্ত সিদ্ধান্ত অনুমোদিত বিভাগকে প্রযোজ্য স্থানীয় নিয়ম অনুসারে নিতে হবে।
+
+### ৫. Root Cause Analysis: শুধু লক্ষণ নয়, কারণ খুঁজুন
+
+Root Cause Analysis (RCA) হলো প্রমাণভিত্তিক পদ্ধতিতে ঘটনার অন্তর্নিহিত কারণ বা কারণগুলো শনাক্ত করার প্রক্রিয়া। “Operator error” বলা অনেক সময় শুধু তাৎক্ষণিক ঘটনাটি বোঝায়; কিন্তু কেন সিস্টেমে এমন ভুল হওয়ার সুযোগ ছিল, তা ব্যাখ্যা করে না।
+
+#### 5 Whys
+
+প্রমাণের ভিত্তিতে ধারাবাহিকভাবে “কেন?” প্রশ্ন করা হয়। এটি চিন্তাকে কাঠামোবদ্ধ করার উপায়; ঠিক পাঁচবার প্রশ্ন করতেই হবে এমন নয়। একাধিক contributing factor থাকলে জোর করে একটি কারণ নির্ধারণ করা উচিত নয়।
+
+#### Fishbone বা Ishikawa Diagram
+
+সম্ভাব্য কারণগুলোকে People, Methods, Machines, Materials, Measurement এবং Environment-এর মতো বিভাগে সাজানো হয়। এটি সম্ভাব্য কারণ সংগঠিত করতে সাহায্য করে, কিন্তু নিজে কোনো কারণ প্রমাণ করে না।
+
+#### Process Mapping ও Timeline
+
+ঘটনার ধারাবাহিকতা, hand-off, alarm, intervention এবং decision-এর সময়ক্রম তৈরি করা হয়। বাস্তব record-এর সঙ্গে অনুমোদিত process তুলনা করে কোথায় নিয়ন্ত্রণ হারিয়েছে তা খোঁজা হয়।
+
+#### Data ও Evidence Review
+
+প্রাসঙ্গিক batch record, equipment log, calibration ও maintenance history, training record, environmental data, audit trail, sample, supplier information এবং আগের deviation পর্যালোচনা করা যেতে পারে। কোন প্রমাণ দরকার তা ঘটনার প্রকৃতির ওপর নির্ভর করে।
+
+বিশ্বাসযোগ্য root-cause conclusion-এ কোন প্রমাণ দেখা হয়েছে, বিকল্প ব্যাখ্যা কীভাবে মূল্যায়ন করা হয়েছে, কারণের সঙ্গে ঘটনার সম্পর্ক কী এবং কোথায় অনিশ্চয়তা রয়ে গেছে—তা স্পষ্ট থাকতে হবে। কারণ নিশ্চিত করা না গেলে অনুমানকে সত্য না দেখিয়ে তদন্তকে inconclusive হিসেবে নথিভুক্ত করুন।
+
+### ৬. Correction, Corrective Action ও Preventive Action
+
+এই তিনটি ধারণা আলাদা:
+
+- Correction বা তাৎক্ষণিক নিয়ন্ত্রণ: শনাক্ত সমস্যাটি এখনই সামাল দেয়—যেমন প্রভাবিত উপকরণ আলাদা রাখা বা অনুমোদিত পদ্ধতিতে নিশ্চিত documentation error সংশোধন করা।
+- Corrective Action: বিদ্যমান সমস্যার প্রতিষ্ঠিত কারণ দূর করে পুনরাবৃত্তির সম্ভাবনা কমায়।
+- Preventive Action: ঝুঁকি বা trend signal-এর ভিত্তিতে সম্ভাব্য সমস্যা ঘটার আগেই ব্যবস্থা নেয়।
+
+শুধু correction করলে systemic cause থেকে যেতে পারে। আবার প্রতিটি বিচ্ছিন্ন ঘটনার জন্য বড় CAPA দরকার হয় না; সিদ্ধান্তের কারণ ও risk-based rationale নথিভুক্ত করতে হবে।
+
+### ৭. কার্যকর CAPA Plan তৈরি
+
+একটি ব্যবহারযোগ্য CAPA record-এ থাকা উচিত:
+
+১. নিশ্চিত সমস্যা এবং সংশ্লিষ্ট investigation reference। ২. Root cause এবং তার পক্ষে প্রমাণ। ৩. Risk ও scope assessment—অন্য batch বা product প্রভাবিত হতে পারে কি না। ৪. প্রতিটি action, দায়িত্বপ্রাপ্ত ব্যক্তি, deadline এবং প্রয়োজনীয় resource। ৫. প্রয়োজনীয় document, training, equipment, process বা system change। ৬. Action থেকে validation, qualification বা regulatory assessment দরকার কি না। ৭. Approval এবং implementation evidence। ৮. Effectiveness check-এর পদ্ধতি, review period এবং গ্রহণযোগ্যতার মানদণ্ড।
+
+Action নির্দিষ্ট ও যাচাইযোগ্য হতে হবে। “Operator-কে retrain করা” তখনই উপযুক্ত হতে পারে, যখন প্রমাণিত competency gap ঘটনার কারণের অংশ। কিন্তু দুর্বল process design, অস্পষ্ট instruction, অনুপযুক্ত equipment বা অতিরিক্ত workload থাকলে শুধু training যথেষ্ট নয়।
+
+### ৮. Effectiveness Verification ও Closure
+
+Action বাস্তবায়ন করা আর সেটি কার্যকর প্রমাণ করা এক বিষয় নয়। Effectiveness check-এর উদ্দেশ্য হলো নির্ধারিত সময়ে দেখা—গৃহীত ব্যবস্থা মূল কারণ সমাধান করেছে কি না এবং সমস্যাটি আবার ঘটেছে কি না।
+
+ঝুঁকি ও ঘটনার ধরন অনুযায়ী পরবর্তী batch বা record পর্যালোচনা, recurrence trend, process-performance data, audit finding, competency assessment অথবা সংশোধিত process পর্যবেক্ষণের প্রমাণ ব্যবহার করা যেতে পারে। সময়সীমা, পরিধি ও প্রমাণ ছাড়া “পুনরাবৃত্তি হয়নি” লেখা দুর্বল effectiveness check।
+
+Action কার্যকর না হলে investigation পুনরায় পর্যালোচনা করতে হবে, root cause পুনর্বিবেচনা করতে হবে এবং CAPA সংশোধন করতে হবে। অনুমোদিত ব্যক্তিরা প্রয়োজনীয় action ও effectiveness criteria পূরণ হয়েছে নিশ্চিত করার পর closure অনুমোদন করবেন।
+
+### ৯. Deviation Trending ও Management Oversight
+
+একটি deviation record একক ঘটনা বোঝায়; অনেকগুলো record একসঙ্গে বৃহত্তর সমস্যা দেখাতে পারে। Periodic review-এর মাধ্যমে equipment failure, documentation error, process drift, supplier issue, overdue investigation বা বারবার ব্যর্থ CAPA শনাক্ত করা যায়।
+
+প্রাসঙ্গিক indicator হতে পারে process অনুযায়ী deviation frequency, recurrence rate, investigation ageing, overdue status, repeat root cause, CAPA effectiveness এবং containment-এর সময়। তবে সংখ্যা প্রসঙ্গসহ বিশ্লেষণ করতে হবে। Report-এর সংখ্যা বাড়া কখনো উন্নত reporting culture-এর লক্ষণও হতে পারে।
+
+### ১০. তদন্তে সাধারণ ভুল
+
+- Process ও system না দেখে শুধু ব্যক্তিকে দোষ দেওয়া।
+- প্রমাণ সংগ্রহের আগে conclusion লিখে ফেলা।
+- Correction-কে সম্পূর্ণ CAPA মনে করা।
+- অন্য batch, product বা site-এর সম্ভাব্য প্রভাব না দেখা।
+- Record backdate বা reconstruct করা।
+- “সতর্ক থাকুন” বা “SOP মেনে চলুন”-এর মতো অস্পষ্ট action দেওয়া।
+- Implementation-এর পর effectiveness evidence ছাড়াই CAPA বন্ধ করা।
+- ঝুঁকি নির্বিশেষে সব deviation-এ একই মাত্রার তদন্ত করা।
+
+### ১১. ব্যবহারিক উদাহরণ
+
+পরিস্থিতি: Packaging line-এ reconciliation-এর হিসাব প্রত্যাশিত সংখ্যার সঙ্গে মিলছে না।
+
+তাৎক্ষণিক ব্যবস্থা: অনুমোদিত পদ্ধতি অনুযায়ী line থামিয়ে নিরাপদ করুন; সংশ্লিষ্ট material ও product আলাদা রাখুন; QA এবং packaging supervisor-কে জানান; reconciliation sheet, line record ও প্রাসঙ্গিক electronic data সংরক্ষণ করুন।
+
+তদন্ত: Line-clearance record, issued ও returned material quantity, reject, sample, equipment setting, operator interview এবং প্রাসঙ্গিক access বা audit-trail record পর্যালোচনা করুন। এটি counting error, documentation failure, component loss নাকি সম্ভাব্য mix-up—তা প্রমাণের ভিত্তিতে নির্ধারণ করুন। অন্য batch বা product প্রভাবিত হওয়ার প্রমাণ থাকলে তদন্তের পরিধি বাড়ান।
+
+RCA ও CAPA: যদি প্রমাণে অস্পষ্ট reconciliation step এবং অনুপযুক্ত counting control-কে কারণ হিসেবে পাওয়া যায়, তাহলে procedure সংশোধন, counting method উন্নত করা, equipment suitability মূল্যায়ন এবং staff competency যাচাই করার মতো action বিবেচনা করা যেতে পারে। চূড়ান্ত CAPA অবশ্যই প্রকৃত প্রমাণের ভিত্তিতে হবে।
+
+Effectiveness: যুক্তিসংগত সময়ের মধ্যে পরবর্তী reconciliation record পর্যালোচনা করে নিশ্চিত করুন যে discrepancy সঠিকভাবে শনাক্ত, তদন্ত ও সমাধান হচ্ছে।
+
+### ১২. বাংলাদেশের প্রেক্ষাপট
+
+বাংলাদেশে কার্যরত pharmaceutical organisation-কে Directorate General of Drug Administration (DGDA)-এর প্রযোজ্য আইন, বিধি, নির্দেশনা, লাইসেন্স এবং পণ্য-নির্দিষ্ট বাধ্যবাধকতা অনুসরণ করতে হবে। ICH Q10, WHO guidance বা FDA-এর মতো আন্তর্জাতিক reference quality-system উন্নয়নে সহায়ক হতে পারে; তবে এগুলোকে যাচাই ছাড়া বাংলাদেশের আইন হিসেবে উপস্থাপন করা যাবে না। Compliance decision নেওয়ার আগে প্রযোজ্য স্থানীয় regulatory position নিশ্চিত করতে হবে।
+
+### মূল কথা
+
+- Deviation দ্রুত ও বাস্তব তথ্যসহ নথিভুক্ত করুন।
+- সিদ্ধান্তের আগে ঝুঁকি নিয়ন্ত্রণ করুন এবং প্রমাণ সংরক্ষণ করুন।
+- Risk assessment অনুযায়ী তদন্তের পরিধি নির্ধারণ করুন।
+- RCA tool ব্যবহার করুন, কিন্তু প্রমাণের বিকল্প হিসেবে নয়।
+- প্রকৃত কারণের সঙ্গে সামঞ্জস্য রেখে CAPA নিন।
+- Closure-এর আগে effectiveness যাচাই করুন।
+- Trend review-এর মাধ্যমে systemic improvement খুঁজুন।
+
+### তথ্যসূত্র
+
+১. ICH. Q10: Pharmaceutical Quality System, বিশেষত section 3.2.2, CAPA System. https://database.ich.org/sites/default/files/Q10%20Guideline.pdf ২. WHO. WHO Expert Committee on Specifications for Pharmaceutical Preparations, TRS 1052, Annex 4 (2024), laboratory quality-management এবং corrective/preventive action. https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1052_annex4.pdf ৩. US FDA. Compliance Program 7356.843: Postapproval Inspections, investigation ও CAPA programme. https://www.fda.gov/media/164791/download ৪. US FDA. Q7: Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, regulatory advice, প্রতিষ্ঠানের অনুমোদিত SOP অথবা অনুমোদিত Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, DGDA-এর বর্তমান নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা যোগ্য পেশাজীবীর পরামর্শের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন →
+
+---
+
+### Pharmaceutical Deviations, Root Cause Analysis and CAPA: A Practical GMP Guide
+URL: https://sayedulabrar.site/blog/pharmaceutical-deviation-root-cause-analysis-capa/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: Learn how pharmaceutical deviations are recorded, risk-assessed and investigated, and how root cause analysis and CAPA help prevent recurrence.
+
+By Sayedul Abrar · 17 December 2026
+The simple answer: Learn how pharmaceutical deviations are recorded, risk-assessed and investigated, and how root cause analysis and CAPA help prevent recurrence.
+
+### Introduction
+
+A deviation is a departure from an approved instruction, established procedure, specification, process parameter or expected condition. In pharmaceutical operations, deviations can arise during dispensing, manufacturing, packaging, laboratory testing, storage, utilities, documentation or distribution.
+
+A deviation record is not simply a form to close. It is part of the pharmaceutical quality system: it helps an organisation understand what happened, assess whether product quality may have been affected, decide what immediate controls are needed and prevent recurrence. ICH Q10 describes a structured CAPA system covering deviations, nonconformances, complaints, recalls, audits, inspections and quality-trend signals. The depth and formality of an investigation should be proportionate to risk.
+
+### 1. Deviation, nonconformance and change: related but different
+
+A deviation is an unplanned departure from an approved or expected condition. A nonconformance is a failure to meet a specified requirement; it may be identified through a deviation, inspection, test or audit. A planned change is assessed and approved through change control before implementation. A deviation should not be retrospectively relabelled as an approved change simply because the process was intentionally altered after the event.
+
+Terminology and classification rules should follow the organisation's approved quality procedures and applicable regulatory requirements.
+
+### 2. Examples across pharmaceutical operations
+
+- Production: a documented processing parameter moves outside its approved range.
+- Packaging: an unexpected mix-up, reconciliation discrepancy or line-clearance issue is identified.
+- QC laboratory: an instrument, environmental or procedural event may have affected a test.
+- Warehouse: a temperature excursion or storage condition outside approved limits is detected.
+- Documentation: a required contemporaneous record is incomplete or an entry is corrected improperly.
+- Utilities: a water, HVAC or compressed-air system alarm indicates a possible loss of control.
+
+These examples do not automatically determine product impact or batch disposition. Each event requires a documented assessment based on the facts, process knowledge and applicable procedures.
+
+### 3. What to do when a deviation is identified
+
+The first response should protect people, product and evidence—not assign blame.
+
+- Make the situation safe. Stop or isolate the affected activity when required by the approved procedure.
+- Identify and control potentially affected material. Use appropriate status controls, segregation or quarantine pending assessment by authorised personnel.
+- Notify the responsible functions promptly. Escalate to the quality unit and relevant operational owners according to the site procedure.
+- Preserve evidence. Secure relevant records, electronic audit trails, equipment data, samples and environmental or process information.
+- Record the facts promptly. Document what was observed, where and when it occurred, who identified it, the process or batch involved and immediate actions taken.
+- Avoid unsupported assumptions. Record observations separately from hypotheses. Do not alter, backdate or reconstruct records to make them appear contemporaneous.
+
+The exact notification, containment and escalation steps must be defined by the site's approved SOPs.
+
+### 4. Classification and risk assessment
+
+Organisations commonly use categories such as minor, major and critical, but definitions and thresholds are site- and procedure-specific. A label alone does not establish the risk. The assessment should consider, as applicable:
+
+- Potential impact on identity, strength, quality, purity or safety.
+- Whether a batch or product has already been released or distributed.
+- Scope: one operation, multiple batches, products, equipment trains, sites or suppliers.
+- Detectability and whether the issue could remain undetected.
+- Duration, recurrence and previous similar events.
+- Data integrity implications and reliability of available evidence.
+- Potential patient or user impact.
+
+The investigation's depth, formality and documentation should be commensurate with the assessed risk. A cross-functional team may be needed where production, engineering, QC, QA, supply chain, regulatory affairs or other expertise is relevant. Product disposition and any market action must be decided by authorised functions under applicable local requirements—not by the investigator acting alone.
+
+### 5. Root Cause Analysis: investigate the system, not just the symptom
+
+Root Cause Analysis (RCA) is a structured process for identifying the underlying cause or causes supported by evidence. A weak conclusion such as “operator error” may describe the immediate event but does not explain why the system allowed it to happen.
+
+Useful methods include:
+
+#### The 5 Whys
+
+Ask “why?” iteratively, using evidence at each step. It is a discussion aid, not a requirement to stop at exactly five questions. Avoid forcing a single-cause explanation when several contributing factors exist.
+
+#### Fishbone (Ishikawa) diagram
+
+Organise potential causes into categories such as people, methods, machines, materials, measurement and environment. Adapt the categories to the event. The diagram generates and organises hypotheses; it does not prove them.
+
+#### Process mapping and timeline
+
+Map the sequence of events, hand-offs, alarms, interventions and decisions. Compare actual records with the approved process to locate where control was lost.
+
+#### Data and evidence review
+
+Review relevant batch records, equipment logs, calibration and maintenance history, training records, environmental data, audit trails, samples, supplier information and previous deviations. The precise evidence depends on the event.
+
+A credible root-cause conclusion should explain the evidence considered, alternative explanations evaluated, causal logic and any remaining uncertainty. If the cause cannot be established, document the investigation as inconclusive rather than inventing certainty.
+
+### 6. Correction, corrective action and preventive action
+
+These terms describe different levels of response:
+
+- Correction / immediate containment: addresses the detected problem now—for example, segregating affected material or correcting a confirmed documentation error through the approved correction process.
+- Corrective action: addresses an established cause of an existing nonconformity to reduce the likelihood of recurrence.
+- Preventive action: addresses a potential problem before it occurs, based on risk or trend signals.
+
+A correction alone may be insufficient when a systemic cause remains. Equally, not every isolated event requires an elaborate CAPA; the decision and rationale should follow risk-based procedures.
+
+### 7. Building a useful CAPA plan
+
+A practical CAPA record should specify:
+
+- The confirmed problem and investigation reference.
+- The root cause(s) and supporting evidence.
+- The risk and scope assessment, including other potentially affected batches or products.
+- Each action, its owner, due date and required resources.
+- Required document, training, equipment, process or system changes.
+- Any validation, qualification or regulatory assessment triggered by the action.
+- Approval and implementation evidence.
+- A defined effectiveness-check method, review period and acceptance criteria.
+
+Actions should be specific and verifiable. “Retrain the operator” may be appropriate when a demonstrated competency gap is part of the cause, but training alone is unlikely to solve a poorly designed process, unclear instruction, unsuitable equipment or workload problem.
+
+### 8. Effectiveness verification and closure
+
+Implementation is not the same as effectiveness. An effectiveness check asks whether the action addressed the cause and whether the problem has recurred during a defined and justified observation period.
+
+Possible evidence includes recurrence trends, review of subsequent batches or records, process-performance data, audit findings, competency assessment or documented observation of the revised process. The method should match the risk and mechanism of failure. A tick-box stating “no recurrence observed” without a defined scope, timeframe or evidence is weak.
+
+If the action fails, the organisation should revisit the investigation, reconsider the root cause and revise the CAPA. Closure should be approved by authorised personnel after required actions and effectiveness criteria are met, or any justified exception is documented under the quality system.
+
+### 9. Trending and management oversight
+
+Individual deviation records can reveal wider patterns. Periodic review may identify recurring equipment failures, repeated documentation errors, process drift, supplier issues, overdue investigations or CAPAs that repeatedly fail. Useful indicators can include event frequency by process, recurrence rate, ageing and overdue status, repeat root causes, CAPA effectiveness and time to containment. Metrics should be interpreted with context; a rising report count can reflect improved reporting culture rather than worsening quality.
+
+### 10. Common investigation mistakes
+
+- Blaming an individual without evaluating process and system factors.
+- Recording conclusions before collecting evidence.
+- Treating a correction as a complete CAPA.
+- Failing to assess other batches, products or sites.
+- Retrospectively changing or reconstructing records.
+- Setting vague actions such as “be careful” or “follow SOP”.
+- Closing CAPA immediately after implementation without effectiveness evidence.
+- Using the same investigation depth for every event regardless of risk.
+
+### 11. A practical illustrative example
+
+Scenario: A packaging line reconciliation does not match the expected count.
+
+Immediate response: Stop and secure the line as required; segregate affected materials and product; notify QA and the packaging supervisor; preserve reconciliation sheets, line records and relevant electronic data.
+
+Investigation: Reconstruct the sequence using line-clearance records, issued and returned material quantities, rejects, samples, equipment settings, operator interviews and any relevant access or audit-trail records. Determine whether the discrepancy is a counting error, documentation failure, component loss or possible mix-up. Expand the scope if evidence indicates other batches or products may be affected.
+
+RCA and CAPA: If the supported cause is an ambiguous reconciliation step combined with an unsuitable counting control, actions might include revising the procedure, improving the counting method, assessing equipment suitability and verifying staff competency. The final action set must follow the actual evidence—not this illustrative example.
+
+Effectiveness: Define a review of subsequent reconciliations over a justified period and confirm that discrepancies are detected, investigated and resolved as intended.
+
+### 12. Bangladesh context
+
+Pharmaceutical organisations operating in Bangladesh should follow applicable requirements and current directions of the Directorate General of Drug Administration (DGDA), together with their approved quality systems and relevant licences or product-specific obligations. International references such as ICH Q10, WHO guidance or FDA material can inform quality-system thinking, but they should not automatically be described as Bangladesh law. Confirm the applicable local legal and regulatory position before making compliance decisions.
+
+### Key takeaways
+
+- Record deviations promptly and factually.
+- Contain risk and preserve evidence before drawing conclusions.
+- Base investigation scope on documented risk.
+- Use RCA tools to structure thinking, not to replace evidence.
+- Match CAPA to the actual cause.
+- Verify effectiveness before closure.
+- Trend events to identify systemic opportunities for improvement.
+
+### References
+
+- ICH. Q10: Pharmaceutical Quality System, especially section 3.2.2, CAPA System. https://database.ich.org/sites/default/files/Q10%20Guideline.pdf
+- WHO. WHO Expert Committee on Specifications for Pharmaceutical Preparations, TRS 1052, Annex 4 (2024), including laboratory quality-management provisions on corrective and preventive actions. https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1052_annex4.pdf
+- US FDA. Compliance Program 7356.843: Postapproval Inspections, investigation and CAPA programme. https://www.fda.gov/media/164791/download
+- US FDA. Q7: Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, regulatory advice, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general education. It does not replace applicable law, current DGDA directions, a site's approved procedures or advice from a qualified professional.
+
+
+---
+
+### ফার্মাসিউটিক্যাল ডেটা ইন্টেগ্রিটি: ALCOA+ নীতি, GMP ডকুমেন্টেশন ও কমপ্লায়েন্স
+URL: https://sayedulabrar.site/blog/pharmaceutical-data-integrity-alcoa-plus-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: ALCOA+, কাগজ ও electronic record, metadata, audit trail, data governance এবং pharmaceutical GMP data integrity-এর ব্যবহারিক গাইড।
+
+লেখক: Sayedul Abrar · ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: ALCOA+, কাগজ ও electronic record, metadata, audit trail, data governance এবং pharmaceutical GMP data integrity-এর ব্যবহারিক গাইড।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল শিল্পে গুরুত্বপূর্ণ সিদ্ধান্তের ভিত্তি হলো রেকর্ড। কোনো batch release, reject, investigate বা recall করা হবে কি না—তা নির্ভর করতে পারে manufacturing record, laboratory result, equipment log, environmental monitoring, distribution record এবং অন্যান্য তথ্যের ওপর। এসব রেকর্ড অসম্পূর্ণ হলে, পরিবর্তনের ইতিহাস বোঝা না গেলে বা পুরো কার্যক্রম পুনর্গঠন করা সম্ভব না হলে সিদ্ধান্তের ওপর আস্থা কমে যায়।
+
+Data integrity হলো data-এর এমন বৈশিষ্ট্য, যার মাধ্যমে তা সম্পূর্ণ, সামঞ্জস্যপূর্ণ, নির্ভুল, বিশ্বাসযোগ্য ও নির্ভরযোগ্য থাকে এবং পুরো lifecycle জুড়ে এই বৈশিষ্ট্য বজায় থাকে। এটি শুধু IT-এর কাজ নয়, আবার শুধু পরিষ্কার হাতের লেখার বিষয়ও নয়। People, procedure, facility, equipment, software, governance এবং সঠিক তথ্য দেওয়ার সাংগঠনিক সংস্কৃতি—সবকিছুই এর সঙ্গে জড়িত।
+
+ALCOA+ নীতি নির্ভরযোগ্য GxP record বোঝার একটি ব্যবহারিক কাঠামো। WHO-এর ২০২১ সালের guideline paper, electronic এবং hybrid system-সহ GxP কার্যক্রমের জন্য প্রযোজ্য দিকনির্দেশনা দেয়। PIC/S PI 041-1 (কার্যকর ১ জুলাই ২০২১) GMP/GDP inspection-এ data management ও integrity নিয়ে নির্দেশনা দেয়। FDA-এর ২০১৮ সালের guidance যুক্তরাষ্ট্রের drug CGMP-এর প্রেক্ষাপটে data integrity ব্যাখ্যা করে। এগুলো গুরুত্বপূর্ণ reference হলেও প্রতিটি নথির আইনগত scope ও প্রযোজ্যতা এক নয়।
+
+### ১. Data Integrity কী?
+
+Data integrity বলতে বোঝায়—তথ্য সম্পূর্ণ, সামঞ্জস্যপূর্ণ ও নির্ভুল থাকবে এবং যে কাজে ব্যবহার করা হচ্ছে, সে কাজের জন্য তা বিশ্বাসযোগ্য হবে। নিয়ন্ত্রিত pharmaceutical environment-এ রেকর্ড দেখে সংশ্লিষ্ট কাজ ও সিদ্ধান্ত পুনর্গঠন করা সম্ভব হওয়া উচিত।
+
+Data lifecycle-এর মধ্যে থাকতে পারে:
+
+- Data তৈরি ও প্রথমবার রেকর্ড করা।
+- Processing, calculation, review ও approval।
+- Modification, correction, reprocessing ও transfer।
+- Report, batch decision ও regulatory submission-এ ব্যবহার।
+- Storage, backup, archival ও retrieval।
+- Retention period শেষে অনুমোদিত পদ্ধতিতে disposition।
+
+এই পুরো lifecycle-এ data এবং সেটি বোঝার জন্য প্রয়োজনীয় contextual information সুরক্ষিত রাখতে হয়।
+
+### ২. ALCOA+: Data Integrity-এর নয়টি বৈশিষ্ট্য
+
+ALCOA পাঁচটি মৌলিক বৈশিষ্ট্য বোঝায়। এর সঙ্গে “plus” হিসেবে সাধারণত আরও চারটি বৈশিষ্ট্য যুক্ত করা হয়।
+
+#### A — Attributable
+
+কাজটি কে করেছেন বা data কে record করেছেন এবং কখন করেছেন—তা শনাক্ত করা সম্ভব হতে হবে। Individual user account, signature, timestamp এবং controlled record attribution accountability নিশ্চিত করতে সাহায্য করে। Shared login এই attribution দুর্বল করে।
+
+#### L — Legible
+
+রেকর্ড পুরো retention period জুড়ে পড়ার উপযোগী ও বোধগম্য থাকতে হবে। হাতে লেখা entry পরিষ্কার হতে হবে এবং electronic record ব্যবহারযোগ্যভাবে retrieve করা যেতে হবে।
+
+#### C — Contemporaneous
+
+কাজ করার সময়ই, অথবা অনুমোদিত procedure যতটুকু অনুমতি দেয় তত দ্রুত, record করতে হবে। অনেক পরে লিখলে স্মৃতিনির্ভর ভুল ও retrospective reconstruction-এর ঝুঁকি বাড়ে।
+
+#### O — Original
+
+মূল record অথবা যাচাইকৃত true copy সংরক্ষণ করতে হবে। Electronic system-এ original data বলতে শুধু print করা summary নয়; প্রাসঙ্গিক electronic file, metadata, audit trail এবং processing information-ও অন্তর্ভুক্ত হতে পারে।
+
+#### A — Accurate
+
+Data যেন কাজ, পর্যবেক্ষণ বা ফলাফল সঠিকভাবে উপস্থাপন করে। উপযুক্ত method, প্রয়োজন অনুযায়ী calibrated equipment, controlled calculation এবং documented review ব্যবহার করতে হবে। ভুল সংশোধনের সময় আগের entry আড়াল করা যাবে না।
+
+#### Plus: Complete
+
+সংশ্লিষ্ট সব তথ্য রাখতে হবে। Repeat, invalidated, aborted বা অস্বাভাবিক result যদি record-এর অংশ হয়, সেগুলোও প্রাসঙ্গিকভাবে সংরক্ষণ করতে হবে। পছন্দের conclusion সমর্থন করে এমন result-ই শুধু রাখা যাবে না।
+
+#### Plus: Consistent
+
+Record-এর ধারাবাহিকতা, date/time এবং ধাপগুলোর পারস্পরিক সম্পর্ক সামঞ্জস্যপূর্ণ ও traceable হতে হবে। Change, repeat test বা reprocessing-এর ব্যাখ্যা থাকা দরকার।
+
+#### Plus: Enduring
+
+প্রয়োজনীয় retention period জুড়ে record সংরক্ষিত ও সুরক্ষিত থাকতে হবে। Paper ও electronic record-এর জন্য উপযুক্ত পরিবেশ, security এবং media control দরকার।
+
+#### Plus: Available
+
+Review, investigation, inspection বা অন্য বৈধ প্রয়োজনে অনুমোদিত ব্যক্তিরা যেন record retrieve করতে পারেন।
+
+ALCOA+ একটি কার্যকর framework; এটি নির্দিষ্ট আইন, validated system control বা প্রতিষ্ঠানের অনুমোদিত SOP-এর বিকল্প নয়।
+
+### ৩. Paper, Electronic ও Hybrid Record
+
+Record-এর মাধ্যম যাই হোক, data integrity প্রযোজ্য।
+
+Paper record-এর উদাহরণ হলো batch manufacturing record, logbook, worksheet, equipment-use record, cleaning record এবং signed form। ভালো practice-এর মধ্যে রয়েছে controlled form, পরিষ্কার ও সময়মতো entry, শনাক্তযোগ্য signature, traceable correction এবং নিরাপদ সংরক্ষণ।
+
+Electronic record তৈরি হতে পারে laboratory instrument, manufacturing equipment, LIMS, ERP, electronic batch record system, spreadsheet এবং অন্যান্য application থেকে। নিয়ন্ত্রণের মধ্যে থাকতে পারে unique user access, role-based permission, secure timestamp, audit trail, intended use অনুযায়ী validation, backup এবং retrieval ব্যবস্থা।
+
+Hybrid system-এ paper ও electronic record একসঙ্গে থাকে। কোন record authoritative, কীভাবে record link হবে, metadata ও audit trail কোথায় থাকবে এবং পুরো record কীভাবে পুনর্গঠন করা যাবে—তা স্পষ্টভাবে নির্ধারণ করতে হবে। Paper printout-এ source electronic system-এর সব তথ্য নাও থাকতে পারে।
+
+### ৪. Raw Data, Metadata ও Audit Trail
+
+Raw data হলো মূল record এবং সংশ্লিষ্ট source information, যা কার্যক্রম পুনর্গঠন ও মূল্যায়নের জন্য প্রয়োজন। প্রযুক্তি ও process অনুযায়ী এর ধরন ভিন্ন হতে পারে।
+
+Metadata হলো data-এর অর্থ বোঝার জন্য প্রয়োজনীয় contextual information। উদাহরণ: date ও time, user identity, instrument বা equipment ID, sample ID, method version, unit, processing parameter এবং material বা batch identifier।
+
+Audit trail হলো computer-generated, secure এবং time-stamped electronic record, যার মাধ্যমে electronic record তৈরি, পরিবর্তন বা মুছে ফেলার সঙ্গে সম্পর্কিত কার্যক্রম পুনর্গঠন করা যায়। কে পরিবর্তন করেছেন, কী পরিবর্তন হয়েছে, কখন হয়েছে এবং system/procedure অনুযায়ী প্রয়োজন হলে কেন হয়েছে—এটি বোঝাতে পারে। Audit trail সাধারণ activity log-এর সমার্থক নয়। Audit trail থাকলেই data integrity নিশ্চিত হয় না; এটিকে সুরক্ষিত, accessible এবং ঝুঁকি ও অনুমোদিত procedure অনুযায়ী review করতে হয়।
+
+উদাহরণ হিসেবে একটি chromatographic data package-এ original acquisition data, sequence information, method, processing parameter, integration change, user attribution, audit trail এবং final report দরকার হতে পারে। শুধু printed chromatogram রাখলে result কীভাবে তৈরি ও process হয়েছে, তা বোঝার জন্য প্রয়োজনীয় তথ্য বাদ পড়তে পারে।
+
+### ৫. Pharmaceutical Operation-এ সাধারণ Data Integrity Risk
+
+- কাজের পরে যথাযথ traceability ছাড়া record করা।
+- Shared user account বা অনুপযুক্ত access privilege।
+- Uncontrolled spreadsheet বা formula change নথিভুক্ত না করা।
+- Original result delete, overwrite বা বেছে বেছে বাদ দেওয়া।
+- Documented justification ছাড়া analytical data reprocess করা।
+- Metadata অনুপস্থিত থাকা বা audit-trail review অসম্পূর্ণ হওয়া।
+- Clock setting নিয়ন্ত্রণহীন বা timestamp অসামঞ্জস্যপূর্ণ হওয়া।
+- Backup, restore testing বা long-term archival দুর্বল হওয়া।
+- Paper ও electronic record মিলিয়ে দেখা না যাওয়া।
+- Data পরিবর্তন, বাদ দেওয়া বা বেছে উপস্থাপনের চাপ।
+- বাস্তবে যেভাবে কাজ হয়, SOP তার সঙ্গে না মেলা।
+
+Risk assessment-এ data-এর criticality, process, system design, user access, change শনাক্ত করার সক্ষমতা এবং product quality বা patient safety-তে সম্ভাব্য প্রভাব বিবেচনা করা উচিত।
+
+### ৬. Data Governance: প্রতিষ্ঠানের সবার দায়িত্ব
+
+Data integrity-এর জন্য স্পষ্ট governance এবং shared accountability দরকার।
+
+Senior Management: প্রত্যাশা নির্ধারণ, পর্যাপ্ত resource প্রদান এবং সমস্যা জানাতে নিরাপদ সাংগঠনিক সংস্কৃতি তৈরি করবে।
+
+Quality Assurance: Quality system তদারকি, প্রাসঙ্গিক procedure অনুমোদন, risk assessment নিশ্চিত এবং গুরুত্বপূর্ণ data-integrity concern review করবে।
+
+QC ও Laboratory Team: অনুমোদিত method অনুসরণ, source data ও metadata সংরক্ষণ, repeat বা reprocess কাজ নথিভুক্ত এবং result যথাযথভাবে review নিশ্চিত করবে।
+
+Production ও Warehouse Team: কাজের সময় সঠিক record করবে এবং correction, equipment log ও material traceability-এর controlled process অনুসরণ করবে।
+
+IT ও Automation/CSV Team: Secure configuration, access control, system lifecycle management, backup, restoration, time synchronisation এবং change control-এ সহায়তা করবে।
+
+সব ব্যবহারকারী: নিজের credential সুরক্ষিত রাখবেন, approved system ব্যবহার করবেন, ভুল বা concern দ্রুত জানাবেন এবং password share বা original record গোপন করবেন না।
+
+Procedure ও governance document-এ data owner, system owner, process owner এবং review responsibility নির্ধারণ করা উচিত।
+
+### ৭. Computerised System ও Access Control
+
+GxP কাজে ব্যবহৃত computerised system তার intended use-এর উপযোগী হতে হবে এবং lifecycle জুড়ে নিয়ন্ত্রিত থাকতে হবে। System, intended use, risk এবং প্রযোজ্য requirement অনুযায়ী validation ও assurance-এর পদ্ধতি নির্ধারণ করা উচিত।
+
+সম্ভাব্য control:
+
+- Unique user account ও role-based access।
+- Least-privilege permission এবং নিয়ন্ত্রিত administrator access।
+- Secure authentication এবং role পরিবর্তন হলে অপ্রয়োজনীয় access বন্ধ করা।
+- Audit-trail functionality ও উপযুক্ত review।
+- Controlled configuration, change management ও version control।
+- Time synchronisation ও secure timestamp।
+- Backup, restoration testing, archival ও retrieval।
+- Incident management এবং periodic access review।
+- Interface ও data transfer-এর documented assessment।
+- প্রাসঙ্গিক ক্ষেত্রে supplier ও service-provider oversight।
+
+System কেনা বা install করলেই সেটি GxP ব্যবহারের উপযোগী প্রমাণ হয় না। বাস্তব ব্যবহারের প্রেক্ষাপটে system বোঝা, নিয়ন্ত্রণ এবং পর্যায়ক্রমে review করার দায়িত্ব প্রতিষ্ঠানের।
+
+### ৮. QC Laboratory-তে ব্যবহারিক Control
+
+Instrument-generated electronic record এবং analyst-এর worksheet/report—দুই ধরনের তথ্য ব্যবহারের কারণে laboratory data-তে ঝুঁকি তৈরি হতে পারে। ব্যবহারিক control-এর মধ্যে রয়েছে:
+
+১. প্রতিটি test-এর জন্য কোন complete data package রাখতে হবে তা নির্ধারণ করুন। ২. Individual account ও উপযুক্ত role permission ব্যবহার করুন। ৩. Analytical method, sequence, processing parameter এবং software configuration নিয়ন্ত্রণ করুন। ৪. প্রাসঙ্গিক original run, aborted, repeated বা atypical result সংরক্ষণ করুন। ৫. Reprocessing বা repeat analysis-এর scientific ও procedural justification লিখুন। ৬. অনুমোদিত procedure ও data risk অনুযায়ী audit trail review করুন। ৭. Instrument output, worksheet, LIMS entry এবং reported result মিলিয়ে দেখুন। ৮. Instrument clock, user identity এবং sample identifier নির্ভরযোগ্য রাখুন। ৯. Backup ও restoration ব্যবস্থা সুরক্ষিত রাখুন এবং পরীক্ষা করুন। ১০. Analyst ও reviewer-কে বাস্তব system এবং data lifecycle সম্পর্কে প্রশিক্ষণ দিন।
+
+এগুলো risk-based control-এর উদাহরণ; এগুলো কোনো নির্দিষ্ট analytical procedure বা regulatory requirement-এর বিকল্প নয়।
+
+### ৯. Manufacturing ও Packaging-এ ব্যবহারিক Control
+
+Manufacturing ও packaging data-এর মধ্যে batch record, equipment parameter, environmental reading, line-clearance check, reconciliation, alarm, electronic record এবং manual entry থাকতে পারে।
+
+প্রতিষ্ঠানকে নিশ্চিত করতে হবে:
+
+- কাজের সময় entry করা হচ্ছে এবং কে করেছেন তা শনাক্ত করা যাচ্ছে।
+- Correction-এর সময় original entry অক্ষত থাকছে এবং approved procedure মানা হচ্ছে।
+- Critical process data প্রাসঙ্গিক context ও metadata-সহ সংরক্ষিত হচ্ছে।
+- Equipment access ও parameter change নিয়ন্ত্রিত।
+- Electronic ও paper record মিলিয়ে দেখা যাচ্ছে।
+- Deviation, alarm ও অপ্রত্যাশিত ঘটনা নথিভুক্ত ও তদন্ত করা হচ্ছে।
+- Batch record review-এ শুধু final summary নয়, প্রাসঙ্গিক source record-ও দেখা হচ্ছে।
+
+### ১০. Spreadsheet ও Manual Calculation
+
+Calculation, trending, planning এবং reporting-এ spreadsheet বহুল ব্যবহৃত হয়। এর ঝুঁকি নির্ভর করে intended use ও সিদ্ধান্তের ওপর প্রভাবের ওপর। কোনো spreadsheet GxP decision-এ ব্যবহৃত হলে সেই ব্যবহার অনুযায়ী control দরকার।
+
+বিবেচ্য বিষয়:
+
+- Approved template ও controlled version।
+- Formula এবং critical cell-এর editing restriction।
+- গুরুত্বপূর্ণ calculation-এর independent verification।
+- Intended use অনুযায়ী documented testing।
+- সম্ভব হলে access control ও change history।
+- Input data ও output-এর protection এবং retention।
+- স্পষ্ট ownership, review ও periodic reassessment।
+
+Password-protected spreadsheet হলেই সেটি স্বয়ংক্রিয়ভাবে validated বা compliant হয় না। File কীভাবে ব্যবহার হচ্ছে এবং তার ঝুঁকি কী—তার ভিত্তিতে control নির্ধারণ করতে হবে।
+
+### ১১. Data Integrity Concern শনাক্ত হলে কী করবেন?
+
+Original information delete, overwrite বা গোপন করার চেষ্টা করবেন না। অনুমোদিত deviation বা quality-event procedure অনুসরণ করুন। সংশ্লিষ্ট record, metadata, audit trail, system log এবং অন্যান্য evidence সংরক্ষণ করুন। উপযুক্ত Quality ও system owner-কে দ্রুত জানান।
+
+তদন্তে কী ঘটেছে, কোন data, system, product ও decision প্রভাবিত হতে পারে, কোন record বা report অবিশ্বাসযোগ্য কি না এবং প্রযোজ্য নিয়ম অনুযায়ী external notification বা অন্য ব্যবস্থা দরকার কি না—তা নির্ধারণ করতে হবে। প্রাসঙ্গিক ক্ষেত্রে আগের batch decision বা submission-এর ওপর প্রভাব মূল্যায়ন করুন। Root-cause analysis ও CAPA-তে তাৎক্ষণিক দুর্বলতার পাশাপাশি systemic cause-ও বিবেচনা করতে হবে। প্রমাণ মূল্যায়নের আগে misconduct ধরে নেওয়া উচিত নয়; আবার গুরুতর signal-কে তদন্ত ছাড়া সাধারণ clerical error বলেও উড়িয়ে দেওয়া যাবে না।
+
+### ১২. ব্যবহারিক উদাহরণ: Chromatographic Data Reprocessing
+
+পরিস্থিতি: HPLC result review করার সময় analyst integration parameter পরিবর্তন করলেন এবং reported value বদলে গেল।
+
+সঠিক পদ্ধতি: Original acquisition ও processing record সংরক্ষণ করুন। System-এ user শনাক্ত হচ্ছে এবং audit trail-এ change record হচ্ছে নিশ্চিত করুন। Approved procedure অনুযায়ী reprocessing-এর scientific reason নথিভুক্ত করুন। যোগ্য reviewer original ও reprocessed result, metadata, method suitability এবং reported result বা batch decision-এর ওপর প্রভাব মূল্যায়ন করবেন।
+
+ভুল পদ্ধতি: Passing result না আসা পর্যন্ত reprocess করা, original run বাদ দেওয়া, অন্য ব্যক্তির account ব্যবহার করা অথবা source data ছাড়া শুধু final printed report দেওয়া।
+
+এই উদাহরণ দেখায়—Data integrity শুধু final number ঠিক আছে কি না তা নয়; পুরো data lifecycle-এর বিষয়।
+
+### ১৩. Data Integrity Self-Assessment Checklist
+
+প্রতিষ্ঠানের SOP ও risk assessment অনুযায়ী এই checklist পরিবর্তন করে ব্যবহার করা যেতে পারে:
+
+- Data owner ও system owner কি স্পষ্টভাবে নির্ধারিত?
+- প্রতিটি user-কে কি আলাদাভাবে শনাক্ত করা যায়?
+- কাজের সময় record করা হয়?
+- Original record ও প্রয়োজনীয় metadata সংরক্ষিত থাকে?
+- উপযুক্ত audit trail দিয়ে change পুনর্গঠন করা যায়?
+- Approved procedure ও risk অনুযায়ী audit trail review হয়?
+- Repeat, aborted ও atypical result সংরক্ষণ ও ব্যাখ্যা করা হয়?
+- Spreadsheet ও manual calculation নিয়ন্ত্রিত?
+- Backup, restore, archival ও retrieval পরীক্ষা করা হয়?
+- Paper, electronic ও hybrid record link ও reconcile করা যায়?
+- Access right review করা হয় এবং প্রয়োজন শেষ হলে বন্ধ করা হয়?
+- Batch বা quality decision-এর পক্ষে evidence পুনর্গঠন করা সম্ভব?
+- Training ও procedure বাস্তব কাজের সঙ্গে সামঞ্জস্যপূর্ণ?
+- Data-integrity event তদন্ত হয় এবং CAPA effectiveness যাচাই হয়?
+
+### ১৪. বাংলাদেশের প্রেক্ষাপট
+
+বাংলাদেশের pharmaceutical organisation-কে প্রযোজ্য DGDA requirement, জাতীয় আইন ও বিধি, licence condition এবং অনুমোদিত quality-system procedure অনুযায়ী data-integrity control মূল্যায়ন করতে হবে। WHO, PIC/S, FDA বা অন্য regulator-এর আন্তর্জাতিক guidance মূল্যবান technical direction দিতে পারে; তবে প্রতিটি নথির আইনগত অবস্থান ও প্রযোজ্যতা যাচাই করতে হবে। স্পষ্ট legal basis ছাড়া বিদেশি regulator-এর guidance-কে বাংলাদেশের আইন হিসেবে উপস্থাপন করা উচিত নয়।
+
+### মূল কথা
+
+- Data integrity শুধু IT-এর কাজ নয়; এটি প্রতিষ্ঠানের সামগ্রিক quality responsibility।
+- ALCOA+ নির্ভরযোগ্য record-এর বৈশিষ্ট্য বুঝতে সাহায্য করে।
+- কোনো কার্যক্রম পুনর্গঠনে raw data, metadata ও audit trail—সবই প্রয়োজন হতে পারে।
+- Paper, electronic ও hybrid record-এর জন্য উপযুক্ত control দরকার।
+- Access, system lifecycle, backup, review ও governance risk-based হওয়া উচিত।
+- Original data কখনো গোপন, delete বা বেছে উপস্থাপন করবেন না।
+- Concern নিরপেক্ষভাবে তদন্ত করুন এবং systemic cause সমাধান করুন।
+
+### তথ্যসূত্র
+
+১. WHO. Guideline on data integrity, WHO Technical Report Series No. 1033, Annex 4 (2021). https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs1033-annex4-guideline-on-data-integrity.pdf ২. PIC/S. PI 041-1: Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments (গৃহীত ১ জুন ২০২১; কার্যকর ১ জুলাই ২০২১). https://picscheme.org/docview/4234 ৩. US FDA. Data Integrity and Compliance With Drug CGMP: Questions and Answers, Guidance for Industry (December 2018). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers ৪. WHO. Guideline on good data and record management practices, WHO Technical Report Series No. 996, Annex 5 (2016; ২০২১ সালের WHO guideline দ্বারা প্রতিস্থাপিত). https://www.who.int/publications/m/item/trs996-annex05
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, regulatory advice, প্রতিষ্ঠানের অনুমোদিত SOP অথবা অনুমোদিত Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, DGDA-এর বর্তমান নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা যোগ্য পেশাজীবীর পরামর্শের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন →
+
+---
+
+### Pharmaceutical Data Integrity: ALCOA+ Principles, GMP Documentation and Compliance
+URL: https://sayedulabrar.site/blog/pharmaceutical-data-integrity-alcoa-plus/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: A practical guide to ALCOA+, paper and electronic records, metadata, audit trails, data governance and pharmaceutical GMP data integrity.
+
+By Sayedul Abrar · 17 December 2026
+The simple answer: A practical guide to ALCOA+, paper and electronic records, metadata, audit trails, data governance and pharmaceutical GMP data integrity.
+
+### Introduction
+
+Pharmaceutical decisions depend on records. A batch may be released, rejected, investigated or recalled based on manufacturing records, laboratory results, equipment logs, environmental monitoring, distribution records and other evidence. If those records are incomplete, altered without traceability or impossible to reconstruct, confidence in the decision is weakened.
+
+Data integrity is the degree to which data are complete, consistent, accurate, trustworthy and reliable throughout their lifecycle. It is not simply an IT issue or a matter of neat handwriting. It depends on people, procedures, facilities, equipment, software, governance and a culture in which accurate reporting is expected.
+
+The ALCOA+ principles provide a practical way to think about reliable GxP records. WHO's 2021 guideline covers paper, electronic and hybrid systems across GxP activities. PIC/S PI 041-1 (effective 1 July 2021) provides guidance on data management and integrity in GMP/GDP inspections. FDA's 2018 guidance explains data integrity expectations in the context of US drug CGMP. These documents are useful references, but their legal scope and applicability differ by jurisdiction.
+
+### 1. What is data integrity?
+
+Data integrity means that information remains complete, consistent and accurate, and can be trusted for the purpose for which it is used. In a regulated pharmaceutical environment, the record should allow the relevant activity and decision to be reconstructed.
+
+The data lifecycle may include:
+
+- Creation and initial recording.
+- Processing, calculations, review and approval.
+- Modification, correction, reprocessing and transfer.
+- Use in reports, batch decisions and regulatory submissions.
+- Storage, backup, archival and retrieval.
+- Retention and authorised disposition at the end of the retention period.
+
+Controls should protect the data and the contextual information needed to interpret it throughout that lifecycle.
+
+### 2. ALCOA+: the nine data-integrity characteristics
+
+ALCOA describes five foundational characteristics. The “plus” commonly adds four further characteristics.
+
+#### A — Attributable
+
+It should be possible to identify who performed an activity or recorded data, and when. Individual user accounts, signatures, timestamps and controlled record attribution help establish accountability. Shared logins undermine attribution.
+
+#### L — Legible
+
+Records must remain readable and understandable throughout their required retention period. Handwritten entries should be clear; electronic records should be retrievable in a usable form.
+
+#### C — Contemporaneous
+
+Record the activity when it is performed, or as close to the event as the approved procedure allows. Delayed recording increases the risk of memory-based errors and retrospective reconstruction.
+
+#### O — Original
+
+Preserve the original record or a verified true copy. For electronic systems, original data may include the electronic file, associated metadata, audit trails and relevant processing information—not merely a printed summary.
+
+#### A — Accurate
+
+Data should correctly represent the activity, observation or result. Use suitable methods, calibrated equipment where required, controlled calculations and documented review. Errors must be corrected transparently, without obscuring the original entry.
+
+#### Plus: Complete
+
+Include all relevant data, including repeat, invalidated, aborted or atypical results where they form part of the record. Do not selectively retain only results that support a preferred conclusion.
+
+#### Plus: Consistent
+
+Records should follow a coherent sequence, with appropriate date/time information and traceable relationships between steps. Changes, repeat tests and reprocessing should be explainable.
+
+#### Plus: Enduring
+
+Records should remain preserved and protected for the required retention period. Paper and electronic records need appropriate environmental, security and media controls.
+
+#### Plus: Available
+
+Records should be retrievable and accessible to authorised personnel when needed for review, investigation, inspection or other legitimate purposes.
+
+ALCOA+ is a useful framework, not a substitute for specific legal requirements, validated system controls or a site's approved procedures.
+
+### 3. Paper, electronic and hybrid records
+
+Data integrity applies regardless of the medium.
+
+Paper records may include batch manufacturing records, logbooks, worksheets, equipment-use records, cleaning records and signed forms. Good practices include controlled forms, clear contemporaneous entries, attributable signatures, traceable corrections and secure storage.
+
+Electronic records may be generated by laboratory instruments, manufacturing equipment, LIMS, ERP, electronic batch record systems, spreadsheets and other applications. Controls may include unique user access, role-based permissions, secure timestamps, audit trails, validated intended use, backup and retrieval arrangements.
+
+Hybrid systems combine paper and electronic records. The organisation should define which record is authoritative, how records are linked, where metadata and audit trails are retained, and how the complete record can be reconstructed. A paper printout may not contain all the information present in the electronic source system.
+
+### 4. Raw data, metadata and audit trails
+
+Raw data are the original records and relevant source information needed to reconstruct and evaluate the activity. The exact form depends on the technology and process.
+
+Metadata are contextual information that gives data meaning. Examples can include the date and time, user identity, instrument or equipment ID, sample ID, method version, units, processing parameters and material or batch identifiers.
+
+An audit trail is a secure, computer-generated, time-stamped record that enables reconstruction of actions relating to the creation, modification or deletion of an electronic record. It can show who changed information, what changed, when and—where required by the system and procedure—why. An audit trail is not simply a routine activity log, and its existence alone does not guarantee integrity. It must be protected, accessible and reviewed in a manner appropriate to risk and the relevant procedure.
+
+For example, a chromatographic data package may require the original acquisition data, sequence information, method, processing parameters, integration changes, user attribution, audit trail and final report. Keeping only a printed chromatogram may omit information needed to understand how the result was generated and processed.
+
+### 5. Common data-integrity risks in pharmaceutical operations
+
+- Recording activities after the event without a justified, traceable process.
+- Shared user accounts or inappropriate access privileges.
+- Uncontrolled spreadsheets or undocumented formula changes.
+- Deleting, overwriting or selectively excluding original results.
+- Reprocessing analytical data without documented justification.
+- Missing metadata or incomplete audit-trail review.
+- Uncontrolled clock settings or inconsistent timestamps.
+- Inadequate backup, restore testing or long-term archival arrangements.
+- Paper/electronic records that cannot be reconciled.
+- Pressure to alter, omit or present data selectively.
+- Procedures that do not match how work is actually performed.
+
+A risk assessment should consider the data's criticality, process, system design, user access, ability to detect changes and possible impact on product quality or patient safety.
+
+### 6. Data governance: responsibility across the organisation
+
+Data integrity requires clear governance and shared accountability.
+
+Senior management should establish expectations, provide adequate resources and support a culture where concerns can be raised without retaliation.
+
+Quality Assurance should oversee the quality system, approve relevant procedures, ensure appropriate risk assessment and review significant data-integrity concerns.
+
+QC and laboratory teams should follow approved methods, retain relevant source data and metadata, document repeat or reprocessed work and ensure results are reviewed appropriately.
+
+Production and warehouse teams should make accurate contemporaneous records and follow controlled processes for corrections, equipment logs and material traceability.
+
+IT and automation/CSV teams should support secure configuration, access control, system lifecycle management, backup, restoration, time synchronisation and change control.
+
+All users should protect their credentials, use approved systems, report errors or concerns promptly and never share passwords or conceal original records.
+
+The organisation should define data owners, system owners, process owners and review responsibilities in procedures and governance documents.
+
+### 7. Computerised systems and access controls
+
+Computerised systems used for GxP activities should be suitable for their intended use and controlled throughout their lifecycle. The exact validation and assurance approach depends on the system, intended use, risk and applicable requirements.
+
+Controls may include:
+
+- Unique user accounts and role-based access.
+- Least-privilege permissions and controlled administrator access.
+- Secure authentication and timely access removal when roles change.
+- Audit-trail functionality and appropriate review.
+- Controlled configuration, change management and version control.
+- Time synchronisation and secure timestamps.
+- Backup, restoration testing, archival and retrieval.
+- Incident management and periodic access review.
+- Documented assessment of interfaces and data transfers.
+- Supplier and service-provider oversight where relevant.
+
+A system's purchase or installation does not itself establish that it is fit for GxP use. The organisation remains responsible for understanding, controlling and periodically reviewing the system in its actual operating context.
+
+### 8. Practical controls in QC laboratories
+
+Laboratory data can be vulnerable when instruments generate electronic records and analysts also create worksheets or reports. Practical controls include:
+
+- Define and retain the complete data package required for each test.
+- Use individual accounts and appropriate role permissions.
+- Control analytical methods, sequences, processing parameters and software configuration.
+- Preserve original runs, including aborted, repeated or atypical results where relevant.
+- Document the scientific and procedural justification for reprocessing or repeat analysis.
+- Review audit trails according to approved procedures and data risk.
+- Reconcile instrument output with worksheets, LIMS entries and reported results.
+- Ensure instrument clocks, user identities and sample identifiers are reliable.
+- Protect and test backup and restoration arrangements.
+- Train analysts and reviewers on the actual systems and data lifecycle.
+
+These are risk-based control examples, not a universal checklist that replaces the applicable analytical procedure or regulatory requirement.
+
+### 9. Practical controls in manufacturing and packaging
+
+Manufacturing and packaging data may include batch records, equipment parameters, environmental readings, line-clearance checks, reconciliation, alarms, electronic records and manual entries.
+
+Organisations should ensure that:
+
+- Entries are made at the time of the activity and are attributable.
+- Corrections preserve the original entry and follow the approved procedure.
+- Critical process data are retained with relevant context and metadata.
+- Equipment access and parameter changes are controlled.
+- Electronic and paper records can be reconciled.
+- Deviations, alarms and unexpected events are documented and investigated.
+- Batch record review considers relevant source records, not only the final summary.
+
+### 10. Spreadsheets and manual calculations
+
+Spreadsheets are often used for calculations, trending, planning and reporting. Their risk depends on intended use and impact. Where a spreadsheet supports a GxP decision, controls should be proportionate to that use.
+
+Consider:
+
+- Approved templates and controlled versions.
+- Restricted editing of formulas and critical cells.
+- Independent verification of important calculations.
+- Documented testing for intended use.
+- Access control and change history where feasible.
+- Protection and retention of input data and outputs.
+- Clear ownership, review and periodic reassessment.
+
+A password-protected spreadsheet is not automatically validated or compliant. Controls should address the actual risk and the way the file is used.
+
+### 11. What happens when a data-integrity concern is identified?
+
+Do not delete, overwrite or attempt to conceal the original information. Follow the approved deviation or quality-event procedure. Preserve relevant records, metadata, audit trails, system logs and related evidence. Notify the appropriate quality and system owners promptly.
+
+The investigation should establish what happened, the scope of potentially affected data, systems, products and decisions, whether any records or reports are unreliable, and whether external notification or other action may be required under applicable rules. Assess the impact on previous batch decisions or submissions where relevant. Root-cause analysis and CAPA should address both immediate weaknesses and systemic causes. Do not assume misconduct before evidence is assessed, but do not dismiss a serious signal as a simple clerical error without investigation.
+
+### 12. A practical example: chromatographic reprocessing
+
+Scenario: During review of an HPLC result, an analyst changes integration parameters and the reported value changes.
+
+Good practice: Preserve the original acquisition and processing records. Ensure the system identifies the user and records the change in the audit trail. Document the scientific reason for reprocessing under the approved procedure. A qualified reviewer assesses the original and reprocessed results, relevant metadata, method suitability and any impact on the reported result or batch decision.
+
+Poor practice: Reprocess until a passing result appears, omit the original run, use another person's account or provide only a final printed report without the source data needed to reconstruct the work.
+
+The example illustrates why data integrity is about the complete data lifecycle—not simply whether the final number looks acceptable.
+
+### 13. Data-integrity self-assessment checklist
+
+Use this as a discussion aid and adapt it to the organisation's procedures and risk assessment:
+
+- Are data owners and system owners clearly assigned?
+- Can each user be uniquely identified?
+- Are records made contemporaneously?
+- Are original records and relevant metadata retained?
+- Can changes be reconstructed through appropriate audit trails?
+- Are audit trails reviewed according to approved procedures and risk?
+- Are repeat, aborted and atypical results retained and explained?
+- Are spreadsheets and manual calculations controlled?
+- Are backup, restore, archival and retrieval tested?
+- Are paper, electronic and hybrid records linked and reconcilable?
+- Are access rights reviewed and removed when no longer required?
+- Can the organisation reconstruct the evidence supporting a batch or quality decision?
+- Do training and procedures reflect actual working practices?
+- Are data-integrity events investigated and CAPA effectiveness assessed?
+
+### 14. Bangladesh context
+
+Pharmaceutical organisations in Bangladesh should assess data-integrity controls against applicable DGDA requirements, relevant national laws and regulations, licence conditions and approved quality-system procedures. International guidance from WHO, PIC/S, FDA or other regulators can provide valuable technical direction, but the legal status and applicability of each document must be checked. A foreign regulator's guidance should not be presented as Bangladesh law without a clear legal basis.
+
+### Key takeaways
+
+- Data integrity is an organisational quality responsibility, not just an IT task.
+- ALCOA+ helps explain the characteristics of reliable records.
+- Raw data, metadata and audit trails may all be needed to reconstruct an activity.
+- Paper, electronic and hybrid records each require appropriate controls.
+- Access, system lifecycle, backup, review and governance should be risk-based.
+- Never hide, delete or selectively present original data.
+- Investigate concerns objectively and address systemic causes.
+
+### References
+
+- WHO. Guideline on data integrity, WHO Technical Report Series No. 1033, Annex 4 (2021). https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs1033-annex4-guideline-on-data-integrity.pdf
+- PIC/S. PI 041-1: Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments (adopted 1 June 2021; effective 1 July 2021). https://picscheme.org/docview/4234
+- US FDA. Data Integrity and Compliance With Drug CGMP: Questions and Answers, Guidance for Industry (December 2018). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers
+- WHO. Guideline on good data and record management practices, WHO Technical Report Series No. 996, Annex 5 (2016; superseded by the 2021 WHO guideline). https://www.who.int/publications/m/item/trs996-annex05
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, regulatory advice, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general education. It does not replace applicable law, current DGDA directions, a site's approved procedures or advice from a qualified professional.
+
+
+---
+
+### ফার্মাসিউটিক্যাল ক্লিনিং ভ্যালিডেশন: Cleaning Procedure, Residue Limit, Sampling ও GMP
+URL: https://sayedulabrar.site/blog/pharmaceutical-cleaning-validation-gmp-guide-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।
+
+লেখক: Sayedul Abrar · ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল প্রতিষ্ঠানে একই equipment একাধিক product, strength, batch বা process stage-এর জন্য ব্যবহৃত হতে পারে। আগের product-এর residue, cleaning agent, microorganism বা অন্য contaminant থেকে গেলে তা পরবর্তী product-এ contamination ঘটাতে পারে এবং product-এর identity, strength, quality, purity বা safety প্রভাবিত করতে পারে।
+
+Cleaning validation হলো নথিভুক্ত প্রমাণ, যার মাধ্যমে দেখানো হয় যে অনুমোদিত cleaning procedure নির্ধারিত অবস্থায় প্রাসঙ্গিক residue-কে বৈজ্ঞানিকভাবে যুক্তিসংগত ও পূর্বনির্ধারিত গ্রহণযোগ্য সীমায় ধারাবাহিকভাবে নামিয়ে আনতে পারে। এটি শুধু visual check, এক দিনের swab result বা equipment clean—এমন certificate নয়। এটি পরিকল্পিত lifecycle activity; এতে risk assessment, procedure design, sampling, analytical method, acceptance criteria, execution, review এবং চলমান verification অন্তর্ভুক্ত।
+
+সঠিক পদ্ধতি নির্ভর করে equipment, product, cleaning process, residue hazard, facility design এবং প্রযোজ্য regulatory requirement-এর ওপর। সব product ও site-এর জন্য একটিমাত্র residue limit বা validation protocol উপযুক্ত নয়।
+
+### ১. Cleaning Validation, Cleaning Verification ও Routine Cleaning
+
+তিনটি বিষয় সম্পর্কিত হলেও এক নয়:
+
+- Routine cleaning: স্বাভাবিক কার্যক্রমে equipment পরিষ্কারের জন্য অনুমোদিত ও নথিভুক্ত কাজ।
+- Cleaning validation: নির্ধারিত cleaning procedure নির্দিষ্ট অবস্থায় ধারাবাহিকভাবে কাঙ্ক্ষিত ফল দিতে সক্ষম—তার নথিভুক্ত প্রমাণ।
+- Cleaning verification: কোনো নির্দিষ্ট cleaning operation বা cycle নির্ধারিত requirement পূরণ করেছে কি না তার পরীক্ষা। Site quality system অনুযায়ী implementation, ongoing monitoring বা change-এর পর verification করা হতে পারে।
+
+Validation সফল হলেও প্রতিবার অনুমোদিত cleaning SOP অনুসরণ করতে হবে। একইভাবে, একটি acceptable swab result একাই প্রমাণ করে না যে cleaning procedure ধারাবাহিকভাবে কার্যকর।
+
+### ২. কোন Residue ও Contaminant বিবেচনা করতে হবে?
+
+Cleaning programme-এ contamination-এর সম্ভাব্য উৎস মূল্যায়ন করা উচিত:
+
+১. Previous product residue: Active Pharmaceutical Ingredient (API), excipient, intermediate, degradation product ও process-related impurity। ২. Cleaning-agent residue: Detergent, alkaline বা acidic agent, solvent এবং অন্যান্য cleaning chemical। ৩. Microbiological contamination: Bioburden এবং প্রাসঙ্গিক ক্ষেত্রে objectionable microorganism বা endotoxin। ৪. অন্যান্য contaminant: Lubricant, dust, fibre, particulate, raw material এবং maintenance activity-এর residue। ৫. Cross-contamination risk: Shared equipment, utensil, product-contact surface, transfer line বা কঠিনভাবে পরিষ্কারযোগ্য component থেকে residue স্থানান্তর।
+
+Product-contact surface-এর পাশাপাশি non-contact area-ও বিবেচনা করতে হবে, যেখান থেকে residue product-এ পৌঁছাতে বা স্থানান্তরিত হতে পারে।
+
+### ৩. Risk-based Cleaning Validation Strategy তৈরি
+
+Study design-এর আগে equipment, product এবং cleaning process বুঝতে হবে।
+
+Documented risk assessment-এ বিবেচনা করা যেতে পারে:
+
+- Product-এর potency, toxicity ও pharmacological activity।
+- Cleaning medium-এ solubility এবং residue-এর physical property।
+- Cleanability, stickiness, drying behaviour ও degradation।
+- Equipment design, surface material, geometry ও accessibility।
+- Shared নাকি dedicated equipment।
+- Product-contact area ও residue transfer-এর সম্ভাবনা।
+- Cleaning method: manual, automated নাকি Clean-in-Place (CIP)।
+- Cleaning-agent-এর বৈশিষ্ট্য ও water quality।
+- Microbiological risk এবং equipment storage condition।
+- পূর্ববর্তী cleaning failure, deviation ও trend data।
+
+বৈজ্ঞানিকভাবে justified হলে worst-case product বা equipment train নির্বাচন করে একটি group-এর প্রতিনিধিত্ব করা যেতে পারে। শুধু সর্বোচ্চ dose বা সবচেয়ে potent API দেখে worst case নির্বাচন করা উচিত নয়। Solubility, toxicity, cleanability, stability, analytical detectability এবং প্রকৃত equipment/cleaning process বিবেচনা করতে হবে। নির্বাচিত case কেন cleaning procedure-কে যথাযথভাবে challenge করে, তা নথিভুক্ত করুন।
+
+### ৪. Cleaning Procedure তৈরি ও নিয়ন্ত্রণ
+
+Validated cleaning process-কে operator বাস্তবে যেভাবে কাজ করেন, সেটিই প্রতিফলিত করতে হবে। SOP যথেষ্ট বিস্তারিত, ব্যবহারযোগ্য ও controlled হওয়া উচিত।
+
+Equipment ও cleaning method অনুযায়ী নির্ধারণ করুন:
+
+- Equipment identification এবং কোন কোন অংশ পরিষ্কার করতে হবে।
+- Equipment খুলতে হবে কি না এবং কীভাবে খুলতে হবে।
+- Bulk residue অপসারণের pre-cleaning ধাপ।
+- Cleaning-agent-এর পরিচয়, concentration ও preparation।
+- Water quality এবং rinsing requirement।
+- Cleaning sequence, contact time ও temperature।
+- Automated system-এর mechanical action, flow, pressure ও coverage।
+- প্রযোজ্য ক্ষেত্রে rinse volume, duration ও endpoint।
+- Drying method এবং stagnant water প্রতিরোধ।
+- Inspection ও sampling point।
+- Clean-hold time এবং storage condition।
+- Dirty-hold time: production শেষ হওয়া থেকে cleaning শুরু করার সর্বোচ্চ justified সময়।
+- Operator responsibility, safety precaution ও required record।
+
+Manual cleaning-এর ক্ষেত্রে operator technique ও training গুরুত্বপূর্ণ variable হতে পারে। CIP-এর ক্ষেত্রে cleaning solution প্রয়োজনীয় surface-এ পৌঁছায় ও contact করে কি না এবং critical operating range ঠিক আছে কি না যাচাই করতে হবে। Programmed cycle শেষ হয়েছে বলেই automated cleaning কার্যকর—এমন ধরে নেওয়া যাবে না।
+
+### ৫. Dirty-hold Time ও Clean-hold Time
+
+দুটি সময় বিশেষভাবে গুরুত্বপূর্ণ:
+
+- Dirty-hold time: Manufacturing শেষ হওয়া থেকে cleaning শুরু হওয়া পর্যন্ত সময়। এই সময়ে residue শুকিয়ে, শক্ত হয়ে বা অপসারণে কঠিন হয়ে যেতে পারে।
+- Clean-hold time: Cleaning শেষ হওয়া থেকে equipment পরবর্তী ব্যবহারের আগ পর্যন্ত সময়। সংরক্ষণের সময় equipment-এর অবস্থা ও পরিবেশ অনুযায়ী moisture, dust বা microbial growth-এর ঝুঁকি থাকতে পারে।
+
+এই সময়সীমা যুক্তিসংগতভাবে নির্ধারণ ও প্রয়োজন অনুযায়ী challenge করতে হবে। Study design-এ বাস্তবসম্মত বা যথাযথ challenging condition ব্যবহার করা উচিত; কৃত্রিমভাবে সহজ cleaning condition নয়।
+
+### ৬. Worst-case Product ও Equipment নির্বাচন
+
+একই equipment-এ একাধিক product তৈরি হলে বৈজ্ঞানিকভাবে justified bracketing বা grouping strategy অপ্রয়োজনীয় পুনরাবৃত্তি কমাতে পারে।
+
+বিবেচ্য বিষয়:
+
+- Toxicological বা pharmacological hazard।
+- Cleaning medium-এ solubility।
+- Surface-এ adhesion, viscosity ও residue শুকানোর আচরণ।
+- Degradation বা reaction product।
+- নির্দিষ্ট surface থেকে অপসারণের কঠিনতা।
+- Analytical method-এর sensitivity ও specificity।
+- Equipment-এর surface area, design ও accessibility।
+- Cleaning-agent-এর compatibility ও কার্যকারিতা।
+
+একটি equipment train-এর জন্য নির্বাচিত worst-case product অন্য train-এর জন্য worst case নাও হতে পারে। Grouping-এর rationale নথিভুক্ত করতে হবে। Product mix, formulation, equipment বা cleaning method পরিবর্তিত হলে reassessment করতে হবে।
+
+### ৭. বৈজ্ঞানিকভাবে যুক্তিসংগত Residue Limit নির্ধারণ
+
+Residue limit নথিভুক্ত, বৈজ্ঞানিকভাবে justified, বাস্তবসম্মত, অর্জনযোগ্য এবং যাচাইযোগ্য হতে হবে। এটি পরবর্তী product-কে সুরক্ষা দেবে এবং প্রাসঙ্গিক toxicological, pharmacological, quality ও microbiological risk বিবেচনা করবে।
+
+সম্ভাব্য পদ্ধতি:
+
+- Health-Based Exposure Limit (HBEL): Toxicological assessment, অনেক ক্ষেত্রে Permitted Daily Exposure (PDE), cross-contamination limit নির্ধারণে সহায়তা করতে পারে।
+- Product-specific limit: সংশ্লিষ্ট product ও process-এর বৈশিষ্ট্যের ওপর ভিত্তি করে।
+- Microbiological limit: Product, process ও route of administration অনুযায়ী justified হলে।
+- Cleaning-agent limit: Cleaning chemical-এর বৈশিষ্ট্য, সম্ভাব্য exposure এবং তা শনাক্ত করার সক্ষমতার ওপর ভিত্তি করে।
+- Visual cleanliness: Cleaning-এর পর দৃশ্যমান residue না থাকা গুরুত্বপূর্ণ criterion; তবে সাধারণত একে একমাত্র evidence হিসেবে ব্যবহার করা উচিত নয়।
+
+প্রকৃত পরিস্থিতি অনুযায়ী limit-setting approach নির্বাচন ও justification করতে হবে। Universal 10 ppm rule, therapeutic dose-এর নির্দিষ্ট ভগ্নাংশ বা একক surface limit-কে risk-based scientific assessment-এর স্বয়ংক্রিয় বিকল্প হিসেবে ব্যবহার করবেন না। Product, dosage form, route ও hazard অনুযায়ী approach ভিন্ন হতে পারে। Analytical method-এর sensitivity নির্ধারিত limit যাচাইয়ের উপযোগী হতে হবে।
+
+### ৮. Sampling Method: Swab, Rinse ও Visual Inspection
+
+#### Visual Inspection
+
+Visual examination-এর মাধ্যমে দৃশ্যমান product residue, stain, deposit বা cleaning-agent-এর চিহ্ন শনাক্ত করা যায়। এটি গুরুত্বপূর্ণ, তবে এর সীমাবদ্ধতা বুঝতে হবে। Surface দেখতে পরিষ্কার হলেও measurable residue থাকতে পারে। শুধু visual inspection দিয়ে সম্পূর্ণ cleaning validation conclusion দেওয়া যথেষ্ট নয়।
+
+#### Swab Sampling (Direct Surface Sampling)
+
+নির্ধারিত surface area থেকে উপযুক্ত swab ও solvent ব্যবহার করে sample নেওয়া হয়।
+
+সুবিধা:
+
+- নির্দিষ্ট location target করা যায়।
+- Difficult-to-clean area ও residue hot spot পরীক্ষা করা যায়।
+- Method performance প্রতিষ্ঠিত থাকলে sampled area অনুযায়ী quantitative result পাওয়া যায়।
+
+সীমাবদ্ধতা:
+
+- Surface-এ সরাসরি পৌঁছাতে হয়।
+- Swab material, solvent, pressure, technique ও recovery-এর ওপর ফল নির্ভর করে।
+- ছোট area-এর sample পুরো equipment-এর প্রতিনিধিত্ব নাও করতে পারে।
+
+Sampling location হিসেবে seal, joint, valve, gasket, corner, transfer port, filter বা residue জমার সম্ভাবনাযুক্ত স্থান যুক্তিসহ নির্বাচন করা যেতে পারে।
+
+#### Rinse Sampling (Indirect Sampling)
+
+নির্দিষ্ট পরিমাণ উপযুক্ত rinse fluid equipment-এর ভেতর বা ওপর দিয়ে প্রবাহিত করে sample সংগ্রহ করা হয়।
+
+সুবিধা:
+
+- বড় বা inaccessible surface cover করতে পারে।
+- Closed system ও কিছু CIP application-এ উপযোগী।
+- Soluble residue বা cleaning-agent-এর trace পরীক্ষা করতে সহায়তা করতে পারে।
+
+সীমাবদ্ধতা:
+
+- Rinse fluid স্থানীয় residue dilute করে দিতে পারে।
+- সব surface-এ rinse সমানভাবে পৌঁছায় না।
+- Swab-এর তুলনায় নির্দিষ্ট location সম্পর্কে কম তথ্য দেয়।
+
+Rinse sampling-এর বৈজ্ঞানিক rationale থাকতে হবে এবং প্রয়োজন অনুযায়ী direct surface sampling-এর সঙ্গে ব্যবহার করা যেতে পারে। Residue, equipment design ও study objective অনুযায়ী method নির্বাচন করতে হবে।
+
+### ৯. Sampling Recovery Study
+
+কোনো result negative হলেই surface-এ residue নেই—এমন প্রমাণ হয় না। Recovery কম হওয়া বা sampling method উপযুক্ত না হওয়ার কারণেও এমন result আসতে পারে।
+
+Recovery study-তে representative surface-এ নির্দিষ্ট পরিমাণ residue রেখে নির্বাচিত sampling technique কতটা residue সংগ্রহ ও recover করতে পারে তা মূল্যায়ন করতে হবে। বিবেচনা করুন:
+
+- Swab বা rinse material এবং solvent।
+- Surface type ও finish।
+- Sampled area বা rinse volume।
+- Sampling technique ও operator consistency।
+- Extraction এবং sample preparation।
+- Collection ও storage-এর সময় residue-এর stability।
+- Recovery calculation এবং প্রযোজ্য ক্ষেত্রে justified correction।
+
+Acceptance limit-এর কাছাকাছি relevant concentration-এ recovery প্রদর্শন করা উচিত। Recovery performance গ্রহণের rationale থাকতে হবে; সব method-এর জন্য একই arbitrary percentage ব্যবহার করবেন না।
+
+### ১০. Analytical Method ও Method Suitability
+
+Residue অনুযায়ী analytical method নির্বাচন করতে হবে এবং established acceptance criteria যাচাইয়ের জন্য method-এর যথেষ্ট sensitivity ও specificity থাকতে হবে।
+
+সম্ভাব্য technique:
+
+- নির্দিষ্ট API বা related compound-এর জন্য HPLC বা UPLC।
+- Specificity ও sensitivity যথেষ্ট হলে UV/visible spectrophotometry।
+- উপযুক্ত organic residue-এর জন্য justified non-specific method হিসেবে Total Organic Carbon (TOC)।
+- প্রাসঙ্গিক cleaning-agent বা rinse endpoint-এর জন্য conductivity বা pH।
+- Bioburden বা justified microbiological assessment-এর জন্য microbiological method।
+
+Specificity, accuracy, precision, range, detection limit, quantitation limit, sample stability এবং swab material, solvent বা cleaning-agent-এর interference মূল্যায়ন করতে হবে। Analytical method-এর Limit of Detection (LOD) ও Limit of Quantitation (LOQ) residue limit ও sampling process-এর উপযোগী হওয়া জরুরি। যে method প্রয়োজনীয় মাত্রা নির্ভরযোগ্যভাবে শনাক্ত করতে পারে না, সেটি দিয়ে কাঙ্ক্ষিত conclusion সমর্থন করা যাবে না।
+
+### ১১. Cleaning Validation Protocol
+
+Study শুরু হওয়ার আগে protocol অনুমোদিত হতে হবে। এতে সাধারণত থাকবে: ১. Objective, scope ও validation strategy। ২. Equipment identification, drawing ও surface-area basis। ৩. Worst-case rationale-সহ product ও cleaning-agent নির্বাচন। ৪. Responsibility ও required training। ৫. Approved cleaning SOP ও critical parameter। ৬. প্রযোজ্য ক্ষেত্রে dirty-hold ও clean-hold time study design। ৭. Sampling location, method ও rationale। ৮. প্রযোজ্য swab/rinse recovery study requirement। ৯. Analytical method, sample handling ও LOD/LOQ। ১০. বৈজ্ঞানিকভাবে justified acceptance criteria। ১১. Rationale-সহ cleaning run-এর সংখ্যা ও sequence। ১২. Deviation management ও retest rule। ১৩. Data review, report approval ও revalidation trigger।
+
+Successful run-এর সংখ্যা risk, process knowledge, variability এবং applicable guidance বা site requirement অনুযায়ী justified হতে হবে। নির্দিষ্ট সংখ্যক consecutive run সব পরিস্থিতিতে যথেষ্ট—এমন ধরে নেওয়া যাবে না।
+
+### ১২. Routine বা Justified Challenging Condition-এ Study পরিচালনা
+
+Validation study-তে প্রকৃত equipment use এবং approved cleaning procedure প্রতিফলিত হওয়া উচিত। অস্বাভাবিকভাবে ছোট batch, অতিরিক্ত pre-cleaning, বাড়তি manual step বা routine-এর বাইরে সহজ condition ব্যবহার করে study সহজ করা যাবে না।
+
+Execution-এর সময়:
+
+- Equipment ও product identity নিশ্চিত করুন।
+- Production শেষ ও cleaning শুরুর সময় নথিভুক্ত করুন।
+- Cleaning-agent preparation ও critical parameter যাচাই করুন।
+- প্রতিটি required cleaning step ও operator record করুন।
+- পূর্বনির্ধারিত location inspect ও sample করুন।
+- Sample identity, chain of custody ও storage condition বজায় রাখুন।
+- Raw data কাজের সময়ই নথিভুক্ত করুন।
+- Deviation ও অপ্রত্যাশিত observation তদন্ত করুন।
+
+Manual cleaning-এর ক্ষেত্রে প্রাসঙ্গিক হলে operator-to-operator variability মূল্যায়ন করুন। Automated cleaning-এর ক্ষেত্রে critical cycle parameter, coverage ও normal operating range যাচাই করুন।
+
+### ১৩. Microbiological বিবেচনা
+
+Cleaning programme-এ microbial contamination এবং cleaning-এর পর microbial proliferation-এর সম্ভাবনা বিবেচনা করতে হবে। Water quality, product residue, equipment design, drying, storage, clean-hold time এবং intended product—সবই প্রাসঙ্গিক হতে পারে।
+
+Microbiological sampling ও acceptance criteria risk-based এবং product/process-এর উপযোগী হতে হবে। Cleaning, sanitisation ও sterilisation আলাদা কার্যক্রম: cleaning residue অপসারণ করে, sanitisation microbial contamination কমায় এবং sterilisation হলো নির্ধারিত assurance level-এ viable microorganism নির্মূলের জন্য validated process। একটিকে অন্যটির বিকল্প ধরে নেওয়া যাবে না।
+
+Equipment এমনভাবে সংরক্ষণ করতে হবে যাতে recontamination বা microbial growth প্রতিরোধ হয়। Stagnant water ও অনিয়ন্ত্রিত storage condition এড়িয়ে চলুন।
+
+### ১৪. Deviation, Failure ও “Cleaning Until Clean”
+
+Sample acceptance criterion অতিক্রম করলে বা cleaning cycle ব্যর্থ হলে:
+
+- Original result নথিভুক্ত ও সংরক্ষণ করুন।
+- Product, equipment ও সম্ভাব্য cross-contamination impact মূল্যায়ন করুন।
+- Cleaning procedure, operator, equipment, sampling, analytical method ও utility তদন্ত করুন।
+- Root cause এবং অন্য equipment বা batch প্রভাবিত হয়েছে কি না নির্ধারণ করুন।
+- প্রয়োজন অনুযায়ী correction ও CAPA নিন।
+- কেবল approved procedure অনুযায়ী পুনরায় cleaning করুন এবং ঘটনাটি নথিভুক্ত করুন।
+- Revalidation বা অতিরিক্ত verification দরকার কি না মূল্যায়ন করুন।
+
+Investigation ও পূর্বনির্ধারিত rule ছাড়া pass result না আসা পর্যন্ত বারবার cleaning ও sampling করা validation-এর গ্রহণযোগ্য বিকল্প নয়। Failed result বাদ দেবেন না বা পরে limit পরিবর্তন করবেন না।
+
+### ১৫. Cleaning Validation Report ও Lifecycle Maintenance
+
+Final report-এ protocol, execution, result, deviation, recovery data, analytical method suitability, acceptance-criteria assessment, limitation ও conclusion-এর সারাংশ থাকা উচিত। Validated state কোন product, equipment, cleaning procedure ও operating condition-এর জন্য প্রযোজ্য—তা স্পষ্ট করতে হবে।
+
+Validation-এর পর নিয়ন্ত্রণ বজায় রাখতে:
+
+- Approved SOP নিয়মিত অনুসরণ।
+- Cleaning record ও equipment cleanliness-status identification।
+- Result, deviation ও trend-এর periodic review।
+- যুক্তিসংগত frequency-তে ongoing verification।
+- Training ও competency assessment।
+- Equipment ও cleaning system maintenance।
+- Cleaning-agent ও water quality control।
+- Change control এবং worst-case assumption পুনর্মূল্যায়ন।
+- Change, failure, adverse trend বা নতুন risk অনুযায়ী revalidation বা targeted verification।
+
+প্রতিটি process-এর জন্য একই নির্দিষ্ট সময় পরপর revalidation বাধ্যতামূলক—এমন নয়। পদ্ধতি ও frequency evidence-সমর্থিত, risk-based এবং applicable requirement-এর সঙ্গে সামঞ্জস্যপূর্ণ হওয়া উচিত।
+
+### ১৬. Change Control-এর Trigger
+
+প্রাসঙ্গিক পরিবর্তন হলে cleaning validation strategy পুনর্মূল্যায়ন করুন। যেমন:
+
+- নতুন product, formulation, strength বা process।
+- নতুন equipment বা equipment-train modification।
+- Product-contact surface material বা finish পরিবর্তন।
+- Cleaning-agent, concentration বা supplier পরিবর্তন।
+- Manual বা CIP procedure সংশোধন।
+- Batch size বা campaign length পরিবর্তন।
+- Analytical method বা sampling technique পরিবর্তন।
+- Significant repair, relocation বা utility change।
+- বারবার cleaning failure, residue trend বা microbial issue।
+
+Impact assessment নথিভুক্ত করে নির্ধারণ করুন বিদ্যমান evidence এখনও যথেষ্ট কি না, targeted verification যথেষ্ট কি না, নাকি অতিরিক্ত validation দরকার।
+
+### ১৭. ব্যবহারিক উদাহরণ: Shared Tablet Manufacturing Equipment
+
+একটি প্রতিষ্ঠানে একই equipment ব্যবহার করে দুটি tablet product তৈরি হয়। Product A-এর residue নির্বাচিত cleaning medium-এ Product B-এর তুলনায় কম soluble।
+
+Risk-based study-তে: ১. দুই product-এর toxicological ও pharmacological hazard মূল্যায়ন। ২. Solubility, cleanability ও residue-drying behaviour তুলনা। ৩. সংশ্লিষ্ট equipment train-এর জন্য justified worst-case product নির্বাচন। ৪. Cleaning step, detergent concentration, water quality, time, temperature ও mechanical action নির্ধারণ। ৫. Compression tooling interface, seal, discharge point ও transfer connection-এর মতো কঠিন স্থান চিহ্নিত। ৬. বৈজ্ঞানিকভাবে justified residue limit ও উপযুক্ত analytical method নির্ধারণ। ৭. Representative surface-এ swab recovery প্রদর্শন এবং inaccessible area-এর জন্য justified হলে rinse sampling। ৮. Representative condition-এ approved procedure পরিচালনা। ৯. Procedure validated ঘোষণা করার আগে সব result ও deviation review।
+
+এটি কেবল উদাহরণ। প্রকৃত limit, sampling location, method ও run-এর সংখ্যা product-specific evidence এবং applicable requirement অনুযায়ী নির্ধারণ করতে হবে।
+
+### ১৮. যেসব সাধারণ ভুল এড়াতে হবে
+
+- Visual cleanliness-কে একমাত্র acceptance criterion ধরা।
+- বৈজ্ঞানিক rationale ছাড়া universal residue limit ব্যবহার।
+- শুধু dose বা potency দেখে worst-case product নির্বাচন।
+- Cleaning-agent ও microbiological residue উপেক্ষা।
+- Sampling location-এর rationale না থাকা।
+- Recovery study ছাড়া swab বা rinse method ব্যবহার।
+- Limit-এর জন্য যথেষ্ট sensitive নয় এমন analytical method ব্যবহার।
+- Routine SOP থেকে ভিন্ন procedure validate করা।
+- কৃত্রিমভাবে সহজ study condition ব্যবহার।
+- Dirty-hold ও clean-hold time উপেক্ষা।
+- Sample pass না করা পর্যন্ত বারবার cleaning।
+- Product, equipment বা procedure পরিবর্তনের পর reassessment না করা।
+
+### ১৯. ব্যবহারিক Cleaning Validation Checklist
+
+- Equipment ও product scope নির্ধারিত?
+- Shared/dedicated status ও contamination risk মূল্যায়িত?
+- Product ও equipment worst-case rationale নথিভুক্ত?
+- Cleaning SOP অনুমোদিত এবং routine practice-এর representative?
+- Cleaning-agent preparation ও critical parameter নির্ধারিত?
+- Dirty-hold ও clean-hold period justified?
+- Sampling location ও method-এর বৈজ্ঞানিক rationale আছে?
+- প্রযোজ্য ক্ষেত্রে swab/rinse recovery study সম্পন্ন?
+- Analytical method-এর specificity ও sensitivity উপযুক্ত?
+- LOD/LOQ acceptance criteria-এর উপযোগী?
+- Residue ও microbiological limit বৈজ্ঞানিকভাবে justified?
+- Execution-এর আগে protocol অনুমোদিত?
+- Representative condition-এ study সম্পন্ন?
+- Deviation তদন্ত এবং original data সংরক্ষিত?
+- Final report অনুমোদিত এবং limitation নির্ধারিত?
+- Routine monitoring, change control ও lifecycle review প্রতিষ্ঠিত?
+
+### ২০. বাংলাদেশের Regulatory Context
+
+বাংলাদেশের pharmaceutical manufacturer-দের বর্তমান DGDA requirement, প্রযোজ্য জাতীয় আইন, licence condition এবং অনুমোদিত pharmaceutical quality system অনুযায়ী আইনগত ও inspection obligation নির্ধারণ করতে হবে। WHO, EU GMP ও FDA-এর reference technical guidance হিসেবে সহায়ক হতে পারে; তবে বাংলাদেশে এগুলোর আইনগত অবস্থান ও প্রযোজ্যতা যাচাই করতে হবে। বিদেশি agency-এর guidance-কে বাংলাদেশের আইন হিসেবে উপস্থাপন করবেন না।
+
+### মূল কথা
+
+- Cleaning validation প্রমাণ করে যে অনুমোদিত procedure ধারাবাহিকভাবে প্রাসঙ্গিক residue নিয়ন্ত্রণ করতে পারে।
+- Strategy risk-based এবং product/equipment-specific হওয়া উচিত।
+- Residue limit বৈজ্ঞানিকভাবে justified হতে হবে; universal shortcut গ্রহণযোগ্য নয়।
+- Visual inspection গুরুত্বপূর্ণ, তবে একা যথেষ্ট নয়।
+- Swab ও rinse sampling-এর সুবিধা ও সীমাবদ্ধতা আলাদা; recovery গুরুত্বপূর্ণ।
+- Analytical method নির্ধারিত limit যাচাইয়ের উপযোগী হতে হবে।
+- Dirty-hold time, clean-hold time ও microbiological risk বিবেচনা জরুরি।
+- Validation হলো lifecycle activity; routine control, verification ও change management দিয়ে তা বজায় রাখতে হয়।
+
+### তথ্যসূত্র
+
+১. WHO. WHO good manufacturing practices: validation, WHO Technical Report Series No. 1019, Annex 3 (2019)—cleaning validation, protocol, sampling ও residue limit-সংক্রান্ত নির্দেশনা। https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1019-annex3-gmp-validation.pdf ২. European Commission. EudraLex Volume 4, EU Guidelines for Good Manufacturing Practice, Annex 15: Qualification and Validation, section 10, Cleaning Validation (2015)। https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en ৩. US FDA. Questions and Answers on Current Good Manufacturing Practice Requirements: Equipment—cleaning validation ও scientifically justified residue limit সম্পর্কে। https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-requirements-equipment ৪. US FDA. Q7 Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients, section 12.7, Cleaning Validation। https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, regulatory advice, প্রতিষ্ঠানের অনুমোদিত procedure, qualified toxicological assessment অথবা অনুমোদিত Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, DGDA-এর বর্তমান নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা যোগ্য পেশাজীবীর পরামর্শের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন →
+
+---
+
+### Pharmaceutical Cleaning Validation: Procedures, Residue Limits, Sampling and GMP
+URL: https://sayedulabrar.site/blog/pharmaceutical-cleaning-validation-gmp-guide/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: A risk-based guide to cleaning validation, residue limits, worst-case selection, swab and rinse sampling, recovery studies and lifecycle controls.
+
+By Sayedul Abrar · 17 December 2026
+The simple answer: A risk-based guide to cleaning validation, residue limits, worst-case selection, swab and rinse sampling, recovery studies and lifecycle controls.
+
+### Introduction
+
+In a pharmaceutical facility, equipment may be used for different products, strengths, batches or process stages. If residues from a previous product, cleaning agent, microorganism or other contaminant remain, they may contaminate the next product and affect its identity, strength, quality, purity or safety.
+
+Cleaning validation provides documented evidence that an approved cleaning procedure can consistently reduce relevant residues to scientifically justified and predefined acceptable levels. It is not simply a visual check, a swab result from one day or a certificate stating that equipment is clean. It is a planned lifecycle activity involving risk assessment, procedure design, sampling, analytical methods, acceptance criteria, execution, review and continued verification.
+
+The appropriate approach depends on the equipment, products, cleaning process, residue hazards, facility design and applicable regulatory requirements. No single residue limit or validation protocol is suitable for every product and site.
+
+### 1. Cleaning validation, cleaning verification and routine cleaning
+
+These terms are related but different:
+
+- Routine cleaning is the approved, documented activity used to clean equipment during normal operations.
+- Cleaning validation is documented evidence that the defined cleaning procedure is capable of consistently achieving its intended result under specified conditions.
+- Cleaning verification is a check that a particular cleaning operation or cycle has met specified requirements. Verification may be used during implementation, ongoing monitoring or after a change, according to the site's quality system.
+
+A successful validation does not remove the need to follow the approved cleaning SOP every time. Likewise, one acceptable swab result does not establish that a cleaning procedure is consistently effective.
+
+### 2. What residues and contaminants should be considered?
+
+A cleaning programme should evaluate relevant sources of contamination, including:
+
+- Previous product residues: active pharmaceutical ingredients, excipients, intermediates, degradation products and process-related impurities.
+- Cleaning-agent residues: detergents, alkaline or acidic agents, solvents and other cleaning chemicals.
+- Microbiological contamination: bioburden and, where relevant, objectionable microorganisms or endotoxin.
+- Other contaminants: lubricants, dust, fibres, particulates, raw materials and residues from maintenance activities.
+- Cross-contamination risks: residues transferred through shared equipment, utensils, product-contact surfaces, transfer lines or difficult-to-clean components.
+
+The assessment should consider product-contact surfaces and non-contact areas where residues could migrate, be dislodged or otherwise reach the product.
+
+### 3. Build a risk-based cleaning validation strategy
+
+Before designing studies, understand the equipment, products and cleaning process.
+
+A documented risk assessment may consider:
+
+- Product potency, toxicity and pharmacological activity.
+- Solubility and physical properties of residues.
+- Cleanability, stickiness, drying behaviour and degradation.
+- Equipment design, surface material, geometry and accessibility.
+- Shared versus dedicated equipment.
+- Product-contact area and potential residue transfer.
+- Cleaning method: manual, automated or Clean-in-Place (CIP).
+- Cleaning-agent characteristics and water quality.
+- Microbiological risks and equipment storage conditions.
+- Previous cleaning failures, deviations and trend data.
+
+A worst-case product or equipment train may be selected to represent a justified group. Selection should not be based only on the highest dose or the most potent active ingredient. Solubility, toxicity, cleanability, stability, analytical detectability and the actual equipment/cleaning process should also be considered. Document why the selected case challenges the procedure.
+
+### 4. Develop and control the cleaning procedure
+
+A validated process must reflect the procedure that operators actually perform. The SOP should be sufficiently detailed, practical and controlled.
+
+Depending on the equipment and cleaning method, define:
+
+- Equipment identification and parts to be cleaned.
+- Whether and how equipment is dismantled.
+- Pre-cleaning or removal of bulk residues.
+- Cleaning-agent identity, concentration and preparation.
+- Water quality and rinse requirements.
+- Cleaning sequence, contact time and temperature.
+- Mechanical action, flow, pressure and coverage for automated systems.
+- Rinse volume, duration and endpoint where applicable.
+- Drying method and prevention of stagnant water.
+- Inspection and sampling points.
+- Clean-hold time and storage conditions.
+- Dirty-hold time: the maximum justified period between end of processing and start of cleaning.
+- Operator responsibilities, safety precautions and required records.
+
+For manual cleaning, operator technique and training can be critical variables. For CIP, validate the relevant operating ranges and demonstrate that the cleaning solution reaches and contacts the required surfaces. Do not assume an automated cycle is effective merely because the programmed cycle completed.
+
+### 5. Dirty-hold time and clean-hold time
+
+Two time periods deserve particular attention:
+
+- Dirty-hold time: the interval between the end of manufacturing and the start of cleaning. Residues may dry, harden or become more difficult to remove during this period.
+- Clean-hold time: the interval between completion of cleaning and the next use. During storage, equipment may be exposed to moisture, dust or microbial growth depending on its condition and environment.
+
+The maximum periods should be justified and challenged as appropriate. Study design should reflect realistic or suitably challenging operating conditions, not an artificially easy cleaning scenario.
+
+### 6. Choosing a worst-case product and equipment
+
+Where a site manufactures multiple products using shared equipment, a bracketing or grouping strategy may reduce unnecessary repetition if scientifically justified.
+
+Consider:
+
+- Toxicological or pharmacological hazard.
+- Solubility in the cleaning medium.
+- Adhesion, viscosity and residue-drying behaviour.
+- Degradation or reaction products.
+- Difficulty of removal from specific surfaces.
+- Analytical method sensitivity and specificity.
+- Equipment surface area, design and accessibility.
+- Cleaning-agent compatibility and effectiveness.
+
+A product selected as worst case for one equipment train may not be worst case for another. Grouping must have a documented rationale, and changes in product mix, formulation, equipment or cleaning method should trigger reassessment.
+
+### 7. Establishing scientifically justified residue limits
+
+Residue limits must be documented, scientifically justified, practical, achievable and verifiable. They should protect the next product and account for relevant toxicological, pharmacological, quality and microbiological risks.
+
+Potential approaches include:
+
+- Health-based exposure limits (HBELs): a toxicological assessment, often expressed as a permitted daily exposure (PDE), can inform cross-contamination limits.
+- Product-specific limits: based on relevant product and process characteristics.
+- Microbiological limits: where justified by the product, process and route of administration.
+- Cleaning-agent limits: based on the cleaning chemical's properties, potential exposure and ability to detect it.
+- Visual cleanliness: absence of visible residue is an important criterion but should not normally be the sole evidence of cleaning effectiveness.
+
+The limit-setting approach must be selected and justified for the actual situation. Do not use a universal 10 ppm rule, a fixed fraction of a therapeutic dose, or a single surface limit as an automatic substitute for a risk-based scientific assessment. Different products, dosage forms, routes and hazards may require different approaches. Analytical method sensitivity should be suitable for the limit being assessed.
+
+### 8. Sampling methods: swab, rinse and visual inspection
+
+#### Visual inspection
+
+Visual examination can identify visible product residues, stains, deposits or cleaning-agent traces. It is useful, but its limitations must be understood. A surface can look clean while measurable residue remains. Visual inspection alone is not sufficient evidence for a complete cleaning validation conclusion.
+
+#### Swab sampling (direct surface sampling)
+
+A defined area of a surface is sampled using an appropriate swab and solvent.
+
+Advantages:
+
+- Targets specific locations.
+- Useful for difficult-to-clean areas and residue hot spots.
+- Can provide a quantitative result per sampled area when method performance is established.
+
+Limitations:
+
+- Requires physical access to the surface.
+- Results depend on swab material, solvent, pressure, technique and recovery.
+- Sampling a small area may not represent the entire equipment surface.
+
+Sampling locations should include justified worst-case points such as seals, joints, valves, gaskets, corners, transfer ports, filters or other areas where residues may accumulate.
+
+#### Rinse sampling (indirect sampling)
+
+A defined volume of suitable rinse fluid is passed over or through equipment and collected for analysis.
+
+Advantages:
+
+- Can cover larger or inaccessible surfaces.
+- Useful for closed systems and some CIP applications.
+- May help assess soluble residues or cleaning-agent traces.
+
+Limitations:
+
+- Results may dilute localised residue.
+- The rinse may not contact every surface equally.
+- It provides less location-specific information than swabbing.
+
+Rinse sampling should be scientifically justified and may be combined with direct surface sampling. The choice of method should match the residue, equipment design and study objective.
+
+### 9. Sampling recovery studies
+
+A negative result does not automatically prove that a surface contains no residue. It may reflect poor recovery or an unsuitable sampling method.
+
+Recovery studies should evaluate whether the selected sampling technique can remove and recover a known amount of residue from representative surfaces. Consider:
+
+- Swab or rinse material and solvent.
+- Surface type and finish.
+- Sampled area or rinse volume.
+- Sampling technique and operator consistency.
+- Extraction and sample preparation.
+- Residue stability during collection and storage.
+- Recovery calculation and justified correction, where appropriate.
+
+Recovery should be demonstrated at concentrations relevant to the acceptance limit. Acceptance of recovery performance should be justified; do not apply a single arbitrary recovery percentage to every method.
+
+### 10. Analytical methods and method suitability
+
+The analytical method must be appropriate for the residue and sufficiently sensitive and specific for the established acceptance criteria.
+
+Possible techniques include:
+
+- HPLC or UPLC for specific active ingredients or related compounds.
+- UV/visible spectrophotometry where specificity and sensitivity are adequate.
+- Total Organic Carbon (TOC) for suitable organic residues when a non-specific method is justified.
+- Conductivity or pH for relevant cleaning-agent or rinse endpoints.
+- Microbiological methods for bioburden or other justified microbiological assessments.
+
+Evaluate specificity, accuracy, precision, range, detection limit, quantitation limit, sample stability and potential interference from swab materials, solvents or cleaning agents. A method's Limit of Detection (LOD) and Limit of Quantitation (LOQ) should be appropriate to the residue limit and sampling process. A method that cannot reliably detect the required level cannot support the intended conclusion.
+
+### 11. Cleaning validation protocol
+
+A protocol should be approved before the study begins. It commonly includes:
+
+- Objective, scope and validation strategy.
+- Equipment identification, drawings and surface-area basis.
+- Product and cleaning-agent selection with worst-case rationale.
+- Responsibilities and required training.
+- Approved cleaning SOP and critical parameters.
+- Dirty-hold and clean-hold time study design, where applicable.
+- Sampling locations, method and rationale.
+- Swab/rinse recovery study requirements.
+- Analytical methods, sample handling and LOD/LOQ.
+- Scientifically justified acceptance criteria.
+- Number and sequence of cleaning runs, with rationale.
+- Deviation management and retest rules.
+- Data review, report approval and revalidation triggers.
+
+The number of successful runs should be justified by risk, process knowledge, variability and applicable guidance or site requirements. Do not assume that a fixed number of consecutive runs is universally sufficient.
+
+### 12. Execute the study under routine or justified challenging conditions
+
+The validation study should reflect actual equipment use and the approved cleaning procedure. Avoid making the study easier than routine operations by using unusually small batches, extra pre-cleaning, additional manual steps or unrepresentative conditions.
+
+During execution:
+
+- Confirm equipment and product identity.
+- Record the end-of-processing time and cleaning start time.
+- Verify cleaning-agent preparation and critical parameters.
+- Record each required cleaning step and operator.
+- Inspect and sample predefined locations.
+- Maintain sample identity, chain of custody and storage conditions.
+- Record raw data contemporaneously.
+- Investigate deviations and unexpected observations.
+
+For manual cleaning, evaluate operator-to-operator variability where relevant. For automated cleaning, assess critical cycle parameters, coverage and normal operating ranges.
+
+### 13. Microbiological considerations
+
+Cleaning programmes should consider microbial contamination and the potential for microbial proliferation after cleaning. Relevant factors include water quality, product residues, equipment design, drying, storage, clean-hold time and the intended product.
+
+Microbiological sampling and acceptance criteria should be risk-based and appropriate to the product and process. Cleaning, sanitisation and sterilisation are different activities; cleaning removes residues, sanitisation reduces microbial contamination, and sterilisation is a validated process intended to eliminate viable microorganisms to a defined assurance level. One activity should not be assumed to replace another.
+
+Equipment should be stored in a condition that prevents recontamination or microbial growth. Avoid stagnant water and uncontrolled storage conditions.
+
+### 14. Deviations, failures and cleaning until clean
+
+If a sample exceeds an acceptance criterion or a cleaning cycle fails:
+
+- Record and preserve the original result.
+- Assess product, equipment and potential cross-contamination impact.
+- Investigate the cleaning procedure, operator, equipment, sampling, analytical method and relevant utilities.
+- Determine root cause and whether other equipment or batches are affected.
+- Define correction and CAPA as appropriate.
+- Reclean only according to an approved procedure and document the event.
+- Assess whether revalidation or additional verification is required.
+
+Repeatedly cleaning and sampling until a passing result is obtained, without investigation and predefined rules, is not an acceptable substitute for validation. Do not discard failing results or retrospectively alter limits.
+
+### 15. Cleaning validation report and lifecycle maintenance
+
+The final report should summarise the protocol, execution, results, deviations, recovery data, analytical method suitability, acceptance-criteria assessment, limitations and conclusion. It should clearly state which products, equipment, cleaning procedures and operating conditions are covered by the validated state.
+
+After validation, maintain control through:
+
+- Routine adherence to the approved SOP.
+- Cleaning records and equipment cleanliness-status identification.
+- Periodic review of results, deviations and trends.
+- Ongoing verification at a justified frequency.
+- Training and competency assessment.
+- Maintenance of equipment and cleaning systems.
+- Control of cleaning agents and water quality.
+- Change control and reassessment of worst-case assumptions.
+- Revalidation or targeted verification when justified by change, failure, adverse trend or new risk.
+
+Revalidation is not automatically required at the same fixed interval for every process. The approach and frequency should be risk-based, supported by evidence and consistent with applicable requirements.
+
+### 16. Change control triggers
+
+Review the cleaning validation strategy when there is a relevant change, including:
+
+- New product, formulation, strength or process.
+- New equipment or equipment-train modification.
+- Change in product-contact surface material or finish.
+- Cleaning-agent, concentration or supplier change.
+- Revised manual or CIP procedure.
+- Change in batch size or campaign length.
+- New analytical method or sampling technique.
+- Significant repair, relocation or utility change.
+- Repeated cleaning failure, residue trend or microbial issue.
+
+Document the impact assessment and define whether existing evidence remains valid, targeted verification is enough, or additional validation is required.
+
+### 17. Practical example: shared tablet manufacturing equipment
+
+A facility manufactures two tablet products on shared equipment. Product A leaves a residue that is less soluble in the selected cleaning medium than Product B.
+
+A risk-based study may:
+
+- Assess both products' toxicological and pharmacological hazards.
+- Compare solubility, cleanability and residue-drying behaviour.
+- Select a justified worst-case product for the relevant equipment train.
+- Define cleaning steps, detergent concentration, water quality, time, temperature and mechanical action.
+- Identify hard-to-clean locations such as compression tooling interfaces, seals, discharge points and transfer connections.
+- Establish scientifically justified residue limits and a suitable analytical method.
+- Demonstrate swab recovery on representative surfaces and use rinse sampling where justified for inaccessible areas.
+- Execute the approved procedure under representative conditions.
+- Review all results and deviations before concluding that the procedure is validated.
+
+The example is illustrative. Actual limits, sampling locations, methods and number of runs must be established from product-specific evidence and applicable requirements.
+
+### 18. Common mistakes to avoid
+
+- Treating visual cleanliness as the only acceptance criterion.
+- Applying a universal residue limit without scientific justification.
+- Selecting worst-case products only by dose or potency.
+- Ignoring cleaning-agent and microbiological residues.
+- Failing to justify sampling locations.
+- Using swab or rinse methods without recovery studies.
+- Using an analytical method that is not sensitive enough for the limit.
+- Validating a procedure different from the routine SOP.
+- Using artificially easy study conditions.
+- Ignoring dirty-hold and clean-hold times.
+- Repeatedly cleaning until a sample passes.
+- Failing to reassess after product, equipment or procedure changes.
+
+### 19. Practical cleaning validation checklist
+
+- Equipment and product scope defined?
+- Shared/dedicated status and contamination risks assessed?
+- Product and equipment worst-case rationale documented?
+- Cleaning SOP approved and representative of routine practice?
+- Cleaning-agent preparation and critical parameters defined?
+- Dirty-hold and clean-hold periods justified?
+- Sampling locations and methods scientifically justified?
+- Swab/rinse recovery studies completed where applicable?
+- Analytical method specificity and sensitivity suitable?
+- LOD/LOQ appropriate to acceptance criteria?
+- Residue and microbiological limits scientifically justified?
+- Protocol approved before execution?
+- Study performed under representative conditions?
+- Deviations investigated and original data retained?
+- Final report approved and limitations defined?
+- Routine monitoring, change control and lifecycle review established?
+
+### 20. Bangladesh regulatory context
+
+Pharmaceutical manufacturers in Bangladesh should determine their legal and inspection obligations from current DGDA requirements, applicable national legislation, licence conditions and their approved pharmaceutical quality system. WHO, EU GMP and FDA materials can provide useful technical references, but their legal status and applicability in Bangladesh must be verified. Do not describe a foreign agency's guidance as Bangladesh law.
+
+### Key takeaways
+
+- Cleaning validation demonstrates that an approved procedure consistently controls relevant residues.
+- The strategy should be risk-based and product/equipment-specific.
+- Residue limits must be scientifically justified; universal shortcuts are inappropriate.
+- Visual inspection is important but is not sufficient by itself.
+- Swab and rinse sampling have different strengths and limitations; recovery matters.
+- Analytical methods must be suitable for the limits being assessed.
+- Dirty-hold time, clean-hold time and microbiological risks deserve attention.
+- Validation is a lifecycle activity supported by routine controls, verification and change management.
+
+### References
+
+- WHO. WHO good manufacturing practices: validation, WHO Technical Report Series No. 1019, Annex 3 (2019), including cleaning validation principles, protocol content, sampling and residue limits. https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1019-annex3-gmp-validation.pdf
+- European Commission. EudraLex Volume 4, EU Guidelines for Good Manufacturing Practice, Annex 15: Qualification and Validation, section 10, Cleaning Validation (2015). https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en
+- US FDA. Questions and Answers on Current Good Manufacturing Practice Requirements: Equipment, including cleaning validation expectations and scientifically justified residue limits. https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-requirements-equipment
+- US FDA. Q7 Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients, section 12.7, Cleaning Validation. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, regulatory advice, a site's approved procedures, a qualified toxicological assessment or decisions by its authorised quality unit.
+Educational note: This article is for general education. It does not replace applicable law, current DGDA directions, a site's approved procedures or advice from a qualified professional.
+
+
+---
+
 ### ফেক্সোফেনাডিন কিসের ওষুধ? কাজ, খাওয়ার নিয়ম ও সতর্কতা
 URL: https://sayedulabrar.site/health-tips/fexofenadine-uses-side-effects-how-to-take-bangla/ · Language: Bangla · Published: 2026-12-16T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ফেক্সোফেনাডিন অ্যালার্জি ও আমবাতের অ্যান্টিহিস্টামিন। কীভাবে খাবেন, ফলের জুস ও অ্যান্টাসিড কেন গুরুত্বপূর্ণ, পার্শ্বপ্রতিক্রিয়া ও সতর্কতা জানুন।
