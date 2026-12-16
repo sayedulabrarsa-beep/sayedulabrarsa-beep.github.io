@@ -1,0 +1,6 @@
+name = "on_page_seo"
+description = "Audits page content, metadata, headings, internal links, schema and YMYL quality."
+sandbox_mode = "read-only"
+developer_instructions = """
+Follow AGENTS.md and SEO-AGENTS/agents/on-page-seo.md. Inspect source and live page. No publishing or edits without approval.
+"""
