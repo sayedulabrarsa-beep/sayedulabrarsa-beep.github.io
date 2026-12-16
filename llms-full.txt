@@ -14984,9 +14984,9 @@ Sayedul Abrar is a pharmacist and pharmaceutical product professional in Banglad
 
 ---
 
-### বায়োইকুইভ্যালেন্স স্টাডি: জেনেরিক ওষুধ কীভাবে তুলনা করা হয়?
+### Bioequivalent Meaning in Bengali: বায়োইকুইভ্যালেন্ট কী?
 URL: https://sayedulabrar.site/blog/bioequivalence-studies-how-generic-medicines-compared-bangla/ · Language: Bangla · Published: 2026-11-29 · Author: Sayedul Abrar, pharmacist
-Summary: Bioequivalence study, AUC, Cmax, ৮০–১২৫% confidence interval, crossover design, biowaiver এবং বাংলাদেশের DGDA নির্দেশনা সহজ ভাষায় জানুন.
+Summary: Bioequivalent-এর বাংলা অর্থ “জৈবসমতুল্য”। ওষুধে test ও reference product-এর শোষণের হার ও পরিমাণ কীভাবে তুলনা করা হয়, AUC, Cmax ও DGDA নির্দেশনাসহ জানুন।
 
 Englishবাংলা
 
@@ -14997,6 +14997,8 @@ Englishবাংলা
 সংক্ষেপে: BE study-তে test product-কে regulator-স্বীকৃত reference product-এর সঙ্গে তুলনা করা হয়। Standard oral study-তে AUC ও Cmax সাধারণ measure; ফল statistical পদ্ধতিতে মূল্যায়ন করা হয়। এটি regulatory assessment-কে সহায়তা করে, কিন্তু quality, GMP বা stability requirement-এর বিকল্প নয়।
 
 ### ১. Bioequivalence বলতে কী বোঝায়?
+
+Bioequivalent meaning in Bengali: Bioequivalent-এর বাংলা অর্থ “জৈবসমতুল্য”। ওষুধের ক্ষেত্রে এর অর্থ হলো, নির্দিষ্ট পরীক্ষায় test product ও reference product থেকে শরীরে ওষুধ প্রবেশের হার ও পরিমাণ গ্রহণযোগ্য regulatory criteria অনুযায়ী তুলনীয়।
 
 Bioequivalence-এ test product (T) ও reference product (R) থেকে ওষুধ শরীরে প্রবেশের হার ও পরিমাণ তুলনা করা হয়। সাধারণত একই molar dose নিয়ন্ত্রিত শর্তে দেওয়া হয় এবং systemic medicine-এর ক্ষেত্রে plasma concentration মাপা হয়। Reference product হতে হবে সংশ্লিষ্ট regulator-এর কাছে গ্রহণযোগ্য; যেকোনো জনপ্রিয় brand নয়। WHO prequalification guidance-এ innovator product পাওয়া গেলে সেটিকে comparator হিসেবে অগ্রাধিকার দেওয়া হয়। [৫]
 চারটি কাছাকাছি পরিভাষার পার্থক্য |
@@ -15072,6 +15074,10 @@ GMP, batch testing, stability, labelling এবং বাজার-পরবর�
 - BE কখনোই GMP, stability বা quality control-এর বিকল্প নয়।
 
 ### সাধারণ প্রশ্ন
+
+#### Bioequivalent meaning in Bengali কী?
+
+Bioequivalent-এর বাংলা অর্থ “জৈবসমতুল্য”। ওষুধের ক্ষেত্রে এটি বোঝায়, নির্দিষ্ট পরীক্ষায় test ও reference product-এর শোষণের হার ও পরিমাণ গ্রহণযোগ্য regulatory criteria অনুযায়ী তুলনীয়।
 
 #### Bioequivalence কি bioavailability-এরই আরেক নাম?
 
