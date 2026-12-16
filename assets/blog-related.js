@@ -40,22 +40,82 @@
     'good-manufacturing-practices-gmp-pharmaceutical-quality':['Pharmaceutical industry','ফার্মাসিউটিক্যাল শিল্প','Good Manufacturing Practices (GMP)','গুড ম্যানুফ্যাকচারিং প্র্যাকটিস (GMP)','How a connected quality system protects medicine quality.','সমন্বিত quality system কীভাবে ওষুধের মান রক্ষা করে।','/blog/good-manufacturing-practices-gmp-pharmaceutical-quality/','/blog/good-manufacturing-practices-gmp-pharmaceutical-quality-bangla/',B+'gmp/gmp-good-manufacturing-practices-cover.webp?v=1']
   };
   var R={
-    'drug-vs-medicine':['generic-name-vs-brand-name','expiry-date-vs-manufacturing-date-medicine','what-is-the-pharmaceutical-industry'],
-    'generic-name-vs-brand-name':['drug-vs-medicine','expiry-date-vs-manufacturing-date-medicine','when-to-take-ppi-before-meals'],
-    'expiry-date-vs-manufacturing-date-medicine':['generic-name-vs-brand-name','medicine-stability-testing-how-shelf-life-is-established','drug-vs-medicine'],
-    'when-to-take-ppi-before-meals':['heartburn-vs-acid-reflux-vs-gerd','generic-name-vs-brand-name','drug-vs-medicine'],
-    'heartburn-vs-acid-reflux-vs-gerd':['when-to-take-ppi-before-meals','drug-vs-medicine','expiry-date-vs-manufacturing-date-medicine'],
-    'how-to-take-iron-tablets-properly':['iron-deficiency-vs-anemia','expiry-date-vs-manufacturing-date-medicine','generic-name-vs-brand-name'],
-    'iron-deficiency-vs-anemia':['how-to-take-iron-tablets-properly','drug-vs-medicine','glucosamine-alzheimers-nature-metabolism-study'],
-    'glucosamine-alzheimers-nature-metabolism-study':['what-is-the-pharmaceutical-industry','drug-vs-medicine','generic-name-vs-brand-name'],
-    'what-is-the-pharmaceutical-industry':['drug-vs-medicine','generic-name-vs-brand-name','glucosamine-alzheimers-nature-metabolism-study'],
-    'drug-absorption-how-medicine-enters-bloodstream':['drug-distribution-how-medicines-reach-their-target','how-do-medicines-work-in-the-body','drug-vs-medicine'],
-    'drug-distribution-how-medicines-reach-their-target':['drug-absorption-how-medicine-enters-bloodstream','how-do-medicines-work-in-the-body','drug-metabolism-how-the-body-processes-medicines'],
-    'how-do-medicines-work-in-the-body':['drug-vs-medicine','generic-name-vs-brand-name','when-to-take-ppi-before-meals'],
-    'why-complete-antibiotic-course-antibiotic-resistance':['generic-name-vs-brand-name','expiry-date-vs-manufacturing-date-medicine','drug-vs-medicine'],
-    'medicine-stability-testing-how-shelf-life-is-established':['expiry-date-vs-manufacturing-date-medicine','good-manufacturing-practices-gmp-pharmaceutical-quality','quality-assurance-vs-quality-control'],
-    'good-manufacturing-practices-gmp-pharmaceutical-quality':['what-is-the-pharmaceutical-industry','medicine-stability-testing-how-shelf-life-is-established','how-do-medicines-work-in-the-body']
-  };
+    "drug-vs-medicine": [
+        "generic-name-vs-brand-name",
+        "expiry-date-vs-manufacturing-date-medicine",
+        "what-is-the-pharmaceutical-industry"
+    ],
+    "generic-name-vs-brand-name": [
+        "drug-vs-medicine",
+        "expiry-date-vs-manufacturing-date-medicine",
+        "when-to-take-ppi-before-meals"
+    ],
+    "expiry-date-vs-manufacturing-date-medicine": [
+        "generic-name-vs-brand-name",
+        "medicine-stability-testing-how-shelf-life-is-established",
+        "drug-vs-medicine"
+    ],
+    "when-to-take-ppi-before-meals": [
+        "heartburn-vs-acid-reflux-vs-gerd",
+        "generic-name-vs-brand-name",
+        "drug-vs-medicine"
+    ],
+    "heartburn-vs-acid-reflux-vs-gerd": [
+        "when-to-take-ppi-before-meals",
+        "drug-vs-medicine",
+        "expiry-date-vs-manufacturing-date-medicine"
+    ],
+    "how-to-take-iron-tablets-properly": [
+        "iron-deficiency-vs-anemia",
+        "expiry-date-vs-manufacturing-date-medicine",
+        "generic-name-vs-brand-name"
+    ],
+    "iron-deficiency-vs-anemia": [
+        "how-to-take-iron-tablets-properly",
+        "drug-vs-medicine",
+        "glucosamine-alzheimers-nature-metabolism-study"
+    ],
+    "glucosamine-alzheimers-nature-metabolism-study": [
+        "what-is-the-pharmaceutical-industry",
+        "drug-vs-medicine",
+        "generic-name-vs-brand-name"
+    ],
+    "what-is-the-pharmaceutical-industry": [
+        "drug-vs-medicine",
+        "generic-name-vs-brand-name",
+        "glucosamine-alzheimers-nature-metabolism-study"
+    ],
+    "drug-absorption-how-medicine-enters-bloodstream": [
+        "drug-distribution-how-medicines-reach-their-target",
+        "how-do-medicines-work-in-the-body",
+        "drug-vs-medicine"
+    ],
+    "drug-distribution-how-medicines-reach-their-target": [
+        "drug-absorption-how-medicine-enters-bloodstream",
+        "how-do-medicines-work-in-the-body",
+        "drug-metabolism-how-the-body-processes-medicines"
+    ],
+    "how-do-medicines-work-in-the-body": [
+        "drug-vs-medicine",
+        "generic-name-vs-brand-name",
+        "when-to-take-ppi-before-meals"
+    ],
+    "why-complete-antibiotic-course-antibiotic-resistance": [
+        "generic-name-vs-brand-name",
+        "expiry-date-vs-manufacturing-date-medicine",
+        "drug-vs-medicine"
+    ],
+    "medicine-stability-testing-how-shelf-life-is-established": [
+        "expiry-date-vs-manufacturing-date-medicine",
+        "good-manufacturing-practices-gmp-pharmaceutical-quality",
+        "quality-assurance-vs-quality-control"
+    ],
+    "good-manufacturing-practices-gmp-pharmaceutical-quality": [
+        "what-is-the-pharmaceutical-industry",
+        "medicine-stability-testing-how-shelf-life-is-established",
+        "how-do-medicines-work-in-the-body"
+    ]
+};
   var P='/assets/img/products/';
   var PR={
     finix:['Finix','Rabeprazole sodium · Opsonin Pharma','রেবিপ্রাজল সোডিয়াম · অপসোনিন ফার্মা','/brands/finix/',P+'finix-20-capsule-box.webp'],
