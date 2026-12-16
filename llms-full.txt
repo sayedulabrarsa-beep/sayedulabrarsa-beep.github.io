@@ -3486,6 +3486,654 @@ Educational note: This article is for general educational purposes. It does not 
 
 ---
 
+### ফার্মাসিউটিক্যাল ব্যাচ ম্যানুফ্যাকচারিং ও প্যাকেজিং রেকর্ড: BMR, BPR এবং GMP Documentation
+URL: https://sayedulabrar.site/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।
+
+লেখক: Sayedul Abrar · ফার্মাসিস্ট · প্রকাশিত ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।
+
+### ভূমিকা
+
+একটি pharmaceutical batch শুধু নির্দিষ্ট সংখ্যক tablet, capsule, liquid বা অন্য dosage form নয়। এটি উৎপাদনের একটি নথিভুক্ত ইতিহাস। Batch record approved instruction-এর সঙ্গে বাস্তবে কী ঘটেছে তা যুক্ত করে: কোন material ব্যবহার হয়েছে, কোন equipment ও area ব্যবহৃত হয়েছে, কে গুরুত্বপূর্ণ ধাপ সম্পন্ন ও যাচাই করেছেন, process condition ও in-process result কী ছিল, কত product পাওয়া গেছে, কী deviation হয়েছে এবং batch কীভাবে review করা হয়েছে।
+
+সঠিকভাবে তৈরি Batch Manufacturing Record (BMR) ও Batch Packaging Record (BPR) traceability নিশ্চিত করতে, mix-up প্রতিরোধ করতে, investigation-এ সহায়তা করতে এবং quality decision-এর evidence দিতে সাহায্য করে। Record সম্পূর্ণ হলেই batch ভালো—এমন নয়; তবে record অনুপস্থিত, ভুল বা অবিশ্বস্ত হলে batch নির্ধারিতভাবে তৈরি ও নিয়ন্ত্রিত হয়েছে তা প্রমাণ করা কঠিন হয়ে যায়।
+
+এই গাইডে master document ও executed batch record-এর পার্থক্য, BMR ও BPR-এ কী তথ্য থাকা উচিত, কীভাবে review করতে হয়, সাধারণ documentation error এবং ব্যবহারিক checklist তুলে ধরা হয়েছে। পরিভাষা ও requirement প্রতিষ্ঠান এবং jurisdiction অনুযায়ী ভিন্ন হতে পারে। সব সময় current approved site procedure ও applicable regulatory requirement অনুসরণ করুন।
+
+### ১. BMR ও BPR কী?
+
+Batch Manufacturing Record (BMR) হলো নির্দিষ্ট batch-এর manufacturing operation-এর executed record। এতে actual material, process step, equipment, personnel, in-process check, yield, event ও approval নথিভুক্ত হয়।
+
+Batch Packaging Record (BPR) হলো একটি batch বা batch-এর অংশের packaging operation-এর executed record। এতে packaging material, line ও equipment, line-clearance check, coding ও label control, in-process check, issued ও reconciled quantity, reject, return এবং final packed output নথিভুক্ত হয়।
+
+কিছু প্রতিষ্ঠান Batch Production Record, Batch Processing Record, Manufacturing Batch Record বা Electronic Batch Record শব্দ ব্যবহার করে। প্রতিষ্ঠানের quality system-এ পরিভাষা ও scope নির্ধারিত থাকা উচিত।
+
+BMR ও BPR পরস্পর সম্পর্কিত, তবে উদ্দেশ্য আলাদা:
+
+- BMR bulk বা intermediate product কীভাবে তৈরি হয়েছে তা নথিভুক্ত করে।
+- BPR সেই bulk product কীভাবে pack, label ও reconcile করা হয়েছে তা নথিভুক্ত করে।
+- একসঙ্গে dispensing ও processing থেকে finished-pack presentation পর্যন্ত ধারাবাহিক ইতিহাস তৈরি করে।
+
+### ২. Master Document বনাম Executed Batch Record
+
+Master Formula, Master Manufacturing Instruction বা Master Batch Record হলো নির্দিষ্ট product ও batch size-এর জন্য approved manufacturing instruction। এতে কী করা উচিত তা লেখা থাকে।
+
+Master Packaging Instruction-এ approved packaging material, artwork, line setup, coding, check এবং packaging sequence নির্ধারিত থাকে। এতে product কীভাবে pack করতে হবে তা বলা হয়।
+
+Executed BMR ও BPR নির্দিষ্ট batch-এ বাস্তবে কী করা হয়েছে তা রেকর্ড করে। এগুলো current approved master document-এর ভিত্তিতে তৈরি হওয়া উচিত। Controlled copy বা validated electronic workflow ব্যবহার করতে হবে, যাতে operator-কে নিজে থেকে instruction পুনরায় তৈরি বা অবাধে transcribe করতে না হয়।
+
+Master document কোনো step সম্পন্ন হওয়ার evidence নয়। Executed record-ও approved formula বা instruction অনানুষ্ঠানিকভাবে পরিবর্তনের সুযোগ নয়। অনুমোদিত deviation বা change দরকার হলে সংশ্লিষ্ট approved quality-system process অনুসরণ করে batch record-এর সঙ্গে link করতে হবে।
+
+### ৩. Accurate Batch Record কেন গুরুত্বপূর্ণ?
+
+Batch record সহায়তা করে:
+
+- Traceability: Product, batch, raw material, packaging component, equipment, operator ও test result যুক্ত করতে।
+- Reproducibility: Approved instruction অনুসরণ ও actual process condition নথিভুক্ত হয়েছে তা দেখাতে।
+- Quality review: Authorised reviewer-কে completeness, discrepancy, deviation ও specification compliance মূল্যায়নে সাহায্য করতে।
+- Investigation: Defect, complaint, OOS result বা recall হলে কী ঘটেছিল তা পুনর্গঠন করতে।
+- Reconciliation: Issued, used, rejected, returned বা obtained material ও product-এর হিসাব রাখতে।
+- Regulatory inspection: Manufacturing ও packaging নিয়ন্ত্রিত ছিল তার retrievable evidence দিতে।
+- Continual improvement: একাধিক batch, product ও process-এর trend analysis করতে।
+
+কাজ শেষ হওয়ার পরে স্মৃতি থেকে record তৈরি করা নয়; কাজের সময়ই entry করতে হবে।
+
+### ৪. BMR-এ কী কী তথ্য থাকা উচিত?
+
+Content dosage form, process, approved master formula ও applicable requirement অনুযায়ী নির্ধারিত হয়। একটি ব্যবহারিক BMR-এ সাধারণত থাকে:
+
+#### Batch identity ও document control
+
+- Product name, dosage form ও strength।
+- Batch/lot number এবং intended batch size।
+- BMR number, version ও master-instruction reference।
+- Manufacturing date এবং প্রাসঙ্গিক start/finish time।
+- Page numbering ও controlled attachment reference।
+
+#### Material ও Dispensing
+
+- Starting material-এর নাম ও code।
+- System অনুযায়ী supplier বা manufacturer detail।
+- Material batch/lot number ও status।
+- Theoretical ও actual weighed/measured quantity।
+- প্রয়োজন অনুযায়ী balance বা dispensing equipment identification।
+- নির্ধারিত ক্ষেত্রে independent verification বা second-person check।
+- Approved procedure অনুযায়ী returned, rejected বা substituted material।
+
+#### Equipment, Premises ও Area Readiness
+
+- Major equipment ও processing area-এর identification।
+- প্রাসঙ্গিক ক্ষেত্রে equipment status, cleaning status, calibration বা qualification status।
+- আগের product, document ও অপ্রয়োজনীয় material সরানো হয়েছে—এমন recorded check।
+- প্রয়োজন অনুযায়ী environmental বা utility check।
+- Equipment assembly ও setup confirmation।
+
+#### Processing Step ও Parameter
+
+- Approved sequence অনুযায়ী প্রতিটি গুরুত্বপূর্ণ operation।
+- Significant step-এর date ও time।
+- প্রয়োজনীয় actual process parameter ও operating range।
+- প্রযোজ্য ক্ষেত্রে mixing, granulation, drying, milling, blending, compression, coating বা filling detail।
+- Intermediate-এর hold time ও storage condition।
+- Significant activity-এর operator ও checker identification।
+- In-process control, sample reference, result ও acceptance limit।
+- নির্ধারিত stage-এর actual yield এবং expected yield থেকে উল্লেখযোগ্য পার্থক্যের ব্যাখ্যা।
+
+#### Event, Deviation ও Approval
+
+- Unexpected event, interruption ও deviation।
+- Deviation, CAPA বা change-control record-এর cross-reference।
+- অনুমোদিত departure-এর জন্য authorised instruction ও approval।
+- কেবল approved ও applicable হলে reprocessing বা rework detail।
+- Completion check এবং responsible personnel-এর signature।
+
+Validated system নির্ভরযোগ্যভাবে data capture করলে প্রতিটি parameter হাতে লিখতে হবে এমন নয়। তবে record-এ data কোথায় আছে তা শনাক্ত করতে হবে, original data সংরক্ষণ করতে হবে এবং সহজে retrieve করা সম্ভব হতে হবে।
+
+### ৫. BPR-এ কী কী তথ্য থাকা উচিত?
+
+BPR-এ packaging operation-এর পরিষ্কার record থাকা দরকার। Product ও packaging format অনুযায়ী সাধারণত থাকে:
+
+#### Packaging Identity ও Instruction
+
+- Product name, strength, dosage form ও batch number।
+- Bulk-product batch বা lot reference।
+- ব্যবহৃত হলে packaging batch বা sub-batch reference।
+- Approved packaging-instruction version।
+- Planned pack configuration, pack size ও expected output।
+
+#### Packaging Material
+
+- Primary ও secondary packaging material-এর নাম, code ও batch number।
+- Printed component বা artwork identification এবং approved version।
+- Issued, used, rejected, destroyed ও returned quantity।
+- প্রয়োজন অনুযায়ী printed material-এর sample বা specimen।
+- Label, carton, leaflet, foil, bottle, cap বা অন্য component-এর reconciliation।
+
+#### Line Clearance ও Equipment
+
+- Packaging শুরু ও শেষে recorded line clearance।
+- Previous product, label, document ও material সরানো হয়েছে কি না confirmation।
+- Equipment ও packaging line identification।
+- Cleaning ও suitability status।
+- প্রযোজ্য ক্ষেত্রে coder, vision system, counter, scanner, reject system ও অন্যান্য control-এর function check।
+
+#### Packaging Operation ও Check
+
+- প্রতিটি significant operation-এর date ও time।
+- Operator ও checker identification।
+- Product ও packaging component identity check।
+- Batch number, manufacturing date ও expiry-date coding check।
+- In-process control result, sampling ও acceptance criteria।
+- Interruption, adjustment, reject ও authorised rework detail।
+- Issued, packed, returned বা অন্যভাবে accounted bulk product।
+- Finished pack quantity ও final reconciliation।
+
+একটি BPR দেখে যেন বোঝা যায় batch-এ কোন printed ও packaging component ব্যবহার হয়েছে এবং unused, rejected বা returned material-এর কী হয়েছে।
+
+### ৬. Batch Record-এর জন্য Good Documentation Practices
+
+Good Documentation Practices (GDocP) record-কে reliable ও reconstructable রাখতে সাহায্য করে। প্রচলিত ALCOA principle:
+
+- Attributable: কে কাজ করেছেন বা entry করেছেন তা বোঝা যায়।
+- Legible: Retention period জুড়ে entry পড়া যায়।
+- Contemporaneous: কাজের সময়ই entry করা হয়েছে।
+- Original: Original record বা verified true copy সংরক্ষিত।
+- Accurate: Entry বাস্তবে যা ঘটেছে তা প্রতিফলিত করে।
+
+ALCOA+ অনুযায়ী record আরও হতে হবে complete, consistent, enduring ও available।
+
+Paper record-এর ক্ষেত্রে:
+
+- শুধু current approved form বা controlled copy ব্যবহার করুন।
+- SOP অনুযায়ী permanent ও legible ink ব্যবহার করুন।
+- Actual value, unit, date ও time লিখুন।
+- Approved identification method অনুযায়ী sign বা initial করুন।
+- Original entry না ঢেকে site's correction procedure অনুযায়ী ভুল সংশোধন করুন; প্রয়োজন হলে reason ও date দিন।
+- Correction fluid ব্যবহার, entry মুছে ফেলা, backdate বা blank step আগে থেকে sign করবেন না।
+- Unused field approved procedure অনুযায়ী mark করুন, যাতে পরে entry যোগ করা না যায়।
+- Additional sheet unique identifier ও traceable reference দিয়ে attach করুন।
+
+Electronic record-এর ক্ষেত্রে:
+
+- Intended use অনুযায়ী validated system ব্যবহার করুন।
+- Individual access control ও approved electronic signature প্রয়োগ করুন।
+- Audit trail ও metadata সংরক্ষণ করুন।
+- Backup, retention, retrieval ও readability নিশ্চিত করুন।
+- Template, master data, interface ও system change control করুন।
+- Underlying electronic data official record-এর অংশ হলে শুধু printed summary-র ওপর নির্ভর করবেন না।
+
+### ৭. BMR কীভাবে Review করবেন: ব্যবহারিক ধাপ
+
+Structured review omission কমায় এবং review-কে reproducible করে।
+
+১. Identity নিশ্চিত করুন: Product, strength, batch number, batch size এবং correct master-document version যাচাই করুন। ২. Completeness দেখুন: সব page, attachment, entry ও required signature আছে কি না নিশ্চিত করুন। ৩. Material traceability review করুন: Material code, lot number, quantity, status ও dispensing record মিলিয়ে দেখুন। ৪. Equipment ও area readiness যাচাই করুন: Equipment identity, cleaning/status record, line clearance এবং প্রাসঙ্গিক calibration/qualification evidence দেখুন। ৫. Instruction-এর সঙ্গে process মিলিয়ে দেখুন: Step sequence, actual value, timestamp, hold time ও authorised range যাচাই করুন। ৬. In-process control review করুন: Result, sample reference, acceptance criteria, outlier ও missing data পরীক্ষা করুন। ৭. Yield ও reconciliation দেখুন: Actual quantity expected বা approved range-এর সঙ্গে তুলনা করুন; unexplained difference তদন্ত হয়েছে কি না দেখুন। ৮. Deviation ও event review করুন: Unexpected event record ও investigation হয়েছে এবং batch-এর সঙ্গে linked কি না নিশ্চিত করুন। ৯. Data integrity দেখুন: Missing entry, inconsistent time, unexplained overwriting, repeated value বা electronic record-এর gap খুঁজুন। ১০. Review outcome নথিভুক্ত করুন: Query, correction, investigation, reviewer identity ও final recommendation SOP অনুযায়ী record করুন।
+
+Reviewer operator-এর হয়ে নীরবে missing entry পূরণ করবেন না। Query approved process-এ ফেরত দিতে হবে, যাতে যথাযথ knowledge ও authority থাকা ব্যক্তি correction বা clarification দেন।
+
+### ৮. BPR কীভাবে Review করবেন
+
+Packaging record review-এ বিশেষভাবে identity, printed component, line clearance, coding ও reconciliation দেখতে হবে।
+
+- Correct product, batch, packaging instruction ও pack configuration নিশ্চিত করুন।
+- Packaging-এর আগে ও পরে line clearance record দেখুন।
+- প্রতিটি printed packaging component-এর identity ও approved version যাচাই করুন।
+- Batch number, manufacturing date, expiry date ও variable-data check দেখুন।
+- Required in-process check ও reject-system check সম্পন্ন হয়েছে কি না নিশ্চিত করুন।
+- Label, carton, leaflet, foil, bottle ও অন্য controlled printed material reconcile করুন।
+- Bulk product issued, packed, rejected, returned বা destroyed-এর হিসাব দেখুন।
+- Unexplained difference, mix-up, excess reject বা missing component count তদন্ত করুন।
+- Packaging interruption, rework বা deviation authorised ও documented কি না দেখুন।
+- Final output ও reconciliation batch disposition record-এর সঙ্গে সামঞ্জস্যপূর্ণ কি না নিশ্চিত করুন।
+
+Packaging reconciliation mix-up ও incorrect labelling প্রতিরোধের control। এটি শুধু arithmetic নয়। Approved procedure ও acceptance limit অনুযায়ী discrepancy তদন্ত করতে হবে।
+
+### ৯. Yield ও Material Reconciliation
+
+Process-এর উপযুক্ত stage-এ yield record করতে হবে। Master record ও process-specific factor বিবেচনা করে actual yield expected বা approved range-এর সঙ্গে তুলনা করুন।
+
+Reviewer-এর প্রশ্ন:
+
+- Theoretical ও actual quantity পরিষ্কারভাবে defined?
+- Unit ও calculation basis consistent?
+- Loss, sample, reject, spill, retained material বা transfer প্রাসঙ্গিক ক্ষেত্রে documented?
+- Unexplained difference তদন্ত হয়েছে?
+- Packaging component issued, used, rejected, destroyed ও returned reconcile হয়েছে?
+- Bulk input ও packaging configuration অনুযায়ী final quantity যুক্তিসংগত?
+
+Universal yield percentage বা reconciliation limit তৈরি করবেন না। Product ও process অনুযায়ী approved instruction-এ acceptance limit নির্ধারণ ও justify করতে হবে। Final laboratory result pass করলেও unexplained discrepancy উপেক্ষা করা যাবে না।
+
+### ১০. Deviation, Correction ও Missing Information
+
+Batch record-এ error, omission বা unexpected event থাকতে পারে। Approved procedure অনুযায়ী ব্যবস্থা নিতে হবে।
+
+- প্রকৃত transcription বা recording error site's GDP procedure অনুযায়ী সংশোধন করুন এবং original entry অক্ষত রাখুন।
+- কোনো step-এর record অনুপস্থিত হলে সেটি contemporaneous record হিসেবে পরে তৈরি করবেন না।
+- Instruction থেকে unexpected event বা departure হলে deviation process অনুসরণ করুন।
+- Yield, material balance বা printed-component reconciliation-এর discrepancy তদন্ত করুন।
+- Event reconstruct করতে additional evidence ব্যবহার করলে তা স্পষ্টভাবে identify, justify, attribute ও review করতে হবে।
+- Required record ও investigation authorised quality function review না করা পর্যন্ত batch disposition করা উচিত নয়।
+
+Batch record সম্পূর্ণ দেখানোর জন্য কখনো backdate, pre-sign, data fabricate, original entry লুকানো বা unsupported explanation তৈরি করবেন না।
+
+### ১১. Batch Record Review ও Batch Release
+
+Batch record review হলো broader batch-disposition process-এর অংশ। Site quality system অনুযায়ী authorised ও appropriately trained personnel এটি করবেন।
+
+শুধু BMR ও BPR নয়; product ও process অনুযায়ী laboratory result, environmental monitoring, equipment record, deviation, change control, packaging reconciliation, stability commitment এবং অন্যান্য required documentation review করতে হতে পারে।
+
+Complete BMR/BPR মানেই batch released নয়। Applicable quality system ও regulatory framework অনুযায়ী authorised person বা function সব required assessment শেষ করার পরই batch release করা যাবে।
+
+### ১২. সাধারণ Batch Record সমস্যা
+
+- Obsolete master instruction বা uncontrolled form ব্যবহার।
+- Batch, material বা equipment identifier অনুপস্থিত।
+- কাজের সময় entry না করে পরে record করা।
+- Illegible, incomplete বা ambiguous entry।
+- Pre-sign, backdate বা অন্যের initial ব্যবহার।
+- Unexplained blank field বা overwritten value।
+- Line-clearance evidence অনুপস্থিত।
+- Label বা printed packaging component reconcile না হওয়া।
+- Yield difference তদন্ত না করা।
+- Sample reference বা in-process result অনুপস্থিত।
+- Deviation batch record-এর সঙ্গে cross-reference না করা।
+- Inconsistent timestamp বা duplicate data।
+- Query ও resolution record না করে review close করা।
+
+### ১৩. Paper, Electronic ও Hybrid Batch Record
+
+Paper system-এ controlled form, legible entry, signature, secure storage ও retrieval দরকার। Electronic batch record workflow, traceability ও review উন্নত করতে পারে, তবে system appropriately designed, validated, access-controlled ও maintained হতে হবে।
+
+Hybrid record-এ বিশেষ সতর্কতা দরকার। কোন record authoritative, paper ও electronic data কীভাবে link হবে, original data কোথায় থাকবে, signature কীভাবে interpret হবে এবং complete record কীভাবে retrieve হবে—তা প্রতিষ্ঠানের procedure-এ নির্ধারণ করুন। Disconnected copy রাখবেন না, যা detection ছাড়া আলাদা হয়ে যেতে পারে।
+
+২০২৫ সালের European Commission consultation draft-এ paper, digital ও hybrid documentation এবং data governance নিয়ে আলোচনা আছে। এটি consultation draft; স্বয়ংক্রিয়ভাবে কার্যকর final requirement নয়। Current applicable version জানতে official EudraLex page দেখুন।
+
+### ১৪. ব্যবহারিক BMR/BPR Review Checklist
+
+#### BMR
+
+- Correct product, strength, batch ও batch size?
+- Current approved master formula ও instruction version?
+- Material identity, batch number ও quantity traceable?
+- Dispensing check ও verification documented?
+- Equipment ও area status confirmed?
+- সব significant step contemporaneously recorded?
+- Actual process parameter approved range-এর মধ্যে?
+- In-process result ও sample reference complete?
+- Yield recorded এবং discrepancy explained?
+- Deviation, interruption ও approval linked?
+- সব page, attachment ও signature complete?
+- প্রাসঙ্গিক ক্ষেত্রে original data ও audit trail retrievable?
+
+#### BPR
+
+- Correct product, batch, pack size ও packaging instruction?
+- Packaging-এর আগে ও পরে line clearance recorded?
+- Packaging material ও printed artwork version verified?
+- Coding ও variable-data check documented?
+- In-process ও reject-system check recorded?
+- Printed component issued, used, rejected ও returned reconciled?
+- Bulk product ও finished pack reconciled?
+- Interruption, reject ও deviation investigated?
+- Final review ও required approval documented?
+
+### ১৫. বাংলাদেশের Regulatory Context
+
+বাংলাদেশের pharmaceutical manufacturer-দের current DGDA requirement, applicable national legislation, licence condition, approved product-registration commitment এবং প্রতিষ্ঠানের approved quality system অনুসরণ করতে হবে। WHO ও EU document গুরুত্বপূর্ণ technical reference; FDA 21 CFR Part 211 হলো যুক্তরাষ্ট্রের regulation। এগুলোকে স্বয়ংক্রিয়ভাবে বাংলাদেশের আইনের সমান হিসেবে উপস্থাপন করা যাবে না। নির্দিষ্ট record format, retention period বা release pathway প্রয়োগের আগে local requirement ও approved site procedure নিশ্চিত করুন।
+
+### মূল কথা
+
+- BMR manufacturing record করে; BPR packaging record করে।
+- Master instruction কী হওয়া উচিত তা বলে; executed record বাস্তবে কী হয়েছে তা দেখায়।
+- Significant activity কাজের সময় record করুন এবং record attributable, legible, original ও accurate রাখুন।
+- Material identity, equipment status, in-process check, yield, line clearance ও packaging reconciliation গুরুত্বপূর্ণ review area।
+- Missing বা unexplained record controlled clarification বা investigation চায়; fabrication নয়।
+- Batch record review হলো batch disposition-এর অংশ, automatic release decision নয়।
+- Required retention period জুড়ে complete record retrievable রাখতে হবে।
+
+### তথ্যসূত্র
+
+১. World Health Organization. WHO Technical Report Series 986, Annex 2: Good manufacturing practices for pharmaceutical products: Main principles (2014), documentation এবং batch processing/packaging record section। https://www.who.int/publications/m/item/trs986-annex2 ২. European Commission. EudraLex Volume 4, Chapter 4: Documentation (January 2011)। https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en ৩. U.S. Government Publishing Office. 21 CFR § 211.188: Batch production and control records (2025 edition)। https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec211-188.html ৪. U.S. Government Publishing Office. 21 CFR § 211.192: Production record review (2025 edition)। https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec211-192.html ৫. U.S. Food and Drug Administration. Questions and Answers on Current Good Manufacturing Practice Requirements—Records and Reports (16 November 2022)। https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-requirements-records-and-reports ৬. European Commission. Stakeholders’ consultation on revised Chapter 4, Annex 11 and new Annex 22 (2025 consultation; draft status)। https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, বর্তমান DGDA নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত procedure অথবা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, বর্তমান DGDA নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন
+
+---
+
+### Pharmaceutical Batch Manufacturing and Packaging Records: BMR, BPR and GMP Documentation
+URL: https://sayedulabrar.site/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: A practical guide to BMR and BPR content, good documentation practices, batch-record review, material reconciliation, deviations and batch disposition.
+
+By Sayedul Abrar · Pharmacist · Published 17 December 2026
+The short answer: A practical guide to BMR and BPR content, good documentation practices, batch-record review, material reconciliation, deviations and batch disposition.
+
+### Introduction
+
+A pharmaceutical batch is more than a quantity of tablets, capsules, liquids or another dosage form. It is a documented manufacturing history. The batch record connects approved instructions with what actually happened: which materials were used, which equipment and areas were involved, who performed and checked important steps, what process conditions and in-process results were observed, how much product was obtained, what deviations occurred and how the batch was reviewed.
+
+A well-designed Batch Manufacturing Record (BMR) and Batch Packaging Record (BPR) help establish traceability, prevent mix-ups, support investigations and provide evidence for quality decisions. A complete record does not guarantee that a batch is good, but missing, inaccurate or unreliable records can make it impossible to demonstrate that the batch was made and controlled as intended.
+
+This guide explains the difference between master documents and executed batch records, what BMRs and BPRs should capture, how to review them, common documentation errors and practical checklists. The exact terminology and requirements vary by organisation and jurisdiction. Follow the current approved site procedures and applicable regulatory requirements.
+
+### 1. What are BMR and BPR?
+
+A Batch Manufacturing Record (BMR) is the executed record of the manufacturing operations for a specific batch. It captures the actual materials, process steps, equipment, personnel, in-process checks, yields, events and approvals.
+
+A Batch Packaging Record (BPR) is the executed record of packaging operations for a batch or part of a batch. It captures the packaging materials, line and equipment, line-clearance checks, coding and label controls, in-process checks, quantities issued and reconciled, rejects, returns and final packed output.
+
+Some organisations use terms such as Batch Production Record, Batch Processing Record, Manufacturing Batch Record or Electronic Batch Record. The site's quality system should define the terminology and scope.
+
+BMR and BPR are linked but serve different purposes:
+
+- BMR documents how the bulk or intermediate product was manufactured.
+- BPR documents how that bulk product was packed, labelled and reconciled.
+- Together, they provide a connected history from dispensing and processing through finished-pack presentation.
+
+### 2. Master documents versus executed batch records
+
+A Master Formula, Master Manufacturing Instruction or Master Batch Record is the approved instruction set for manufacturing a defined product and batch size. It describes what should be done.
+
+A Master Packaging Instruction defines the approved packaging materials, artwork, line setup, coding, checks and packaging sequence. It describes how the product should be packed.
+
+The executed BMR and BPR record what was actually done for a specific batch. They should be based on the currently approved master documents. A controlled copy or validated electronic workflow should be used so operators do not have to recreate or freely transcribe instructions.
+
+A master document is not evidence that a batch step occurred. An executed record is not an opportunity to change the approved formula or instructions informally. If an authorised deviation or change is necessary, it must be managed through the relevant approved quality-system process and linked to the batch record.
+
+### 3. Why accurate batch records matter
+
+Batch records support:
+
+- Traceability: linking product, batch, raw materials, packaging components, equipment, operators and test results.
+- Reproducibility: showing that approved instructions were followed and actual process conditions were recorded.
+- Quality review: allowing authorised reviewers to assess completeness, discrepancies, deviations and specification compliance.
+- Investigation: helping reconstruct what happened when a defect, complaint, OOS result or recall occurs.
+- Reconciliation: accounting for materials and product issued, used, rejected, returned or obtained.
+- Regulatory inspection: providing accessible evidence that manufacturing and packaging were controlled.
+- Continual improvement: enabling trend analysis across batches, products and processes.
+
+Records should be created as the work is performed, not reconstructed from memory at the end of a shift or batch.
+
+### 4. What should a BMR contain?
+
+The content depends on the dosage form, process, approved master formula and applicable requirements. A practical BMR commonly includes:
+
+#### Batch identity and document control
+
+- Product name, dosage form and strength.
+- Batch or lot number and intended batch size.
+- BMR number, version and effective master-instruction reference.
+- Manufacturing date, relevant start and finish times.
+- Page numbering and controlled attachment references.
+
+#### Materials and dispensing
+
+- Names and codes of starting materials.
+- Supplier or manufacturer details where required by the system.
+- Material batch or lot numbers and status.
+- Theoretical and actual quantities weighed or measured.
+- Balance or dispensing equipment identification where required.
+- Independent verification or second-person checks where specified.
+- Any material returned, rejected or substituted under an approved procedure.
+
+#### Equipment, premises and line readiness
+
+- Identification of major equipment and processing areas.
+- Equipment status, cleaning status and calibration or qualification status where relevant.
+- Recorded checks that the area is clear of previous product, documents and materials.
+- Relevant environmental or utility checks when specified.
+- Equipment assembly and setup confirmation.
+
+#### Processing steps and parameters
+
+- Each significant operation in the approved sequence.
+- Date and time of significant steps.
+- Actual process parameters and operating ranges where required.
+- Mixing, granulation, drying, milling, blending, compression, coating or filling details, as applicable.
+- Hold times and storage conditions for intermediates.
+- Operator and checker identification for significant activities.
+- In-process controls, sample references, results and acceptance limits.
+- Actual yields at defined stages and explanations of significant differences.
+
+#### Events, deviations and approvals
+
+- Unexpected events, interruptions and deviations.
+- Cross-references to deviation, CAPA or change-control records.
+- Authorised instructions and approvals for any permitted departure.
+- Reprocessing or rework details only where approved and applicable.
+- Completion checks and signatures of responsible personnel.
+
+Not every parameter needs to be handwritten if a validated system captures it reliably. The record must nevertheless identify where the data are stored, preserve the original data and make them readily retrievable.
+
+### 5. What should a BPR contain?
+
+A BPR should provide a clear record of the packaging operation. Depending on the product and packaging format, it commonly includes:
+
+#### Packaging identity and instructions
+
+- Product name, strength, dosage form and batch number.
+- Bulk-product batch or lot reference.
+- Packaging batch or sub-batch reference where used.
+- Approved packaging-instruction version.
+- Planned pack configuration, pack size and expected output.
+
+#### Packaging materials
+
+- Primary and secondary packaging-material names, codes and batch numbers.
+- Printed component or artwork identification and approved version.
+- Quantities issued, used, rejected, destroyed and returned.
+- Samples or specimens of printed materials where required.
+- Reconciliation of labels, cartons, leaflets, foils, bottles, caps or other components.
+
+#### Line clearance and equipment
+
+- Recorded clearance before packaging begins and after completion.
+- Confirmation that previous product, labels, documents and materials are removed.
+- Equipment and packaging-line identification.
+- Cleaning and suitability status.
+- Function checks for coding, vision systems, counters, scanners, reject systems and other controls where applicable.
+
+#### Packaging operations and checks
+
+- Date and time of each significant operation.
+- Operator and checker identification.
+- Product and packaging-component identity checks.
+- Batch number, manufacturing date and expiry-date coding checks.
+- In-process control results, sampling and acceptance criteria.
+- Details of interruptions, adjustments, rejects and rework where authorised.
+- Bulk product issued, packed, returned or otherwise accounted for.
+- Finished packs obtained and final reconciliation.
+
+A BPR should make it possible to trace the printed and packaging components used for a batch and to determine what happened to unused, rejected or returned materials.
+
+### 6. Good Documentation Practices for batch records
+
+Good documentation practices (often abbreviated GDocP) help ensure that records are reliable and reconstructable. The commonly used ALCOA principles are:
+
+- Attributable: it is clear who performed or recorded the activity.
+- Legible: the entry can be read throughout its retention period.
+- Contemporaneous: it is recorded when the activity occurs.
+- Original: the original record or a verified true copy is preserved.
+- Accurate: the entry reflects what actually happened.
+
+ALCOA+ adds that records should also be complete, consistent, enduring and available.
+
+For paper records:
+
+- Use only current, approved forms or controlled copies.
+- Make entries in permanent, legible ink as specified by the procedure.
+- Record actual values, units, dates and times.
+- Sign or initial entries using an approved identification method.
+- Correct errors without obscuring the original entry; follow the site's correction procedure, including reason and date where required.
+- Do not use correction fluid, erase entries, backdate or pre-sign blank steps.
+- Mark unused fields according to the approved procedure so blank spaces cannot be used later.
+- Attach additional sheets with unique identifiers and traceable references.
+
+For electronic records:
+
+- Use validated systems appropriate for intended use.
+- Apply individual access controls and approved electronic signatures.
+- Preserve audit trails and metadata.
+- Ensure backups, retention, retrieval and readability.
+- Control templates, master data, interfaces and system changes.
+- Do not rely only on a printed summary if underlying electronic data are part of the official record.
+
+### 7. How to review a BMR: a practical sequence
+
+A structured review helps prevent omissions and makes the review reproducible.
+
+- Confirm identity: verify product, strength, batch number, batch size and correct master-document version.
+- Check completeness: confirm all pages, attachments, entries and required signatures are present.
+- Review material traceability: match material codes, lot numbers, quantities, status and dispensing records.
+- Verify equipment and area readiness: check equipment identity, cleaning/status records, line clearance and relevant calibration or qualification evidence.
+- Compare process execution with instructions: review step sequence, actual values, time stamps, hold times and authorised ranges.
+- Review in-process controls: check results, sample references, acceptance criteria, outliers and missing data.
+- Check yield and reconciliation: compare actual quantities with expected or approved ranges and ensure unexplained differences are investigated.
+- Review deviations and events: verify that all unexpected events are recorded, investigated and linked to the batch.
+- Confirm data integrity: look for missing entries, inconsistent times, unexplained overwriting, repeated values or gaps in electronic records.
+- Document the review outcome: record questions, corrections, investigations, reviewer identity and final recommendation under the site's procedure.
+
+The reviewer should not silently complete missing entries on behalf of an operator. Queries should be returned through the approved process, with the correction or clarification attributable to the person who has the appropriate knowledge and authority.
+
+### 8. How to review a BPR
+
+Packaging record review should focus particularly on identity, printed components, line clearance, coding and reconciliation.
+
+- Confirm the correct product, batch, packaging instruction and pack configuration.
+- Check that line clearance was recorded before and after the operation.
+- Verify the identity and approved version of each printed packaging component.
+- Review batch number, manufacturing date, expiry date and other variable data checks.
+- Confirm in-process checks and reject-system checks were performed as required.
+- Reconcile all labels, cartons, leaflets, foils, bottles and other controlled printed materials.
+- Review bulk product issued, packed, rejected, returned or destroyed.
+- Investigate unexplained differences, mix-ups, excess rejects or missing component counts.
+- Confirm that any packaging interruption, rework or deviation was authorised and documented.
+- Ensure final output and reconciliation are consistent with the batch's disposition records.
+
+Packaging reconciliation is a control against mix-ups and incorrect labelling. It is not simply an arithmetic exercise. Differences must be investigated according to approved procedures and acceptance limits.
+
+### 9. Yield and material reconciliation
+
+Yield should be recorded at appropriate process stages. Compare actual yield with the expected or approved range, taking account of process-specific factors and the master record.
+
+A reviewer should ask:
+
+- Are theoretical and actual quantities clearly defined?
+- Are units and calculation bases consistent?
+- Are losses, samples, rejects, spills, retained material or transfers documented where relevant?
+- Are unexplained differences investigated?
+- Are packaging components issued, used, rejected, destroyed and returned reconciled?
+- Does the final quantity make sense relative to bulk input and packaging configuration?
+
+Do not invent a universal yield percentage or reconciliation limit. Acceptance limits should be established in approved instructions and justified for the product and process. An unexplained discrepancy should not be dismissed merely because the final laboratory results pass.
+
+### 10. Deviations, corrections and missing information
+
+A batch record may contain an error, omission or unexpected event. The response must follow approved procedures.
+
+- A genuine transcription or recording error should be corrected using the site's GDP procedure while preserving the original entry.
+- A missing record of a step must not be recreated as if it had been recorded contemporaneously.
+- An unexpected event or departure from an instruction should be assessed through the deviation process.
+- A discrepancy in yield, material balance or printed-component reconciliation should be investigated.
+- Any additional evidence used to reconstruct events should be clearly identified, justified, attributable and reviewed.
+- Batch disposition should wait until required records and investigations have been evaluated by the authorised quality function.
+
+Never backdate, pre-sign, fabricate data, conceal an original entry or create an unsupported explanation to make a batch record appear complete.
+
+### 11. Batch record review and batch release
+
+Batch record review is part of the broader batch-disposition process. It should be performed by authorised and appropriately trained personnel under the site's quality system.
+
+Review should consider the complete set of relevant records, not only the BMR and BPR. Depending on the product and process, this may include laboratory results, environmental monitoring, equipment records, deviations, change controls, packaging reconciliation, stability commitments and other required documentation.
+
+A complete BMR/BPR does not itself mean the batch is released. A batch should only be released by the person or function authorised under the applicable quality system and regulatory framework after all required assessments are complete.
+
+### 12. Common batch-record problems
+
+- Using an obsolete master instruction or uncontrolled form.
+- Missing batch, material or equipment identifiers.
+- Recording data after the event rather than at the time of activity.
+- Illegible, incomplete or ambiguous entries.
+- Pre-signing, backdating or using another person's initials.
+- Unexplained blank fields or overwritten values.
+- Missing line-clearance evidence.
+- Unreconciled labels or printed packaging components.
+- Yield differences without investigation.
+- Missing sample references or in-process test results.
+- Deviations not cross-referenced to the batch record.
+- Inconsistent timestamps or duplicated data.
+- Closing a review without documenting queries and resolution.
+
+### 13. Paper, electronic and hybrid batch records
+
+Paper systems rely on controlled forms, legible entries, signatures, secure storage and retrieval. Electronic batch records can improve workflow, traceability and review, but only when the system is appropriately designed, validated, access-controlled and maintained.
+
+Hybrid records require special attention. The organisation should define which record is authoritative, how paper and electronic data are linked, where original data reside, how signatures are interpreted and how the complete record is retrieved. Avoid maintaining disconnected copies that can diverge without detection.
+
+The 2025 European Commission consultation draft for revised Chapter 4 discusses paper, digital and hybrid documentation and data governance. It is a consultation draft, not automatically an effective final requirement. Check the official EudraLex page for the current applicable version.
+
+### 14. Practical BMR/BPR review checklist
+
+#### BMR
+
+- Correct product, strength, batch and batch size?
+- Current approved master formula and instruction version?
+- Material identities, batch numbers and quantities traceable?
+- Dispensing checks and verification documented?
+- Equipment and area status confirmed?
+- All significant steps recorded contemporaneously?
+- Actual process parameters within approved ranges?
+- In-process results and sample references complete?
+- Yield recorded and discrepancies explained?
+- Deviations, interruptions and approvals linked?
+- All pages, attachments and signatures complete?
+- Original data and audit trails retrievable where applicable?
+
+#### BPR
+
+- Correct product, batch, pack size and packaging instruction?
+- Line clearance recorded before and after packaging?
+- Packaging materials and printed artwork version verified?
+- Coding and variable data checks documented?
+- In-process checks and reject-system checks recorded?
+- Printed components issued, used, rejected and returned reconciled?
+- Bulk product and finished packs reconciled?
+- Interruptions, rejects and deviations investigated?
+- Final review and required approvals documented?
+
+### 15. Bangladesh regulatory context
+
+Pharmaceutical manufacturers in Bangladesh should follow current DGDA requirements, applicable national legislation, licence conditions, approved product-registration commitments and their site's approved quality system. The WHO and EU documents cited below are important technical references; FDA 21 CFR Part 211 is a United States regulation. They should not be presented as automatically identical to Bangladesh law. Confirm the applicable local requirements and approved site procedures before applying a specific record format, retention period or release pathway.
+
+### Key takeaways
+
+- BMR records manufacturing; BPR records packaging.
+- Master instructions describe what should happen; executed records show what actually happened.
+- Record significant activities contemporaneously and make them attributable, legible, original and accurate.
+- Material identity, equipment status, in-process checks, yields, line clearance and packaging reconciliation are essential review areas.
+- Missing or unexplained records require controlled clarification or investigation, never fabrication.
+- Batch record review is part of batch disposition, not an automatic release decision.
+- The complete record must remain retrievable throughout its required retention period.
+
+### References
+
+- World Health Organization. WHO Technical Report Series 986, Annex 2: Good manufacturing practices for pharmaceutical products: Main principles (2014), documentation and batch processing/packaging record sections. https://www.who.int/publications/m/item/trs986-annex2
+- European Commission. EudraLex Volume 4, Chapter 4: Documentation (January 2011). https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en
+- U.S. Government Publishing Office. 21 CFR § 211.188: Batch production and control records (2025 edition). https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec211-188.html
+- U.S. Government Publishing Office. 21 CFR § 211.192: Production record review (2025 edition). https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec211-192.html
+- U.S. Food and Drug Administration. Questions and Answers on Current Good Manufacturing Practice Requirements—Records and Reports (16 November 2022). https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-requirements-records-and-reports
+- European Commission. Stakeholders’ consultation on revised Chapter 4, Annex 11 and new Annex 22 (2025 consultation; draft status). https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, current DGDA instructions, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general educational purposes. It does not replace applicable law, current DGDA instructions, a site's approved procedures or decisions by its authorised quality unit.
+
+
+---
+
 ### ফেক্সোফেনাডিন কিসের ওষুধ? কাজ, খাওয়ার নিয়ম ও সতর্কতা
 URL: https://sayedulabrar.site/health-tips/fexofenadine-uses-side-effects-how-to-take-bangla/ · Language: Bangla · Published: 2026-12-16T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ফেক্সোফেনাডিন অ্যালার্জি ও আমবাতের অ্যান্টিহিস্টামিন। কীভাবে খাবেন, ফলের জুস ও অ্যান্টাসিড কেন গুরুত্বপূর্ণ, পার্শ্বপ্রতিক্রিয়া ও সতর্কতা জানুন।

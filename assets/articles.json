@@ -84,6 +84,20 @@
   "img_bn": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
  },
  {
+  "slug": "pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr",
+  "date": "2026-12-17",
+  "tag_en": "Pharmaceutical Quality",
+  "tag_bn": "ফার্মাসিউটিক্যাল গুণগত মান",
+  "title_en": "Pharmaceutical Batch Manufacturing and Packaging Records: BMR, BPR and GMP Documentation",
+  "title_bn": "ফার্মাসিউটিক্যাল ব্যাচ ম্যানুফ্যাকচারিং ও প্যাকেজিং রেকর্ড: BMR, BPR এবং GMP Documentation",
+  "desc_en": "A practical guide to BMR and BPR content, good documentation practices, batch-record review, material reconciliation, deviations and batch disposition.",
+  "desc_bn": "BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।",
+  "url_en": "/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr/",
+  "url_bn": "/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr-bangla/",
+  "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+ },
+ {
   "slug": "fexofenadine-uses-side-effects-how-to-take",
   "date": "2026-12-16",
   "tag_en": "Health Tips",
