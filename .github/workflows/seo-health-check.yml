@@ -9,6 +9,12 @@ on:
     paths:
       - 'scripts/seo_health_check.py'
       - '.github/workflows/seo-health-check.yml'
+  push:
+    branches:
+      - 'feat/seo-agent-team'
+    paths:
+      - 'scripts/seo_health_check.py'
+      - '.github/workflows/seo-health-check.yml'
 
 permissions:
   contents: read
