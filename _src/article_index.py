@@ -9,12 +9,16 @@ Curated card text lives in _src/data/articles.json; any article under /blog that
 discovered from its own HTML. Run by .github/workflows/featured-stacks.yml on every push to /blog.
 Run from anywhere: python3 _src/article_index.py   (safe to re-run)
 """
-import html, json, pathlib, re
+import html, json, pathlib, re, sys
 
-RELATED_V = "ae13-20261130"  # keep in sync with assets/blog-related.js
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from related_links import load_relationships, validate_relationship_targets, select_related_articles
+
+RELATED_V = "ae14-20261217"  # keep in sync with assets/blog-related.js
 
 R = pathlib.Path(__file__).resolve().parent.parent
 CUR = json.loads((R / "_src/data/articles.json").read_text(encoding="utf-8"))
+RELATIONSHIPS = load_relationships(R / "_src/data/related_articles.json")
 START, END = "<!--more-articles-->", "<!--/more-articles-->"
 
 
@@ -89,12 +93,22 @@ for d in sorted((R / "blog").iterdir()):
         "desc_en": c.get("desc_en") or short(meta(s, "description")),
         "desc_bn": c.get("desc_bn") or (short(meta(bn_s, "description")) if bn_s else short(meta(s, "description"))),
         "url_en": f"/blog/{slug}/",
-        "url_bn": f"/blog/{slug}-bangla/" if bn_s else (f"/blog/{slug}/#bn" if 'id="pane-bn"' in s else f"/blog/{slug}/"),
+        "url_bn": f"/blog/{slug}-bangla/" if bn_s else (f"/blog/{slug}/#bn" if 'id="pane-bn"' in s else ""),
         "img": c.get("img") or local_img(meta(s, "og:image")),
         "img_bn": (local_img(meta(bn_s, "og:image")) if bn_s else ""),
     })
 
 arts.sort(key=lambda a: (a["date"], a["slug"]), reverse=True)
+validate_relationship_targets(RELATIONSHIPS, arts)
+
+# Keep the JavaScript recommendation rail in sync with the same curated source.
+js_path = R / "assets/blog-related.js"
+js_text = js_path.read_text(encoding="utf-8")
+js_map = "var R=" + json.dumps(RELATIONSHIPS, ensure_ascii=False, indent=4) + ";"
+js_text, js_count = re.subn(r"var R=\{[\s\S]*?\n\s*\};", js_map, js_text, count=1)
+if js_count != 1:
+    raise RuntimeError("Could not synchronise curated relationships into assets/blog-related.js")
+js_path.write_text(js_text, encoding="utf-8")
 (R / "assets/articles.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1), encoding="utf-8")
 
 # plain-HTML link list at the end of every article (EN and BN pages)
@@ -106,7 +120,7 @@ for a in arts:
         s = o = path.read_text(encoding="utf-8")
         s = re.sub(re.escape(START) + ".*?" + re.escape(END), "", s, flags=re.S)
         ht = a["slug"] in HT
-        others = [x for x in arts if x["slug"] != a["slug"] and (x["slug"] in HT) == ht][:3]
+        others = select_related_articles(arts, a, HT, RELATIONSHIPS, lang, limit=3)
         if ht:
             head = "আরও স্বাস্থ্য টিপস" if lang == "bn" else "More Health Tips"
         else:

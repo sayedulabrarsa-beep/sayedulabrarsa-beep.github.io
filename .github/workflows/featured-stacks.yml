@@ -14,6 +14,7 @@ on:
       - '_src/data/health_tips.json'
       - '_src/article_index.py'
       - '_src/data/articles.json'
+      - '_src/data/related_articles.json'
       - '_src/image_credits.py'
       - '_src/llms_full.py'
   workflow_dispatch:

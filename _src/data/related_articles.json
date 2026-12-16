@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "note": "Migrated from the site's existing curated related-article map. Curated sources use reviewed relationships first; uncurated sources retain the existing same-section fallback pending editorial curation.",
+  "relationships": {
+    "drug-vs-medicine": [
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "what-is-the-pharmaceutical-industry",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "generic-name-vs-brand-name": [
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "when-to-take-ppi-before-meals",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "expiry-date-vs-manufacturing-date-medicine": [
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "medicine-stability-testing-how-shelf-life-is-established",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "when-to-take-ppi-before-meals": [
+      {
+        "slug": "heartburn-vs-acid-reflux-vs-gerd",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "heartburn-vs-acid-reflux-vs-gerd": [
+      {
+        "slug": "when-to-take-ppi-before-meals",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "how-to-take-iron-tablets-properly": [
+      {
+        "slug": "iron-deficiency-vs-anemia",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "iron-deficiency-vs-anemia": [
+      {
+        "slug": "how-to-take-iron-tablets-properly",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "glucosamine-alzheimers-nature-metabolism-study",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "glucosamine-alzheimers-nature-metabolism-study": [
+      {
+        "slug": "what-is-the-pharmaceutical-industry",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "what-is-the-pharmaceutical-industry": [
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "glucosamine-alzheimers-nature-metabolism-study",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "drug-absorption-how-medicine-enters-bloodstream": [
+      {
+        "slug": "drug-distribution-how-medicines-reach-their-target",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "how-do-medicines-work-in-the-body",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "drug-distribution-how-medicines-reach-their-target": [
+      {
+        "slug": "drug-absorption-how-medicine-enters-bloodstream",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "how-do-medicines-work-in-the-body",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-metabolism-how-the-body-processes-medicines",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "how-do-medicines-work-in-the-body": [
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "when-to-take-ppi-before-meals",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "why-complete-antibiotic-course-antibiotic-resistance": [
+      {
+        "slug": "generic-name-vs-brand-name",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "drug-vs-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "medicine-stability-testing-how-shelf-life-is-established": [
+      {
+        "slug": "expiry-date-vs-manufacturing-date-medicine",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "good-manufacturing-practices-gmp-pharmaceutical-quality",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "quality-assurance-vs-quality-control",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ],
+    "good-manufacturing-practices-gmp-pharmaceutical-quality": [
+      {
+        "slug": "what-is-the-pharmaceutical-industry",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "medicine-stability-testing-how-shelf-life-is-established",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      },
+      {
+        "slug": "how-do-medicines-work-in-the-body",
+        "status": "approved",
+        "reason": "Migrated from the site's existing curated related-article recommendations."
+      }
+    ]
+  }
+}
