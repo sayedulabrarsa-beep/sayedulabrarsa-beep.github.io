@@ -2897,6 +2897,595 @@ Educational note: This article is for general education. It does not replace app
 
 ---
 
+### ফার্মাসিউটিক্যাল চেঞ্জ কন্ট্রোল ম্যানেজমেন্ট: GMP-এর ব্যবহারিক গাইড
+URL: https://sayedulabrar.site/blog/pharmaceutical-change-control-management-gmp-guide-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: ফার্মাসিউটিক্যাল change control-এর ব্যবহারিক GMP গাইড: risk assessment, cross-functional review, regulatory impact, approval, implementation ও effectiveness check।
+
+লেখক: Sayedul Abrar · ফার্মাসিস্ট · প্রকাশিত ১৭ ডিসেম্বর ২০২৬
+সহজ কথায়: ফার্মাসিউটিক্যাল change control-এর ব্যবহারিক GMP গাইড: risk assessment, cross-functional review, regulatory impact, approval, implementation ও effectiveness check।
+
+### ভূমিকা
+
+ফার্মাসিউটিক্যাল উৎপাদন সময়ের সঙ্গে পরিবর্তিত হয়। কোনো প্রতিষ্ঠানকে equipment replacement, নতুন supplier qualification, process parameter সংশোধন, analytical method update, packaging artwork পরিবর্তন, software upgrade অথবা SOP উন্নত করতে হতে পারে। ছোট পরিবর্তনও product quality, patient safety, validation, data integrity, regulatory commitment অথবা supply continuity-তে প্রভাব ফেলতে পারে।
+
+Formal change-control system নিশ্চিত করে যে প্রস্তাবিত পরিবর্তন যথাযথভাবে বর্ণনা, মূল্যায়ন, review, approval, implementation এবং পরবর্তী যাচাইয়ের মধ্য দিয়ে যায়। এর উদ্দেশ্য হলো অনাকাঙ্ক্ষিত প্রভাব কমিয়ে continual improvement করা।
+
+ICH Q10 pharmaceutical quality system-এর গুরুত্বপূর্ণ উপাদান হিসেবে change-management system বর্ণনা করেছে। এতে risk-based assessment, product ও process knowledge এবং marketing authorisation-এর সঙ্গে পরিবর্তনের সামঞ্জস্য যাচাই, cross-functional expertise, prospective criteria এবং implementation-এর পর মূল্যায়নের কথা বলা হয়েছে। WHO GMP guidance-এও change control-কে qualification ও validation-এর risk-based সিদ্ধান্তের সঙ্গে যুক্ত করা হয়েছে।
+
+### ১. Pharmaceutical Change Control কী?
+
+Change control হলো এমন একটি নথিভুক্ত ব্যবস্থা, যার মাধ্যমে pharmaceutical product, process, facility, equipment, material, method, computerised system, documentation বা quality system-এ প্রভাব ফেলতে পারে এমন প্রস্তাবিত পরিবর্তন নিয়ন্ত্রণ করা হয়।
+
+এতে নির্ধারণ করতে হয়: কী পরিবর্তন হচ্ছে এবং কেন; কোন product, batch, process, system ও site প্রভাবিত হতে পারে; quality, patient safety, validation, data integrity ও regulatory risk কী; কারা review ও approve করবেন; কী testing, qualification, validation, stability study, training বা document update দরকার; কখন implementation করা যাবে; এবং effectiveness কীভাবে নিশ্চিত হবে।
+
+Change control শুধু form-এ signature নেওয়া নয়। এটি evidence-ভিত্তিক structured decision process।
+
+### ২. Change Control কেন গুরুত্বপূর্ণ?
+
+নতুন excipient source-এর material property ভিন্ন হতে পারে। Replacement pump-এর flow বদলে যেতে পারে। Software update electronic record বা calculation-এ প্রভাব ফেলতে পারে। Packaging change product protection, compatibility বা labelling-এ প্রভাব ফেলতে পারে।
+
+কার্যকর system patient protection, validated state বজায় রাখা, approved procedure ও বাস্তব কাজের সামঞ্জস্য, implementation-এর আগে regulatory filing বা approval শনাক্ত, traceability, cross-functional coordination, অনিয়ন্ত্রিত workaround প্রতিরোধ এবং reliable supply-তে সহায়তা করে।
+
+### ৩. কোন ধরনের পরিবর্তন Change Control-এর আওতায় আসতে পারে?
+
+প্রতিষ্ঠানের approved SOP-তে scope নির্ধারিত থাকা উচিত। সাধারণত অন্তর্ভুক্ত হতে পারে:
+
+#### Material ও Supplier
+
+- API, excipient, reagent বা packaging-material supplier পরিবর্তন।
+- Actual manufacturer বা manufacturing site পরিবর্তন।
+- Material specification, grade, source, composition বা manufacturing process পরিবর্তন।
+- Supplier testing, transport বা storage arrangement পরিবর্তন।
+
+#### Manufacturing Process ও Product
+
+- Formulation, process sequence, batch size বা manufacturing site পরিবর্তন।
+- প্রাসঙ্গিক ক্ষেত্রে mixing, granulation, drying, compression, coating, filling বা sterilisation parameter পরিবর্তন।
+- In-process control, sampling plan, hold time, specification বা control strategy পরিবর্তন।
+
+#### Equipment, Facility ও Utilities
+
+- নতুন বা replacement equipment, major modification অথবা product-contact part পরিবর্তন।
+- Operating range, control logic, facility layout, HVAC, water বা compressed-air system পরিবর্তন।
+- Maintenance, calibration বা cleaning arrangement পরিবর্তন।
+
+#### Laboratory ও Computerised System
+
+- Analytical method, instrument, column, reagent বা reference standard পরিবর্তন।
+- Sampling, sample preparation, calculation, data review বা laboratory software পরিবর্তন।
+- Electronic record, interface, access right বা audit-trail control পরিবর্তন।
+
+#### Packaging, Labelling ও Distribution
+
+- Primary বা secondary packaging material, artwork, label text, pack size বা coding পরিবর্তন।
+- Storage, shipping configuration, distribution route, contract manufacturer বা testing laboratory পরিবর্তন।
+
+#### Documentation ও Quality System
+
+- SOP, master formula, batch record, specification বা quality agreement নতুন করা বা সংশোধন।
+- Outsourced activity, electronic workflow বা record-retention arrangement পরিবর্তন।
+
+সব administrative edit-এর quality impact এক নয়। কোন change formal change control-এ যাবে এবং কোনটি routine document control-এ পরিচালিত হবে—তা SOP-তে নির্ধারণ করতে হবে। তবে administrative পরিবর্তনের আড়ালে technical বা regulatory impact থাকলে সেটিও মূল্যায়ন করতে হবে।
+
+### ৪. Planned, Unplanned ও Temporary Change
+
+Planned change আগে থেকে প্রস্তাব ও মূল্যায়ন করা হয়। যেমন obsolete equipment পরিবর্তন বা নতুন supplier qualification।
+
+Unplanned event হলো অপ্রত্যাশিত ঘটনা—যেমন equipment failure, supplier disruption অথবা unexplained process shift। সাধারণত এটি deviation, incident বা nonconformance procedure অনুযায়ী নথিভুক্ত ও তদন্ত করা হয়। পরে স্থায়ী বা সাময়িক পরিবর্তনের প্রস্তাব এলে সেটি change control-এ আনতে হবে। Deviation record ও change-control record-এর উদ্দেশ্য আলাদা; প্রয়োজনে দুটো link করতে হবে।
+
+Temporary change নির্দিষ্ট সময়ের জন্য অনুমোদিত হয়। এতে reason, scope, risk assessment, approval, expiry বা review date, operating control এবং restoration plan থাকতে হবে। বারবার মেয়াদ বাড়াতে হলে permanent solution দরকার কি না দেখতে হবে। Temporary status ব্যবহার করে review বা regulatory approval এড়ানো যাবে না।
+
+Emergency পরিস্থিতিতে মানুষ, product বা supply রক্ষায় তাৎক্ষণিক ব্যবস্থা লাগতে পারে। SOP-তে authorised emergency control, documentation, দ্রুত quality review এবং বাকি assessment সম্পন্ন করার নিয়ম থাকতে হবে। Emergency action GMP বা applicable law থেকে সাধারণ অব্যাহতি নয়।
+
+### ৫. End-to-End Change-Control Workflow
+
+#### ধাপ ১ — Initiate ও বর্ণনা
+
+Implementation-এর আগে unique change request তৈরি করুন। Current state, proposed state, reason, scope, affected product ও site, expected benefit, timing এবং supporting evidence লিখুন। “Process উন্নত করতে হবে”—এমন অস্পষ্ট বর্ণনা যথেষ্ট নয়। ঠিক কী বদলাবে এবং কী অপরিবর্তিত থাকবে তা স্পষ্ট করুন।
+
+#### ধাপ ২ — Register, Screen ও Owner নির্ধারণ
+
+Coordinator বা designated quality function reference number দেবে, request-এর completeness যাচাই করবে, change owner নির্ধারণ করবে এবং urgency, scope ও deviation, CAPA, complaint, audit বা project-এর সঙ্গে সম্পর্ক যাচাই করবে। এটি change, error correction, routine maintenance নাকি unplanned deviation—তা SOP অনুযায়ী screen করতে হবে।
+
+#### ধাপ ৩ — Impact ও Quality-Risk Assessment
+
+নিচের সম্ভাব্য impact মূল্যায়ন করুন:
+
+- Product identity, strength, purity, quality, safety ও performance।
+- Critical Quality Attribute ও Critical Process Parameter।
+- Material, supplier ও supply-chain traceability।
+- Manufacturing process, equipment, utility ও facility।
+- Cleaning, contamination control ও cross-contamination।
+- Analytical method, specification, sampling ও stability।
+- Qualification, validation ও validated state।
+- Computerised system, access control, audit trail ও data integrity।
+- Packaging, labelling, storage ও distribution।
+- Marketing authorisation, product registration ও regulatory commitment।
+- Training, procedure, batch record ও documentation।
+- অন্য product, site, campaign এবং আগের change-এর cumulative effect।
+
+ICH Q10 অনুযায়ী assessment-এর effort ও formality risk-এর সঙ্গে proportionate হওয়া উচিত। Low-risk administrative change-এর জন্য critical manufacturing parameter পরিবর্তনের সমান study burden লাগবে না; তবে approved SOP অনুযায়ী সেটিও assess করতে হবে।
+
+#### ধাপ ৪ — Cross-functional Technical Review
+
+পরিবর্তনের ধরন অনুযায়ী review-এ থাকতে পারে Quality Assurance/Quality Unit, Production, Process Engineering, QC, Analytical Development, R&D, Engineering, Maintenance, Utilities, Regulatory Affairs, Supply Chain, Procurement, Warehouse, IT/Computer System Validation, Packaging, Medical অথবা সংশ্লিষ্ট service provider।
+
+Initiator proposal সমন্বয় করতে পারেন, কিন্তু কোনো বিভাগ তার technical competence-এর বাইরে impact approve করবে না। Quality Unit-এর authority প্রতিষ্ঠানের quality system ও applicable requirement অনুযায়ী হবে।
+
+#### ধাপ ৫ — Regulatory ও Registration Impact Assessment
+
+পরিবর্তনটি approved dossier, marketing authorisation, manufacturing বা testing site, registered process, specification, labelling অথবা regulatory commitment-এ প্রভাব ফেলে কি না নির্ধারণ করুন। Regulatory Affairs affected market, local variation rule, prior approval বা notification-এর প্রয়োজন, supporting study, dossier update এবং earliest permitted implementation date নথিভুক্ত করবে।
+
+Internal “minor”, “major” বা “moderate” label regulatory reporting category স্বয়ংক্রিয়ভাবে নির্ধারণ করে না। Regulatory classification ও submission route দেশ এবং change অনুযায়ী আলাদা। বাংলাদেশের ক্ষেত্রে implementation-এর আগে current DGDA requirement, product-registration condition, licence commitment এবং national instruction যাচাই করুন। ICH, WHO, FDA ও EU guidance technical assessment-এ সহায়ক, কিন্তু এগুলোকে স্বয়ংক্রিয়ভাবে বাংলাদেশের আইন বলা যাবে না।
+
+#### ধাপ ৬ — Action Plan ও Acceptance Criteria
+
+Approval-এর আগে প্রয়োজনীয় action নির্ধারণ করুন। যেমন supplier qualification বা material comparability; engineering assessment ও equipment qualification; process verification, validation বা revalidation; cleaning validation; analytical method transfer, verification বা validation; stability বা packaging compatibility study; software testing ও data-integrity check; revised specification, SOP ও batch record; training; regulatory submission; এবং inventory segregation বা disposition।
+
+প্রতিটি action-এর owner, due date, evidence requirement এবং objective acceptance criterion থাকতে হবে। শুধু “কাজ শেষ” হওয়া change উপযুক্ত—এটির প্রমাণ নয়।
+
+#### ধাপ ৭ — Implementation-এর আগে Approval
+
+Defined emergency procedure ছাড়া implementation-এর আগে required reviewer-দের approval নিতে হবে। Risk assessment যথেষ্ট, regulatory pathway বোঝা হয়েছে, prerequisite চিহ্নিত এবং implementation condition পরিষ্কার—তা নিশ্চিত করতে হবে। Trial বা assessment-এর approval মানেই routine commercial use-এর approval নয়।
+
+#### ধাপ ৮ — Controlled Implementation
+
+Approved plan অনুসরণ করুন। Effective date, affected batch/lot, equipment ও material status, document version, training এবং communication নিয়ন্ত্রণ করুন। Obsolete document point of use থেকে সরিয়ে required history সংরক্ষণ করুন। প্রযোজ্য ক্ষেত্রে old ও new material আলাদা রাখুন এবং প্রথম affected batch শনাক্ত করুন। বাস্তব implementation এবং approved plan থেকে পার্থক্য নথিভুক্ত করুন।
+
+#### ধাপ ৯ — Effectiveness Review
+
+Implementation-এর পর যাচাই করুন objective পূরণ হয়েছে কি না, product quality ও process performance গ্রহণযোগ্য আছে কি না, অনাকাঙ্ক্ষিত impact হয়েছে কি না, validation ও training সম্পন্ন হয়েছে কি না, regulatory commitment পূরণ হয়েছে কি না এবং অতিরিক্ত monitoring দরকার কি না। Implementation-এর আগেই review timing ও success criteria নির্ধারণ করুন। কোনো change তাৎক্ষণিক review করা যায়; অন্যটির জন্য একাধিক batch, stability interval বা পর্যাপ্ত operating data দরকার হতে পারে।
+
+#### ধাপ ১০ — Evidence-সহ Closure
+
+Change owner record একত্র করবেন, action completion নিশ্চিত করবেন, outstanding issue নথিভুক্ত করবেন এবং final review নেবেন। Record-এ request, risk rationale, regulatory decision, implementation date, affected batch/site, test result, training, effectiveness review ও closure decision থাকতে হবে। Acceptance criteria পূরণ না হলে শুধু due date পার হয়েছে বলে change close করবেন না।
+
+### ৬. Quality Risk Assessment
+
+Risk assessment বৈজ্ঞানিকভাবে justified ও proportionate হওয়া উচিত। Tool হিসেবে FMEA, risk ranking and filtering, fault-tree analysis, process mapping, gap assessment, historical trend review ও expert assessment ব্যবহার করা যেতে পারে।
+
+প্রাসঙ্গিক ক্ষেত্রে severity, likelihood ও detectability বিবেচনা করুন। Numerical risk-priority number decision aid; scientific judgement-এর বিকল্প নয়। প্রশ্ন করুন: ১. কী ব্যর্থ বা পরিবর্তিত হতে পারে? ২. কোন product attribute বা control প্রভাবিত হবে? ৩. প্রভাব কতটা গুরুতর? ৪. বর্তমান knowledge অনুযায়ী সম্ভাবনা কত? ৫. Release বা patient exposure-এর আগে কীভাবে শনাক্ত হবে? ৬. কোন control বা evidence risk কমাবে? ৭. আগের change-এর সঙ্গে cumulative impact তৈরি হতে পারে কি?
+
+Assumption, data gap ও uncertainty নথিভুক্ত করুন। Knowledge কম এবং সম্ভাব্য impact গুরুতর হলে অতিরিক্ত study বা conservative implementation plan দরকার হতে পারে।
+
+### ৭. Internal Change-Risk Category
+
+Review ও documentation নির্ধারণে প্রতিষ্ঠান low, medium ও high category ব্যবহার করতে পারে। এগুলো internal governance tool; universal regulatory category নয়।
+
+- Lower risk: approved technical content, product quality, validated system বা regulatory commitment-এ প্রভাবহীন controlled formatting বা administrative change।
+- Moderate risk: non-critical support activity, supplier logistics বা procedure change, যেখানে targeted training, verification বা অতিরিক্ত control লাগতে পারে।
+- Higher risk: formulation, critical process parameter, manufacturing site, critical equipment, analytical method বা primary packaging change, যা product quality, validation বা regulatory status প্রভাবিত করতে পারে।
+
+প্রকৃত classification প্রতিষ্ঠানের SOP ও documented assessment অনুযায়ী করতে হবে। নতুন তথ্য risk বাড়ালে escalate করুন।
+
+### ৮. ব্যবহারিক Pharmaceutical Example
+
+#### উদাহরণ A — API Supplier পরিবর্তন
+
+Actual manufacturer, প্রাসঙ্গিক manufacturing route, specification, impurity profile, physical property, residual solvent, elemental impurity ও product-relevant attribute তুলনা করুন। Supplier qualification, oversight, testing, process impact, stability এবং regulatory filing মূল্যায়ন করুন। শুধু passing Certificate of Analysis সম্পূর্ণ comparability প্রমাণ নাও করতে পারে।
+
+#### উদাহরণ B — Tablet Press Replacement
+
+Equipment design, product-contact part, operating range, tooling, compression behaviour, dust extraction, cleaning, utility, maintenance, calibration ও operator training review করুন। Risk ও process knowledge অনুযায়ী qualification, process verification বা PPQ-related কাজ দরকার কি না নির্ধারণ করুন। Batch record ও registered information-এ impact দেখুন।
+
+#### উদাহরণ C — Analytical Method Revision
+
+Intended use অনুযায়ী method performance, specificity, accuracy, precision, range, robustness ও system suitability মূল্যায়ন করুন। Method verification, transfer বা revalidation দরকার কি না নির্ধারণ করুন। Specification, worksheet, software setting ও training update করুন।
+
+#### উদাহরণ D — Packaging Artwork Change
+
+Approved text, strength, dosage form, batch ও expiry field, storage statement, barcode এবং language requirement যাচাই করুন। Line clearance, artwork approval, reconciliation, obsolete stock control এবং regulatory approval বা notification মূল্যায়ন করুন। Design improvement যেন labelling বা medication-error risk তৈরি না করে।
+
+#### উদাহরণ E — Process Parameter Change
+
+Mixing time বা drying endpoint পরিবর্তনের ক্ষেত্রে development knowledge, CPP/CQA relationship, equipment capability, sampling, validation impact ও monitoring review করুন। Prospective acceptance criteria নির্ধারণ করুন; পরে সুবিধাজনক range বেছে নেবেন না।
+
+### ৯. Change Control বনাম Deviation, CAPA ও Document Control
+
+এগুলো সম্পর্কিত, কিন্তু এক নয়:
+
+- Deviation: Approved instruction বা expected condition অনুসরণ না করা ঘটনা নথিভুক্ত ও তদন্ত করে।
+- CAPA: প্রতিষ্ঠিত cause বা risk মোকাবিলায় corrective ও preventive action নেয় এবং effectiveness যাচাই করে।
+- Change control: Approved state, process, system বা document-এ proposed change মূল্যায়ন ও অনুমোদন করে।
+- Document control: Document review, approval, version control, distribution ও archive নিশ্চিত করে।
+
+Deviation থেকে CAPA হতে পারে। CAPA বাস্তবায়নে equipment, process বা procedure পরিবর্তন লাগলে change control দরকার হতে পারে। Change-এর কারণে document update হলে document control অনুসরণ করুন। পূর্ণ decision trail-এর জন্য record cross-reference করুন।
+
+### ১০. Roles ও Responsibilities
+
+- Initiator: প্রয়োজন ও available technical information ব্যাখ্যা করেন।
+- Change owner: Assessment, action, evidence ও timeline সমন্বয় করেন।
+- Department reviewer: নিজ নিজ technical area-তে impact মূল্যায়ন করেন।
+- Regulatory Affairs: Market-specific filing, notification ও approval obligation মূল্যায়ন করে।
+- Quality Assurance/Quality Unit: Quality-system process তদারকি এবং authorised remit অনুযায়ী approval বা disposition দেয়।
+- Action owner: Assigned task সম্পন্ন করে objective evidence দেয়।
+- Management: Resource নিশ্চিত করে এবং escalated risk বা priority সমাধান করে।
+
+Coordinator technical reviewer বা authorised quality decision-maker-এর বিকল্প নন।
+
+### ১১. Change-Control Form-এ কী থাকবে?
+
+একটি ব্যবহারিক form বা electronic workflow-এ থাকতে পারে: ১. Unique change number ও date। ২. Initiator, department ও change owner। ৩. Current state ও proposed state। ৪. Reason, objective ও expected benefit। ৫. Change category এবং affected product, process, site, equipment বা system। ৬. Related deviation, CAPA, complaint, audit বা project reference। ৭. Initial screening ও urgency। ৮. Cumulative impact-সহ quality-risk assessment। ৯. Cross-functional review ও comments। ১০. Market অনুযায়ী regulatory impact assessment। ১১. Required testing, validation, qualification, stability ও training। ১২. Document ও system update। ১৩. Action owner, due date ও acceptance criteria। ১৪. Implementation approval ও conditions। ১৫. Actual implementation date এবং affected batch/lot। ১৬. Post-implementation result ও effectiveness review। ১৭. Outstanding action, final approval ও closure date।
+
+Form-এ শুধু signature নয়; decision ও evidence সংরক্ষণ করতে হবে।
+
+### ১২. Change-Control Performance Indicator
+
+Useful indicator:
+
+- Risk category ও age অনুযায়ী open change।
+- Overdue action ও effectiveness review।
+- Initiation থেকে decision এবং approval থেকে closure পর্যন্ত median time।
+- Approved plan অনুযায়ী implement হওয়া change-এর হার।
+- Extension বা rework দরকার হয়েছে এমন change-এর হার।
+- পরবর্তী deviation, complaint বা quality event-এর সঙ্গে সম্পর্কিত change।
+- একই process-এ recurring change।
+- যথেষ্ট effectiveness evidence ছাড়া close করা change।
+
+শুধু দ্রুত closure-কে success measure করবেন না। Quality বা regulatory impact বাদ দিয়ে দ্রুত approval কার্যকর process নয়। Trend review করে bottleneck ও improvement opportunity শনাক্ত করুন।
+
+### ১৩. সাধারণ ভুল
+
+- Required assessment ও approval-এর আগে change implement করা।
+- Current ও proposed state স্পষ্ট না করে vague description লেখা।
+- Supplier certificate-কে complete supplier/material qualification মনে করা।
+- Cross-functional ও cumulative impact বাদ দেওয়া।
+- Internal risk label-কে regulatory variation category মনে করা।
+- Validation, stability, data integrity, training বা document update ভুলে যাওয়া।
+- Implementation-এর পরে acceptance criteria নির্ধারণ করা।
+- Effectiveness প্রমাণ না করে close করা।
+- Temporary change অনির্দিষ্টকাল চালানো।
+- Deviation, CAPA ও change-control record link না করা।
+- Risk বিবেচনা না করে সব change-এ একই review depth ব্যবহার।
+
+### ১৪. Approval-এর আগে ব্যবহারিক Checklist
+
+- Reason ও proposed state পরিষ্কার?
+- Affected product, site, batch ও system শনাক্ত?
+- Direct, indirect ও cumulative impact বিবেচনা?
+- Risk assessment documented ও proportionate?
+- সংশ্লিষ্ট function review করেছে?
+- Regulatory Affairs প্রতিটি affected market মূল্যায়ন করেছে?
+- Qualification, validation, verification ও stability need নির্ধারিত?
+- Material, supplier, equipment ও software প্রস্তুত?
+- Document, training ও communication পরিকল্পিত?
+- Owner, due date ও objective acceptance criteria নির্ধারিত?
+- Implementation-এর আগে approval নেওয়া হয়েছে?
+- Implementation detail ও affected batch traceable?
+- Effectiveness review পরিকল্পিত?
+- Evidence-এর ভিত্তিতে closure হবে?
+
+### ১৫. বাংলাদেশের Regulatory Context
+
+বাংলাদেশে উৎপাদিত বা বাজারজাত pharmaceutical product-এর ক্ষেত্রে current DGDA requirement, applicable national legislation, licence condition, approved product-registration detail এবং সংশ্লিষ্ট commitment অনুযায়ী change assessment করতে হবে। সঠিক pathway নির্ভর করে নির্দিষ্ট change ও product-এর ওপর। FDA, EMA, ICH বা অন্য authority-এর change category স্বয়ংক্রিয়ভাবে বাংলাদেশে একই category বা reporting route—এমন ধরে নেওয়া যাবে না। Implementation-এর আগে Regulatory Affairs-কে current official requirement যাচাই করে সিদ্ধান্ত নথিভুক্ত করতে হবে।
+
+### মূল কথা
+
+- Change control pharmaceutical quality system-এর formal ও evidence-based অংশ।
+- Implementation-এর আগে risk-based ও cross-functional পদ্ধতিতে change assess করুন।
+- Product quality, validation, supplier, equipment, data integrity, documentation ও regulatory status বিবেচনা করুন।
+- Internal risk category স্বয়ংক্রিয়ভাবে regulatory variation category নয়।
+- Deviation, CAPA, change control ও document control-এর উদ্দেশ্য আলাদা।
+- Implementation-এর আগে acceptance criteria নির্ধারণ এবং পরে effectiveness যাচাই করুন।
+- Request থেকে final closure পর্যন্ত traceable record রাখুন।
+
+### তথ্যসূত্র
+
+১. International Council for Harmonisation (ICH). ICH Q10: Pharmaceutical Quality System, section 3.2.3, Change Management System (2008)। https://ich.org/page/quality-guidelines ২. European Medicines Agency. ICH Q10: Pharmaceutical Quality System। https://www.ema.europa.eu/en/scientific-guidelines/ich-q10-pharmaceutical-quality-system ৩. U.S. Food and Drug Administration. Q10 Pharmaceutical Quality System (2009)। https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q10-pharmaceutical-quality-system ৪. World Health Organization. WHO Technical Report Series 1019, Annex 3: Good manufacturing practices: guidelines on validation (2019), revalidation ও change-management section। https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1019-annex3-gmp-validation.pdf ৫. World Health Organization. WHO Technical Report Series 1052, Annex 4: WHO good practices for pharmaceutical quality control laboratories (2024), section 3.4 on change control। https://www.who.int/publications/m/item/who-good-practices-for-pharmaceutical-quality-control-laboratories
+
+শিক্ষামূলক সতর্কীকরণ: এই নিবন্ধটি সাধারণ শিক্ষামূলক উদ্দেশ্যে তৈরি। এটি প্রযোজ্য আইন, বর্তমান regulatory instruction, প্রতিষ্ঠানের অনুমোদিত procedure অথবা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+শিক্ষামূলক নোট: এই নিবন্ধটি সাধারণ শিক্ষামূলক তথ্য। এটি প্রযোজ্য আইন, বর্তমান DGDA নির্দেশনা, প্রতিষ্ঠানের অনুমোদিত SOP বা authorised Quality Unit-এর সিদ্ধান্তের বিকল্প নয়।
+
+### সাইয়্যেদুল আবরার
+
+ফার্মাসিস্ট · Pharmaceutical knowledge and industry education
+লেখক সম্পর্কে জানুন
+
+---
+
+### Pharmaceutical Change Control Management: A Practical GMP Guide
+URL: https://sayedulabrar.site/blog/pharmaceutical-change-control-management-gmp-guide/ · Language: English · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
+Summary: A practical GMP guide to pharmaceutical change control: risk assessment, cross-functional review, regulatory impact, approval, implementation and effectiveness checks.
+
+By Sayedul Abrar · Pharmacist · Published 17 December 2026
+The short answer: A practical GMP guide to pharmaceutical change control: risk assessment, cross-functional review, regulatory impact, approval, implementation and effectiveness checks.
+
+### Introduction
+
+Pharmaceutical manufacturing changes over time. A company may replace an equipment item, qualify a new supplier, revise a process parameter, update an analytical method, change packaging artwork, upgrade software or improve an SOP. Even a seemingly small change can affect product quality, patient safety, validation, data integrity, regulatory commitments or supply continuity.
+
+A formal change-control system ensures that a proposed change is described, assessed, reviewed, approved, implemented and checked in a controlled way. It allows continual improvement while reducing the risk of unintended consequences.
+
+ICH Q10 identifies change management as a core element of the pharmaceutical quality system. It calls for risk-based assessment, evaluation against product and process knowledge and the marketing authorisation, appropriate cross-functional expertise, prospective criteria and post-implementation evaluation. WHO GMP guidance also links change control with risk-based decisions about qualification and validation.
+
+### 1. What is pharmaceutical change control?
+
+Change control is a documented system for managing proposed changes that may affect a pharmaceutical product, process, facility, equipment, material, method, computerised system, documentation or quality system.
+
+It should establish what is changing and why; which products, batches, processes, systems and sites may be affected; what quality, patient-safety, validation, data-integrity and regulatory risks may arise; who must review and approve the proposal; what testing, qualification, validation, stability work, training or document updates are needed; when implementation is permitted; and how effectiveness will be confirmed.
+
+Change control is not simply a form-signing exercise. It is a structured decision process supported by evidence.
+
+### 2. Why change control matters
+
+A new excipient source may have different material properties. A replacement pump may alter flow characteristics. A software update may affect electronic records or calculations. A packaging change may affect product protection, compatibility or labelling.
+
+An effective system helps protect patients, maintain the validated state, preserve consistency between approved procedures and actual practice, identify regulatory filing or approval needs before implementation, maintain traceability, coordinate cross-functional knowledge, prevent uncontrolled workarounds and support reliable supply.
+
+### 3. What types of changes should be controlled?
+
+The site's approved procedure should define scope. Typical areas include:
+
+#### Materials and suppliers
+
+- API, excipient, reagent or packaging-material supplier changes.
+- Change of actual manufacturer or manufacturing site.
+- Material specification, grade, source, composition or manufacturing-process changes.
+- Changes to supplier testing, transport or storage arrangements.
+
+#### Manufacturing process and product
+
+- Formulation, process sequence, batch size or manufacturing-site changes.
+- Changes to mixing, granulation, drying, compression, coating, filling or sterilisation parameters, where relevant.
+- Changes to in-process controls, sampling plans, hold times, specifications or control strategy.
+
+#### Equipment, facilities and utilities
+
+- New or replacement equipment, major modifications or changes to product-contact parts.
+- Changes to operating range, control logic, facility layout, HVAC, water or compressed-air systems.
+- Changes to maintenance, calibration or cleaning arrangements.
+
+#### Laboratory and computerised systems
+
+- New or revised analytical methods, instruments, columns, reagents or reference standards.
+- Changes to sampling, sample preparation, calculations, data review or laboratory software.
+- Changes to electronic records, interfaces, access rights or audit-trail controls.
+
+#### Packaging, labelling and distribution
+
+- Changes to primary or secondary packaging materials, artwork, label text, pack size or coding.
+- Changes to storage, shipping configuration, distribution routes, contract manufacturers or testing laboratories.
+
+#### Documentation and quality systems
+
+- New or revised SOPs, master formulas, batch records, specifications or quality agreements.
+- Changes to outsourced activities, electronic workflows or record-retention arrangements.
+
+Not every administrative edit has the same quality impact. The procedure should define which changes need formal change control and which may be handled through routine document control. An apparently administrative change must still be assessed if it could hide technical or regulatory consequences.
+
+### 4. Planned, unplanned and temporary changes
+
+A planned change is proposed and assessed before implementation, such as replacing obsolete equipment or qualifying a new supplier.
+
+An unplanned event is an unexpected occurrence such as equipment failure, supplier disruption or an unexplained process shift. It should normally be recorded through the deviation, incident or nonconformance process. If a permanent or temporary change is then proposed, it should also enter change control. A deviation record and a change-control record serve different purposes and may need to be linked.
+
+A temporary change is time-limited. It needs a defined reason, scope, risk assessment, approval, expiry or review date, operating controls and restoration plan. Repeated extensions may indicate that a permanent solution is needed. Temporary status must not be used to bypass review or regulatory approval.
+
+Emergency action may be needed to protect people, product or supply. The site's procedure should define authorised emergency controls, documentation, prompt quality review and completion of outstanding assessments. Emergency action is not a general exemption from GMP or applicable law.
+
+### 5. The end-to-end change-control workflow
+
+#### Step 1 — Initiate and describe
+
+Raise a unique change request before implementation. Describe the current state, proposed state, reason, scope, affected products and sites, expected benefit, proposed timing and supporting evidence. Avoid vague descriptions such as “improve the process”; state exactly what will change and what will remain unchanged.
+
+#### Step 2 — Register, screen and assign an owner
+
+The coordinator or designated quality function assigns a reference number, checks completeness, identifies the change owner and screens urgency, scope and links to deviations, CAPA, complaints, audits or projects. The initial screen should determine whether the request is a change, an error correction, routine maintenance or an unplanned deviation, according to the site's procedure.
+
+#### Step 3 — Assess impact and quality risk
+
+Consider potential effects on:
+
+- Product identity, strength, purity, quality, safety and performance.
+- Critical quality attributes and critical process parameters.
+- Materials, suppliers and supply-chain traceability.
+- Manufacturing process, equipment, utilities and facilities.
+- Cleaning, contamination control and cross-contamination.
+- Analytical methods, specifications, sampling and stability.
+- Qualification, validation and the validated state.
+- Computerised systems, access controls, audit trails and data integrity.
+- Packaging, labelling, storage and distribution.
+- Marketing authorisation, product registration and regulatory commitments.
+- Training, procedures, batch records and other documentation.
+- Other products, sites, campaigns and cumulative effects of earlier changes.
+
+ICH Q10 states that the level of effort and formality should be proportionate to risk. A low-risk administrative change does not automatically need the same studies as a change to a critical manufacturing parameter, but it must still be assessed under the approved procedure.
+
+#### Step 4 — Obtain cross-functional technical review
+
+Depending on the change, reviewers may include Quality Assurance/Quality Unit, Production, Process Engineering, Quality Control, Analytical Development, R&D, Engineering, Maintenance, Utilities, Regulatory Affairs, Supply Chain, Procurement, Warehouse, IT/computer-system validation, Packaging, Medical or relevant service providers.
+
+The initiator may coordinate the proposal, but a function should not approve impacts outside its competence. Quality-unit authority must follow the site's quality system and applicable requirements.
+
+#### Step 5 — Assess regulatory and registration impact
+
+Determine whether the change affects the approved dossier, marketing authorisation, manufacturing or testing site, registered process, specifications, labelling or other commitments. Regulatory Affairs should document affected markets, applicable local variation rules, whether prior approval or notification is needed, supporting studies, dossier updates and the earliest permitted implementation date.
+
+An internal “minor”, “major” or “moderate” risk label does not automatically determine the regulatory reporting category. Regulatory classifications and submission routes are jurisdiction- and change-specific. For Bangladesh, verify current DGDA requirements, product-registration conditions, licence commitments and national instructions before implementation. ICH, WHO, FDA and EU guidance can inform technical assessment but should not automatically be described as Bangladesh law.
+
+#### Step 6 — Define actions and acceptance criteria
+
+Before approval, identify required actions. These may include supplier qualification or material comparability; engineering assessment and equipment qualification; process verification, validation or revalidation; cleaning validation; analytical method transfer, verification or validation; stability or packaging-compatibility studies; software testing and data-integrity checks; revised specifications, SOPs and batch records; training; regulatory submission; and inventory segregation or disposition.
+
+Each action needs an owner, due date, evidence requirement and objective acceptance criterion. “Task completed” alone is not proof that the change is suitable.
+
+#### Step 7 — Approve before implementation
+
+Required reviewers approve the proposal and action plan before implementation, except under a defined emergency procedure. Approval should confirm that risk assessment is adequate, regulatory pathways are understood, prerequisites are identified and implementation conditions are clear. Approval for a trial or assessment is not necessarily approval for routine commercial use.
+
+#### Step 8 — Implement under control
+
+Follow the approved plan. Control the effective date, affected batches or lots, equipment and material status, document versions, training completion and communication. Withdraw obsolete documents from points of use while retaining required history. Where relevant, segregate old and new materials and identify the first affected batch. Record actual implementation and any departure from the approved plan.
+
+#### Step 9 — Verify effectiveness
+
+After implementation, check whether the objective was achieved, product quality and process performance remain acceptable, no unintended adverse effects occurred, validation and training actions were completed, regulatory commitments were met and additional monitoring is needed. Define review timing and success criteria before implementation. Some changes can be reviewed immediately; others need several batches, a stability interval or sufficient operating data.
+
+#### Step 10 — Close with evidence
+
+Compile the record, confirm action completion, document outstanding issues and obtain final review. The record should show the request, risk rationale, regulatory decision, implementation date, affected batches and sites, test results, training, effectiveness review and closure decision. Do not close a change merely because its target date has passed if acceptance criteria are not met.
+
+### 6. Quality risk assessment
+
+Risk assessment should be scientifically justified and proportionate. Tools may include FMEA, risk ranking and filtering, fault-tree analysis, process mapping, gap assessment, historical trend review and expert assessment.
+
+Severity, likelihood and detectability can be considered where appropriate. A numerical risk-priority number is a decision aid, not a substitute for judgement. Ask:
+
+- What could fail or change?
+- Which product attribute or control could be affected?
+- How serious could the effect be?
+- How likely is it, given current knowledge?
+- How would it be detected before release or patient exposure?
+- What controls or evidence reduce the risk?
+- Could earlier changes combine to increase cumulative impact?
+
+Document assumptions, data gaps and uncertainty. Limited knowledge with potentially serious impact may justify additional studies or a more conservative implementation plan.
+
+### 7. Internal change-risk categories
+
+A site may use low, medium and high categories to route review and define documentation. These are internal governance tools, not universal regulatory categories.
+
+- Lower risk: a controlled formatting or administrative change with no impact on approved technical content, product quality, validated systems or regulatory commitments.
+- Moderate risk: a non-critical support activity, supplier-logistics or procedural change that may need targeted training, verification or additional controls.
+- Higher risk: a formulation, critical process parameter, manufacturing-site, critical equipment, analytical-method or primary-packaging change with plausible impact on product quality, validation or regulatory status.
+
+Actual classification must follow the site's SOP and documented assessment. Escalate if new information increases risk.
+
+### 8. Practical pharmaceutical examples
+
+#### Example A — Changing an API supplier
+
+Assess the actual manufacturer, relevant manufacturing route, specification, impurity profile, physical properties, residual solvents, elemental impurities and other product-relevant attributes. Evaluate supplier qualification, oversight, testing, process impact, stability and regulatory filing. A passing certificate of analysis alone may not establish full comparability.
+
+#### Example B — Replacing a tablet press
+
+Review equipment design, product-contact parts, operating range, tooling, compression behaviour, dust extraction, cleaning, utilities, maintenance, calibration and operator training. Determine whether qualification, process verification or PPQ-related work is needed based on risk and process knowledge. Assess effects on batch records and registered information.
+
+#### Example C — Revising an analytical method
+
+Assess method performance, specificity, accuracy, precision, range, robustness and system suitability as relevant. Decide whether method verification, transfer or revalidation is required. Update specifications, worksheets, software settings and training.
+
+#### Example D — Changing packaging artwork
+
+Verify approved text, strength, dosage form, batch and expiry fields, storage statement, barcode and language requirements. Assess line clearance, artwork approval, reconciliation, obsolete-stock control and regulatory approval or notification. A design improvement must not create a labelling or medication-error risk.
+
+#### Example E — Changing a process parameter
+
+For a proposed mixing-time or drying-endpoint change, review development knowledge, CPP/CQA relationships, equipment capability, sampling, validation impact and monitoring. Set prospective acceptance criteria and investigate unexpected results rather than selecting a favourable range retrospectively.
+
+### 9. Change control versus deviation, CAPA and document control
+
+These processes are connected but not interchangeable:
+
+- Deviation: records and investigates an event that did not follow an approved instruction or expected condition.
+- CAPA: addresses an established cause or risk through corrective and preventive actions and checks their effectiveness.
+- Change control: evaluates and authorises a proposed change to an approved state, process, system or document.
+- Document control: ensures documents are reviewed, approved, version-controlled, distributed and archived.
+
+A deviation may trigger CAPA. CAPA may require an equipment, process or procedure change that must go through change control. A change may require revised documents managed through document control. Cross-reference records to preserve the full decision trail.
+
+### 10. Roles and responsibilities
+
+- Initiator: explains the need and provides available technical information.
+- Change owner: coordinates assessment, actions, evidence and timelines.
+- Department reviewers: assess impacts within their technical areas.
+- Regulatory Affairs: assesses market-specific filing, notification and approval obligations.
+- Quality Assurance/Quality Unit: oversees the quality-system process and provides approval or disposition within its authorised remit.
+- Action owners: complete assigned tasks and provide objective evidence.
+- Management: provides resources and resolves escalated risks or priorities.
+
+The coordinator does not replace technical reviewers or the authorised quality decision-maker.
+
+### 11. What should a change-control form contain?
+
+A practical form or electronic workflow may include:
+
+- Unique change number and date.
+- Initiator, department and change owner.
+- Current state and proposed state.
+- Reason, objective and expected benefit.
+- Change category and affected product, process, site, equipment or system.
+- Related deviation, CAPA, complaint, audit or project references.
+- Initial screening and urgency.
+- Quality-risk assessment, including cumulative impact.
+- Cross-functional review and comments.
+- Regulatory impact assessment by market.
+- Required testing, validation, qualification, stability and training.
+- Document and system updates.
+- Action owner, due date and acceptance criteria.
+- Approval to implement and implementation conditions.
+- Actual implementation date and affected batches/lots.
+- Post-implementation results and effectiveness review.
+- Outstanding actions, final approval and closure date.
+
+The form should capture decisions and evidence, not merely signatures.
+
+### 12. Change-control performance indicators
+
+Useful indicators include open changes by risk and age, overdue actions and effectiveness reviews, median time from initiation to decision, percentage implemented as approved, extensions or rework, changes associated with subsequent deviations or complaints, recurring changes in the same process and changes closed without adequate effectiveness evidence.
+
+Do not use fast closure as the only success measure. A quick approval that misses a quality or regulatory impact is not an effective process. Review trends to identify bottlenecks and improvement opportunities.
+
+### 13. Common mistakes
+
+- Implementing before required assessment and approval.
+- Vague descriptions without clear current and proposed states.
+- Treating a supplier certificate as complete supplier or material qualification.
+- Missing cross-functional or cumulative impacts.
+- Assuming internal risk labels equal regulatory variation categories.
+- Forgetting validation, stability, data integrity, training or document updates.
+- Defining acceptance criteria only after implementation.
+- Closing when actions are complete but effectiveness is not demonstrated.
+- Keeping temporary changes open indefinitely.
+- Failing to link deviation, CAPA and change-control records.
+- Applying the same review depth to every change regardless of risk.
+
+### 14. Practical approval checklist
+
+- Is the reason and proposed state clear?
+- Are affected products, sites, batches and systems identified?
+- Have direct, indirect and cumulative impacts been considered?
+- Is the risk assessment documented and proportionate?
+- Have relevant functions reviewed the proposal?
+- Has Regulatory Affairs assessed each affected market?
+- Are qualification, validation, verification and stability needs defined?
+- Are materials, suppliers, equipment and software ready?
+- Are documents, training and communications planned?
+- Are owners, due dates and objective acceptance criteria assigned?
+- Is approval obtained before implementation?
+- Are implementation details and affected batches traceable?
+- Is effectiveness review planned?
+- Is closure supported by evidence?
+
+### 15. Bangladesh regulatory context
+
+For products manufactured or marketed in Bangladesh, assess current DGDA requirements, applicable national legislation, licence conditions, approved product-registration details and relevant commitments. The correct route depends on the specific change and product. Do not assume that a change category used by FDA, EMA, ICH or another authority automatically applies in Bangladesh. Regulatory Affairs should verify current official requirements and document the decision before implementation.
+
+### Key takeaways
+
+- Change control is a formal, evidence-based part of the pharmaceutical quality system.
+- Assess proposed changes before implementation using a risk-based, cross-functional approach.
+- Consider product quality, validation, suppliers, equipment, data integrity, documentation and regulatory status.
+- Internal risk categories are not automatically regulatory variation categories.
+- Deviations, CAPA, change control and document control are linked but have different purposes.
+- Define acceptance criteria before implementation and verify effectiveness afterwards.
+- Keep a traceable record from request through final closure.
+
+### References
+
+- International Council for Harmonisation (ICH). ICH Q10: Pharmaceutical Quality System, section 3.2.3, Change Management System (2008). https://ich.org/page/quality-guidelines
+- European Medicines Agency. ICH Q10: Pharmaceutical Quality System. https://www.ema.europa.eu/en/scientific-guidelines/ich-q10-pharmaceutical-quality-system
+- U.S. Food and Drug Administration. Q10 Pharmaceutical Quality System (2009). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q10-pharmaceutical-quality-system
+- World Health Organization. WHO Technical Report Series 1019, Annex 3: Good manufacturing practices: guidelines on validation (2019), revalidation and change-management sections. https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1019-annex3-gmp-validation.pdf
+- World Health Organization. WHO Technical Report Series 1052, Annex 4: WHO good practices for pharmaceutical quality control laboratories (2024), section 3.4 on change control. https://www.who.int/publications/m/item/who-good-practices-for-pharmaceutical-quality-control-laboratories
+
+Educational disclaimer: This article is for general educational purposes. It does not replace applicable law, current regulatory instructions, a site's approved procedures or decisions by its authorised quality unit.
+Educational note: This article is for general educational purposes. It does not replace applicable law, current DGDA instructions, a site's approved procedures or decisions by its authorised quality unit.
+
+
+---
+
 ### ফেক্সোফেনাডিন কিসের ওষুধ? কাজ, খাওয়ার নিয়ম ও সতর্কতা
 URL: https://sayedulabrar.site/health-tips/fexofenadine-uses-side-effects-how-to-take-bangla/ · Language: Bangla · Published: 2026-12-16T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
 Summary: ফেক্সোফেনাডিন অ্যালার্জি ও আমবাতের অ্যান্টিহিস্টামিন। কীভাবে খাবেন, ফলের জুস ও অ্যান্টাসিড কেন গুরুত্বপূর্ণ, পার্শ্বপ্রতিক্রিয়া ও সতর্কতা জানুন।
