@@ -92,7 +92,7 @@ for item in items:
             source = source.replace("</head>", f'<meta name="robots" content="{robots}"></head>', 1)
         if release_pair:
             for key in ("datePublished", "dateModified"):
-                source = re.sub(r'("' + key + r'"\\s*:\\s*")[^"]+(")', lambda m: m.group(1)+pub_date+m.group(2), source)
+                source = re.sub(r'("' + key + r'"\s*:\s*")[^"]+(")', lambda m: m.group(1)+pub_date+m.group(2), source)
             source = re.sub(r'(<time[^>]*datetime=")[^"]+(")', lambda m: m.group(1)+pub_date+m.group(2), source, count=1)
         page.write_text(source, encoding="utf-8")
 
