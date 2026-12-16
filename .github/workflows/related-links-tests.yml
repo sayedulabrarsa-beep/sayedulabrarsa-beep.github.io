@@ -1,0 +1,25 @@
+name: Validate related article links
+
+on:
+  pull_request:
+    paths:
+      - '_src/related_links.py'
+      - '_src/tests/**'
+      - '_src/data/related_articles.json'
+      - '_src/article_index.py'
+      - 'assets/blog-related.js'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run related-link unit tests
+        run: python3 -m unittest discover -s _src/tests -p 'test_*.py' -v
