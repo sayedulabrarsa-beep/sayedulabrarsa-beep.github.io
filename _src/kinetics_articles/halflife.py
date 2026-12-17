@@ -40,7 +40,7 @@ EN = dict(
  faqs=[
   ("How many half-lives until a drug is mostly eliminated?", "For many drugs with first-order elimination, about 4–5 half-lives leave roughly 3–6% of the parent drug. This is an approximation, not a universal clearance rule. Active metabolites or clinical effects can last longer, and organ impairment may change elimination."),
   ("Does a longer half-life mean a stronger medicine?", "No. Half-life describes how long a medicine stays in the body, not how strong it is. Strength depends on the drug and the dose."),
-  ("Why do some medicines take days to reach steady state?", "With regular doses and linear pharmacokinetics, drug concentrations generally approach steady state over about 4–5 half-lives. A long half-life can therefore mean a longer time to approach steady state. This does not necessarily mean the clinical effect starts only then."),
+  ("Why do some medicines take days to reach steady state?", "With regular doses and linear pharmacokinetics, drug concentrations generally approach steady state over about 4–5 half-lives. A long half-life can therefore mean a longer time to approach steady state. Steady-state timing describes drug accumulation; onset and time to full clinical benefit depend on the medicine and the condition being treated."),
   ("Can I take my dose earlier if I feel it wearing off?", "Do not change the timing on your own. Doses taken too close together can push the level too high. Ask your doctor or pharmacist if you feel the medicine is not lasting."),
   ("Is half-life the same for everyone?", "No. Age, kidney and liver function, body size, illness and other medicines can all change half-life. That is why doses are sometimes adjusted for a person."),
  ],
@@ -78,7 +78,7 @@ BN = dict(
  faqs=[
   ("কত হাফ-লাইফ পরে ওষুধের বেশিরভাগ বেরিয়ে যায়?", "first-order elimination হওয়া অনেক ওষুধের ক্ষেত্রে ৪–৫ হাফ-লাইফ পরে মূল ওষুধের প্রায় ৯৪–৯৭% বেরিয়ে যায়। এটি আনুমানিক হিসাব, সব ওষুধের জন্য নিশ্চিত নিয়ম নয়। সক্রিয় metabolite বা clinical effect বেশি সময় থাকতে পারে এবং অঙ্গের কার্যক্ষমতা কমলে elimination বদলাতে পারে।"),
   ("হাফ-লাইফ দীর্ঘ মানে কি ওষুধ বেশি শক্তিশালী?", "না। হাফ-লাইফ বলে ওষুধ শরীরে কতক্ষণ থাকে, কতটা শক্তিশালী তা নয়। শক্তি নির্ভর করে ওষুধ ও ডোজের ওপর।"),
-  ("কিছু ওষুধের steady state-এ পৌঁছাতে কয়েক দিন লাগে কেন?", "নিয়মিত ডোজ ও linear pharmacokinetics থাকলে সাধারণত প্রায় ৪–৫ হাফ-লাইফে ওষুধের ঘনত্ব steady state-এর কাছাকাছি পৌঁছায়। হাফ-লাইফ দীর্ঘ হলে এতে বেশি সময় লাগতে পারে। তবে clinical effect শুরু হতে ততদিন লাগবেই, এমন নয়।"),
+  ("কিছু ওষুধের steady state-এ পৌঁছাতে কয়েক দিন লাগে কেন?", "নিয়মিত ডোজ ও linear pharmacokinetics থাকলে সাধারণত প্রায় ৪–৫ হাফ-লাইফে ওষুধের ঘনত্ব steady state-এর কাছাকাছি পৌঁছায়। হাফ-লাইফ দীর্ঘ হলে এতে বেশি সময় লাগতে পারে। steady state-এ পৌঁছানোর সময় ওষুধের ঘনত্ব জমার প্রক্রিয়া বোঝায়; clinical effect কখন শুরু হবে বা পূর্ণ উপকার পেতে কত সময় লাগবে, তা ওষুধ ও চিকিৎসাধীন অবস্থার ওপর নির্ভর করে।"),
   ("প্রভাব কমে যাচ্ছে মনে হলে কি আগেভাগে ডোজ নিতে পারি?", "নিজে সময় বদলাবেন না। খুব কাছাকাছি ডোজ নিলে মাত্রা বেশি উঠে যেতে পারে। ওষুধের প্রভাব কম সময় থাকছে মনে হলে চিকিৎসক বা ফার্মাসিস্টকে জিজ্ঞেস করুন।"),
   ("হাফ-লাইফ কি সবার জন্য এক?", "না। বয়স, কিডনি ও যকৃতের কার্যক্ষমতা, শরীরের আকার, অসুস্থতা ও অন্য ওষুধ হাফ-লাইফ বদলাতে পারে। তাই কখনো কখনো ব্যক্তিভেদে ডোজ ঠিক করা হয়।"),
  ],
