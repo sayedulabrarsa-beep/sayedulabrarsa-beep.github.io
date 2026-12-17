@@ -1,0 +1,46 @@
+name: Pull request validation
+
+on:
+  pull_request:
+    paths:
+      - "_src/**"
+      - "scripts/**"
+      - "blog/drug-distribution-how-medicines-reach-their-target/**"
+      - ".github/workflows/pull-request-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python-validation:
+    name: Python syntax and regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile Python source
+        run: python3 -m compileall -q _src scripts
+
+      - name: Run repository unit tests
+        run: python3 -m unittest discover -s _src/tests -p "test_*.py" -v
+
+      - name: Run SEO regression tests when present
+        shell: bash
+        run: |
+          if find scripts -maxdepth 1 -type f -name "test_*.py" -print -quit | grep -q .; then
+            python3 -m unittest discover -s scripts -p "test_*.py" -v
+          else
+            echo "No SEO regression tests are included in this pull request; skipping."
+          fi
