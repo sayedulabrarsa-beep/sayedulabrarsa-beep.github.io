@@ -32,4 +32,4 @@ class HealthTipsLandingSEOTests(unittest.TestCase):
     def test_canonical_and_indexing_are_preserved(self):
         html = PAGE.read_text(encoding="utf-8")
         self.assertIn('<link rel="canonical" href="https://sayedulabrar.site/health-tips/">', html)
-        self.assertRegex(html, r'<meta name="robots" content="index,follow[^"]*">')
+        self.assertRegex(html, r'<meta name="robots" content="index,\s*follow[^"]*">')
