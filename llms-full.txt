@@ -26238,7 +26238,7 @@ Metabolism ওষুধের রাসায়নিক পরিবর্ত�
 
 #### কিছু ওষুধ একে অপরের সঙ্গে interaction করে কেন?
 
-কিছু ওষুধ cytochrome P450 (CYP)-এর মতো ওষুধ-বিপাকী enzyme-এর কার্যক্রম বাড়াতে বা কমাতে পারে। Enzyme induction কিছু ওষুধের রক্তে ঘনত্ব কমাতে পারে, আর enzyme inhibition ঘনত্ব ও পার্শ্বপ্রতিক্রিয়ার ঝুঁকি বাড়াতে পারে। ফলাফল নির্ভর করে কোন কোন ওষুধ একসঙ্গে নেওয়া হচ্ছে তার ওপর।
+কিছু ওষুধ cytochrome P450 (CYP)-এর মতো ওষুধ-বিপাকী enzyme-এর কার্যক্রম বাড়াতে বা কমাতে পারে। এর প্রভাব নির্ভর করে কোন metabolic pathway প্রভাবিত হচ্ছে তার ওপর। কোনো সক্রিয় parent medicine-এর breakdown ধীর হলে তার ঘনত্ব বাড়তে পারে; কিন্তু কোনো prodrug সক্রিয় করার প্রক্রিয়া ধীর হলে active metabolite কম তৈরি হতে পারে। যেমন CYP2D6 codeine-কে morphine-এ রূপান্তর করে; CYP2D6 inhibitor codeine-এর ঘনত্ব বাড়ালেও morphine তৈরি ও ব্যথানাশক প্রভাব কমাতে পারে। Enzyme induction-এর প্রভাবও ওষুধ ও pathway অনুযায়ী ভিন্ন হতে পারে। Interaction সামলাতে নিজে থেকে কোনো ওষুধ শুরু বা বন্ধ করবেন না; পেশাদার পরামর্শ নিন।
 
 #### যকৃতের রোগ কি ওষুধের কাজকে প্রভাবিত করে?
 
@@ -26254,6 +26254,7 @@ ADME সিরিজটি চালিয়ে যান: ওষুধের �
 - Brunton LL, Hilal-Dandan R, Knollmann BC, editors. Goodman & Gilman's The Pharmacological Basis of Therapeutics. McGraw Hill.
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
+- FDA. Codeine Sulfate Tablets prescribing information. CYP2D6 inhibitor-এর সঙ্গে interaction. FDA prescribing information (PDF).
 সম্পাদকীয় নোট: এটি সাধারণ শিক্ষামূলক ব্যাখ্যা। নির্দিষ্ট ওষুধের ক্ষেত্রে অনুমোদিত product information অনুসরণ করুন।
 এই লেখাটি আমাদের সম্পূর্ণ গাইডের অংশ: শরীরে ওষুধ কীভাবে কাজ করে।
 শিক্ষামূলক সতর্কতা: এই লেখা ব্যক্তিগত চিকিৎসা পরামর্শ নয়। ওষুধ বা ডোজ পরিবর্তনের আগে চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।
@@ -26317,7 +26318,7 @@ No. Digestion breaks food down into smaller components that the body can absorb.
 
 #### Why do some medicines interact with each other?
 
-Some medicines can increase or decrease the activity of drug-metabolising enzymes, such as cytochrome P450 (CYP) enzymes. Enzyme induction may reduce the blood concentration of certain medicines, while enzyme inhibition may increase their concentration and the risk of side effects. The outcome depends on the medicines involved.
+Some medicines increase or decrease the activity of drug-metabolising enzymes such as cytochrome P450 (CYP) enzymes. The effect depends on the pathway: slowing the breakdown of an active parent medicine may raise its concentration, but slowing the activation of a prodrug may reduce the amount of active metabolite formed. For example, CYP2D6 converts codeine to morphine; CYP2D6 inhibitors can reduce morphine formation and pain relief even while codeine levels rise. Enzyme induction can also have different effects depending on the medicine and pathway. Never start or stop a medicine to manage an interaction without professional advice.
 
 #### Does liver disease affect how medicines work?
 
@@ -26333,6 +26334,7 @@ Continue the ADME series: review Drug Distribution to understand how medicines m
 - Brunton LL, Hilal-Dandan R, Knollmann BC, editors. Goodman & Gilman's The Pharmacological Basis of Therapeutics. McGraw Hill.
 - StatPearls. Pharmacokinetics. NCBI Bookshelf. NCBI Bookshelf.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. Merck Manual.
+- FDA. Codeine Sulfate Tablets prescribing information. Drug interactions involving CYP2D6 inhibitors. FDA prescribing information (PDF).
 Editorial note: This is a general educational explanation. Consult approved product information for medicine-specific details.
 This article is part of our complete guide: How Medicines Work in the Body. Related: how genes change medicine response.
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without consulting a qualified healthcare professional.
