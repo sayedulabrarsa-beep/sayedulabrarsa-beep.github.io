@@ -45,7 +45,7 @@ jobs:
               "blog/onset-peak-duration-of-drug-action/index.html": "does not directly establish clinical onset or duration",
               "blog/onset-peak-duration-of-drug-action-bangla/index.html": "সরাসরি clinical onset বা duration দেখায় না",
               "blog/drug-half-life-explained/index.html": "Steady-state timing describes drug accumulation",
-              "blog/drug-half-life-explained-bangla/index.html": "clinical benefit কখন শুরু হবে",
+              "blog/drug-half-life-explained-bangla/index.html": "clinical effect কখন শুরু হবে",
           }
           for name, phrase in pages.items():
               html = Path(name).read_text(encoding="utf-8")
