@@ -1,0 +1,116 @@
+name: Publish reviewed pharmacokinetics articles
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_src/kinetics_articles/build_k.py"
+      - "_src/kinetics_articles/onset.py"
+      - "_src/kinetics_articles/halflife.py"
+      - ".github/workflows/publish-reviewed-kinetics.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reviewed-kinetics-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the two reviewed bilingual article pairs
+        run: |
+          python3 _src/kinetics_articles/build_k.py onset
+          python3 _src/kinetics_articles/build_k.py halflife
+
+      - name: Release only these already-approved article pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          slugs = (
+              "onset-peak-duration-of-drug-action",
+              "drug-half-life-explained",
+          )
+          for slug in slugs:
+              for suffix in ("", "-bangla"):
+                  path = Path("blog") / f"{slug}{suffix}" / "index.html"
+                  html = path.read_text(encoding="utf-8")
+                  old = '<meta name="robots" content="noindex,nofollow">'
+                  new = '<meta name="robots" content="index,follow,max-image-preview:large">'
+                  if old not in html:
+                      raise SystemExit(f"Expected unpublished robots tag not found: {path}")
+                  path.write_text(html.replace(old, new, 1), encoding="utf-8")
+          PY
+
+      - name: Verify generated pages before deployment
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          checks = {
+              "blog/onset-peak-duration-of-drug-action/index.html": (
+                  "does not directly establish clinical onset or duration",
+                  "nav-pill.css?v=sa-20261122",
+              ),
+              "blog/onset-peak-duration-of-drug-action-bangla/index.html": (
+                  "সরাসরি clinical onset বা duration দেখায় না",
+                  "nav-pill.css?v=sa-20261122",
+              ),
+              "blog/drug-half-life-explained/index.html": (
+                  "does not itself determine when clinical benefit begins",
+                  "nav-pill.css?v=sa-20261122",
+              ),
+              "blog/drug-half-life-explained-bangla/index.html": (
+                  "steady state-এ পৌঁছানোর সময় ওষুধের ঘনত্ব জমার প্রক্রিয়া বোঝায়",
+                  "nav-pill.css?v=sa-20261122",
+              ),
+          }
+          for name, needles in checks.items():
+              page = Path(name).read_text(encoding="utf-8")
+              if '<meta name="robots" content="index,follow,max-image-preview:large">' not in page:
+                  raise SystemExit(f"Page is not indexable: {name}")
+              for needle in needles:
+                  if needle not in page:
+                      raise SystemExit(f"Missing expected content {needle!r} in {name}")
+              for asset in ("nav-pill.css?v=sa-20261122", "site-polish.css?v=sa-20261122", "site.js?v=sa-20261122"):
+                  if asset not in page:
+                      raise SystemExit(f"Missing shared navigation asset {asset!r} in {name}")
+          print("All four reviewed pages generated, indexable and checked.")
+          PY
+
+      - name: Commit and push only the four reviewed article pages
+        run: |
+          git add blog/onset-peak-duration-of-drug-action/index.html \
+                  blog/onset-peak-duration-of-drug-action-bangla/index.html \
+                  blog/drug-half-life-explained/index.html \
+                  blog/drug-half-life-explained-bangla/index.html
+          if git diff --cached --quiet; then
+            echo "Generated article pages are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish reviewed pharmacokinetics article corrections"
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "Unable to push generated pages after retries." >&2
+          exit 1

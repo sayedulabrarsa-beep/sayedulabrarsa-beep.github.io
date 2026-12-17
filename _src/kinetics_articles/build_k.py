@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds the EN + BN pages for a pharmacokinetics-series article from a content module in this folder.
+Reviewed-source changes are published by publish-reviewed-kinetics.yml; this generator deliberately creates noindex pages before release. Build both language variants together.
 Usage: python3 _src/kinetics_articles/build_k.py halflife
 Pages are written with robots noindex; _src/apply_editorial_calendar.py releases them at 8 PM on their calendar date."""
 import sys, json, html, importlib, pathlib
