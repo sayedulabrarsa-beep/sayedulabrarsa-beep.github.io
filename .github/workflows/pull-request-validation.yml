@@ -35,6 +35,27 @@ jobs:
 
       - name: Run repository unit tests
         run: python3 -m unittest discover -s _src/tests -p "test_*.py" -v
+      - name: Build and verify the reviewed kinetics article pairs
+        run: |
+          python3 _src/kinetics_articles/build_k.py onset
+          python3 _src/kinetics_articles/build_k.py halflife
+          python3 - <<'PY'
+          from pathlib import Path
+          pages = {
+              "blog/onset-peak-duration-of-drug-action/index.html": "does not directly establish clinical onset or duration",
+              "blog/onset-peak-duration-of-drug-action-bangla/index.html": "সরাসরি clinical onset বা duration দেখায় না",
+              "blog/drug-half-life-explained/index.html": "Steady-state timing describes drug accumulation",
+              "blog/drug-half-life-explained-bangla/index.html": "clinical benefit কখন শুরু হবে",
+          }
+          for name, phrase in pages.items():
+              html = Path(name).read_text(encoding="utf-8")
+              if phrase not in html:
+                  raise SystemExit(f"Missing reviewed wording in {name}: {phrase}")
+              for asset in ("nav-pill.css?v=sa-20261122", "site-polish.css?v=sa-20261122", "site.js?v=sa-20261122"):
+                  if asset not in html:
+                      raise SystemExit(f"Missing shared navigation asset {asset} in {name}")
+          print("All four bilingual article pages build with the reviewed wording and shared navigation.")
+          PY
 
       - name: Run SEO regression tests when present
         shell: bash
