@@ -57,12 +57,17 @@
 | 48 | Evening | Psoriasis — symptoms, diagnosis and treatment options | Bilingual Markdown draft | American Academy of Dermatology; WHO psoriasis information sheet | Pending dermatology review; validate topical treatment safety and local product context | HTML pages not built | Draft |
 | 49 | Morning | Inflammatory bowel disease — Crohn’s disease and ulcerative colitis | Bilingual Markdown draft | NIDDK Crohn’s disease and ulcerative colitis resources | Pending gastroenterology review; confirm local diagnostics, medicine access and emergency pathways | HTML pages not built | Draft |
 | 50 | Evening | Menopause and perimenopause — symptoms, health and care | Bilingual Markdown draft | WHO Menopause (16 Oct 2024); NICE NG23; NHS | Pending gynaecology review; verify local referral, postmenopausal bleeding and hormone-therapy wording | HTML pages not built | Draft |
-| 51–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 51 | Morning | Peripheral artery disease — leg circulation, warning signs and care | Bilingual Markdown draft | CDC; NHLBI PAD diagnosis | Pending vascular/cardiology review; verify emergency limb-ischaemia and Bangladesh referral wording | HTML pages not built | Draft |
+| 52 | Evening | Rheumatic heart disease — valve damage, prevention and long-term care | Bilingual Markdown draft | WHO Rheumatic heart disease (24 Jan 2025) | Pending cardiology review; validate local secondary antibiotic prophylaxis and pregnancy guidance | HTML pages not built | Draft |
+| 53 | Morning | Osteomyelitis — bone infection symptoms, diagnosis and treatment | Bilingual Markdown draft | NHS Osteomyelitis | Pending orthopaedic/infectious-disease review; verify diabetic-foot and Bangladesh hospital pathways | HTML pages not built | Draft |
+| 54 | Evening | Celiac disease — testing and lifelong gluten-free diet | Bilingual Markdown draft | NIDDK symptoms, diagnosis, treatment and diet resources | Pending gastroenterology/dietitian review; confirm local test access and Bangladeshi food guidance | HTML pages not built | Draft |
+| 55 | Morning | Obstructive sleep apnoea — symptoms, sleep testing and treatment | Bilingual Markdown draft | NHLBI Sleep Apnea symptoms and treatment | Pending sleep/respiratory review; confirm local sleep-study and CPAP access, driving safety advice | HTML pages not built | Draft |
+| 56–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **50/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **49/60** (topics 2–50).
+- Topics with some draft material: **55/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **54/60** (topics 2–55).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
