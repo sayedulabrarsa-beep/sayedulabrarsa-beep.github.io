@@ -180,6 +180,465 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### Dhaka’s Wastewater Surveillance: Can Sewage Testing Detect Disease Outbreaks Early?
+URL: https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks/ · Language: English · Published: 2026-12-19 · Author: Sayedul Abrar, pharmacist
+Summary: Bangladesh’s new national wastewater surveillance protocol and Dhaka’s 51-site programme explained: what sewage testing can detect, its limits and why it matters.
+
+Health Made Simple
+
+## Dhaka’s Wastewater Surveillance: Can Sewage Testing Detect Disease Outbreaks Early?
+
+Bangladesh’s new national wastewater surveillance protocol and Dhaka’s 51-site programme explained: what sewage testing can detect, its limits and why it matters.
+19 December 2026Public health7–9 min readBy Sayedul Abrar
+
+### Quick answer
+
+Yes—wastewater testing can sometimes provide an early community-level signal that a pathogen is circulating. It does not diagnose an individual, identify every infected person or replace testing in clinics. Bangladesh has now finalised its first national protocol for wastewater and environmental surveillance, while a Dhaka programme has been reported to monitor samples from 51 selected sites.
+
+When people use toilets, wash food, clean surfaces or dispose of household water, tiny biological traces can enter the sewage system. Some infected people also shed viruses or bacteria in stool, urine or other body fluids. Scientists can examine pooled wastewater for genetic material from selected pathogens. This gives public-health teams another way to understand what may be circulating in a community—even when some people have no symptoms or never visit a health facility.
+
+### What is wastewater surveillance?
+
+Wastewater surveillance is the systematic collection and laboratory analysis of sewage or other wastewater to look for biological markers, including genetic material from infectious organisms. It is a form of population-level environmental monitoring. A sample represents a catchment area served by a sewer or sampling point, not one named household or person.
+
+It complements clinical surveillance. Clinic-based systems depend on people seeking care, clinicians recognising a condition, tests being available and results being reported. Wastewater may capture a broader signal because it can include material shed by people who are not tested. But it cannot tell a doctor whether a particular person is infected.
+
+### What has changed in Bangladesh?
+
+On 30 November 2026, the World Health Organization reported that Bangladesh had finalised its first national protocol for wastewater and environmental surveillance. The protocol was developed through a multisectoral process led by the Institute of Epidemiology, Disease Control and Research (IEDCR), with technical support from WHO and funding from the Pandemic Fund. It sets a standard approach for sample collection, laboratory testing, data analysis and coordination.
+
+Separately, findings presented by icddr,b and IEDCR in Dhaka in December described a programme collecting samples from 51 selected locations across Dhaka North and Dhaka South, covering areas inhabited by about 3.2 million people. Reports say the programme has expanded beyond its earlier focus to include monitoring for pathogens associated with diseases such as COVID-19, measles, cholera, respiratory syncytial virus (RSV) and influenza B. The programme’s history and scope should not be confused with the newly finalised national protocol: they are related developments, but not the same thing.
+
+### How does the process work?
+
+- Select sampling points. Public-health teams choose locations that represent defined catchment areas and can be sampled consistently.
+- Collect and transport samples. Trained teams follow standard procedures to reduce contamination and preserve sample quality.
+- Prepare the sample. Laboratories concentrate or process the material so that target biological markers can be tested.
+- Test for a target. Methods such as PCR-based testing can look for specific genetic sequences. The method depends on the pathogen and the validated laboratory protocol.
+- Interpret trends. Teams compare results over time and across locations, alongside clinical reports, laboratory-confirmed cases and other public-health information.
+- Decide on a response. A signal may prompt further sampling, clinical testing, risk communication or targeted investigation. It is not, by itself, proof of an outbreak.
+
+### Can sewage testing detect an outbreak before hospitals do?
+
+Sometimes it can provide an earlier warning. People may shed a pathogen before they seek care, may have mild symptoms, or may never be tested. In December 2026, Bangladeshi reporting on the Dhaka programme described the potential for wastewater signals to precede increases in reported cases for certain infections. One reported estimate discussed a possible lead of one to two weeks in a particular context. That should not be treated as a guaranteed warning period for every disease, location or sampling system.
+
+The timing depends on how much pathogen is shed, how long it remains detectable, the sewer network, rainfall and dilution, sample frequency, laboratory sensitivity, and how quickly results are analysed and acted upon. A negative result also cannot prove that a pathogen is absent from the whole city.
+
+### What diseases can it monitor?
+
+Wastewater methods are useful only when a suitable marker, sampling strategy and validated test exist. Depending on the programme, researchers may monitor viruses or bacteria linked to enteric disease, polio, COVID-19, influenza, measles or other selected infections. Some programmes also investigate antimicrobial-resistance markers. The exact target list in Bangladesh can change as the national protocol is implemented and laboratory capacity develops.
+
+### What are the limitations?
+
+- It is not an individual test. A wastewater result cannot tell a resident whether they are infected or whether they need treatment.
+- It does not count cases directly. The amount of genetic material in sewage is affected by shedding, dilution, flow, temperature and sample collection. It cannot simply be converted into a precise number of infected people.
+- Coverage is not universal. Sampling points represent selected catchment areas. Informal settlements, areas without connected sewers and communities using different sanitation systems may be under-represented.
+- Detection is target-specific. A test only looks for what the laboratory is designed and validated to detect.
+- Signals need confirmation. Laboratory findings must be interpreted with clinical surveillance, epidemiology and quality-control information before decisions are made.
+- Privacy and trust matter. Reporting should focus on community-level public-health information, protect sensitive data and avoid stigmatising neighbourhoods.
+
+### Why does this matter for Dhaka residents?
+
+Dhaka is densely populated, and people move across neighbourhoods for work, education and healthcare. Traditional reporting can miss infections when people do not seek care or testing is delayed. Environmental surveillance can add another layer of information for public-health planners. It may help authorities decide where to strengthen testing, investigate a signal or communicate prevention advice.
+
+For residents, the practical message is simple: wastewater surveillance is a public-health monitoring tool, not a reason to panic and not a substitute for vaccination, safe water, hand hygiene or medical care. If you have symptoms, seek advice through normal healthcare channels rather than trying to interpret a city-level sewage result.
+
+### What should happen next?
+
+The value of a national protocol depends on consistent implementation. Bangladesh will need clear sampling plans, trained field teams, quality-assured laboratories, timely data sharing, transparent communication and links between environmental signals and clinical response. Coverage should be expanded thoughtfully, and public reporting should explain what each result can—and cannot—show.
+
+Read more about using ORS correctly, dengue warning signs and protecting your lungs from air pollution.
+
+### Frequently asked questions
+
+1. Does wastewater testing tell me whether I have an infection?
+No. It is a community-level surveillance method. A person needs an appropriate clinical assessment and, where indicated, an individual diagnostic test.
+
+2. Can wastewater surveillance detect disease before symptoms appear?
+It may detect a community signal before reported cases rise, because some infected people shed pathogens without seeking care. The timing varies and is not guaranteed.
+
+3. How many locations are monitored in Dhaka?
+Reports presented in December 2026 described sampling from 51 selected sites in Dhaka North and Dhaka South, covering areas with about 3.2 million residents. This is not the same as saying every neighbourhood or household is sampled.
+
+4. Which diseases can be detected?
+Only pathogens included in a programme’s validated testing panel. Reporting on the Dhaka programme has mentioned targets including COVID-19, measles, cholera, RSV and influenza B, among others.
+
+5. Does a positive wastewater result mean an outbreak has started?
+Not by itself. It is a signal that must be checked against repeat samples, clinical surveillance, laboratory quality controls and epidemiological information.
+
+6. Can a negative result guarantee that an area is disease-free?
+No. Sampling may miss a pathogen because of timing, dilution, sampling coverage or test sensitivity. A negative result only describes that sample and test under those conditions.
+
+7. Is wastewater surveillance safe for the public?
+It is a monitoring activity carried out by trained teams using laboratory procedures. Public-health communication should report aggregate findings and protect privacy.
+
+### Key takeaway
+
+Wastewater surveillance gives Bangladesh another way to monitor infectious diseases at community level. The new national protocol is an important step, and Dhaka’s reported 51-site programme shows how environmental signals can complement clinical reporting. It is an early-warning tool—not an individual diagnosis, a case counter or a replacement for public-health measures.
+
+### References
+
+- WHO Bangladesh (30 November 2026): Bangladesh finalizes first national wastewater surveillance protocol
+- Bangladesh Sangbad Sangstha (8 December 2026): Wastewater monitoring offers early warning of infectious diseases in Dhaka
+- The Business Standard (7 December 2026): Wastewater surveillance can give Dhaka early warning of disease outbreaks
+- WHO: Water, sanitation and health
+
+Medical Education Disclaimer: This article is for general education and public-health awareness only. It is not an individual diagnostic test or a substitute for medical advice, diagnosis or treatment. If you are unwell, contact a qualified healthcare professional.
+
+---
+
+### মন্টেলুকাস্ট কিসের ওষুধ? কাজ, পার্শ্বপ্রতিক্রিয়া ও সতর্কবার্তা
+URL: https://sayedulabrar.site/health-tips/montelukast-uses-side-effects-warning-bangla/ · Language: Bangla · Published: 2026-12-17T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: মন্টেলুকাস্ট অ্যাজমা ও অ্যালার্জির প্রতিরোধক ওষুধ, হঠাৎ অ্যাজমার টান কমাতে নয়। সন্ধ্যায় খাওয়ার নিয়ম, পার্শ্বপ্রতিক্রিয়া ও মেজাজ পরিবর্তনের সতর্কতা জানুন।
+
+লিখেছেন সাইয়্যেদুল আবরার, ফার্মাসিস্ট · ১৭ ডিসেম্বর ২০২৬
+সহজভাবে: মন্টেলুকাস্ট লিউকোট্রিন নামের পদার্থের কাজ আটকায়, যা অ্যাজমা ও অ্যালার্জির উপসর্গ বাড়ায়। এটি উপসর্গ প্রতিরোধ করে; হঠাৎ অ্যাজমার টান থামায় না। মেজাজ, আচরণ বা ঘুমে পরিবর্তন হলে সঙ্গে সঙ্গে ডাক্তারকে জানান।
+
+### ১. মন্টেলুকাস্ট কী?
+
+মন্টেলুকাস্ট একটি জেনেরিক নাম, যা লিউকোট্রিন রিসেপ্টর অ্যান্টাগনিস্ট (LTRA) দলের ওষুধ। বিভিন্ন ব্র্যান্ডে ট্যাবলেট, চিবানো ট্যাবলেট ও দানা (গ্র্যানিউল) আকারে পাওয়া যায়। নাম নিয়ে দ্বিধা থাকলে পড়ুন জেনেরিক নাম ও ব্র্যান্ড নামের পার্থক্য।
+
+### ২. মন্টেলুকাস্ট কী কাজে ব্যবহার হয়?
+
+মার্কিন লেবেলে তিনটি ব্যবহার আছে:
+- অ্যাজমা: দীর্ঘমেয়াদি প্রতিরোধ ও চিকিৎসা, ১২ মাস বয়স থেকে।
+- ব্যায়ামজনিত শ্বাসনালি সংকোচন: প্রতিরোধ, ৬ বছর বয়স থেকে।
+- অ্যালার্জিক রাইনাইটিস: মৌসুমি (২ বছর থেকে) ও সারা বছরের (৬ মাস থেকে)।
+গুরুত্বপূর্ণ: মন্টেলুকাস্ট হঠাৎ অ্যাজমার টান সামলাতে নয়। ডাক্তারের দেওয়া জরুরি পরিকল্পনা (রেসকিউ ইনহেলার) বহাল রাখুন।
+
+### ৩. মন্টেলুকাস্ট কীভাবে কাজ করে?
+
+লিউকোট্রিন শরীরের এমন পদার্থ যা শ্বাসনালি সংকুচিত করে এবং নাক ও ফুসফুসে প্রদাহ তৈরি করে। মন্টেলুকাস্ট এদের কাজ আটকে দেয়, ফলে অ্যাজমা ও অ্যালার্জির উপসর্গ প্রতিরোধ হয়। এটি দৈনিক প্রতিরোধক, তাই নিয়মিত খেতে হয়।
+
+### ৪. বক্সড সতর্কতা: মেজাজ ও আচরণ
+
+এফডিএ লেবেলে বক্সড সতর্কতা আছে, যা সবচেয়ে কড়া ধরনের সতর্কবার্তা, গুরুতর স্নায়ু-মানসিক ঘটনা নিয়ে। অ্যালার্জিক রাইনাইটিসে অন্য চিকিৎসায় সাড়া না মিললে বা তা সহ্য না হলে তবেই মন্টেলুকাস্ট রাখা উচিত। অ্যাজমা ও ব্যায়ামজনিত সংকোচনে ডাক্তার উপকার ও ঝুঁকি মেপে সিদ্ধান্ত নেন।
+কী করবেন: আপনার বা আপনার সন্তানের আচরণে পরিবর্তন, নতুন মেজাজ বা ঘুমের সমস্যা, বা আত্মহত্যার চিন্তা দেখা দিলে মন্টেলুকাস্ট বন্ধ করুন এবং সঙ্গে সঙ্গে স্বাস্থ্যসেবাদাতার সঙ্গে যোগাযোগ করুন।
+
+### ৫. মন্টেলুকাস্ট খাওয়ার নিয়ম
+
+- অ্যাজমা: দিনে একবার সন্ধ্যায়, খাবারের সঙ্গে বা ছাড়া।
+- ব্যায়ামজনিত সংকোচন: ব্যায়ামের অন্তত ২ ঘণ্টা আগে একটি ডোজ।
+- অ্যালার্জিক রাইনাইটিস: দিনে একবার, খাবারের সময় নিরপেক্ষ।
+- অ্যাজমা ও রাইনাইটিস দুটোই থাকলে সন্ধ্যায় একটি ডোজ।
+লেবেলের ডোজ (পর্যালোচনার জন্য): মার্কিন লেবেলে ১৫ বছর থেকে একটি ১০ মিগ্রা ট্যাবলেট, ৬–১৪ বছরে একটি ৫ মিগ্রা চিবানো ট্যাবলেট, ২–৫ বছরে ৪ মিগ্রা (চিবানো ট্যাবলেট বা দানা), আর ছোট শিশুদের ৪ মিগ্রা দানা বলা আছে। বাংলাদেশের প্যাক ভিন্ন হতে পারে। সবসময় ডাক্তারের নির্দেশ ও প্যাকের লেবেল মানুন।
+
+### ৬. পার্শ্বপ্রতিক্রিয়া ও সতর্কতা
+
+সাধারণ: মাথাব্যথা, বুক জ্বালা, পেটব্যথা, ক্লান্তি, ডায়রিয়া; গবেষণায় সর্দি-কাশি, জ্বরও দেখা গেছে।
+- অ্যাসপিরিনে সংবেদনশীল হলে মন্টেলুকাস্ট চলাকালীনও অ্যাসপিরিন ও NSAID এড়িয়ে চলুন।
+- চিবানো ট্যাবলেটে অ্যাসপার্টেম (ফিনাইলঅ্যালানিন) আছে: ফিনাইলকিটোনুরিয়া থাকলে ডাক্তারকে জানান।
+- স্টেরয়েড ওষুধ হঠাৎ বন্ধ করে মন্টেলুকাস্ট দেবেন না।
+
+### ৭. মূল কথা
+
+মন্টেলুকাস্টকে দৈনিক প্রতিরোধক হিসেবে দেখুন, রেসকিউ ইনহেলারের পরিকল্পনা রাখুন এবং বিশেষ করে শিশুদের মেজাজ ও ঘুমে নজর রাখুন।
+
+- মন্টেলুকাস্ট অ্যাজমা ও অ্যালার্জিক রাইনাইটিসের দৈনিক প্রতিরোধক।
+- হঠাৎ অ্যাজমার টানের জন্য নয়।
+- অ্যাজমার ডোজ সন্ধ্যায় খান।
+- বক্সড সতর্কতা: মেজাজ বা আচরণ বদলালে বন্ধ করে ডাক্তারকে জানান।
+- নিজে থেকে স্টেরয়েডের বদলে দেবেন না।
+
+### সাধারণ প্রশ্ন
+
+#### মন্টেলুকাস্ট কিসের ওষুধ?
+
+মন্টেলুকাস্ট অ্যাজমা প্রতিরোধ ও চিকিৎসা, ব্যায়ামজনিত শ্বাসনালি সংকোচন প্রতিরোধ এবং মৌসুমি বা সারা বছরের অ্যালার্জিক রাইনাইটিসের উপসর্গ কমাতে ব্যবহার হয়।
+
+#### মন্টেলুকাস্ট কি হঠাৎ অ্যাজমার টান থামায়?
+
+না। লেবেলে বলা আছে এটি তীব্র অ্যাজমার আক্রমণে শ্বাসনালি খোলার জন্য নয়। ডাক্তারের জরুরি পরিকল্পনা মানুন।
+
+#### মন্টেলুকাস্টের বক্সড সতর্কতা কী?
+
+এটি গুরুতর স্নায়ু-মানসিক ঘটনার সতর্কতা। আচরণ বদলালে, নতুন মেজাজ বা ঘুমের সমস্যা বা আত্মহত্যার চিন্তা এলে ওষুধ বন্ধ করে সঙ্গে সঙ্গে স্বাস্থ্যসেবাদাতাকে জানান।
+
+#### মন্টেলুকাস্ট কখন খাব?
+
+অ্যাজমার জন্য দিনে একবার সন্ধ্যায়। ব্যায়ামজনিত সংকোচনে ব্যায়ামের অন্তত ২ ঘণ্টা আগে।
+
+#### সাধারণ পার্শ্বপ্রতিক্রিয়া কী?
+
+মেডলাইনপ্লাস অনুযায়ী মাথাব্যথা, বুক জ্বালা, পেটব্যথা, ক্লান্তি ও ডায়রিয়া।
+
+#### মন্টেলুকাস্টে কি অ্যাসপার্টেম আছে?
+
+চিবানো ট্যাবলেটে আছে, যা ফিনাইলঅ্যালানিনে রূপান্তরিত হয়। ফিনাইলকিটোনুরিয়া থাকলে ব্যবহারের আগে ডাক্তারকে জানান।
+
+
+---
+
+### মন্টেলুকাস্ট কিসের ওষুধ? কাজ, পার্শ্বপ্রতিক্রিয়া ও সতর্কবার্তা
+URL: https://sayedulabrar.site/health-tips/montelukast-uses-side-effects-warning-bangla/ · Language: Bangla · Published: 2026-12-17T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: মন্টেলুকাস্ট অ্যাজমা ও অ্যালার্জির প্রতিরোধক ওষুধ, হঠাৎ অ্যাজমার টান কমাতে নয়। সন্ধ্যায় খাওয়ার নিয়ম, পার্শ্বপ্রতিক্রিয়া ও মেজাজ পরিবর্তনের সতর্কতা জানুন।
+
+লিখেছেন সাইয়্যেদুল আবরার, ফার্মাসিস্ট · ১৭ ডিসেম্বর ২০২৬
+সহজভাবে: মন্টেলুকাস্ট লিউকোট্রিন নামের পদার্থের কাজ আটকায়, যা অ্যাজমা ও অ্যালার্জির উপসর্গ বাড়ায়। এটি উপসর্গ প্রতিরোধ করে; হঠাৎ অ্যাজমার টান থামায় না। মেজাজ, আচরণ বা ঘুমে পরিবর্তন হলে সঙ্গে সঙ্গে ডাক্তারকে জানান।
+
+### ১. মন্টেলুকাস্ট কী?
+
+মন্টেলুকাস্ট একটি জেনেরিক নাম, যা লিউকোট্রিন রিসেপ্টর অ্যান্টাগনিস্ট (LTRA) দলের ওষুধ। বিভিন্ন ব্র্যান্ডে ট্যাবলেট, চিবানো ট্যাবলেট ও দানা (গ্র্যানিউল) আকারে পাওয়া যায়। নাম নিয়ে দ্বিধা থাকলে পড়ুন জেনেরিক নাম ও ব্র্যান্ড নামের পার্থক্য।
+
+### ২. মন্টেলুকাস্ট কী কাজে ব্যবহার হয়?
+
+মার্কিন লেবেলে তিনটি ব্যবহার আছে:
+- অ্যাজমা: দীর্ঘমেয়াদি প্রতিরোধ ও চিকিৎসা, ১২ মাস বয়স থেকে।
+- ব্যায়ামজনিত শ্বাসনালি সংকোচন: প্রতিরোধ, ৬ বছর বয়স থেকে।
+- অ্যালার্জিক রাইনাইটিস: মৌসুমি (২ বছর থেকে) ও সারা বছরের (৬ মাস থেকে)।
+গুরুত্বপূর্ণ: মন্টেলুকাস্ট হঠাৎ অ্যাজমার টান সামলাতে নয়। ডাক্তারের দেওয়া জরুরি পরিকল্পনা (রেসকিউ ইনহেলার) বহাল রাখুন।
+
+### ৩. মন্টেলুকাস্ট কীভাবে কাজ করে?
+
+লিউকোট্রিন শরীরের এমন পদার্থ যা শ্বাসনালি সংকুচিত করে এবং নাক ও ফুসফুসে প্রদাহ তৈরি করে। মন্টেলুকাস্ট এদের কাজ আটকে দেয়, ফলে অ্যাজমা ও অ্যালার্জির উপসর্গ প্রতিরোধ হয়। এটি দৈনিক প্রতিরোধক, তাই নিয়মিত খেতে হয়।
+
+### ৪. বক্সড সতর্কতা: মেজাজ ও আচরণ
+
+এফডিএ লেবেলে বক্সড সতর্কতা আছে, যা সবচেয়ে কড়া ধরনের সতর্কবার্তা, গুরুতর স্নায়ু-মানসিক ঘটনা নিয়ে। অ্যালার্জিক রাইনাইটিসে অন্য চিকিৎসায় সাড়া না মিললে বা তা সহ্য না হলে তবেই মন্টেলুকাস্ট রাখা উচিত। অ্যাজমা ও ব্যায়ামজনিত সংকোচনে ডাক্তার উপকার ও ঝুঁকি মেপে সিদ্ধান্ত নেন।
+কী করবেন: আপনার বা আপনার সন্তানের আচরণে পরিবর্তন, নতুন মেজাজ বা ঘুমের সমস্যা, বা আত্মহত্যার চিন্তা দেখা দিলে মন্টেলুকাস্ট বন্ধ করুন এবং সঙ্গে সঙ্গে স্বাস্থ্যসেবাদাতার সঙ্গে যোগাযোগ করুন।
+
+### ৫. মন্টেলুকাস্ট খাওয়ার নিয়ম
+
+- অ্যাজমা: দিনে একবার সন্ধ্যায়, খাবারের সঙ্গে বা ছাড়া।
+- ব্যায়ামজনিত সংকোচন: ব্যায়ামের অন্তত ২ ঘণ্টা আগে একটি ডোজ।
+- অ্যালার্জিক রাইনাইটিস: দিনে একবার, খাবারের সময় নিরপেক্ষ।
+- অ্যাজমা ও রাইনাইটিস দুটোই থাকলে সন্ধ্যায় একটি ডোজ।
+লেবেলের ডোজ (পর্যালোচনার জন্য): মার্কিন লেবেলে ১৫ বছর থেকে একটি ১০ মিগ্রা ট্যাবলেট, ৬–১৪ বছরে একটি ৫ মিগ্রা চিবানো ট্যাবলেট, ২–৫ বছরে ৪ মিগ্রা (চিবানো ট্যাবলেট বা দানা), আর ছোট শিশুদের ৪ মিগ্রা দানা বলা আছে। বাংলাদেশের প্যাক ভিন্ন হতে পারে। সবসময় ডাক্তারের নির্দেশ ও প্যাকের লেবেল মানুন।
+
+### ৬. পার্শ্বপ্রতিক্রিয়া ও সতর্কতা
+
+সাধারণ: মাথাব্যথা, বুক জ্বালা, পেটব্যথা, ক্লান্তি, ডায়রিয়া; গবেষণায় সর্দি-কাশি, জ্বরও দেখা গেছে।
+- অ্যাসপিরিনে সংবেদনশীল হলে মন্টেলুকাস্ট চলাকালীনও অ্যাসপিরিন ও NSAID এড়িয়ে চলুন।
+- চিবানো ট্যাবলেটে অ্যাসপার্টেম (ফিনাইলঅ্যালানিন) আছে: ফিনাইলকিটোনুরিয়া থাকলে ডাক্তারকে জানান।
+- স্টেরয়েড ওষুধ হঠাৎ বন্ধ করে মন্টেলুকাস্ট দেবেন না।
+
+### ৭. মূল কথা
+
+মন্টেলুকাস্টকে দৈনিক প্রতিরোধক হিসেবে দেখুন, রেসকিউ ইনহেলারের পরিকল্পনা রাখুন এবং বিশেষ করে শিশুদের মেজাজ ও ঘুমে নজর রাখুন।
+
+- মন্টেলুকাস্ট অ্যাজমা ও অ্যালার্জিক রাইনাইটিসের দৈনিক প্রতিরোধক।
+- হঠাৎ অ্যাজমার টানের জন্য নয়।
+- অ্যাজমার ডোজ সন্ধ্যায় খান।
+- বক্সড সতর্কতা: মেজাজ বা আচরণ বদলালে বন্ধ করে ডাক্তারকে জানান।
+- নিজে থেকে স্টেরয়েডের বদলে দেবেন না।
+
+### সাধারণ প্রশ্ন
+
+#### মন্টেলুকাস্ট কিসের ওষুধ?
+
+মন্টেলুকাস্ট অ্যাজমা প্রতিরোধ ও চিকিৎসা, ব্যায়ামজনিত শ্বাসনালি সংকোচন প্রতিরোধ এবং মৌসুমি বা সারা বছরের অ্যালার্জিক রাইনাইটিসের উপসর্গ কমাতে ব্যবহার হয়।
+
+#### মন্টেলুকাস্ট কি হঠাৎ অ্যাজমার টান থামায়?
+
+না। লেবেলে বলা আছে এটি তীব্র অ্যাজমার আক্রমণে শ্বাসনালি খোলার জন্য নয়। ডাক্তারের জরুরি পরিকল্পনা মানুন।
+
+#### মন্টেলুকাস্টের বক্সড সতর্কতা কী?
+
+এটি গুরুতর স্নায়ু-মানসিক ঘটনার সতর্কতা। আচরণ বদলালে, নতুন মেজাজ বা ঘুমের সমস্যা বা আত্মহত্যার চিন্তা এলে ওষুধ বন্ধ করে সঙ্গে সঙ্গে স্বাস্থ্যসেবাদাতাকে জানান।
+
+#### মন্টেলুকাস্ট কখন খাব?
+
+অ্যাজমার জন্য দিনে একবার সন্ধ্যায়। ব্যায়ামজনিত সংকোচনে ব্যায়ামের অন্তত ২ ঘণ্টা আগে।
+
+#### সাধারণ পার্শ্বপ্রতিক্রিয়া কী?
+
+মেডলাইনপ্লাস অনুযায়ী মাথাব্যথা, বুক জ্বালা, পেটব্যথা, ক্লান্তি ও ডায়রিয়া।
+
+#### মন্টেলুকাস্টে কি অ্যাসপার্টেম আছে?
+
+চিবানো ট্যাবলেটে আছে, যা ফিনাইলঅ্যালানিনে রূপান্তরিত হয়। ফিনাইলকিটোনুরিয়া থাকলে ব্যবহারের আগে ডাক্তারকে জানান।
+
+
+---
+
+### Montelukast: Uses, Side Effects and the Mood Warning
+URL: https://sayedulabrar.site/health-tips/montelukast-uses-side-effects-warning/ · Language: English · Published: 2026-12-17T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: Montelukast treats asthma and allergic rhinitis but is not for sudden attacks. Learn evening dosing, side effects and the FDA boxed warning on mood changes.
+
+By Sayedul Abrar, pharmacist · 17 December 2026
+In simple terms: Montelukast blocks leukotrienes, substances that drive asthma and allergy symptoms. It prevents symptoms; it does not stop a sudden asthma attack. Report any mood, behaviour or sleep change to a doctor right away.
+
+### 1. What is montelukast?
+
+Montelukast is a generic name for a leukotriene receptor antagonist (LTRA). It is sold under many brands as tablets, chewable tablets and oral granules. Read generic name vs brand name if the two terms are confusing.
+
+### 2. What is montelukast used for?
+
+The US label lists three uses:
+- Asthma: long-term prevention and treatment, from 12 months of age.
+- Exercise-induced bronchoconstriction: prevention, from 6 years of age.
+- Allergic rhinitis: seasonal (from 2 years) and perennial (from 6 months).
+Important: montelukast is not for treating a sudden asthma attack. Keep your doctor's rescue plan.
+
+### 3. How does montelukast work?
+
+Leukotrienes are substances in the body that tighten the airways and inflame the nose and lungs. Montelukast blocks their action, which helps prevent asthma and allergy symptoms. It works as a daily preventer, so it must be taken regularly.
+
+### 4. The boxed warning: mood and behaviour
+
+The FDA label carries a boxed warning, the strongest kind, for serious neuropsychiatric events. For allergic rhinitis, montelukast should be reserved for people who do not respond to, or cannot use, other treatments. For asthma and exercise-induced bronchoconstriction, the doctor weighs benefits and risks.
+What to do: if you or your child shows changes in behaviour, new mood or sleep symptoms, or any suicidal thoughts, stop montelukast and contact a healthcare provider immediately.
+
+### 5. How to take montelukast
+
+- Asthma: once daily in the evening, with or without food.
+- Exercise-induced bronchoconstriction: one dose at least 2 hours before exercise.
+- Allergic rhinitis: once daily, at any time relative to food.
+- If you have both asthma and allergic rhinitis, take one dose in the evening.
+Label doses (for review): the US label gives one 10 mg tablet from 15 years of age, one 5 mg chewable tablet for 6 to 14 years, and 4 mg (chewable tablet or granules) for 2 to 5 years; 4 mg granules for younger children. Packs in Bangladesh can differ. Always follow your prescriber and the pack label.
+
+### 6. Side effects and cautions
+
+Common: headache, heartburn, stomach pain, tiredness, diarrhoea; in studies also upper respiratory infection, fever and cough.
+- If you are sensitive to aspirin, keep avoiding aspirin and NSAIDs while on montelukast.
+- Chewable tablets contain aspartame (phenylalanine): tell your doctor if you have phenylketonuria.
+- Do not suddenly replace a steroid medicine with montelukast.
+
+### 7. Key points
+
+Treat montelukast as a daily preventer, keep your rescue inhaler plan, and watch mood and sleep, especially in children.
+
+- Montelukast is a daily preventer for asthma and allergic rhinitis.
+- It is not for a sudden asthma attack.
+- Take the asthma dose in the evening.
+- The boxed warning covers serious mood and behaviour changes: stop and call a doctor.
+- Do not swap it for steroids on your own.
+
+### Frequently asked questions
+
+#### What is montelukast used for?
+
+Montelukast is used to prevent and treat asthma, prevent exercise-induced bronchoconstriction, and relieve seasonal or perennial allergic rhinitis.
+
+#### Can montelukast stop an asthma attack?
+
+No. The label says it is not for reversing bronchospasm in an acute asthma attack. Use your doctor's rescue plan.
+
+#### What is the montelukast boxed warning?
+
+It warns of serious neuropsychiatric events. If behaviour changes, new mood or sleep symptoms or suicidal thoughts appear, stop it and contact a healthcare provider immediately.
+
+#### When should I take montelukast?
+
+For asthma, take it once daily in the evening. For exercise-induced bronchoconstriction, take it at least 2 hours before exercise.
+
+#### What are common side effects?
+
+Headache, heartburn, stomach pain, tiredness and diarrhoea are listed by MedlinePlus.
+
+#### Does montelukast contain aspartame?
+
+The chewable tablets do, which forms phenylalanine. People with phenylketonuria should tell their doctor before using them.
+
+### Related reading
+
+- Cetirizine: Uses, How to Take It and Side Effects
+- Generic Name vs Brand Name: The Simple Guide to Reading Any Medicine Label
+- Prescription vs OTC Medicines in Bangladesh
+
+### References and further reading
+
+- DailyMed (US NLM/FDA). Montelukast sodium prescribing information, including boxed warning. dailymed.nlm.nih.gov
+- MedlinePlus (US National Library of Medicine). Montelukast: drug information. medlineplus.gov
+Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without talking to a doctor or pharmacist. In an emergency, get medical help quickly.
+
+
+---
+
+### Montelukast: Uses, Side Effects and the Mood Warning
+URL: https://sayedulabrar.site/health-tips/montelukast-uses-side-effects-warning/ · Language: English · Published: 2026-12-17T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
+Summary: Montelukast treats asthma and allergic rhinitis but is not for sudden attacks. Learn evening dosing, side effects and the FDA boxed warning on mood changes.
+
+By Sayedul Abrar, pharmacist · 17 December 2026
+In simple terms: Montelukast blocks leukotrienes, substances that drive asthma and allergy symptoms. It prevents symptoms; it does not stop a sudden asthma attack. Report any mood, behaviour or sleep change to a doctor right away.
+
+### 1. What is montelukast?
+
+Montelukast is a generic name for a leukotriene receptor antagonist (LTRA). It is sold under many brands as tablets, chewable tablets and oral granules. Read generic name vs brand name if the two terms are confusing.
+
+### 2. What is montelukast used for?
+
+The US label lists three uses:
+- Asthma: long-term prevention and treatment, from 12 months of age.
+- Exercise-induced bronchoconstriction: prevention, from 6 years of age.
+- Allergic rhinitis: seasonal (from 2 years) and perennial (from 6 months).
+Important: montelukast is not for treating a sudden asthma attack. Keep your doctor's rescue plan.
+
+### 3. How does montelukast work?
+
+Leukotrienes are substances in the body that tighten the airways and inflame the nose and lungs. Montelukast blocks their action, which helps prevent asthma and allergy symptoms. It works as a daily preventer, so it must be taken regularly.
+
+### 4. The boxed warning: mood and behaviour
+
+The FDA label carries a boxed warning, the strongest kind, for serious neuropsychiatric events. For allergic rhinitis, montelukast should be reserved for people who do not respond to, or cannot use, other treatments. For asthma and exercise-induced bronchoconstriction, the doctor weighs benefits and risks.
+What to do: if you or your child shows changes in behaviour, new mood or sleep symptoms, or any suicidal thoughts, stop montelukast and contact a healthcare provider immediately.
+
+### 5. How to take montelukast
+
+- Asthma: once daily in the evening, with or without food.
+- Exercise-induced bronchoconstriction: one dose at least 2 hours before exercise.
+- Allergic rhinitis: once daily, at any time relative to food.
+- If you have both asthma and allergic rhinitis, take one dose in the evening.
+Label doses (for review): the US label gives one 10 mg tablet from 15 years of age, one 5 mg chewable tablet for 6 to 14 years, and 4 mg (chewable tablet or granules) for 2 to 5 years; 4 mg granules for younger children. Packs in Bangladesh can differ. Always follow your prescriber and the pack label.
+
+### 6. Side effects and cautions
+
+Common: headache, heartburn, stomach pain, tiredness, diarrhoea; in studies also upper respiratory infection, fever and cough.
+- If you are sensitive to aspirin, keep avoiding aspirin and NSAIDs while on montelukast.
+- Chewable tablets contain aspartame (phenylalanine): tell your doctor if you have phenylketonuria.
+- Do not suddenly replace a steroid medicine with montelukast.
+
+### 7. Key points
+
+Treat montelukast as a daily preventer, keep your rescue inhaler plan, and watch mood and sleep, especially in children.
+
+- Montelukast is a daily preventer for asthma and allergic rhinitis.
+- It is not for a sudden asthma attack.
+- Take the asthma dose in the evening.
+- The boxed warning covers serious mood and behaviour changes: stop and call a doctor.
+- Do not swap it for steroids on your own.
+
+### Frequently asked questions
+
+#### What is montelukast used for?
+
+Montelukast is used to prevent and treat asthma, prevent exercise-induced bronchoconstriction, and relieve seasonal or perennial allergic rhinitis.
+
+#### Can montelukast stop an asthma attack?
+
+No. The label says it is not for reversing bronchospasm in an acute asthma attack. Use your doctor's rescue plan.
+
+#### What is the montelukast boxed warning?
+
+It warns of serious neuropsychiatric events. If behaviour changes, new mood or sleep symptoms or suicidal thoughts appear, stop it and contact a healthcare provider immediately.
+
+#### When should I take montelukast?
+
+For asthma, take it once daily in the evening. For exercise-induced bronchoconstriction, take it at least 2 hours before exercise.
+
+#### What are common side effects?
+
+Headache, heartburn, stomach pain, tiredness and diarrhoea are listed by MedlinePlus.
+
+#### Does montelukast contain aspartame?
+
+The chewable tablets do, which forms phenylalanine. People with phenylketonuria should tell their doctor before using them.
+
+### Related reading
+
+- Cetirizine: Uses, How to Take It and Side Effects
+- Generic Name vs Brand Name: The Simple Guide to Reading Any Medicine Label
+- Prescription vs OTC Medicines in Bangladesh
+
+### References and further reading
+
+- DailyMed (US NLM/FDA). Montelukast sodium prescribing information, including boxed warning. dailymed.nlm.nih.gov
+- MedlinePlus (US National Library of Medicine). Montelukast: drug information. medlineplus.gov
+Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without talking to a doctor or pharmacist. In an emergency, get medical help quickly.
+
+
+---
+
 ### ফার্মাসিউটিক্যাল টেকনোলজি ট্রান্সফার: Process, Product ও Analytical Method Transfer-এর ব্যবহারিক গাইড
 URL: https://sayedulabrar.site/blog/pharmaceutical-technology-transfer-manufacturing-process-guide-bangla/ · Language: Bangla · Published: 2026-12-17 · Author: Sayedul Abrar, pharmacist
 Summary: ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।
@@ -22796,7 +23255,7 @@ Product Executive, Product Management Department, Opsonin Pharma Ltd., Dhaka, Ba
 
 ### Pharmaceutical Cold Chain: Storage & Transport Guide
 URL: https://sayedulabrar.site/blog/pharmaceutical-cold-chain-medicines-storage-transport/ · Language: English · Published: 2026-11-27T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
-Summary: Understand the pharmaceutical cold chain, product-specific storage ranges, temperature monitoring, transport controls and what to do after a temperature excursion.
+Summary: The pharmaceutical cold chain keeps medicines within set temperatures from factory to patient. Storage ranges, monitoring, transport and temperature excursions.
 
 By Sayedul Abrar · A Grade Pharmacist · Published 27 November 2026
 
@@ -24755,7 +25214,7 @@ first-order elimination হওয়া অনেক ওষুধের ক্�
 
 ### Drug Half-Life: How Long Does a Medicine Stay in the Body?
 URL: https://sayedulabrar.site/blog/drug-half-life-explained/ · Language: English · Published: 2026-11-23T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
-Summary: Drug half-life explained: what it means, the 4–5 half-lives rule, steady state and what changes it. A simple pharmacist's guide.
+Summary: Half-life is the time for a medicine's blood level to fall by half. Learn the 4–5 half-lives rule, steady state and what changes it. A pharmacist's guide.
 
 By Sayedul Abrar, pharmacist · 23 November 2026
 In simple terms: Half-life is the time it takes for a medicine's plasma concentration to fall by half. For many drugs with first-order elimination, about 94–97% of a single dose is eliminated after 4–5 half-lives. With regular dosing and linear pharmacokinetics, steady state is usually reached in about 4–5 half-lives.
@@ -32898,9 +33357,9 @@ This article is part of our complete guide: Using Medicines Safely in Bangladesh
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও উৎপাদনের তারিখ (MFG): পার্থক্য কী?
+### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP): কীভাবে পড়বেন?
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের EXP ও MFG-এর পার্থক্য জানুন, 07/2027 লেখা থাকলে শেষ দিন কোনটি বুঝুন, ব্যাচ নম্বর ও খোলার পরের ব্যবহারসীমাও দেখুন—বাংলাদেশের DGDA নির্দেশনাসহ।
+Summary: EXP হলো মেয়াদ শেষের তারিখ, MFG হলো তৈরির তারিখ। প্যাকে ০৭/২০২৭ লেখা থাকলে ওই মাসের শেষ দিন পর্যন্ত ব্যবহারযোগ্য। ব্যাচ নম্বর ও DGDA নির্দেশনাসহ।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
@@ -33143,9 +33602,9 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও উৎপাদনের তারিখ (MFG): পার্থক্য কী?
+### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP): কীভাবে পড়বেন?
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের EXP ও MFG-এর পার্থক্য জানুন, 07/2027 লেখা থাকলে শেষ দিন কোনটি বুঝুন, ব্যাচ নম্বর ও খোলার পরের ব্যবহারসীমাও দেখুন—বাংলাদেশের DGDA নির্দেশনাসহ।
+Summary: EXP হলো মেয়াদ শেষের তারিখ, MFG হলো তৈরির তারিখ। প্যাকে ০৭/২০২৭ লেখা থাকলে ওই মাসের শেষ দিন পর্যন্ত ব্যবহারযোগ্য। ব্যাচ নম্বর ও DGDA নির্দেশনাসহ।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
@@ -33388,9 +33847,9 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 
 ---
 
-### Expiry Date vs Manufacturing Date: How to Read EXP & MFG
+### Expiry vs Manufacturing Date: How to Read EXP & MFG
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: Confused by EXP and MFG on medicine? Learn what the expiry date means, how to read 07/2027, check batch numbers and store medicines safely.
+Summary: EXP is the last date the maker guarantees a medicine's strength and safety; MFG is when it was made. A pack showing 07/2027 is good to the end of July 2027.
 
 ### What is the difference between expiry date and manufacturing date?
 
@@ -33624,9 +34083,9 @@ Educational content only; it does not replace individual medical advice. Example
 
 ---
 
-### Expiry Date vs Manufacturing Date: How to Read EXP & MFG
+### Expiry vs Manufacturing Date: How to Read EXP & MFG
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: Confused by EXP and MFG on medicine? Learn what the expiry date means, how to read 07/2027, check batch numbers and store medicines safely.
+Summary: EXP is the last date the maker guarantees a medicine's strength and safety; MFG is when it was made. A pack showing 07/2027 is good to the end of July 2027.
 
 ### What is the difference between expiry date and manufacturing date?
 
@@ -33862,7 +34321,7 @@ Educational content only; it does not replace individual medical advice. Example
 
 ### ড্রাগ ও মেডিসিনের পার্থক্য কী? ওষুধ আর ড্রাগ কি একই?
 URL: https://sayedulabrar.site/health-tips/drug-vs-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? সহজ উদাহরণ, তুলনামূলক ছক, WHO-এর সংজ্ঞা ও বাংলাদেশের আইনের আলোকে ফার্মাসিস্টের ব্যাখ্যা পড়ুন।
+Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? ড্রাগ সাধারণত শরীরে প্রভাব ফেলা পদার্থ, মেডিসিন চিকিৎসার জন্য প্রস্তুত পণ্য। উদাহরণ ও ছকসহ ফার্মাসিস্টের ব্যাখ্যা।
 
 Pharmacology Made Simple
 
@@ -34054,7 +34513,7 @@ Medical Education Disclaimer: এই লেখাটি সাধারণ শ�
 
 ### ড্রাগ ও মেডিসিনের পার্থক্য কী? ওষুধ আর ড্রাগ কি একই?
 URL: https://sayedulabrar.site/health-tips/drug-vs-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? সহজ উদাহরণ, তুলনামূলক ছক, WHO-এর সংজ্ঞা ও বাংলাদেশের আইনের আলোকে ফার্মাসিস্টের ব্যাখ্যা পড়ুন।
+Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? ড্রাগ সাধারণত শরীরে প্রভাব ফেলা পদার্থ, মেডিসিন চিকিৎসার জন্য প্রস্তুত পণ্য। উদাহরণ ও ছকসহ ফার্মাসিস্টের ব্যাখ্যা।
 
 Pharmacology Made Simple
 
