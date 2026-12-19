@@ -76,7 +76,7 @@ The existing site should remain visually unchanged. The established Health Tips 
 ## Structural consistency findings
 
 - All 59 draft files were found in PR #128.
-- The paired language sections exist, but the Markdown heading conventions are not identical across all files.
+- A further full-file pass normalised the heading hierarchy: all 59 new drafts now have exactly one H1 for the article title, plus separate English and Bangla section labels. All 59 were rechecked for paired-language content, FAQ sections and source references. Some source-section labels still vary (for example, “References”, “Sources” and “Sources for fact-checking”), but the references are present.
 - Some files use a formal SEO brief; others use a shorter set of metadata fields and implementation notes. Normalise these fields in the final page data without forcing keywords into the reader-facing copy.
 - Some shorter drafts should be expanded only where a genuine Bangladesh-specific explanation, practical example, safety clarification or source-backed detail is missing. Do not add filler to reach a word count.
 - The draft programme is not yet HTML, is not yet visually previewed, and has not been deployed.
@@ -115,3 +115,21 @@ The new local sections avoid claiming that a particular test, specialist or medi
 ## Remaining editorial limits
 
 This pass improves readability and local usefulness, but it does not constitute a full paragraph-by-paragraph clinical validation of all 59 drafts. All numerical thresholds, medication instructions, pregnancy/paediatric recommendations, national programme details and emergency/referral statements still require qualified review. Professional Bangla copy-edit remains outstanding.
+
+
+## Full-file structure verification and heading repair (19 December 2026)
+
+A second pass fetched the complete contents of all 59 new Markdown drafts (rather than relying on pull-request patch excerpts). The complete-file check confirmed:
+
+- 59/59 have exactly one H1 article title.
+- 59/59 have clearly labelled English and Bangla sections.
+- 59/59 contain FAQ content in both language sections.
+- 59/59 include source references/URLs; source heading labels vary by article and can be normalised during HTML conversion.
+- Heading labels that had been authored as additional H1s were converted to H2s, preserving the title as the sole H1.
+- LASA medicines and medication reconciliation now have explicit English/Bangla section labels.
+- Healthy sleep heading hierarchy was corrected.
+- Six articles received explicit bilingual safety or educational notes: AMR, diabetes foot care, inhaler technique, missed doses, NSAID/kidney safety and stroke.
+
+**Correction to the earlier patch-only scan:** It had incorrectly suggested that the TB and UTI drafts lacked FAQs/source lists. Fetching their full files confirmed that both already contain four FAQs in English and Bangla plus three source references each. Those articles did not need FAQ/source repair.
+
+This is a structural and editorial check only. It does not certify clinical accuracy, source validity at every claim, professional Bangla quality or publication readiness.
