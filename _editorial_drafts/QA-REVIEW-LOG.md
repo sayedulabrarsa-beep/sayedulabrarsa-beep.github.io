@@ -181,3 +181,38 @@ These are working drafts only. Independent clinical approval, professional Bangl
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
+
+
+## Batch 8 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate searches were run for the five selected topics before drafting. Five English/Bangla Markdown pairs were prepared:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Parkinson’s disease | WHO Parkinson disease (9 August 2023), NINDS, NHS | Neurology review; confirm Bangladesh rehabilitation/support pathways |
+| Rheumatoid arthritis | NIAMS, NHS | Rheumatology review; confirm local diagnostic/referral pathways |
+| Hearing loss | WHO Deafness and hearing loss; WHO safe listening and ear-care guidance | ENT/audiology review; verify local audiometry access and sudden hearing-loss referral |
+| COPD | WHO COPD fact sheet (10 June 2026), NHS COPD and spirometry guidance | Respiratory physician/pharmacist review; verify Bangladesh spirometry and pulmonary rehabilitation access |
+| Prostate cancer | NHS prostate cancer symptom and overview guidance; WHO cancer information | Urology/oncology review; do not present PSA screening as universally recommended or invent a Bangladesh age threshold |
+
+Files:
+- `_editorial_drafts/parkinsons-disease-symptoms-care/en-bn-draft.md`
+- `_editorial_drafts/rheumatoid-arthritis-symptoms-treatment/en-bn-draft.md`
+- `_editorial_drafts/hearing-loss-signs-hearing-tests-prevention/en-bn-draft.md`
+- `_editorial_drafts/copd-symptoms-diagnosis-management/en-bn-draft.md`
+- `_editorial_drafts/prostate-cancer-symptoms-psa-screening/en-bn-draft.md`
+
+Each draft includes English and Bangla copy, proposed slug, search intent, meta description, primary/related keywords, practical advice, FAQs, safety notes, source URLs and SEO implementation notes. No images or image prompts were added.
+
+These are working drafts only. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Updated programme status after Batch 8
+
+- Topics with some draft material: **40/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **39/60**.
+- Existing bilingual pages carried from main: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
