@@ -23,30 +23,45 @@
   });
   if (!arts.length) return;
 
-  /* ---- hero rail ---- */
-  var rail = hero.querySelector('.htx-rail'), track = hero.querySelector('.htx-track');
-  if (rail && track) {
-    var shots = arts.filter(function (x) { return x.img; }).slice(0, 14);
-    var html = shots.map(function (x, i) {
-      return '<a class="htx-shot" href="' + x.href + '"><img src="' + x.img + '" alt="' + esc(x.alt || x.title) + '" width="1200" height="630" loading="' + (i < 3 ? 'eager' : 'lazy') + '" decoding="async"><span>' + esc(x.title) + '</span></a>';
+  /* ---- hero: 3D picture ring that turns slowly (drag to spin) ---- */
+  var ringBox = hero.querySelector('.htx-ring3d'), cyl = hero.querySelector('.htx-cyl');
+  if (ringBox && cyl) {
+    var pics = arts.filter(function (x) { return x.img; });
+    while (pics.length && pics.length < 18) pics = pics.concat(pics);      /* keep the ring full */
+    pics = pics.slice(0, 24);
+    var N = pics.length;
+    cyl.innerHTML = pics.map(function (x, i) {
+      var dup = i >= arts.length;
+      return '<a class="htx-card" href="' + x.href + '"' + (dup ? ' aria-hidden="true" tabindex="-1"' : '') + ' title="' + esc(x.title) + '">' +
+        '<img class="f" src="' + x.img + '" alt="' + (dup ? '' : esc(x.alt || x.title)) + '" loading="' + (i < 8 || i > N - 5 ? 'eager' : 'lazy') + '" decoding="async">' +
+        '<img class="b" src="' + x.img + '" alt="" aria-hidden="true" decoding="async"><s></s></a>';
     }).join('');
-    track.innerHTML = html + html.replace(/<a class="htx-shot"/g, '<a class="htx-shot" aria-hidden="true" tabindex="-1"');
-    var x = 0, half = 0, drag = null, moved = 0, hover = false, seen = true;
-    var measure = function () { half = track.scrollWidth / 2; };
-    measure(); window.addEventListener('resize', measure); window.addEventListener('load', measure);
-    rail.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
-    rail.addEventListener('pointerleave', function () { hover = false; });
-    rail.addEventListener('pointerdown', function (e) { drag = { x: e.clientX, s: x }; moved = 0; rail.classList.add('is-drag'); });
-    window.addEventListener('pointermove', function (e) { if (!drag) return; moved = Math.abs(e.clientX - drag.x); x = drag.s + (e.clientX - drag.x); });
-    window.addEventListener('pointerup', function () { drag = null; rail.classList.remove('is-drag'); });
-    rail.addEventListener('click', function (e) { if (moved > 6) { e.preventDefault(); moved = 0; } }, true);
-    rail.addEventListener('dragstart', function (e) { e.preventDefault(); });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; }).observe(rail);
-    (function tick() {
-      if (!drag && !hover && seen && !reduce) x -= 0.45;          /* moves right to left */
-      if (half) { while (x <= -half) x += half; while (x > 0) x -= half; }
-      track.style.transform = 'translate3d(' + x + 'px,0,0)';
-      requestAnimationFrame(tick);
+    var cards = [].slice.call(cyl.children), ang = 0, R = 0, drag = null, moved = 0, hover = false, seen = true, vel = 0;
+    var size = function () {
+      var w = ringBox.clientWidth, cw = w < 640 ? w * 0.25 : Math.max(96, Math.min(150, w * 0.105));
+      ringBox.style.setProperty('--cw', cw + 'px');
+      R = Math.max(w * 0.42, (cw + 10) * N / (2 * Math.PI));
+      ringBox.style.setProperty('--R', R + 'px');
+      ringBox.style.height = Math.round(cw * 1.5 + R * 0.42) + 'px';
+    };
+    size(); window.addEventListener('resize', size);
+    ringBox.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+    ringBox.addEventListener('pointerleave', function () { hover = false; });
+    ringBox.addEventListener('pointerdown', function (e) { drag = { x: e.clientX, a: ang, t: e.clientX }; moved = 0; ringBox.classList.add('is-drag'); });
+    window.addEventListener('pointermove', function (e) { if (!drag) return; moved = Math.abs(e.clientX - drag.x); vel = (e.clientX - drag.t) * 0.12; drag.t = e.clientX; ang = drag.a + (e.clientX - drag.x) * 0.25; });
+    window.addEventListener('pointerup', function () { drag = null; ringBox.classList.remove('is-drag'); });
+    ringBox.addEventListener('click', function (e) { if (moved > 6) { e.preventDefault(); moved = 0; } }, true);
+    ringBox.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; }).observe(ringBox);
+    (function spin() {
+      if (!drag) { ang += vel; vel *= 0.94; if (!hover && seen && !reduce) ang -= 0.06; }   /* front cards travel right to left */
+      cards.forEach(function (c, i) {
+        var th = i * 360 / N + ang, rad = th * Math.PI / 180, z = Math.cos(rad);
+        c.style.transform = 'rotateY(' + th + 'deg) translateZ(' + R + 'px)';
+        c.style.setProperty('--dim', (0.55 - 0.55 * Math.max(0, z)).toFixed(3));
+        c.style.zIndex = Math.round(z * 100) + 100;
+      });
+      requestAnimationFrame(spin);
     })();
   }
 

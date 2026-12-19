@@ -9,14 +9,17 @@
 .htx-title{margin:0;font:700 clamp(2.15rem,7.4vw,5.6rem)/.98 Poppins,sans-serif;letter-spacing:-.02em;text-transform:uppercase;color:var(--htx-ink)}
 .htx-title span{display:block}
 .htx-title em{font-style:normal;color:var(--htx-coral)}
-.htx-rail{margin:clamp(26px,5vw,44px) 0;overflow:hidden;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.htx-rail.is-drag{cursor:grabbing}
-.htx-track{display:flex;gap:12px;width:max-content;will-change:transform}
-.htx-shot{position:relative;flex:0 0 auto;display:block;width:clamp(210px,30vw,360px);aspect-ratio:1200/630;border-radius:14px;overflow:hidden;background:#2a363b;outline-offset:3px}
-.htx-shot img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .5s ease}
-.htx-shot span{position:absolute;inset:auto 0 0 0;padding:22px 12px 9px;font:600 .78rem/1.25 Poppins,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(10,16,18,.85));opacity:0;transform:translateY(6px);transition:.25s}
-.htx-shot:hover img,.htx-shot:focus-visible img{transform:scale(1.04)}
-.htx-shot:hover span,.htx-shot:focus-visible span{opacity:1;transform:none}
+.htx-ring3d{--cw:140px;--R:560px;position:relative;height:calc(var(--cw) * 2.3);margin:clamp(18px,4vw,40px) 0 clamp(26px,5vw,56px);perspective:calc(var(--R) * 4.2);perspective-origin:50% 30%;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.htx-ring3d.is-drag{cursor:grabbing}
+.htx-cyl{position:absolute;left:50%;top:46%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-11deg)}
+.htx-card{position:absolute;left:calc(var(--cw) / -2);top:calc(var(--cw) * -.4);width:var(--cw);aspect-ratio:4/3.1;transform-style:preserve-3d;display:block;outline-offset:3px}
+.htx-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:7px;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.htx-card img.b{transform:rotateY(180deg)}
+.htx-card s{position:absolute;inset:0;border-radius:7px;background:#121a1d;opacity:var(--dim,0);pointer-events:none;backface-visibility:hidden;transform:translateZ(.5px)}
+.htx-card:focus-visible img.f{outline:3px solid var(--htx-coral);outline-offset:3px}
+.htx-hero .htx-title{text-align:center;font-size:clamp(2rem,6.4vw,5.4rem)}
+.htx-hero .htx-title span{display:inline}
+.htx-hero>.htx-wrap:first-child{text-align:center}
 .htx-lead{max-width:34rem;margin:0;font:400 clamp(1rem,1.6vw,1.12rem)/1.65 Poppins,sans-serif;color:var(--htx-dim)}
 .htx-bn{margin:10px 0 0;font:600 1.08rem/1.5 "Hind Siliguri",sans-serif;color:var(--htx-ink)}
 .htx-cta{display:flex;flex-direction:column;gap:12px;max-width:340px;margin:26px 0 0}
@@ -25,11 +28,16 @@
 .htx-pill-main .htx-dot{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd0b3,var(--htx-coral));box-shadow:0 0 0 4px rgba(233,130,80,.22)}
 .htx-alt{margin:16px 0 0;font:400 .9rem/1.5 Poppins,sans-serif;color:var(--htx-dim)}
 .htx-alt a{color:var(--htx-ink);text-underline-offset:3px}
-.htx-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(20px,5vw,56px);margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--htx-line)}
+.htx-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(20px,5vw,56px);margin:30px 0 0;padding:22px 0 0;border-top:1px solid var(--htx-line)}
+.htx-by{margin:14px 0 0;font:400 .85rem/1.5 Poppins,sans-serif;color:var(--htx-dim)}
+.htx-by b{color:var(--htx-ink);font-weight:600}
+.htx-cta{flex-direction:row;flex-wrap:wrap;max-width:none}
+.htx-cta .htx-pill{padding:0 22px}
+@media (min-width:900px){.htx-foot{grid-template-columns:1fr 1fr!important;align-items:start!important}.htx-foot .htx-stats{margin-top:0;border-top:0;padding-top:0;justify-content:end}.htx-foot .htx-by{text-align:right}}
 .htx-stats div{margin:0}
 .htx-stats dt{font:600 clamp(1.6rem,3.4vw,2.3rem)/1 Poppins,sans-serif;color:var(--htx-ink)}
 .htx-stats dd{margin:6px 0 0;font:500 .72rem/1.3 var(--htx-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--htx-dim)}
-@media (min-width:900px){.htx-foot{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end}.htx-cta{margin-top:0;justify-self:end;width:100%}}
+@media (min-width:900px){.htx-foot{display:grid;gap:48px}}
 
 /* ---------- topic wheel ---------- */
 .health-tips-main{overflow:visible!important;overflow-x:clip!important} /* lets the wheel stay pinned while you scroll */
