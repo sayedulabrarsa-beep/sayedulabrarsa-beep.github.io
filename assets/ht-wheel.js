@@ -18,28 +18,92 @@
     arts.push({
       el: c, href: href, slug: href.replace(/\/+$/, '').split('/').pop(), title: a.textContent.trim(),
       img: img ? img.getAttribute('src') : '', alt: img ? img.getAttribute('alt') : '',
+      date: c.getAttribute('data-published') || '', idx: arts.length,
       bn: bn ? bn.getAttribute('href') : '', meta: metaFull.split('·')[0].trim().toUpperCase(), metaFull: metaFull.toUpperCase()
     });
   });
   if (!arts.length) return;
+  /* newest first: by publish date, then by position in the site's list (later = added later) */
+  arts.sort(function (a, b) { return (b.date > a.date) - (b.date < a.date) || b.idx - a.idx; });
+  var gridEl = document.querySelector('.pb-featured-grid');
+  if (gridEl) arts.forEach(function (a) { gridEl.appendChild(a.el); });
+  var MAXTOPIC = 6;               /* most articles shown inside one topic of the wheel */
+  var applyFilter = function () {};
 
-  /* ---- 1. hero cards: every article, full thumbnail, Previous / Next ---- */
+  /* ---- 1. hero: newest articles slide by themselves (swipe or drag to browse, no buttons) ---- */
   var feat = hero.querySelector('.htx-feat-track');
   if (feat) {
     feat.innerHTML = arts.map(function (x, i) {
       return '<li><a class="htx-fcard" href="' + x.href + '"><span class="im"><img src="' + x.img + '" alt="' + esc(x.alt || x.title) + '" width="1200" height="630" loading="' + (i < 4 ? 'eager' : 'lazy') + '" decoding="async"></span><small>' + esc(x.metaFull) + '</small><b>' + esc(x.title) + '</b></a></li>';
     }).join('');
-    var prev = hero.querySelector('.htx-prev'), next = hero.querySelector('.htx-next'), cnt = hero.querySelector('.htx-count');
-    var item = function () { var li = feat.firstElementChild; return li ? li.getBoundingClientRect().width + 18 : 1; };
-    var upd = function () {
-      var per = Math.max(1, Math.round(feat.clientWidth / item())), first = Math.round(feat.scrollLeft / item());
-      cnt.textContent = (first + 1) + '–' + Math.min(arts.length, first + per) + ' / ' + arts.length;
-      prev.disabled = feat.scrollLeft < 4; next.disabled = feat.scrollLeft + feat.clientWidth > feat.scrollWidth - 4;
+    if (!reduce) {
+      var pos = 0, hold = 0, seenF = true, atEnd = 0;
+      var stop = function (ms) { hold = Date.now() + ms; };
+      ['pointerdown', 'touchstart', 'wheel', 'focusin'].forEach(function (ev) { feat.addEventListener(ev, function () { stop(4000); }, { passive: true }); });
+      feat.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') stop(1e9); });
+      feat.addEventListener('pointerleave', function () { stop(1200); });
+      feat.addEventListener('scroll', function () { if (Date.now() < hold) pos = feat.scrollLeft; }, { passive: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seenF = en[0].isIntersecting; }).observe(feat);
+      feat.style.scrollSnapType = 'none'; feat.style.scrollBehavior = 'auto';
+      (function tick() {
+        if (seenF && Date.now() > hold && !document.hidden) {
+          if (atEnd && Date.now() < atEnd) { /* resting at the end */ }
+          else if (feat.scrollLeft + feat.clientWidth >= feat.scrollWidth - 2) {
+            if (!atEnd) atEnd = Date.now() + 1600; else { atEnd = 0; pos = 0; feat.scrollLeft = 0; }
+          } else { atEnd = 0; pos += 0.55; feat.scrollLeft = pos; }
+        } else if (Date.now() <= hold) pos = feat.scrollLeft;
+        requestAnimationFrame(tick);
+      })();
+    }
+  }
+
+  /* ---- 2. playable "healthy day" infographic ---- */
+  var play = document.getElementById('htx-play');
+  var habitHooks = {};            /* filled once the topic wheel is built: topic name -> go to that topic */
+  if (play) {
+    var HAB = [
+      { k: 'Water', ic: '<path d="M12 3c3 4 6 7 6 10.5a6 6 0 0 1-12 0C6 10 9 7 12 3z"/>', t: 'Sip water through the day. With loose motions or vomiting, ORS helps replace what the body loses.', bn: 'সারাদিন অল্প অল্প করে পানি পান করুন। পাতলা পায়খানা বা বমি হলে ওরস্যালাইন হারানো পানি ও লবণ পূরণ করতে সাহায্য করে।', go: 'Home care' },
+      { k: 'Sleep', ic: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>', t: 'Go to bed and wake up at regular times. Good sleep helps your body recover from illness.', bn: 'নিয়মিত সময়ে ঘুমাতে যান ও উঠুন। ভালো ঘুম অসুখ থেকে সেরে উঠতে শরীরকে সাহায্য করে।', go: 'Daily health' },
+      { k: 'Move', ic: '<path d="M3 12h4l2-6 4 12 2-6h6"/>', t: 'A short walk on most days is good for your heart, your blood sugar and your mood.', bn: 'প্রায় প্রতিদিন অল্প হাঁটা হৃদ্‌যন্ত্র, রক্তে শর্করা ও মনের জন্য ভালো।', go: 'Daily health' },
+      { k: 'Wash hands', ic: '<circle cx="9" cy="14" r="5"/><circle cx="17" cy="7.5" r="3"/><circle cx="18.5" cy="16.5" r="2"/>', t: 'Wash hands with soap before eating and after the toilet. It helps stop diarrhoea and many infections.', bn: 'খাওয়ার আগে ও টয়লেটের পরে সাবান দিয়ে হাত ধুন। এতে ডায়রিয়া ও অনেক সংক্রমণ ঠেকানো যায়।', go: 'Home care' },
+      { k: 'Read the label', ic: '<rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.2 7.6l5.6 8.8"/>', t: 'Check the name, strength and expiry date on every medicine. Ask your pharmacist if anything is unclear.', bn: 'প্রতিটি ওষুধের নাম, শক্তি ও মেয়াদের তারিখ দেখে নিন। কিছু বোঝা না গেলে ফার্মাসিস্টকে জিজ্ঞেস করুন।', go: 'Labels' },
+      { k: 'Use medicines safely', ic: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>', t: 'Take medicines only as advised. Antibiotics do not treat a cold or flu. Never share your medicines.', bn: 'ওষুধ শুধু পরামর্শ অনুযায়ী খান। সর্দি-ফ্লুতে অ্যান্টিবায়োটিক কাজ করে না। নিজের ওষুধ অন্যকে দেবেন না।', go: 'Safe use' }
+    ];
+    var hb = play.querySelector('.htx-habits'), tipEn = play.querySelector('.htx-tip-en'), tipBn = play.querySelector('.htx-tip-bn'), tip = play.querySelector('.htx-tip');
+    var meter = play.querySelector('.htx-meter'), fg = meter.querySelector('.fg'), num = meter.querySelector('b');
+    var CIRC = 2 * Math.PI * 42, done = [], today = new Date().toISOString().slice(0, 10), KEY = 'htx-habits-' + today;
+    try { done = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { done = []; }
+    hb.innerHTML = HAB.map(function (h, i) {
+      return '<button type="button" class="htx-habit" data-i="' + i + '" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + h.ic + '</svg><span>' + esc(h.k) + '</span><i aria-hidden="true">✓</i></button>';
+    }).join('');
+    fg.style.strokeDasharray = CIRC;
+    var paint = function () {
+      var c = 0;
+      [].forEach.call(hb.children, function (b, i) { var on = done.indexOf(i) > -1; if (on) c++; b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      num.textContent = c; fg.style.strokeDashoffset = CIRC * (1 - c / HAB.length);
+      meter.classList.toggle('is-full', c === HAB.length);
+      return c;
     };
-    prev.addEventListener('click', function () { feat.scrollBy({ left: -feat.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); });
-    next.addEventListener('click', function () { feat.scrollBy({ left: feat.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); });
-    feat.addEventListener('scroll', function () { requestAnimationFrame(upd); }, { passive: true });
-    window.addEventListener('resize', upd); upd();
+    paint();
+    hb.addEventListener('click', function (e) {
+      var b = e.target.closest('.htx-habit'); if (!b) return;
+      var i = +b.dataset.i, h = HAB[i], at = done.indexOf(i);
+      if (at > -1) done.splice(at, 1); else done.push(i);
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (er) {}
+      var c = paint();
+      b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+      tip.classList.remove('is-swap'); void tip.offsetWidth; tip.classList.add('is-swap');
+      if (c === HAB.length && at < 0) {
+        tipEn.textContent = 'All six done. Small habits add up. Well done today!'; tipBn.textContent = 'ছয়টিই হয়েছে। ছোট ছোট অভ্যাসই বড় পার্থক্য গড়ে। আজ দারুণ করেছেন!';
+        return;
+      }
+      tipEn.innerHTML = '<strong>' + esc(h.k) + ':</strong> ' + esc(h.t) + ' <a class="htx-tip-go" href="#htx-wheel" data-go="' + esc(h.go) + '">Read more on ' + esc(h.go) + ' →</a>';
+      tipBn.textContent = h.bn;
+    });
+    tip.addEventListener('click', function (e) {
+      var a = e.target.closest('.htx-tip-go'); if (!a) return;
+      e.preventDefault(); if (habitHooks[a.dataset.go]) habitHooks[a.dataset.go](); else document.getElementById('articles').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    });
   }
 
   /* ---- 3. 3D picture ring (drag to spin, tap to read) ---- */
@@ -122,9 +186,10 @@
   var tcount = document.getElementById('htx-topics'); if (tcount) tcount.textContent = n;
 
   function listHTML(g) {
-    return '<ul class="htx-list">' + g.items.map(function (a) {
+    var more = g.items.length - MAXTOPIC;
+    return '<ul class="htx-list">' + g.items.slice(0, MAXTOPIC).map(function (a) {
       return '<li><a class="htx-go" href="' + a.href + '"><b>' + esc(a.title) + '</b></a>' + (a.bn ? '<a class="htx-bnlink" lang="bn" href="' + a.bn + '" aria-label="বাংলায় পড়ুন: ' + esc(a.title) + '">বাংলা</a>' : '') + '</li>';
-    }).join('') + '</ul>';
+    }).join('') + (more > 0 ? '<li class="htx-more"><button type="button" class="htx-moreb" data-i="' + G.indexOf(g) + '">See all ' + g.items.length + ' in ' + esc(g.k) + ' <i aria-hidden="true">→</i></button></li>' : '') + '</ul>';
   }
   function panelHTML(g, i, tag) {
     return '<div class="htx-wrap"><p class="htx-panel-kick">[ Health tips · ' + pad(i + 1) + ' ' + esc(g.kick) + ' ]</p><' + tag + '>' + esc(g.h) + '</' + tag + '><p class="htx-panel-text">' + esc(g.t) + '</p><p class="htx-panel-bn" lang="bn">' + esc(g.bn) + '</p>' + listHTML(g) + '</div>';
@@ -143,7 +208,7 @@
     pg.innerHTML = '<button type="button" class="htx-arrow htx-pprev">← Previous</button><div class="htx-pages"></div><button type="button" class="htx-arrow htx-pnext">Next →</button><p class="htx-showing" role="status"></p>';
     grid.parentNode.insertBefore(pg, grid.nextSibling);
     var pages = pg.querySelector('.htx-pages'), showing = pg.querySelector('.htx-showing'), page = 0, gsel = -1;
-    var perPage = function () { return window.innerWidth < 700 ? 4 : 6; };
+    var perPage = function () { var w = window.innerWidth; return w < 700 ? 4 : w >= 1200 ? 8 : 6; };   /* 8 = two rows of 4 on wide screens */
     var list = function () { return gsel < 0 ? arts : G[gsel].items; };
     var show = function (scroll) {
       var l = list(), per = perPage(), total = Math.max(1, Math.ceil(l.length / per));
@@ -168,16 +233,23 @@
       fil.querySelectorAll('.htx-chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
       show(false);
     });
+    applyFilter = function (i) {
+      gsel = i; page = 0;
+      fil.querySelectorAll('.htx-chip').forEach(function (c) { c.setAttribute('aria-pressed', +c.dataset.g === i ? 'true' : 'false'); });
+      show(false); box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    };
     var lastPer = perPage();
     window.addEventListener('resize', function () { if (perPage() !== lastPer) { lastPer = perPage(); show(false); } });
     show(false);
   }
 
   if (!wheel) return;
+  wheel.addEventListener('click', function (e) { var b = e.target.closest('.htx-moreb'); if (b) applyFilter(+b.dataset.i); });
   var stick = wheel.querySelector('.htx-stick');
   if (reduce) {               /* calm version: topics stacked, no wheel */
     wheel.classList.add('is-static');
     stick.innerHTML = G.map(function (g, i) { return '<div class="htx-static-group">' + panelHTML(g, i, 'h3') + '</div>'; }).join('');
+    G.forEach(function (g, i) { habitHooks[g.k] = function () { stick.children[i].scrollIntoView({ behavior: 'auto', block: 'start' }); }; });
     stick.querySelectorAll('.htx-static-group h3').forEach(function (h) { h.style.cssText = 'margin:0;font:500 clamp(1.9rem,5vw,3rem)/1.05 "Cormorant Garamond",Georgia,serif'; });
     return;
   }
@@ -191,7 +263,7 @@
   var intro = stick.querySelector('.htx-intro'), hint = stick.querySelector('.htx-hint');
   var nodes = [].slice.call(stick.querySelectorAll('.htx-node'));
   var spans = nodes.map(function (b) { return b.querySelector('span'); });
-  var head = 0, W = 0, H = 0, step = 0, cur = -1, ticking = false, arcY = 0;
+  var head = 0, W = 0, H = 0, step = 0, cur = -1, ticking = false, arcY = 0, bottoms = [];
 
   function layout() {
     var hd = document.querySelector('header');
@@ -201,13 +273,12 @@
     wheel.style.height = (H + step * n + H * 0.15) + 'px';
     /* put the wheel's arc just below the tallest topic panel */
     var fit = function () {
-      var mx = 0; G.forEach(function (g, i) { panel.innerHTML = panelHTML(g, i, 'h2'); mx = Math.max(mx, panel.offsetTop + panel.offsetHeight); });
+      var mx = 0; bottoms = G.map(function (g, i) { panel.innerHTML = panelHTML(g, i, 'h2'); var b = panel.offsetTop + panel.offsetHeight; mx = Math.max(mx, b); return b; });
       return mx;
     };
     wheel.classList.remove('is-compact');
     var mx = fit();
     if (mx + 70 > H - 30) { wheel.classList.add('is-compact'); mx = fit(); }
-    arcY = Math.max(H * 0.7, Math.min(H - 30, mx + 70));
     cur = -1;
     render();
   }
@@ -218,6 +289,9 @@
     var raw = Math.max(0, Math.min(n, -top / step));
     var t = ease(Math.min(1, raw)), a = Math.max(0, Math.min(n - 1, raw - 1));
     var R0 = Math.min(W * 0.34, H * 0.25, 260), R1 = Math.max(230, Math.min(W * 0.6, 560));
+    /* the arc follows the height of the topic on show, so there is no empty gap below short topics */
+    var f0 = Math.floor(a), f1 = Math.min(n - 1, f0 + 1), fr = a - f0;
+    arcY = Math.max(H * 0.38, Math.min(H - 40, (bottoms[f0] + (bottoms[f1] - bottoms[f0]) * fr) + (W < 560 ? 58 : 44)));
     var cy0 = H * 0.6, cy1 = arcY + R1;
     var R = R0 + (R1 - R0) * t, cx = W / 2, cy = cy0 + (cy1 - cy0) * t;
     circle.setAttribute('cx', cx); circle.setAttribute('cy', cy); circle.setAttribute('r', R);
@@ -254,6 +328,7 @@
       window.scrollTo({ top: y, behavior: 'smooth' });
     });
   });
+  G.forEach(function (g, i) { habitHooks[g.k] = function () { nodes[i].click(); }; });
   window.addEventListener('scroll', req, { passive: true });
   window.addEventListener('resize', layout);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);

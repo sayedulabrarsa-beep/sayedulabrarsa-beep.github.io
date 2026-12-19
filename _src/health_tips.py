@@ -34,6 +34,17 @@ def released(slug):
     return not re.search(r'name="robots" content="noindex', s)
 
 
+def published(slug):
+    """Publish date (YYYY-MM-DD) from the article's own JSON-LD, used to show the newest articles first."""
+    for base in ("blog", "health-tips"):
+        p = R / base / slug / "index.html"
+        if p.exists():
+            m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', p.read_text(encoding="utf-8"))
+            if m:
+                return m.group(1)
+    return ""
+
+
 def build_card(slug):
     """Card in the Pharma Blog card format, made from the article's own metadata."""
     s = (R / "blog" / slug / "index.html").read_text(encoding="utf-8")
@@ -96,6 +107,10 @@ def main():
     for s in live:
         c = known.get(s) or build_card(s)
         c = re.sub(r'(<span class="pb-image-label">)[^<]*(</span>)', r"\1HEALTH TIPS\2", c, count=1)
+        dp = published(s)
+        if dp:
+            c = re.sub(r' data-published="[^"]*"', "", c, count=1)
+            c = re.sub(r'<article class="(pb-feature-card[^"]*)"', lambda m: '<article class="%s" data-published="%s"' % (m.group(1), dp), c, count=1)
         cards.append(c)
     n = len(cards)
     ht = re.sub(r"<!--HT-CARDS-->.*?<!--/HT-CARDS-->", lambda m: "<!--HT-CARDS-->" + "".join(cards) + "<!--/HT-CARDS-->", ht, flags=re.S)
