@@ -46,7 +46,11 @@ After menopause, changes in oestrogen levels can affect bone density and cardiov
 ### When should bleeding be checked?
 Bleeding after menopause—meaning bleeding after 12 months without periods—should always be assessed by a healthcare professional, even if it happens only once or is light. Very heavy bleeding, severe pain, fainting or possible pregnancy also needs prompt assessment. Do not assume unusual bleeding is simply part of the transition.
 
-### FAQs
+### Getting support in Bangladesh
+
+Menopause symptoms can affect sleep, work, relationships and daily comfort, but many people feel embarrassed discussing them. You can start by speaking with a qualified doctor or gynaecologist and describing the symptoms that bother you most. Take a list of medicines and any bleeding dates to the appointment. Do not start hormone products or herbal “menopause remedies” bought without reliable medical advice. Any bleeding after 12 months without a period needs medical assessment, even if it is only spotting.
+
+## FAQs
 **Does menopause happen suddenly?** Usually the transition is gradual, with periods often changing before they stop.
 
 **Can pregnancy occur during perimenopause?** Yes. Pregnancy may still be possible before menopause is established. Ask a clinician about contraception if pregnancy is not desired.
@@ -97,7 +101,11 @@ This is general health education, not an individual hormone-treatment recommenda
 ### কখন রক্তপাত হলে পরীক্ষা জরুরি?
 মেনোপজের পর—অর্থাৎ টানা ১২ মাস মাসিক বন্ধ থাকার পর—যেকোনো রক্তপাত হলে চিকিৎসকের মূল্যায়ন প্রয়োজন, একবার বা অল্প হলেও। অতিরিক্ত রক্তপাত, তীব্র ব্যথা, অজ্ঞান হওয়ার অনুভূতি বা গর্ভাবস্থার সম্ভাবনা থাকলেও দ্রুত চিকিৎসা নিন। অস্বাভাবিক রক্তপাতকে শুধু বয়সজনিত পরিবর্তন ধরে নেবেন না।
 
-### সচরাচর জিজ্ঞাসা
+### বাংলাদেশে চিকিৎসা-সহায়তা নেওয়া
+
+মেনোপজের উপসর্গ ঘুম, কাজ, সম্পর্ক ও দৈনন্দিন স্বাচ্ছন্দ্যে প্রভাব ফেলতে পারে। এ বিষয়ে কথা বলতে অস্বস্তি হলেও চিকিৎসক বা গাইনোকোলজিস্টকে সমস্যাগুলো খুলে বলুন। অ্যাপয়েন্টমেন্টে ব্যবহৃত ওষুধের তালিকা এবং রক্তপাতের তারিখ সঙ্গে রাখুন। নির্ভরযোগ্য চিকিৎসা-পরামর্শ ছাড়া হরমোনজাত পণ্য বা বাজারে পাওয়া “মেনোপজের হারবাল চিকিৎসা” শুরু করবেন না। টানা ১২ মাস মাসিক বন্ধ থাকার পর অল্প spotting হলেও চিকিৎসকের মূল্যায়ন প্রয়োজন।
+
+## সচরাচর জিজ্ঞাসা
 **মেনোপজ কি হঠাৎ হয়?** সাধারণত পরিবর্তন ধীরে ধীরে হয়; মাসিক বন্ধ হওয়ার আগে অনিয়ম দেখা দিতে পারে।
 
 **পেরিমেনোপজে কি গর্ভধারণ সম্ভব?** হ্যাঁ। মেনোপজ নিশ্চিত হওয়ার আগে গর্ভধারণ সম্ভব হতে পারে। গর্ভধারণ না চাইলে জন্মনিয়ন্ত্রণ বিষয়ে চিকিৎসকের পরামর্শ নিন।
