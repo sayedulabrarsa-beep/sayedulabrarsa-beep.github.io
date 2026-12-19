@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is hyperthyroidism?
 
@@ -51,7 +51,7 @@ No. Treatment is individualised; medicines or radioactive iodine may be options 
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## হাইপারথাইরয়েডিজম কী?
 
