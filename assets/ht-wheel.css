@@ -142,3 +142,57 @@
 [data-theme="dark"] .htx-node i{background:#cdd8ea}
 
 @media (prefers-reduced-motion:reduce){.htx-f,.htx-f svg{animation:none}.htx-panel.is-swap .htx-wrap{animation:none}.htx-feat-track{scroll-behavior:auto}}
+
+/* ---- v2: one-line headline, playable "healthy day", sliding newest row, topic extras ---- */
+.htx-title{max-width:none;font-size:clamp(2.2rem,5.2vw,5rem);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.htx-title em{display:inline;color:var(--hx-gold)}
+.htx-play{max-width:860px;margin:clamp(24px,4vw,36px) auto 0;padding:0 16px}
+.htx-play-h{margin:0 0 14px;font:600 .78rem/1.4 var(--hx-mono,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--hx-muted)}
+.htx-play-row{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,28px);flex-wrap:wrap}
+.htx-meter{position:relative;width:92px;height:92px;flex:0 0 auto}
+.htx-meter svg{width:100%;height:100%;transform:rotate(-90deg)}
+.htx-meter circle{fill:none;stroke-width:9}
+.htx-meter .bg{stroke:#dbe3ee}
+.htx-meter .fg{stroke:var(--hx-gold2);stroke-linecap:round;stroke-dashoffset:264;transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1),stroke .3s}
+.htx-meter.is-full .fg{stroke:#2f9e6e}
+.htx-meter-n{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:600 .8rem/1 Poppins,sans-serif;color:var(--hx-muted)}
+.htx-meter-n b{display:block;font:700 1.7rem/1 Poppins,sans-serif;color:var(--hx-navy);margin-bottom:2px}
+.htx-habits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;flex:1 1 440px;max-width:600px}
+.htx-habit{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:84px;padding:10px 4px;border:1.5px solid #d6deea;border-radius:16px;background:#fff;color:var(--hx-navy);font:600 .68rem/1.2 Poppins,sans-serif;cursor:pointer;box-shadow:0 6px 16px rgba(14,26,46,.07);transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.htx-habit svg{width:26px;height:26px}
+.htx-habit i{position:absolute;top:5px;right:6px;display:grid;place-items:center;width:16px;height:16px;border-radius:50%;font:700 .6rem/1 Poppins,sans-serif;font-style:normal;color:#fff;background:#2f9e6e;transform:scale(0);transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.htx-habit:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(14,26,46,.13)}
+.htx-habit:focus-visible,.htx-tip-go:focus-visible,.htx-moreb:focus-visible{outline:3px solid var(--hx-gold2);outline-offset:2px}
+.htx-habit[aria-pressed="true"]{background:#eaf6f0;border-color:#2f9e6e;color:#1d6b49}
+.htx-habit[aria-pressed="true"] i{transform:scale(1)}
+.htx-habit.pop{animation:htxPop .4s ease}
+@keyframes htxPop{0%{transform:scale(.9)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
+.htx-tip{max-width:640px;margin:16px auto 0;padding:14px 18px;border:1px solid var(--hx-line,#dbe3ee);border-radius:16px;background:rgba(255,255,255,.8);text-align:left}
+.htx-tip.is-swap{animation:htxIn .35s ease both}
+.htx-tip p{margin:0}
+.htx-tip-en{font:400 .94rem/1.55 Poppins,sans-serif;color:var(--hx-ink)}
+.htx-tip-en strong{color:var(--hx-navy)}
+.htx-tip-bn{margin-top:6px!important;font:600 .95rem/1.5 "Hind Siliguri",sans-serif;color:var(--hx-navy)}
+.htx-tip-go{display:inline-block;margin-left:4px;font-weight:600;color:var(--hx-gold);text-decoration:underline;text-underline-offset:3px}
+.htx-play-note{margin:8px 0 0;font:500 .72rem/1.4 Poppins,sans-serif;color:var(--hx-muted)}
+.htx-feat-h{margin:0 0 8px;text-align:left;font:600 .78rem/1.4 var(--hx-mono,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--hx-gold)}
+.htx-feat-track{scroll-snap-type:none}
+.htx-more{list-style:none;padding:8px}
+.htx-moreb{width:100%;min-height:44px;margin-top:2px;padding:10px 16px;border:0;border-radius:12px;background:var(--hx-navy);color:#fff;font:600 .86rem/1.2 Poppins,sans-serif;cursor:pointer;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.htx-moreb:hover{background:#243f6f}
+.htx-moreb i{font-style:normal}
+@media (max-width:640px){
+  .htx-habits{grid-template-columns:repeat(3,minmax(0,1fr));flex-basis:100%}
+  .htx-play-row{gap:12px}
+  .htx-meter{width:78px;height:78px}
+  .htx-title{font-size:clamp(2rem,9.2vw,2.6rem)}
+}
+[data-theme="dark"] .htx-habit{background:#16263f;border-color:#2a3d5c;color:#dbe5f5}
+[data-theme="dark"] .htx-habit[aria-pressed="true"]{background:#143a2d;border-color:#2f9e6e;color:#9fe0c0}
+[data-theme="dark"] .htx-tip{background:rgba(255,255,255,.05);border-color:#2a3d5c}
+[data-theme="dark"] .htx-tip-en{color:#e6edf8}[data-theme="dark"] .htx-tip-en strong,[data-theme="dark"] .htx-tip-bn{color:#cfdcf2}
+[data-theme="dark"] .htx-meter .bg{stroke:#2a3d5c}[data-theme="dark"] .htx-meter-n b{color:#e6edf8}
+@media (prefers-reduced-motion:reduce){.htx-habit.pop,.htx-tip.is-swap{animation:none}.htx-meter .fg{transition:none}}
+
+/* articles list: 4 cards per row on wide screens, using the full width */
+@media(min-width:1200px){.health-tips-main .pb-featured{max-width:1400px}.health-tips-main .pb-featured .pb-featured-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
