@@ -1,5 +1,5 @@
 # Osteomyelitis: Bone Infection Symptoms, Diagnosis and Treatment
-# অস্টিওমাইলাইটিস: হাড়ের সংক্রমণের লক্ষণ, পরীক্ষা ও চিকিৎসা
+## অস্টিওমাইলাইটিস: হাড়ের সংক্রমণের লক্ষণ, পরীক্ষা ও চিকিৎসা
 
 **Status:** Working draft for orthopaedic/infectious-disease and Bangla-language review.  
 **Proposed slug:** `osteomyelitis-bone-infection-symptoms-diagnosis`  
