@@ -391,7 +391,7 @@ No production HTML, CSS, JavaScript, image assets, DNS, hosting or publishing wo
 
 ## Second editorial pass (19 December 2026)
 
-- Added Bangladesh-focused practical guidance to 11 topic drafts: allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, systemic lupus erythematosus, urinary tract infection and other updated local-context entries.
+- Added Bangladesh-focused practical guidance to 10 topic drafts: allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, systemic lupus erythematosus and urinary tract infection. AMR and malaria received separate Bangladesh-specific surveillance updates.
 - Expanded the three shortest initial drafts with relevant practical information rather than word-count filler.
 - Added MedlinePlus and NHLBI sources to the cholesterol/lipid-profile article.
 - Ran a limited stock-phrase scan; no common generic AI-writing phrases were found. This does not certify human authorship. Human review and professional Bangla editing remain required.
