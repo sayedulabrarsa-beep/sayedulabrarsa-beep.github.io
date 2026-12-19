@@ -49,7 +49,11 @@ Keep regular appointments and a current medicine list. Ask the care team about s
 ### When to seek urgent care
 Urgent assessment is needed for severe chest pain or breathing difficulty, new weakness or confusion, seizures, fainting, severe headache, sudden vision changes, markedly reduced urine or high fever—especially if taking immune-suppressing treatment.
 
-### FAQs
+### Practical follow-up in Bangladesh
+
+Lupus can affect several organs, and symptoms may change over time. Keep copies of blood and urine test results, prescriptions and hospital summaries, and bring them to each appointment. Ask the treating team what monitoring is needed for kidney health, blood pressure and medicine side effects. If pregnancy is possible or planned, discuss it before trying to conceive; some lupus medicines are not suitable during pregnancy. Do not stop treatment suddenly because you feel better.
+
+## FAQs
 **Is lupus contagious?** No. Lupus is an autoimmune condition, not an infection.
 
 **Does a positive ANA mean I have lupus?** No. ANA can be positive in people without lupus. Diagnosis requires a clinician to interpret the full picture.
@@ -103,7 +107,11 @@ This is general education, not a diagnostic checklist or treatment recommendatio
 ### কখন জরুরি চিকিৎসা প্রয়োজন?
 তীব্র বুকে ব্যথা বা শ্বাসকষ্ট, নতুন দুর্বলতা বা বিভ্রান্তি, খিঁচুনি, অজ্ঞান হওয়া, তীব্র মাথাব্যথা, হঠাৎ দৃষ্টির পরিবর্তন, প্রস্রাব অনেক কমে যাওয়া বা উচ্চ জ্বর হলে জরুরি চিকিৎসা নিন—বিশেষ করে রোগপ্রতিরোধ ক্ষমতা কমায় এমন ওষুধ গ্রহণ করলে।
 
-### সচরাচর জিজ্ঞাসা
+### বাংলাদেশে ফলো-আপের ব্যবহারিক দিক
+
+লুপাস শরীরের একাধিক অঙ্গকে প্রভাবিত করতে পারে এবং সময়ের সঙ্গে উপসর্গ বদলাতে পারে। রক্ত ও প্রস্রাব পরীক্ষার রিপোর্ট, প্রেসক্রিপশন এবং হাসপাতালের ছাড়পত্রের কপি গুছিয়ে রাখুন; প্রতিবার চিকিৎসকের কাছে সঙ্গে নিন। কিডনির অবস্থা, রক্তচাপ এবং ওষুধের পার্শ্বপ্রতিক্রিয়া পর্যবেক্ষণে কী পরীক্ষা লাগবে তা চিকিৎসক দলের কাছে জেনে নিন। গর্ভধারণের সম্ভাবনা থাকলে বা পরিকল্পনা করলে আগে আলোচনা করুন; লুপাসের কিছু ওষুধ গর্ভাবস্থায় উপযুক্ত নয়। ভালো লাগছে বলে নিজে থেকে হঠাৎ চিকিৎসা বন্ধ করবেন না।
+
+## সচরাচর জিজ্ঞাসা
 **লুপাস কি ছোঁয়াচে?** না। এটি অটোইমিউন রোগ, সংক্রমণ নয়।
 
 **ANA পজিটিভ হলেই কি লুপাস?** না। লুপাস না থাকলেও ANA পজিটিভ হতে পারে। সম্পূর্ণ ইতিহাস ও পরীক্ষার ফল চিকিৎসককে মূল্যায়ন করতে হয়।
