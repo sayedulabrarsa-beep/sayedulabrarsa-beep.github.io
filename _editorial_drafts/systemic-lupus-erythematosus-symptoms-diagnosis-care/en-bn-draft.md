@@ -1,5 +1,5 @@
 # Lupus (Systemic Lupus Erythematosus): Symptoms, Diagnosis and Care
-# লুপাস (সিস্টেমিক লুপাস এরিথেমাটোসাস): লক্ষণ, রোগ নির্ণয় ও যত্ন
+## লুপাস (সিস্টেমিক লুপাস এরিথেমাটোসাস): লক্ষণ, রোগ নির্ণয় ও যত্ন
 
 **Status:** Working draft for independent clinical and Bangla-language review.  
 **Proposed slug:** `systemic-lupus-erythematosus-symptoms-diagnosis-care`  
