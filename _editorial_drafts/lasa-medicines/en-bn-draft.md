@@ -5,6 +5,8 @@
 **Proposed slug:** `look-alike-sound-alike-medicines-medication-safety`  
 **Audience:** Patients, caregivers, pharmacists, nurses, prescribers and pharmacy students
 
+## English
+
 ## Quick answer
 
 Look-alike, sound-alike (LASA) medicines are products whose names, appearance or packaging can be confused with those of another medicine. A mix-up can happen when a medicine is prescribed, selected, dispensed, administered or monitored. Prevention depends on reliable systems—clear prescriptions, checking the generic name and strength, separating confusing products, appropriate alerts and involving patients—not simply asking people to “be more careful”.
@@ -147,6 +149,8 @@ Do not assume it is wrong or automatically take it. Ask the pharmacist to verify
 
 
 ---
+
+## বাংলা
 
 ## দেখতে বা শুনতে কাছাকাছি ওষুধ: নাম ও প্যাকেটের বিভ্রান্তি কীভাবে ভুলের কারণ হতে পারে
 
