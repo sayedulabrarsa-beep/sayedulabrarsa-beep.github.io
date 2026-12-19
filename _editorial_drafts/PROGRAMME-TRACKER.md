@@ -32,12 +32,17 @@
 | 23 | Morning | Hepatitis B — transmission, testing and vaccination | Bilingual Markdown draft | WHO, WHO Bangladesh | Pending hepatology/public-health review; confirm Bangladesh EPI schedule and adult vaccination guidance | HTML pages not built | Draft |
 | 24 | Evening | Kidney stones — symptoms, diagnosis and prevention | Bilingual Markdown draft | NIDDK | Pending urology/clinical review; confirm local urgent referral advice | HTML pages not built | Draft |
 | 25 | Morning | PCOS — symptoms, diagnosis and long-term health | Bilingual Markdown draft | WHO, MedlinePlus | Pending gynaecology/endocrinology review; adolescent criteria and local care pathways need review | HTML pages not built | Draft |
-| 26–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 26 | Evening | Tuberculosis — symptoms, testing, treatment and prevention | Bilingual Markdown draft | WHO TB fact sheet and Q&A (12 Nov 2026); WHO diagnostic testing | Pending TB clinician/public-health review; verify Bangladesh NTP pathways | HTML pages not built | Draft |
+| 27 | Morning | Urinary tract infections — symptoms, testing and safe antibiotic use | Bilingual Markdown draft | NHS, MedlinePlus, CDC antibiotic-use guidance | Pending clinical/pharmacy review; confirm local resistance and referral guidance | HTML pages not built | Draft |
+| 28 | Evening | Gout — uric acid, joint attacks and long-term prevention | Bilingual Markdown draft | NHS, NIDDK, ACR | Pending rheumatology/pharmacy review; validate local medicine and comorbidity advice | HTML pages not built | Draft |
+| 29 | Morning | Hyperthyroidism — overactive thyroid symptoms, tests and treatment | Bilingual Markdown draft | NIDDK, NHS | Pending endocrinology review; verify pregnancy and urgent-care wording | HTML pages not built | Draft |
+| 30 | Evening | Cataracts — vision changes, diagnosis and treatment | Bilingual Markdown draft | National Eye Institute, MedlinePlus | Pending ophthalmology review; confirm local referral and surgery pathway | HTML pages not built | Draft |
+| 31–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **25/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **24/60** (topics 2–25).
+- Topics with some draft material: **30/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **29/60** (topics 2–30).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -45,7 +50,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all 25 topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 30 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
