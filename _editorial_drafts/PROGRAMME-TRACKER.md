@@ -37,12 +37,17 @@
 | 28 | Evening | Gout — uric acid, joint attacks and long-term prevention | Bilingual Markdown draft | NHS, NIDDK, ACR | Pending rheumatology/pharmacy review; validate local medicine and comorbidity advice | HTML pages not built | Draft |
 | 29 | Morning | Hyperthyroidism — overactive thyroid symptoms, tests and treatment | Bilingual Markdown draft | NIDDK, NHS | Pending endocrinology review; verify pregnancy and urgent-care wording | HTML pages not built | Draft |
 | 30 | Evening | Cataracts — vision changes, diagnosis and treatment | Bilingual Markdown draft | National Eye Institute, MedlinePlus | Pending ophthalmology review; confirm local referral and surgery pathway | HTML pages not built | Draft |
-| 31–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 31 | Morning | Breast cancer — signs, risk factors and early assessment | Bilingual Markdown draft | WHO Breast cancer (2026); Bangladesh Society of Radiology & Imaging mammography guideline notice (22 Mar 2026) | Pending oncology/breast-imaging review; verify full Bangladesh screening guidance | HTML pages not built | Draft |
+| 32 | Evening | Colorectal cancer — symptoms, risk factors and screening awareness | Bilingual Markdown draft | WHO Colorectal cancer (13 Feb 2026) | Pending gastroenterology/colorectal surgery review; confirm local screening/referral pathway | HTML pages not built | Draft |
+| 33 | Morning | Epilepsy — seizure first aid, emergency signs and treatment basics | Bilingual Markdown draft | WHO Epilepsy (7 Feb 2024); CDC seizure first aid (15 May 2024) | Pending neurology review; verify local emergency pathway and care access | HTML pages not built | Draft |
+| 34 | Evening | Glaucoma — silent vision damage, diagnosis and eye examinations | Bilingual Markdown draft | National Eye Institute Glaucoma; WHO vision impairment (10 Feb 2026) | Pending ophthalmology review; confirm local referral pathway and diagnostic wording | HTML pages not built | Draft |
+| 35 | Morning | Anaphylaxis — severe allergic reaction and emergency action | Bilingual Markdown draft | NHS Anaphylaxis; World Allergy Organization Anaphylaxis Guidance 2020 | Pending emergency/allergy review; verify Bangladesh emergency transport and auto-injector availability | HTML pages not built | Draft |
+| 36–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **30/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **29/60** (topics 2–30).
+- Topics with some draft material: **35/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **34/60** (topics 2–30).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -50,7 +55,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all 30 topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 35 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
