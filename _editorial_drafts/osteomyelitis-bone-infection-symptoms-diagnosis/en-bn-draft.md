@@ -104,5 +104,8 @@ General education only. Orthopaedic/infectious-disease review must verify paedia
 ## Sources
 - NHS. Osteomyelitis: https://www.nhs.uk/conditions/osteomyelitis/
 
+- PIDS/IDSA. Clinical Practice Guideline on Diagnosis and Management of Acute Hematogenous Osteomyelitis in Pediatrics (5 August 2021): https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/
+- IDSA. Clinical Practice Guideline for Native Vertebral Osteomyelitis in Adults (29 July 2015): https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/
+
 ## SEO implementation notes
 Link to diabetes foot-care content after verifying the live URL. Emphasise prompt assessment and avoid suggesting self-treatment with antibiotics.
