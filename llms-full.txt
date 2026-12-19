@@ -417,7 +417,7 @@ Summary: বাংলাদেশের নতুন wastewater surveillance pro
 ## ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?
 
 বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়, কী হয় না এবং জনস্বাস্থ্যে এর গুরুত্ব।
-১৯ ডিসেম্বর ২০২৬জনস্বাস্থ্য৭–৯ মিনিটে পড়ুনBy Sayedul Abrar
+১৯ ডিসেম্বর ২০২৬জনস্বাস্থ্য৭–৯ মিনিটে পড়ুনলিখেছেন সাইয়্যেদুল আবরার
 
 ### সংক্ষেপে
 
@@ -425,7 +425,7 @@ Summary: বাংলাদেশের নতুন wastewater surveillance pro
 
 মানুষ টয়লেট ব্যবহার করলে, খাবার ধুলে, ঘর পরিষ্কার করলে বা দৈনন্দিন কাজে পানি ব্যবহার করলে বিভিন্ন জৈব উপাদান নর্দমার পানিতে মিশে যায়। কিছু সংক্রমণের ক্ষেত্রে আক্রান্ত ব্যক্তির মল, প্রস্রাব বা শরীরের অন্য তরলের মাধ্যমে ভাইরাস বা ব্যাকটেরিয়ার চিহ্নও বর্জ্যপানিতে পৌঁছাতে পারে। বিজ্ঞানীরা সেই পানি থেকে নির্দিষ্ট জীবাণুর জেনেটিক উপাদান খুঁজে দেখেন। এতে এমন মানুষের সংক্রমণের সংকেতও ধরা পড়তে পারে, যারা কোনো উপসর্গ অনুভব করছেন না বা চিকিৎসা নিতে যাননি।
 
-### Wastewater surveillance কী?
+### বর্জ্যপানি নজরদারি (wastewater surveillance) কী?
 
 Wastewater surveillance হলো নর্দমা বা অন্যান্য বর্জ্যপানির নমুনা নিয়মিত সংগ্রহ করে তাতে রোগজীবাণুর জেনেটিক উপাদানসহ নির্দিষ্ট জৈব চিহ্ন পরীক্ষা করার পদ্ধতি। এটি একটি জনগোষ্ঠীভিত্তিক পরিবেশগত নজরদারি। কোনো নমুনা নির্দিষ্ট sampling point বা sewer catchment area-র সংকেত দেয়; কোনো নির্দিষ্ট ব্যক্তি বা পরিবারের নয়।
 
@@ -433,7 +433,7 @@ Wastewater surveillance হলো নর্দমা বা অন্যান�
 
 ### বাংলাদেশে নতুন কী ঘটেছে?
 
-৩০ নভেম্বর ২০২৬-এ বিশ্ব স্বাস্থ্য সংস্থা (WHO) জানায়, বাংলাদেশ প্রথম জাতীয় wastewater ও environmental surveillance protocol চূড়ান্ত করেছে। Institute of Epidemiology, Disease Control and Research (IEDCR)-এর নেতৃত্বে, WHO-এর কারিগরি সহায়তা ও Pandemic Fund-এর অর্থায়নে একাধিক প্রতিষ্ঠানের অংশগ্রহণে এটি তৈরি হয়েছে। নমুনা সংগ্রহ, পরীক্ষাগার পরীক্ষা, তথ্য বিশ্লেষণ এবং প্রতিষ্ঠানগুলোর সমন্বয়ের জন্য এতে একটি মানসম্মত কাঠামো নির্ধারণ করা হয়েছে।
+৩০ নভেম্বর ২০২৬-এ বিশ্ব স্বাস্থ্য সংস্থা (WHO) জানায়, বাংলাদেশ প্রথম জাতীয় wastewater ও environmental surveillance protocol চূড়ান্ত করেছে। Institute of Epidemiology, Disease Control and Research (IEDCR)-এর নেতৃত্বে, WHO-এর কারিগরি সহায়তা ও Pandemic Fund-এর অর্থায়নে একাধিক প্রতিষ্ঠানের অংশগ্রহণে এটি তৈরি হয়েছে। নমুনা সংগ্রহ, পরীক্ষাগার পরীক্ষা, তথ্য বিশ্লেষণ এবং প্রতিষ্ঠানগুলোর সমন্বয়ের জন্য এতে একটি মানসম্মত কাঠামো নির্ধারণ করা হয়েছে। WHO জানিয়েছে, বাস্তবায়নের আগে প্রোটোকলটির সরকারি অনুমোদন এখনো প্রয়োজন।
 
 এর পাশাপাশি, ডিসেম্বর ২০২৬-এ icddr,b ও IEDCR ঢাকার একটি কর্মসূচির ফলাফল উপস্থাপন করে। সংবাদ প্রতিবেদন অনুযায়ী, ঢাকা উত্তর ও দক্ষিণের নির্বাচিত ৫১টি স্থান থেকে নমুনা সংগ্রহ করা হয়; এসব এলাকার জনসংখ্যা আনুমানিক ৩২ লাখ। কর্মসূচিটির লক্ষ্য সময়ের সঙ্গে বিভিন্ন জীবাণুর উপস্থিতি পর্যবেক্ষণ করা। প্রতিবেদনে COVID-19, হাম, কলেরা, respiratory syncytial virus (RSV) এবং influenza B-সহ একাধিক রোগজীবাণুর কথা এসেছে। তবে ঢাকার এই কর্মসূচি এবং সদ্য চূড়ান্ত জাতীয় protocol একই বিষয় নয়—দুটি সম্পর্কিত হলেও আলাদা উদ্যোগ।
 
@@ -524,7 +524,7 @@ Summary: বাংলাদেশের নতুন wastewater surveillance pro
 ## ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?
 
 বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়, কী হয় না এবং জনস্বাস্থ্যে এর গুরুত্ব।
-১৯ ডিসেম্বর ২০২৬জনস্বাস্থ্য৭–৯ মিনিটে পড়ুনBy Sayedul Abrar
+১৯ ডিসেম্বর ২০২৬জনস্বাস্থ্য৭–৯ মিনিটে পড়ুনলিখেছেন সাইয়্যেদুল আবরার
 
 ### সংক্ষেপে
 
@@ -532,7 +532,7 @@ Summary: বাংলাদেশের নতুন wastewater surveillance pro
 
 মানুষ টয়লেট ব্যবহার করলে, খাবার ধুলে, ঘর পরিষ্কার করলে বা দৈনন্দিন কাজে পানি ব্যবহার করলে বিভিন্ন জৈব উপাদান নর্দমার পানিতে মিশে যায়। কিছু সংক্রমণের ক্ষেত্রে আক্রান্ত ব্যক্তির মল, প্রস্রাব বা শরীরের অন্য তরলের মাধ্যমে ভাইরাস বা ব্যাকটেরিয়ার চিহ্নও বর্জ্যপানিতে পৌঁছাতে পারে। বিজ্ঞানীরা সেই পানি থেকে নির্দিষ্ট জীবাণুর জেনেটিক উপাদান খুঁজে দেখেন। এতে এমন মানুষের সংক্রমণের সংকেতও ধরা পড়তে পারে, যারা কোনো উপসর্গ অনুভব করছেন না বা চিকিৎসা নিতে যাননি।
 
-### Wastewater surveillance কী?
+### বর্জ্যপানি নজরদারি (wastewater surveillance) কী?
 
 Wastewater surveillance হলো নর্দমা বা অন্যান্য বর্জ্যপানির নমুনা নিয়মিত সংগ্রহ করে তাতে রোগজীবাণুর জেনেটিক উপাদানসহ নির্দিষ্ট জৈব চিহ্ন পরীক্ষা করার পদ্ধতি। এটি একটি জনগোষ্ঠীভিত্তিক পরিবেশগত নজরদারি। কোনো নমুনা নির্দিষ্ট sampling point বা sewer catchment area-র সংকেত দেয়; কোনো নির্দিষ্ট ব্যক্তি বা পরিবারের নয়।
 
@@ -540,7 +540,7 @@ Wastewater surveillance হলো নর্দমা বা অন্যান�
 
 ### বাংলাদেশে নতুন কী ঘটেছে?
 
-৩০ নভেম্বর ২০২৬-এ বিশ্ব স্বাস্থ্য সংস্থা (WHO) জানায়, বাংলাদেশ প্রথম জাতীয় wastewater ও environmental surveillance protocol চূড়ান্ত করেছে। Institute of Epidemiology, Disease Control and Research (IEDCR)-এর নেতৃত্বে, WHO-এর কারিগরি সহায়তা ও Pandemic Fund-এর অর্থায়নে একাধিক প্রতিষ্ঠানের অংশগ্রহণে এটি তৈরি হয়েছে। নমুনা সংগ্রহ, পরীক্ষাগার পরীক্ষা, তথ্য বিশ্লেষণ এবং প্রতিষ্ঠানগুলোর সমন্বয়ের জন্য এতে একটি মানসম্মত কাঠামো নির্ধারণ করা হয়েছে।
+৩০ নভেম্বর ২০২৬-এ বিশ্ব স্বাস্থ্য সংস্থা (WHO) জানায়, বাংলাদেশ প্রথম জাতীয় wastewater ও environmental surveillance protocol চূড়ান্ত করেছে। Institute of Epidemiology, Disease Control and Research (IEDCR)-এর নেতৃত্বে, WHO-এর কারিগরি সহায়তা ও Pandemic Fund-এর অর্থায়নে একাধিক প্রতিষ্ঠানের অংশগ্রহণে এটি তৈরি হয়েছে। নমুনা সংগ্রহ, পরীক্ষাগার পরীক্ষা, তথ্য বিশ্লেষণ এবং প্রতিষ্ঠানগুলোর সমন্বয়ের জন্য এতে একটি মানসম্মত কাঠামো নির্ধারণ করা হয়েছে। WHO জানিয়েছে, বাস্তবায়নের আগে প্রোটোকলটির সরকারি অনুমোদন এখনো প্রয়োজন।
 
 এর পাশাপাশি, ডিসেম্বর ২০২৬-এ icddr,b ও IEDCR ঢাকার একটি কর্মসূচির ফলাফল উপস্থাপন করে। সংবাদ প্রতিবেদন অনুযায়ী, ঢাকা উত্তর ও দক্ষিণের নির্বাচিত ৫১টি স্থান থেকে নমুনা সংগ্রহ করা হয়; এসব এলাকার জনসংখ্যা আনুমানিক ৩২ লাখ। কর্মসূচিটির লক্ষ্য সময়ের সঙ্গে বিভিন্ন জীবাণুর উপস্থিতি পর্যবেক্ষণ করা। প্রতিবেদনে COVID-19, হাম, কলেরা, respiratory syncytial virus (RSV) এবং influenza B-সহ একাধিক রোগজীবাণুর কথা এসেছে। তবে ঢাকার এই কর্মসূচি এবং সদ্য চূড়ান্ত জাতীয় protocol একই বিষয় নয়—দুটি সম্পর্কিত হলেও আলাদা উদ্যোগ।
 
@@ -647,7 +647,7 @@ It complements clinical surveillance. Clinic-based systems depend on people seek
 
 ### What has changed in Bangladesh?
 
-On 30 November 2026, the World Health Organization reported that Bangladesh had finalised its first national protocol for wastewater and environmental surveillance. The protocol was developed through a multisectoral process led by the Institute of Epidemiology, Disease Control and Research (IEDCR), with technical support from WHO and funding from the Pandemic Fund. It sets a standard approach for sample collection, laboratory testing, data analysis and coordination.
+On 30 November 2026, the World Health Organization reported that Bangladesh had finalised its first national protocol for wastewater and environmental surveillance. The protocol was developed through a multisectoral process led by the Institute of Epidemiology, Disease Control and Research (IEDCR), with technical support from WHO and funding from the Pandemic Fund. It sets a standard approach for sample collection, laboratory testing, data analysis and coordination. WHO notes that the protocol still needs government approval before it is put into practice.
 
 Separately, findings presented by icddr,b and IEDCR in Dhaka in December described a programme collecting samples from 51 selected locations across Dhaka North and Dhaka South, covering areas inhabited by about 3.2 million people. Reports say the programme has expanded beyond its earlier focus to include monitoring for pathogens associated with diseases such as COVID-19, measles, cholera, respiratory syncytial virus (RSV) and influenza B. The programme’s history and scope should not be confused with the newly finalised national protocol: they are related developments, but not the same thing.
 
@@ -754,7 +754,7 @@ It complements clinical surveillance. Clinic-based systems depend on people seek
 
 ### What has changed in Bangladesh?
 
-On 30 November 2026, the World Health Organization reported that Bangladesh had finalised its first national protocol for wastewater and environmental surveillance. The protocol was developed through a multisectoral process led by the Institute of Epidemiology, Disease Control and Research (IEDCR), with technical support from WHO and funding from the Pandemic Fund. It sets a standard approach for sample collection, laboratory testing, data analysis and coordination.
+On 30 November 2026, the World Health Organization reported that Bangladesh had finalised its first national protocol for wastewater and environmental surveillance. The protocol was developed through a multisectoral process led by the Institute of Epidemiology, Disease Control and Research (IEDCR), with technical support from WHO and funding from the Pandemic Fund. It sets a standard approach for sample collection, laboratory testing, data analysis and coordination. WHO notes that the protocol still needs government approval before it is put into practice.
 
 Separately, findings presented by icddr,b and IEDCR in Dhaka in December described a programme collecting samples from 51 selected locations across Dhaka North and Dhaka South, covering areas inhabited by about 3.2 million people. Reports say the programme has expanded beyond its earlier focus to include monitoring for pathogens associated with diseases such as COVID-19, measles, cholera, respiratory syncytial virus (RSV) and influenza B. The programme’s history and scope should not be confused with the newly finalised national protocol: they are related developments, but not the same thing.
 
