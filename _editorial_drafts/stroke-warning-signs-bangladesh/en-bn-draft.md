@@ -152,6 +152,12 @@ CT বা MRI স্ক্যানের মাধ্যমে চিকিৎ�
 
 **জরুরি সতর্কতা:** স্ট্রোকের সন্দেহ হলে এটি জরুরি অবস্থা। লক্ষণ কমে কি না দেখার জন্য অপেক্ষা করবেন না। গিলতে সমস্যা হতে পারে এমন ব্যক্তিকে মুখে খাবার, পানি বা ওষুধ দেবেন না। দ্রুত জরুরি পরিবহনের ব্যবস্থা করুন এবং ব্যক্তি সর্বশেষ কখন স্বাভাবিক ছিলেন তা লিখে রাখুন।
 
+### Existing site page to link contextually
+
+- [High Blood Pressure in Simple Words](/health-tips/high-blood-pressure-in-simple-words/)
+
+The existing hypertension article mentions stroke red flags. Keep this article as the dedicated emergency guide: FAST recognition, immediate action and what bystanders should avoid. Link to the blood-pressure article for long-term risk reduction, not as a substitute for emergency instructions.
+
 ## তথ্যসূত্র
 ১. WHO, *Stroke fact sheet*, ১৯ ডিসেম্বর ২০২৫: https://www.who.int/news-room/fact-sheets/detail/stroke  
 ২. CDC, *Signs and Symptoms of Stroke*, হালনাগাদ ১৯ মে ২০২৬: https://www.cdc.gov/stroke/signs-symptoms/  
