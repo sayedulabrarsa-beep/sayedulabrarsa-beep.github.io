@@ -1,5 +1,5 @@
 # Rheumatic Heart Disease: Causes, Symptoms, Prevention and Care
-# রিউম্যাটিক হার্ট ডিজিজ: কারণ, লক্ষণ, প্রতিরোধ ও যত্ন
+## রিউম্যাটিক হার্ট ডিজিজ: কারণ, লক্ষণ, প্রতিরোধ ও যত্ন
 
 **Status:** Working draft for cardiology and Bangla-language review.  
 **Proposed slug:** `rheumatic-heart-disease-symptoms-prevention-care`  
