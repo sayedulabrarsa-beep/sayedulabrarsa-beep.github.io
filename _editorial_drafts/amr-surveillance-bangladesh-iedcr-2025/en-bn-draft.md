@@ -1,5 +1,5 @@
-# Bangladesh's Antimicrobial Resistance Surveillance: What the Latest IEDCR Data Means
-**বাংলাদেশের অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স নজরদারি: IEDCR-এর সর্বশেষ তথ্য আমাদের কী জানায়**
+# Bangladesh's Antimicrobial Resistance Surveillance: What IEDCR's 2025 Report and 2026 Update Show
+**বাংলাদেশে অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স: IEDCR-এর ২০২৫ সালের প্রতিবেদন ও ২০২৬ সালের হালনাগাদ তথ্য**
 
 > STATUS: EDITORIAL DRAFT — NOT APPROVED FOR PUBLICATION. Primary-source figures below are transcribed from IEDCR's National AMR Surveillance Report, Bangladesh 2025. Independent clinical, Bangla-language, technical and SEO review remains pending.
 
@@ -11,11 +11,11 @@ Publication timing: assign only after scientific, editorial and technical approv
 
 # ENGLISH VERSION
 
-## Bangladesh's Antimicrobial Resistance Surveillance: What the Latest IEDCR Data Means
+## Bangladesh's Antimicrobial Resistance Surveillance: What IEDCR's 2025 Report and 2026 Update Show
 
 Antimicrobial resistance (AMR) is often described as a future threat. For Bangladesh, it is already a measurable public-health and healthcare-quality challenge. When bacteria become resistant to medicines that once controlled them, infections can become harder to treat, hospital stays may become longer, and the risk of complications can rise.
 
-But what does the national surveillance evidence actually tell us? The Institute of Epidemiology, Disease Control and Research (IEDCR) published its *National Antimicrobial Resistance Surveillance Report, Bangladesh, 2025* in November 2025. The report is an important evidence source, but its numbers need to be read carefully: surveillance samples are not a random survey of every person in Bangladesh, and laboratory isolates are not the same thing as infections in the whole population.
+But what does the national surveillance evidence actually tell us? IEDCR published its *National Antimicrobial Resistance Surveillance Report, Bangladesh, 2025* in November 2025. A newer surveillance update covering July 2025 to June 2026 was presented in November 2026. The two reporting periods should not be mixed. Neither dataset is a random survey of every person in Bangladesh: laboratory isolates describe organisms recovered from submitted samples, not the percentage of people across the country who have resistant infections.
 
 ## What does antimicrobial resistance mean?
 
@@ -23,11 +23,17 @@ Antimicrobial resistance occurs when microorganisms such as bacteria, viruses, f
 
 AMR can develop and spread through several connected pathways: antimicrobial exposure in human healthcare, use in animals and food production, transmission in communities and healthcare facilities, environmental contamination, and gaps in infection prevention and sanitation. This is why the One Health approach connects human, animal, food-system and environmental surveillance.
 
-## What does the IEDCR 2025 report cover?
+## What did the newer 2026 surveillance update report?
 
-The report describes a national surveillance system that combines case-based and laboratory-based approaches. It reports data from 33 laboratories across eight divisions. The report's overview records 17,620 case-based samples and 78,857 laboratory-based isolates, giving 96,477 samples in the combined dataset. After data cleaning, 82,497 isolates were retained for the report's integrated analysis. These are different units and should not be added together as though they were all unique patients.
+The newer update, as summarised by Bangladesh Sangbad Sangstha (BSS), covered 99,867 samples collected from eight divisions between July 2025 and June 2026. It reported 85,520 culture-positive isolates. Nearly 78% of the identified pathogens were Gram-negative bacteria; *Escherichia coli* accounted for 33% and *Klebsiella pneumoniae* for 21%. BSS also reported that 795 of 1,118 bacteria–antibiotic result combinations (71%) had susceptibility rates of 60% or lower. This describes laboratory test combinations, not a claim that 71% of patients will fail treatment. It must not be used to select an antibiotic for an individual patient.
 
-The case-based component captures clinical and laboratory information from participating sentinel facilities. The laboratory-based component is passive surveillance data contributed by participating laboratories. The report lists 13 medical-college and institute sentinel sites for case-based surveillance and 22 laboratories in the laboratory-based network. The two streams answer related but different questions: case-based surveillance can provide clinical context, while laboratory-based surveillance broadens the view of organisms and susceptibility results reported by participating laboratories.
+A report by *The Daily Star* on the same surveillance release also described a high multidrug-resistance burden, including a higher proportion in ICU samples. The full 2026 primary report and its exact MDR denominators and definitions should be checked before adding more detailed figures. Until that primary document is available for direct verification, this article uses only the figures independently reported in the BSS summary.
+
+### What did the 2025 report cover?
+
+The earlier 2025 report describes a national surveillance system that combines case-based and laboratory-based approaches. It reports 96,477 samples from 33 laboratories across eight divisions. The report's overview records 17,620 case-based samples and 78,857 laboratory-based isolates. After data cleaning, 82,497 isolates were retained for the integrated analysis. These figures describe surveillance activity, not 96,477 unique patients.
+
+The case-based component captures clinical and laboratory information from participating sentinel facilities. The laboratory-based component is passive surveillance data contributed by participating laboratories. The report summary and IEDCR's general programme page describe facility counts differently, so the number of active sites should not be confused with the number contributing data in a particular reporting period. The two streams answer related but different questions: case-based surveillance can provide clinical context, while laboratory-based surveillance broadens the view of organisms and susceptibility results reported by participating laboratories.
 
 The dataset is weighted toward Dhaka: 57.9% of samples were from Dhaka Division and 21.5% from Chattogram Division. Urine accounted for 55.9% of samples. The report notes that the larger Dhaka share reflects the greater number of participating laboratories contributing data there. Therefore, the figures should not be interpreted as a population-weighted national prevalence estimate.
 
@@ -80,7 +86,7 @@ If an antibiotic has been prescribed, patients should follow the prescriber's in
 
 ## The key message
 
-IEDCR's 2025 report shows why Bangladesh needs sustained, quality-assured AMR surveillance and stronger infection prevention and antimicrobial stewardship. It documents substantial resistance among organisms recovered by participating sentinel sites and laboratories. But the dataset is not a random sample of the whole population. The responsible interpretation is neither to minimise the findings nor to exaggerate them: use the evidence to improve laboratory quality, facility-level decisions, infection prevention and One Health coordination.
+IEDCR-এর ২০২৫ সালের প্রতিবেদন এবং ২০২৬ সালের নতুন নজরদারি-তথ্য দেখায়, বাংলাদেশে মানসম্মত AMR নজরদারি, সংক্রমণ প্রতিরোধ এবং antimicrobial stewardship আরও শক্তিশালী করা জরুরি। It documents substantial resistance among organisms recovered by participating sentinel sites and laboratories. But the dataset is not a random sample of the whole population. The responsible interpretation is neither to minimise the findings nor to exaggerate them: use the evidence to improve laboratory quality, facility-level decisions, infection prevention and One Health coordination.
 
 ### Frequently asked questions
 
@@ -117,16 +123,18 @@ Resistant organisms and resistance genes can move among people, animals, food sy
 3. IEDCR. Bangladesh AMR Surveillance Dashboard. https://dashboard.iedcr.gov.bd/amr/
 4. IEDCR. About AMR surveillance. https://iedcr.portal.gov.bd/pages/static-pages/6922df8a933eb65569e22a73
 5. WHO. Global Antimicrobial Resistance and Use Surveillance System (GLASS). https://www.who.int/initiatives/glass
+6. Bangladesh Sangbad Sangstha (BSS). *Effectiveness of antibiotics declining as multidrug-resistant bacteria increase: Study* (November 2026; summary of IEDCR surveillance for July 2025–June 2026). https://www.bssnews.net/news/450099
+7. The Daily Star. *More bugs beat antibiotics as resistance rises* (November 2026; coverage of the IEDCR surveillance release). https://www.thedailystar.net/news/bangladesh/news/more-bugs-beat-antibiotics-resistance-rises-4333336
 
 ---
 
 # বাংলা সংস্করণ
 
-## বাংলাদেশের অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স নজরদারি: IEDCR-এর সর্বশেষ তথ্য আমাদের কী জানায়
+## বাংলাদেশে অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স: IEDCR-এর ২০২৫ সালের প্রতিবেদন ও ২০২৬ সালের হালনাগাদ তথ্য
 
 অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স বা AMR-কে অনেক সময় ভবিষ্যতের বড় হুমকি হিসেবে বর্ণনা করা হয়। কিন্তু বাংলাদেশের জন্য এটি ইতিমধ্যেই জনস্বাস্থ্য ও স্বাস্থ্যসেবার মানের সঙ্গে সম্পর্কিত একটি বাস্তব চ্যালেঞ্জ। ব্যাকটেরিয়া যখন আগে কার্যকর ছিল এমন অ্যান্টিমাইক্রোবিয়াল ওষুধের প্রতি প্রতিরোধী হয়ে ওঠে, তখন সংক্রমণের চিকিৎসা জটিল হতে পারে, হাসপাতালে থাকার সময় বাড়তে পারে এবং জটিলতার ঝুঁকিও বেড়ে যেতে পারে।
 
-তবে জাতীয় নজরদারির তথ্য আসলে কী বলছে? Institute of Epidemiology, Disease Control and Research (IEDCR) ২০২৫ সালের নভেম্বর মাসে *National Antimicrobial Resistance Surveillance Report, Bangladesh, 2025* প্রকাশ করে। প্রতিবেদনটি গুরুত্বপূর্ণ প্রাথমিক তথ্যসূত্র। তবে এর সংখ্যাগুলো বুঝতে হলে নমুনা, পরীক্ষিত জীবাণু এবং সাধারণ জনগোষ্ঠীর মধ্যে পার্থক্য বুঝতে হবে। নজরদারিতে সংগৃহীত নমুনা বাংলাদেশের প্রতিটি মানুষের প্রতিনিধিত্বকারী দৈবচয়িত জরিপ নয়।
+তবে জাতীয় নজরদারির তথ্য আসলে কী বলছে? Institute of Epidemiology, Disease Control and Research (IEDCR) ২০২৫ সালের নভেম্বর মাসে *National Antimicrobial Resistance Surveillance Report, Bangladesh, 2025* প্রকাশ করে। এরপর ২০২৫ সালের জুলাই থেকে ২০২৬ সালের জুন পর্যন্ত সংগৃহীত নমুনার ওপর ভিত্তি করে নতুন নজরদারি-তথ্য ২০২৬ সালের নভেম্বর মাসে উপস্থাপন করা হয়। দুটি সময়ের তথ্য একসঙ্গে মিশিয়ে ফেলা যাবে না। কোনো প্রতিবেদনই বাংলাদেশের প্রতিটি মানুষের ওপর করা দৈবচয়িত জরিপ নয়; পরীক্ষাগারে জমা পড়া নমুনা থেকে পাওয়া জীবাণুর তথ্য পুরো জনগোষ্ঠীর সংক্রমণের হার বোঝায় না।
 
 ## অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স কী?
 
@@ -134,9 +142,15 @@ Resistant organisms and resistance genes can move among people, animals, food sy
 
 মানুষের চিকিৎসায় অ্যান্টিমাইক্রোবিয়ালের ব্যবহার, প্রাণী ও খাদ্য উৎপাদনে ব্যবহার, হাসপাতাল ও কমিউনিটিতে সংক্রমণ ছড়ানো, পরিবেশ দূষণ এবং সংক্রমণ প্রতিরোধের দুর্বলতা—সবকিছুই AMR-এর বিস্তারকে প্রভাবিত করতে পারে। এ কারণেই One Health ধারণায় মানবস্বাস্থ্য, প্রাণিস্বাস্থ্য, খাদ্যব্যবস্থা ও পরিবেশকে একসঙ্গে বিবেচনা করা হয়।
 
-## IEDCR-এর ২০২৫ সালের প্রতিবেদনে কী রয়েছে?
+## ২০২৬ সালের নতুন নজরদারি-তথ্যে কী বলা হয়েছে?
 
-প্রতিবেদনটিতে case-based এবং laboratory-based—এই দুই ধরনের নজরদারির তথ্য একত্র করা হয়েছে। আটটি বিভাগের ৩৩টি পরীক্ষাগারের তথ্য এতে অন্তর্ভুক্ত রয়েছে। প্রতিবেদনের সারসংক্ষেপ অনুযায়ী, case-based surveillance-এ ১৭,৬২০টি নমুনা এবং laboratory-based surveillance-এ ৭৮,৮৫৭টি isolate অন্তর্ভুক্ত হয়েছে। সম্মিলিতভাবে মোট নমুনার সংখ্যা ৯৬,৪৭৭। তথ্য যাচাই ও পরিশোধনের পর সমন্বিত বিশ্লেষণের জন্য ৮২,৪৯৭টি isolate রাখা হয়েছে। এই সংখ্যাগুলো আলাদা একক নির্দেশ করে; এগুলোকে আলাদা রোগীর সংখ্যা ধরে যোগ করা ঠিক নয়।
+বাংলাদেশ সংবাদ সংস্থা (BSS)-এর ২০২৬ সালের নভেম্বরের প্রতিবেদনে বলা হয়েছে, ২০২৫ সালের জুলাই থেকে ২০২৬ সালের জুন পর্যন্ত আটটি বিভাগের ৯৯,৮৬৭টি নমুনা বিশ্লেষণ করা হয়েছে। এর মধ্যে ৮৫,৫২০টি নমুনায় জীবাণুর কালচার পজিটিভ পাওয়া যায়। শনাক্ত জীবাণুর প্রায় ৭৮ শতাংশ ছিল Gram-negative bacteria; *Escherichia coli* ছিল ৩৩ শতাংশ এবং *Klebsiella pneumoniae* ২১ শতাংশ। BSS আরও জানায়, ১,১১৮টি bacteria–antibiotic result combination-এর মধ্যে ৭৯৫টি (৭১ শতাংশ)-তে susceptibility ছিল ৬০ শতাংশ বা তার কম। এটি পরীক্ষাগারের ফলাফলের অনুপাত; এর অর্থ এই নয় যে ৭১ শতাংশ রোগীর চিকিৎসা ব্যর্থ হবে। কোনো নির্দিষ্ট রোগীর জন্য অ্যান্টিবায়োটিক বাছাই করতেও এই সারসংক্ষেপ ব্যবহার করা যাবে না।
+
+*The Daily Star*-এর একই সময়ের প্রতিবেদনেও ICU-তে multidrug resistance বেশি হওয়ার কথা বলা হয়েছে। তবে ২০২৬ সালের মূল IEDCR প্রতিবেদন এবং MDR-এর নির্দিষ্ট সংজ্ঞা ও denominator সরাসরি যাচাই না করে এই বিষয়ে আরও নির্দিষ্ট সংখ্যা এখানে যোগ করা হয়নি।
+
+### ২০২৫ সালের প্রতিবেদনে কী ছিল?
+
+আগের ২০২৫ সালের প্রতিবেদনে case-based এবং laboratory-based—এই দুই ধরনের নজরদারির তথ্য একত্র করা হয়। আটটি বিভাগের ৩৩টি পরীক্ষাগার থেকে ৯৬,৪৭৭টি নমুনার তথ্য এতে রয়েছে। সারসংক্ষেপ অনুযায়ী, case-based surveillance-এ ১৭,৬২০টি নমুনা এবং laboratory-based surveillance-এ ৭৮,৮৫৭টি isolate অন্তর্ভুক্ত ছিল। তথ্য যাচাই ও পরিশোধনের পর সমন্বিত বিশ্লেষণের জন্য ৮২,৪৯৭টি isolate রাখা হয়। এই সংখ্যা নজরদারির নমুনা ও isolate বোঝায়; ৯৬,৪৭৭ জন আলাদা রোগী বোঝায় না।
 
 Case-based surveillance-এ নির্বাচিত হাসপাতাল ও sentinel facility থেকে রোগীর ক্লিনিক্যাল তথ্য এবং পরীক্ষাগারের ফল সংগ্রহ করা হয়। Laboratory-based surveillance-এ অংশগ্রহণকারী পরীক্ষাগারগুলোর পরীক্ষার তথ্য অন্তর্ভুক্ত হয়। প্রতিবেদনে case-based নজরদারির জন্য ১৩টি মেডিকেল কলেজ ও প্রতিষ্ঠানের sentinel site এবং laboratory-based নজরদারির জন্য ২২টি পরীক্ষাগারের কথা উল্লেখ করা হয়েছে।
 
@@ -144,7 +158,7 @@ Case-based surveillance-এ নির্বাচিত হাসপাতাল
 
 নমুনার ৫৭.৯ শতাংশ ঢাকা বিভাগ থেকে এবং ২১.৫ শতাংশ চট্টগ্রাম বিভাগ থেকে এসেছে। মোট নমুনার ৫৫.৯ শতাংশ ছিল প্রস্রাবের নমুনা। প্রতিবেদনে ব্যাখ্যা করা হয়েছে, ঢাকায় অংশগ্রহণকারী পরীক্ষাগারের সংখ্যা বেশি হওয়ায় এই বিভাগের নমুনার অংশও বেশি। তাই এই অনুপাতকে বাংলাদেশের সামগ্রিক জনগোষ্ঠীতে রেজিস্ট্যান্সের হার হিসেবে ব্যাখ্যা করা যাবে না।
 
-## কোন জীবাণুগুলো বেশি পাওয়া গেছে?
+## ২০২৫ সালের প্রতিবেদনে কোন জীবাণুগুলো বেশি পাওয়া গেছে?
 
 সমন্বিত বিশ্লেষণে *Escherichia coli* ছিল উল্লেখযোগ্য জীবাণু—২৭,০৯৪টি isolate। এরপর ছিল *Klebsiella pneumoniae* ১৪,৮৬০টি, *Pseudomonas aeruginosa* ৫,৬১৭টি, *Staphylococcus aureus* ৫,৯৫০টি এবং *Acinetobacter* species ২,৭৫৮টি। নমুনার ধরন ও হাসপাতালভেদে এই ক্রম পরিবর্তিত হতে পারে। প্রস্রাবের নমুনায় পাওয়া জীবাণুর চিত্র রক্তের সংক্রমণের নমুনার সঙ্গে এক নয়।
 
@@ -152,7 +166,7 @@ Case-based surveillance-এ নির্বাচিত হাসপাতাল
 
 ## Multidrug resistance বা MDR কী ইঙ্গিত দেয়?
 
-IEDCR-এর প্রতিবেদনে organism-wise suspected multidrug-resistant (MDR) isolate-এর যে অনুপাত দেওয়া হয়েছে, তা হলো:
+IEDCR-এর ২০২৫ সালের প্রতিবেদনে organism-wise suspected multidrug-resistant (MDR) isolate-এর যে অনুপাত দেওয়া হয়েছে, তা হলো:
 
 | জীবাণু | প্রতিবেদনে suspected MDR-এর অনুপাত |
 |---|---:|
