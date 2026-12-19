@@ -204,6 +204,12 @@ Foot care is part of diabetes care. Follow your agreed plan for blood glucose, b
 
 **নিরাপত্তা নোট:** পায়ে নতুন ক্ষত, ছড়িয়ে পড়া লালচে ভাব, গরম বা ফুলে যাওয়া, পুঁজ, কালচে ত্বক অথবা জ্বর হলে দ্রুত চিকিৎসা নিন। নিজে কর্ন বা কড়া কাটবেন না এবং খোলা ক্ষতে ঝাঁঝালো রাসায়নিক বা ঘরোয়া পদার্থ লাগাবেন না।
 
+### Existing site page to link contextually
+
+- [Early Signs of Diabetes](/health-tips/early-signs-of-diabetes/)
+
+The existing page briefly advises daily foot checks. Keep this article as the practical, detailed foot-care guide: daily inspection, footwear, wound red flags and professional assessment. Link between the pages; do not duplicate the general diabetes overview.
+
 ## তথ্যসূত্র
 ১. CDC, *Your Feet and Diabetes*: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html  
 ২. IWGDF, *Guidelines on prevention of foot ulcers (2023 update)*: https://pubmed.ncbi.nlm.nih.gov/37302121/  
