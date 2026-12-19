@@ -33,7 +33,7 @@ Seek urgent assessment if a child with a possible infection:
 - Breathes very fast, struggles to breathe or makes grunting sounds.
 - Is unusually sleepy, difficult to wake, confused or less responsive.
 - Has pale, blue, grey or blotchy skin, lips or tongue.
-- Has a seizure, a weak or unusual cry, or refuses feeds.
+- Has a seizure, a weak or unusual cry, refuses feeds, or has repeated vomiting.
 - Passes much less urine than usual.
 - Feels abnormally cold or has a high or low temperature.
 
@@ -66,7 +66,7 @@ Not every case can be prevented, but reducing infection risk helps:
 
 **Does every infection lead to sepsis?** No. Most infections do not become sepsis, but deterioration or warning signs need prompt assessment.
 
-**Educational note:** This article is for general awareness, not diagnosis or personal medical advice. Suspected sepsis is an emergency. Use the local emergency service or go to the nearest emergency department immediately. Local Bangladesh emergency access instructions should be confirmed before publication.
+**Educational note:** This article is for general awareness, not diagnosis or personal medical advice. Suspected sepsis is an emergency. Use the local emergency service or go to the nearest emergency department immediately. In Bangladesh, 999 is listed for ambulance, fire and police emergencies. Request ambulance assistance; if it is not available promptly, arrange safe urgent transport to the nearest emergency department. Confirm this wording with a local clinical reviewer before publication.
 
 ## বাংলা নিবন্ধ
 
@@ -94,7 +94,7 @@ Not every case can be prevented, but reducing infection risk helps:
 - খুব দ্রুত শ্বাস নেওয়া, শ্বাসকষ্ট বা শ্বাসের সময় গোঙানির মতো শব্দ।
 - অস্বাভাবিক ঘুম ঘুম ভাব, জাগাতে কষ্ট, বিভ্রান্তি বা সাড়া কমে যাওয়া।
 - ত্বক, ঠোঁট বা জিহ্বা ফ্যাকাশে, নীলচে, ধূসর বা ছোপ ছোপ হওয়া।
-- খিঁচুনি, অস্বাভাবিক দুর্বল কান্না বা দুধ খেতে না চাওয়া।
+- খিঁচুনি, অস্বাভাবিক দুর্বল কান্না, দুধ খেতে না চাওয়া বা বারবার বমি হওয়া।
 - স্বাভাবিকের তুলনায় অনেক কম প্রস্রাব হওয়া।
 - শরীর অস্বাভাবিক ঠান্ডা লাগা বা তাপমাত্রা খুব বেড়ে/কমে যাওয়া।
 
@@ -127,9 +127,10 @@ Not every case can be prevented, but reducing infection risk helps:
 
 **সব সংক্রমণ কি সেপসিসে পরিণত হয়?** না। অধিকাংশ সংক্রমণ সেপসিস হয় না। তবে অবস্থা খারাপ হওয়া বা বিপদসংকেত দেখা দিলে দ্রুত চিকিৎসা জরুরি।
 
-**শিক্ষামূলক সতর্কতা:** এই লেখা সাধারণ সচেতনতার জন্য; রোগ নির্ণয় বা ব্যক্তিগত চিকিৎসা-পরামর্শ নয়। সেপসিসের সন্দেহ হলে এটি জরুরি অবস্থা। স্থানীয় জরুরি সেবা নিন বা নিকটস্থ হাসপাতালের জরুরি বিভাগে যান। প্রকাশের আগে বাংলাদেশের জরুরি সেবা ব্যবহারের নির্দেশনা স্থানীয়ভাবে যাচাই করতে হবে।
+**শিক্ষামূলক সতর্কতা:** এই লেখা সাধারণ সচেতনতার জন্য; রোগ নির্ণয় বা ব্যক্তিগত চিকিৎসা-পরামর্শ নয়। সেপসিসের সন্দেহ হলে এটি জরুরি অবস্থা। স্থানীয় জরুরি সেবা নিন বা নিকটস্থ হাসপাতালের জরুরি বিভাগে যান। বাংলাদেশে জরুরি সহায়তার জন্য ৯৯৯ নম্বরে ফোন করে অ্যাম্বুলেন্স চাইতে পারেন। দ্রুত অ্যাম্বুলেন্স না পেলে নিরাপদে নিকটস্থ হাসপাতালের জরুরি বিভাগে যাওয়ার ব্যবস্থা করুন। প্রকাশের আগে এই নির্দেশনা স্থানীয় চিকিৎসা বিশেষজ্ঞের মাধ্যমে যাচাই করতে হবে।
 
 ## Sources
 - WHO. Sepsis fact sheet (3 May 2024): https://www.who.int/news-room/fact-sheets/detail/sepsis
 - NHS. Sepsis: https://www.nhs.uk/conditions/sepsis/
+- UK Government, Bangladesh: Emergency services (999 for ambulance, fire and police): https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help
 - **Local review required:** Bangladesh emergency access, referral and ambulance wording.
