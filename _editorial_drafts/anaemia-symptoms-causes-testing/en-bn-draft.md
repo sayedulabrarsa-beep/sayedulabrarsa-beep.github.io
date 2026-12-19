@@ -136,4 +136,6 @@ Pregnant people should discuss screening and supplementation with their antenata
 ## Sources
 - WHO. Anaemia fact sheet (10 February 2025): https://www.who.int/news-room/fact-sheets/detail/anaemia
 - WHO. Haemoglobin concentrations for the diagnosis of anaemia and assessment of severity: https://www.who.int/publications/i/item/9789240000124
+- NHS. Iron deficiency anaemia: symptoms, causes and treatment: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
+
 - **Local review required:** Bangladesh antenatal screening, child testing and referral recommendations.
