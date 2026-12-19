@@ -27,12 +27,17 @@
 | 18 | Evening | Hypothyroidism — symptoms, testing and treatment basics | Bilingual Markdown draft | NIDDK Hypothyroidism guidance | Pending endocrinology/pharmacy review; confirm local testing and pregnancy follow-up | HTML pages not built | Draft |
 | 19 | Morning | Menstrual health — period care, hygiene and when to seek help | Bilingual Markdown draft | UNICEF Menstrual Health and Hygiene guidance; UNICEF Bangladesh 2025 | Pending gynaecology/adolescent-health review; confirm local service pathways | HTML pages not built | Draft |
 | 20 | Evening | Everyday stress — coping habits and when to seek support | Bilingual Markdown draft | WHO Stress Q&A (30 Mar 2026), WHO stress-management guide | Pending mental-health professional review; add verified Bangladesh crisis/referral resources | HTML pages not built | Draft |
-| 21–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 21 | Morning | Fatty liver (MASLD) — risk factors, tests and practical steps | Bilingual Markdown draft | NIDDK, ACG | Pending hepatology/clinical review; confirm local care pathway | HTML pages not built | Draft |
+| 22 | Evening | Osteoporosis — bone health, risk factors and fracture prevention | Bilingual Markdown draft | NIAMS, NIH/NIA | Pending clinician review; confirm local screening and supplementation guidance | HTML pages not built | Draft |
+| 23 | Morning | Hepatitis B — transmission, testing and vaccination | Bilingual Markdown draft | WHO, WHO Bangladesh | Pending hepatology/public-health review; confirm Bangladesh EPI schedule and adult vaccination guidance | HTML pages not built | Draft |
+| 24 | Evening | Kidney stones — symptoms, diagnosis and prevention | Bilingual Markdown draft | NIDDK | Pending urology/clinical review; confirm local urgent referral advice | HTML pages not built | Draft |
+| 25 | Morning | PCOS — symptoms, diagnosis and long-term health | Bilingual Markdown draft | WHO, MedlinePlus | Pending gynaecology/endocrinology review; adolescent criteria and local care pathways need review | HTML pages not built | Draft |
+| 26–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **20/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **19/60** (topics 2–20).
+- Topics with some draft material: **25/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **24/60** (topics 2–25).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -40,7 +45,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all ten topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 25 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
