@@ -33,6 +33,10 @@ A clinician usually considers the pattern of symptoms, possible triggers, medica
 ### When to seek medical advice
 Arrange an assessment if symptoms disturb sleep or daily life, keep returning, do not improve with appropriate self-care, or occur with worsening asthma. Seek urgent help for severe breathing difficulty, throat or tongue swelling, faintness or other signs of a serious allergic reaction. One-sided persistent blockage, repeated nosebleeds, significant facial pain or fever also deserves medical assessment.
 
+### Practical allergy advice for Bangladesh
+
+Dust from roads, construction work, bedding, damp rooms, smoke and strong fragrances can trigger symptoms in some people. The trigger is not the same for everyone. When cleaning, reduce dust exposure where possible and wash bedding regularly. Avoid smoke and strong room fragrances. If symptoms continue, disturb sleep or affect school or work, discuss treatment options with a clinician or pharmacist rather than repeatedly using a nasal decongestant spray without advice.
+
 ### Frequently asked questions
 **Is allergic rhinitis contagious?** No. It is an allergic response, not an infection.
 
@@ -67,6 +71,10 @@ This article is general education, not an individual diagnosis or prescription. 
 
 ### কখন চিকিৎসকের পরামর্শ নেবেন?
 উপসর্গে ঘুম বা দৈনন্দিন কাজ ব্যাহত হলে, বারবার ফিরে এলে, যথাযথ যত্নেও না কমলে অথবা হাঁপানি বেড়ে গেলে চিকিৎসকের পরামর্শ নিন। শ্বাস নিতে তীব্র কষ্ট, গলা বা জিহ্বা ফুলে যাওয়া, অজ্ঞান হওয়ার ভাব বা গুরুতর অ্যালার্জিক প্রতিক্রিয়ার লক্ষণ হলে জরুরি চিকিৎসা নিন। এক পাশের নাক দীর্ঘদিন বন্ধ থাকা, বারবার নাক দিয়ে রক্ত পড়া, তীব্র মুখমণ্ডলের ব্যথা বা জ্বর হলেও মূল্যায়ন প্রয়োজন।
+
+### বাংলাদেশে অ্যালার্জির উপসর্গ সামলানোর ব্যবহারিক উপায়
+
+রাস্তার বা নির্মাণকাজের ধুলা, বিছানার ধুলা, স্যাঁতসেঁতে ঘর, ধোঁয়া এবং তীব্র সুগন্ধি—কিছু মানুষের উপসর্গ বাড়াতে পারে। সবার ট্রিগার এক নয়। ঘর পরিষ্কারের সময় ধুলার সংস্পর্শ কমান এবং বিছানার চাদর নিয়মিত ধুয়ে নিন। ধোঁয়া ও তীব্র ঘরোয়া সুগন্ধি এড়িয়ে চলুন। উপসর্গ চলতে থাকলে, ঘুম বা পড়াশোনা/কাজে সমস্যা হলে চিকিৎসক বা ফার্মাসিস্টের সঙ্গে চিকিৎসা নিয়ে কথা বলুন। পরামর্শ ছাড়া বারবার নাক বন্ধের decongestant spray ব্যবহার করবেন না।
 
 ### সাধারণ প্রশ্ন
 **অ্যালার্জিক রাইনাইটিস কি ছোঁয়াচে?** না। এটি অ্যালার্জির প্রতিক্রিয়া, সংক্রমণ নয়।
