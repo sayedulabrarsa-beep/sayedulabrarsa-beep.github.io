@@ -98,7 +98,7 @@ Foot care is part of diabetes care. Follow your agreed plan for blood glucose, b
 
 *Medical note: General education only; not diagnosis or a substitute for examination. New wounds, infection or circulation changes need individual assessment.*
 
-#**Safety note:** A new foot wound, spreading redness, warmth, swelling, pus, blackened skin or fever needs prompt medical assessment. Do not cut corns or calluses yourself, and do not apply harsh chemicals or home remedies to an open wound.
+**Safety note:** A new foot wound, spreading redness, warmth, swelling, pus, blackened skin or fever needs prompt medical assessment. Do not cut corns or calluses yourself, and do not apply harsh chemicals or home remedies to an open wound.
 
 ## References
 1. CDC, *Your Feet and Diabetes*: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html
@@ -202,7 +202,7 @@ Foot care is part of diabetes care. Follow your agreed plan for blood glucose, b
 
 *স্বাস্থ্য-তথ্য নোট: সাধারণ শিক্ষামূলক তথ্য; রোগ নির্ণয় বা চিকিৎসকের পরীক্ষার বিকল্প নয়। নতুন ক্ষত, সংক্রমণ বা রক্ত চলাচলের পরিবর্তনে ব্যক্তিগত মূল্যায়ন জরুরি।*
 
-#**নিরাপত্তা নোট:** পায়ে নতুন ক্ষত, ছড়িয়ে পড়া লালচে ভাব, গরম বা ফুলে যাওয়া, পুঁজ, কালচে ত্বক অথবা জ্বর হলে দ্রুত চিকিৎসা নিন। নিজে কর্ন বা কড়া কাটবেন না এবং খোলা ক্ষতে ঝাঁঝালো রাসায়নিক বা ঘরোয়া পদার্থ লাগাবেন না।
+**নিরাপত্তা নোট:** পায়ে নতুন ক্ষত, ছড়িয়ে পড়া লালচে ভাব, গরম বা ফুলে যাওয়া, পুঁজ, কালচে ত্বক অথবা জ্বর হলে দ্রুত চিকিৎসা নিন। নিজে কর্ন বা কড়া কাটবেন না এবং খোলা ক্ষতে ঝাঁঝালো রাসায়নিক বা ঘরোয়া পদার্থ লাগাবেন না।
 
 ## তথ্যসূত্র
 ১. CDC, *Your Feet and Diabetes*: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html  
