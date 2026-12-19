@@ -87,7 +87,8 @@ AKI may initially cause few obvious symptoms. Seek urgent assessment if you beco
 1. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease
 2. National Kidney Foundation, *Safe Medicine Use with Chronic Kidney Disease*: https://www.kidney.org/kidney-topics/safe-medicine-use-chronic-kidney-disease
 3. NIDDK, *Keeping Kidneys Safe: Smart Choices about Medicines*: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
-4. National Kidney Foundation, *8 Things You Probably Didn’t Know Could Affect Your Kidney Health*, 20 Oct 2026: https://www.kidney.org/news-stories/8-things-you-probably-didn-t-know-could-affect-your-kidney-health
+4. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), *Keeping Kidneys Safe: Smart Choices about Medicines*: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
+5. NHS, *Ibuprofen for adults*: https://www.nhs.uk/medicines/ibuprofen-for-adults/
 
 ---
 
@@ -174,4 +175,4 @@ Paracetamol বা acetaminophen NSAID নয় এবং নির্ধার
 ১. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease  
 ২. National Kidney Foundation, *Safe Medicine Use with CKD*: https://www.kidney.org/kidney-topics/safe-medicine-use-chronic-kidney-disease  
 ৩. NIDDK, *Keeping Kidneys Safe*: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe  
-৪. National Kidney Foundation, *8 Things You Probably Didn’t Know Could Affect Your Kidney Health*, ২০ অক্টোবর ২০২৬: https://www.kidney.org/news-stories/8-things-you-probably-didn-t-know-could-affect-your-kidney-health
+৪. NHS, *Ibuprofen for adults*: https://www.nhs.uk/medicines/ibuprofen-for-adults/
