@@ -113,6 +113,12 @@ COPD সাধারণত পুরোপুরি নিরাময় করা
 - NHS, COPD: https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
 - NHS, Spirometry: https://www.nhs.uk/tests-and-treatments/spirometry/
 
+### Existing site page to link contextually
+
+- [Dust and Air Pollution: Protect Your Lungs](/health-tips/air-pollution-protect-your-lungs/)
+
+Keep the COPD article focused on symptoms, spirometry, diagnosis, treatment principles and living with COPD. Link the air-pollution article for environmental exposure reduction; avoid repeating its general AQI and mask guidance.
+
 ## Editorial / SEO implementation notes
 - Differentiate COPD from asthma and other causes of breathlessness; spirometry and clinical assessment are essential.
 - Avoid fixed inhaler regimens, oxygen thresholds or self-start antibiotic/steroid instructions.
