@@ -5,8 +5,7 @@
 
 Slug proposal: `bangladesh-antimicrobial-resistance-surveillance-iedcr-report-explained`
 Category: Pharma Blog / Public Health & Pharmaceutical Science
-Image: see paired prompt in `_editorial_drafts/image-prompts.md`
-Proposed publication date: assign only after final review.
+Publication timing: assign only after scientific, editorial and technical approval.
 
 ---
 
