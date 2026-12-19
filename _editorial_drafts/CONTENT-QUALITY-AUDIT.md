@@ -104,7 +104,7 @@ The existing site should remain visually unchanged. The established Health Tips 
 
 Additional edits after the initial audit:
 
-- Added Bangladesh-focused practical sections to allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, lupus and urinary tract infection.
+- Added Bangladesh-focused practical sections to 10 topic drafts: allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, systemic lupus erythematosus and urinary tract infection. The AMR and malaria articles also received separate Bangladesh-specific surveillance updates.
 - Expanded the three shortest initial drafts (allergic rhinitis, constipation and lactose intolerance) with practical, non-filler guidance.
 - Added further cholesterol fact-checking sources from MedlinePlus and NHLBI.
 - Rechecked the article drafts for common stock AI-writing phrases such as “in this comprehensive guide”, “delve into”, “in today's fast-paced world” and “in conclusion”; none were found in the scan. This is not proof of human authorship or a reliable AI-detection result. The editorial goal is original, clear, useful writing rather than trying to evade detectors.
