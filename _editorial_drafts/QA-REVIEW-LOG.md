@@ -356,3 +356,19 @@ These are working drafts, not clinically approved articles or built website page
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`. No content has been merged or published; DNS and hosting remain unchanged.
+
+
+## Post-completion readiness audit (19 December 2026)
+
+Repository operating instructions and current publishing workflows were inspected before proposing implementation. Findings:
+
+- The 60-topic programme has 60/60 topic entries and 59 new bilingual Markdown pairs plus one existing bilingual article carried from `main`.
+- The repository's `AGENTS.md`, `seo/editorial-review-profile.md`, `_src/README.md` and `_editorial_drafts/EDITORIAL-STANDARDS.md` all require approval-first work, qualified medical review and preservation of the static-site build architecture.
+- The active article source convention is JSON under `_src/content/blog/<slug>.json`; Markdown draft files are not website pages.
+- New English and Bangla pages must preserve the shared navigation assets documented in `_src/README.md`. The retired `_src/build.py` must not be run.
+- The current `scheduled-articles.yml` workflow is manual-dispatch only and requires the explicit `author_approval` boolean. No workflow was triggered or modified.
+- The existing `publish-reviewed-kinetics.yml` workflow is scoped to two named pharmacokinetics article pairs and triggers on specific source-file changes to `main`; it was inspected only and not changed.
+- PR #128 remains open and unmerged. Its description was refreshed to reflect the completed 60-topic draft programme and outstanding review gates.
+- A 60-topic reviewer handoff matrix was added. All entries remain unreviewed; suggested disciplines are routing guidance only.
+
+No production files, DNS, hosting settings or publishing workflows were changed. No clinical approval, professional Bangla review, HTML implementation, live deployment or live URL verification is claimed.
