@@ -321,3 +321,38 @@ These are working drafts only. Independent clinical approval, professional Bangl
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
+
+
+## Batch 12 — final five bilingual drafts (19 December 2026)
+
+Repository searches were run before topic selection. A proposed pharmacokinetics/pharmacodynamics topic was excluded because the live site already contains a paired article, “How do medicines work in the body?”. The following five distinct topics were prepared as complete English/Bangla working-draft pairs:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Allergic rhinitis | NHS; MedlinePlus; AAAAI | ENT/allergy and pharmacy review; check local medicine, child/pregnancy and referral wording |
+| Constipation | NIDDK symptoms, causes, diagnosis and treatment | Gastroenterology/primary-care and pharmacy review; validate local diet and referral wording |
+| Malaria in Bangladesh | WHO Malaria fact sheet (9 December 2026); Bangladesh National Strategic Plan 2024–2030; WHO malaria guidelines | Bangladesh malaria programme/public-health and infectious-disease review; recheck current endemic areas and national case-management guidance |
+| Blood donation in Bangladesh | WHO Bangladesh World Blood Donor Day 2025; WHO Blood Donor Selection guidelines | DGHS/National Safe Blood Transfusion Programme and transfusion-medicine review; confirm current donor criteria and deferral periods |
+| Lactose intolerance | NIDDK symptoms, diagnosis, treatment and nutrition; NHS | Gastroenterology/dietitian review; validate local dairy alternatives and child nutrition wording |
+
+Files:
+- `_editorial_drafts/allergic-rhinitis-symptoms-triggers-treatment/en-bn-draft.md`
+- `_editorial_drafts/constipation-symptoms-causes-self-care/en-bn-draft.md`
+- `_editorial_drafts/malaria-bangladesh-symptoms-testing-prevention/en-bn-draft.md`
+- `_editorial_drafts/blood-donation-safety-eligibility-bangladesh/en-bn-draft.md`
+- `_editorial_drafts/lactose-intolerance-symptoms-testing-diet/en-bn-draft.md`
+
+Each file includes English and Bangla article copy, SEO brief, proposed slug, search intent, keywords, meta description, practical guidance, FAQs, safety note, source URLs and explicit review requirements. No image prompts or image briefs were added.
+
+These are working drafts, not clinically approved articles or built website pages. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Final programme status after Batch 12
+
+- Topics with some draft material: **60/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **59/60** (topics 2–60).
+- Existing bilingual pages carried from main: **1/60** (wastewater surveillance).
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`. No content has been merged or published; DNS and hosting remain unchanged.
