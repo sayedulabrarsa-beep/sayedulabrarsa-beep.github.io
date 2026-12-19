@@ -29,6 +29,10 @@ Common contributors include a low-fibre diet, inadequate fluid intake, limited p
 ### When should you seek care?
 Arrange a medical review if constipation is persistent, recurrent, new and unexplained, or does not improve with sensible self-care. Seek prompt medical attention for blood in the stool or rectal bleeding, persistent or severe abdominal pain, vomiting, fever, inability to pass gas, unexplained weight loss or a sudden major change in bowel habits. These symptoms should not be assumed to be simple constipation.
 
+### Everyday food and bowel habits in Bangladesh
+
+For many people, adding fibre gradually can help. Familiar options include vegetables, dal, beans, fruit such as guava or papaya, and whole-grain foods when available. Increase fibre slowly to reduce bloating, and drink enough fluid unless a clinician has told you to limit fluids because of a heart or kidney condition. Try not to ignore the urge to pass stool, and allow unhurried toilet time. Persistent constipation, blood in the stool, unexplained weight loss or severe abdominal pain needs medical assessment.
+
 ### Frequently asked questions
 **Does everyone need to pass stool daily?** No. Bowel patterns vary. Stool consistency, discomfort, straining and change from your usual pattern also matter.
 
@@ -60,6 +64,10 @@ Do not give blanket fluid or fibre targets to people with fluid restrictions, bo
 
 ### কখন চিকিৎসা নেবেন?
 সমস্যা দীর্ঘস্থায়ী হলে, বারবার হলে, নতুন করে অজানা কারণে শুরু হলে অথবা সাধারণ যত্নে না কমলে চিকিৎসকের পরামর্শ নিন। মলে রক্ত বা পায়ুপথে রক্তপাত, স্থায়ী বা তীব্র পেটব্যথা, বমি, জ্বর, গ্যাস বের না হওয়া, অকারণে ওজন কমে যাওয়া বা মলত্যাগের অভ্যাসে হঠাৎ বড় পরিবর্তন হলে দ্রুত চিকিৎসা নিন। এসব লক্ষণকে সাধারণ কোষ্ঠকাঠিন্য ধরে নেওয়া নিরাপদ নয়।
+
+### বাংলাদেশে খাবার ও পায়খানার অভ্যাসে করণীয়
+
+অনেকের ক্ষেত্রে ধীরে ধীরে আঁশযুক্ত খাবার বাড়ালে উপকার হয়। পরিচিত খাবারের মধ্যে শাকসবজি, ডাল, শিমজাতীয় খাবার, পেয়ারা বা পেঁপের মতো ফল এবং পাওয়া গেলে পূর্ণশস্যের খাবার রাখা যায়। পেট ফাঁপা কমাতে আঁশ ধীরে বাড়ান। হৃদ্‌যন্ত্র বা কিডনির সমস্যার কারণে চিকিৎসক পানি সীমিত করতে না বললে পর্যাপ্ত তরল পান করুন। পায়খানার বেগ চেপে রাখবেন না এবং তাড়াহুড়া না করে সময় নিন। দীর্ঘস্থায়ী কোষ্ঠকাঠিন্য, মলে রক্ত, অকারণে ওজন কমা বা তীব্র পেটব্যথা হলে চিকিৎসকের মূল্যায়ন প্রয়োজন।
 
 ### সাধারণ প্রশ্ন
 **প্রতিদিন পায়খানা হওয়া কি জরুরি?** না। মানুষের মলত্যাগের স্বাভাবিক অভ্যাস ভিন্ন হতে পারে। মলের ধরন, ব্যথা, অতিরিক্ত চাপ এবং নিজের স্বাভাবিক অভ্যাস থেকে পরিবর্তনও গুরুত্বপূর্ণ।
