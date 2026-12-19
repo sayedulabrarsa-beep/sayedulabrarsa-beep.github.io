@@ -216,3 +216,38 @@ These are working drafts only. Independent clinical approval, professional Bangl
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
+
+
+## Batch 9 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate searches were run for all five selected topics. Five English/Bangla Markdown pairs were prepared:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Multiple sclerosis | WHO Multiple sclerosis (7 August 2023), National MS Society, NHS | Neurology review; confirm Bangladesh MRI, specialist and rehabilitation access |
+| Endometriosis | WHO Endometriosis (15 October 2025), NICE NG73, NHS | Gynaecology review; confirm Bangladesh diagnostic and referral pathways |
+| Atopic eczema | NHS Atopic eczema; American Academy of Dermatology guidance | Dermatology/pharmacy review; validate topical medicine safety, especially for children |
+| Hepatitis C | WHO Hepatitis C (28 July 2026), CDC testing guidance | Hepatology/infectious-disease/pharmacy review; verify Bangladesh testing and DAA access |
+| Chronic kidney disease | WHO Kidney disease (20 April 2026), National Kidney Foundation, NIDDK | Nephrology/pharmacy review; confirm local testing and risk-based pathways |
+
+Files:
+- `_editorial_drafts/multiple-sclerosis-symptoms-diagnosis-care/en-bn-draft.md`
+- `_editorial_drafts/endometriosis-symptoms-diagnosis-treatment/en-bn-draft.md`
+- `_editorial_drafts/atopic-eczema-symptoms-skin-care/en-bn-draft.md`
+- `_editorial_drafts/hepatitis-c-testing-treatment-cure/en-bn-draft.md`
+- `_editorial_drafts/chronic-kidney-disease-symptoms-testing/en-bn-draft.md`
+
+Each draft includes English and Bangla copy, proposed slug, search intent, meta description, primary/related keywords, practical advice, FAQs, safety notes, source URLs and SEO implementation notes. No images or image prompts were added.
+
+These are working drafts only. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Updated programme status after Batch 9
+
+- Topics with some draft material: **45/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **44/60**.
+- Existing bilingual pages carried from main: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
