@@ -52,12 +52,17 @@
 | 43 | Morning | Atopic eczema — symptoms, flare-ups and everyday skin care | Bilingual Markdown draft | NHS Atopic eczema; American Academy of Dermatology guidance | Pending dermatology/pharmacy review; validate topical medicine safety, especially for children | HTML pages not built | Draft |
 | 44 | Evening | Hepatitis C — testing, transmission and curative treatment | Bilingual Markdown draft | WHO Hepatitis C (28 Jul 2026); CDC testing guidance | Pending hepatology/infectious disease/pharmacy review; verify Bangladesh testing and DAA access | HTML pages not built | Draft |
 | 45 | Morning | Chronic kidney disease — risk factors, tests and kidney protection | Bilingual Markdown draft | WHO Kidney disease (20 Apr 2026); National Kidney Foundation; NIDDK | Pending nephrology/pharmacy review; confirm local testing and risk-based pathways | HTML pages not built | Draft |
-| 46–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 46 | Evening | Sickle cell disease — symptoms, testing and long-term care | Bilingual Markdown draft | WHO (6 Aug 2025), CDC (7 Aug 2026) | Pending haematology review; confirm Bangladesh testing, vaccination and emergency pathways | HTML pages not built | Draft |
+| 47 | Morning | Systemic lupus erythematosus — symptoms, diagnosis and care | Bilingual Markdown draft | NIAMS; CDC (15 May 2024) | Pending rheumatology/nephrology review; verify local referral and pregnancy wording | HTML pages not built | Draft |
+| 48 | Evening | Psoriasis — symptoms, diagnosis and treatment options | Bilingual Markdown draft | American Academy of Dermatology; WHO psoriasis information sheet | Pending dermatology review; validate topical treatment safety and local product context | HTML pages not built | Draft |
+| 49 | Morning | Inflammatory bowel disease — Crohn’s disease and ulcerative colitis | Bilingual Markdown draft | NIDDK Crohn’s disease and ulcerative colitis resources | Pending gastroenterology review; confirm local diagnostics, medicine access and emergency pathways | HTML pages not built | Draft |
+| 50 | Evening | Menopause and perimenopause — symptoms, health and care | Bilingual Markdown draft | WHO Menopause (16 Oct 2024); NICE NG23; NHS | Pending gynaecology review; verify local referral, postmenopausal bleeding and hormone-therapy wording | HTML pages not built | Draft |
+| 51–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **45/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **44/60** (topics 2–30).
+- Topics with some draft material: **50/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **49/60** (topics 2–50).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
