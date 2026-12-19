@@ -47,12 +47,17 @@
 | 38 | Evening | Hearing loss — warning signs, hearing tests and prevention | Bilingual Markdown draft | WHO Deafness and hearing loss; WHO safe listening and ear-care guidance | Pending ENT/audiology review; confirm local audiometry and urgent referral access | HTML pages not built | Draft |
 | 39 | Morning | COPD — chronic cough, breathlessness and lung health | Bilingual Markdown draft | WHO COPD fact sheet (10 Jun 2026); NHS COPD and spirometry guidance | Pending respiratory physician/pharmacist review; confirm Bangladesh spirometry and rehabilitation access | HTML pages not built | Draft |
 | 40 | Evening | Prostate cancer — symptoms, PSA testing and screening decisions | Bilingual Markdown draft | NHS prostate cancer symptom and overview guidance; WHO cancer information | Pending urology/oncology review; verify local PSA/MRI/biopsy access and screening guidance | HTML pages not built | Draft |
-| 41–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 41 | Morning | Multiple sclerosis — symptoms, diagnosis and ongoing care | Bilingual Markdown draft | WHO Multiple sclerosis (7 Aug 2023); National MS Society; NHS | Pending neurology review; verify Bangladesh MRI/specialist/rehabilitation access | HTML pages not built | Draft |
+| 42 | Evening | Endometriosis — pelvic pain, symptoms and care | Bilingual Markdown draft | WHO Endometriosis (15 Oct 2025); NICE NG73; NHS | Pending gynaecology review; verify Bangladesh diagnostic and referral pathways | HTML pages not built | Draft |
+| 43 | Morning | Atopic eczema — symptoms, flare-ups and everyday skin care | Bilingual Markdown draft | NHS Atopic eczema; American Academy of Dermatology guidance | Pending dermatology/pharmacy review; validate topical medicine safety, especially for children | HTML pages not built | Draft |
+| 44 | Evening | Hepatitis C — testing, transmission and curative treatment | Bilingual Markdown draft | WHO Hepatitis C (28 Jul 2026); CDC testing guidance | Pending hepatology/infectious disease/pharmacy review; verify Bangladesh testing and DAA access | HTML pages not built | Draft |
+| 45 | Morning | Chronic kidney disease — risk factors, tests and kidney protection | Bilingual Markdown draft | WHO Kidney disease (20 Apr 2026); National Kidney Foundation; NIDDK | Pending nephrology/pharmacy review; confirm local testing and risk-based pathways | HTML pages not built | Draft |
+| 46–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **40/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **39/60** (topics 2–30).
+- Topics with some draft material: **45/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **44/60** (topics 2–30).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -60,7 +65,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all 40 topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 45 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
