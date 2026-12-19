@@ -1,5 +1,5 @@
 # Celiac Disease: Symptoms, Testing and a Gluten-Free Diet
-# সিলিয়াক ডিজিজ: লক্ষণ, পরীক্ষা ও গ্লুটেনমুক্ত খাদ্যাভ্যাস
+## সিলিয়াক ডিজিজ: লক্ষণ, পরীক্ষা ও গ্লুটেনমুক্ত খাদ্যাভ্যাস
 
 **Status:** Working draft for gastroenterology and nutrition review.  
 **Proposed slug:** `celiac-disease-symptoms-testing-gluten-free-diet`  
