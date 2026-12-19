@@ -3967,3 +3967,125 @@ body.pf-page footer .cr,body.pf-page footer small{color:#d9c6a2}
   .article-content h3,.pm-article h3,.article h3{margin-top:1.45rem!important}
   .article-content figure,.pm-article figure,.article figure{margin:1.4rem 0!important}
 }
+
+
+/* 19 Dec 2026 — mobile article navigation and reading-layout correction.
+   Keep the compact header row and use the existing accessible menu overlay on
+   narrow screens instead of exposing a clipped, moving strip of primary links. */
+@media (max-width:700px) {
+  html body header:has(.site-menu-toggle) .bar>nav {
+    display:none!important;
+    visibility:hidden!important;
+    height:0!important;
+    min-height:0!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    overflow:hidden!important;
+  }
+  html body header:has(.site-menu-toggle) .bar {
+    flex-wrap:nowrap!important;
+    align-items:center!important;
+    min-height:56px!important;
+    gap:0 7px!important;
+    padding:7px 10px!important;
+  }
+  html body header:has(.site-menu-toggle) .bar>.logo {
+    flex:1 1 auto!important;
+    min-width:0!important;
+    max-width:calc(100% - 92px)!important;
+    overflow:hidden!important;
+    text-overflow:ellipsis!important;
+    white-space:nowrap!important;
+  }
+  html body header:has(.site-menu-toggle) .bar>.site-search-toggle,
+  html body header:has(.site-menu-toggle) .bar>.site-menu-toggle {
+    display:grid!important;
+    place-items:center!important;
+    flex:0 0 38px!important;
+    width:38px!important;
+    height:38px!important;
+    margin:0!important;
+  }
+  html body header:has(.site-menu-toggle) .bar>.site-menu-toggle {
+    background:#126b56!important;
+    color:#fff!important;
+    border:0!important;
+    border-radius:50%!important;
+  }
+  html body header:has(.site-menu-toggle) .bar>.site-menu-toggle svg {
+    width:21px!important;
+    height:21px!important;
+  }
+
+  /* Article opening: clear hierarchy, compact breadcrumb and balanced language tabs. */
+  html body .article-wrap {
+    width:100%!important;
+    max-width:760px!important;
+    box-sizing:border-box!important;
+    padding:22px 18px 52px!important;
+  }
+  html body .article-wrap .language-switch {
+    justify-content:flex-end!important;
+    gap:8px!important;
+    margin:0 0 17px!important;
+  }
+  html body .article-wrap .language-switch a {
+    min-height:42px!important;
+    padding:8px 16px!important;
+    font-size:14px!important;
+  }
+  html body .article-wrap .article-crumbs {
+    display:-webkit-box!important;
+    -webkit-box-orient:vertical!important;
+    -webkit-line-clamp:2!important;
+    overflow:hidden!important;
+    margin:0 0 23px!important;
+    font-size:13px!important;
+    line-height:1.65!important;
+    overflow-wrap:anywhere!important;
+  }
+  html body .article-wrap .article-head .kick {
+    margin:0 0 15px!important;
+    font-size:12px!important;
+    letter-spacing:.16em!important;
+    line-height:1.5!important;
+  }
+  html body .article-wrap .article-title {
+    max-width:22ch!important;
+    margin:0 0 13px!important;
+    font-size:clamp(29px,7.2vw,40px)!important;
+    line-height:1.16!important;
+    letter-spacing:-.035em!important;
+    text-wrap:pretty;
+    overflow-wrap:normal!important;
+  }
+  html body .article-wrap .article-subtitle {
+    margin:0!important;
+    font-size:clamp(16px,4.35vw,19px)!important;
+    line-height:1.62!important;
+  }
+  html body .article-wrap .article-meta {
+    display:flex!important;
+    flex-wrap:wrap!important;
+    gap:7px 14px!important;
+    margin:17px 0 22px!important;
+    font-size:12px!important;
+    line-height:1.5!important;
+  }
+  html body .article-wrap .hero-figure {
+    margin:18px 0 24px!important;
+  }
+  html body .article-wrap .article-hero {
+    border-radius:14px!important;
+  }
+}
+@media (max-width:380px) {
+  html body .article-wrap {padding-inline:15px!important}
+  html body .article-wrap .article-title {font-size:28px!important}
+  html body .article-wrap .language-switch a {padding-inline:13px!important}
+}
+@media (prefers-reduced-motion:reduce) {
+  html body header .site-nav-overlay,
+  html body header .site-nav-overlay-links>a {transition:none!important}
+}
