@@ -1,5 +1,5 @@
 # Psoriasis: Symptoms, Diagnosis and Treatment Options
-# সোরিয়াসিস: লক্ষণ, রোগ নির্ণয় ও চিকিৎসার উপায়
+## সোরিয়াসিস: লক্ষণ, রোগ নির্ণয় ও চিকিৎসার উপায়
 
 **Status:** Working draft for dermatology and Bangla-language review.  
 **Proposed slug:** `psoriasis-symptoms-diagnosis-treatment`  
