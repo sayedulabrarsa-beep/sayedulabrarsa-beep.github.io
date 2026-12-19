@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is a urinary tract infection?
 
@@ -63,7 +63,7 @@ Yes. Fever, chills, back or side pain, nausea or vomiting can signal kidney invo
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## মূত্রনালির সংক্রমণ কী?
 
