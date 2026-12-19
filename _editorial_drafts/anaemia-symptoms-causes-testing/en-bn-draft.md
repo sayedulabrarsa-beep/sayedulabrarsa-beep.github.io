@@ -2,6 +2,13 @@
 **বাংলা শিরোনাম:** রক্তস্বল্পতা: লক্ষণ, কারণ, পরীক্ষা ও খাবারদাবার
 
 ## SEO brief
+
+### Existing site pages to link contextually
+
+- [Iron Deficiency vs Anaemia: What Is the Difference?](/health-tips/iron-deficiency-vs-anemia/)
+- [আয়রনের ঘাটতি ও অ্যানিমিয়া: পার্থক্য কী?](/health-tips/iron-deficiency-vs-anemia-bangla/)
+
+Keep this new article as the broad overview of anaemia: causes beyond iron deficiency, symptoms, basic tests and when to seek assessment. Link to the existing pages for the narrower iron-deficiency-versus-anaemia comparison instead of repeating that comparison at length.
 - **Search intent:** Understand anaemia, symptoms, causes and when to seek a blood test.
 - **Primary keyword:** anaemia symptoms
 - **Related keywords:** iron deficiency, haemoglobin test, anaemia in women, রক্তস্বল্পতার লক্ষণ, হিমোগ্লোবিন পরীক্ষা
