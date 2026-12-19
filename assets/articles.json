@@ -1,5 +1,19 @@
 [
  {
+  "slug": "dhaka-wastewater-surveillance-disease-outbreaks",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Dhaka’s Wastewater Surveillance: Can Sewage Testing Detect Disease Outbreaks Early?",
+  "title_bn": "ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?",
+  "desc_en": "Bangladesh’s new national wastewater surveillance protocol and Dhaka’s 51-site programme…",
+  "desc_bn": "বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়,…",
+  "url_en": "/health-tips/dhaka-wastewater-surveillance-disease-outbreaks/",
+  "url_bn": "/health-tips/dhaka-wastewater-surveillance-disease-outbreaks-bangla/",
+  "img": "/assets/img/health/wastewater-surveillance-dhaka/cover.svg",
+  "img_bn": "/assets/img/health/wastewater-surveillance-dhaka/cover.svg"
+ },
+ {
   "slug": "pharmaceutical-technology-transfer-manufacturing-process-guide",
   "date": "2026-12-17",
   "tag_en": "Pharmaceutical Quality",

@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?</title>
+      <link>https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks-bangla/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়, কী হয় না এবং জনস্বাস্থ্যে এর গুরুত্ব।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/health/wastewater-surveillance-dhaka/cover.svg" type="image/svg+xml" length="2433"/>
+    </item>
+    <item>
+      <title>Dhaka’s Wastewater Surveillance: Can Sewage Testing Detect Disease Outbreaks Early?</title>
+      <link>https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Bangladesh’s new national wastewater surveillance protocol and Dhaka’s 51-site programme explained: what sewage testing can detect, its limits and why it matters.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/health/wastewater-surveillance-dhaka/cover.svg" type="image/svg+xml" length="2433"/>
+    </item>
     <item>
       <title>ফার্মাসিউটিক্যাল টেকনোলজি ট্রান্সফার: Process, Product ও Analytical Method Transfer-এর ব্যবহারিক গাইড</title>
       <link>https://sayedulabrar.site/blog/pharmaceutical-technology-transfer-manufacturing-process-guide-bangla/</link>
