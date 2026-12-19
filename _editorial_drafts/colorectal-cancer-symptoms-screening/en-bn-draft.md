@@ -105,6 +105,8 @@ Healthy habits can reduce some risks, but they cannot eliminate colorectal cance
 ### তথ্যসূত্র
 - WHO, Colorectal cancer (13 February 2026): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer
 
+- NHS. Bowel cancer symptoms and when to seek medical help: https://www.nhs.uk/conditions/bowel-cancer/symptoms/
+
 ## Editorial / SEO implementation notes
 - Do not publish a fixed screening age or interval until a Bangladesh-specific clinical pathway is confirmed.
 - Add internal links to digestive health and anaemia content only after checking for keyword cannibalisation.
