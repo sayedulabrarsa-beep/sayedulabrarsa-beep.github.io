@@ -42,12 +42,17 @@
 | 33 | Morning | Epilepsy — seizure first aid, emergency signs and treatment basics | Bilingual Markdown draft | WHO Epilepsy (7 Feb 2024); CDC seizure first aid (15 May 2024) | Pending neurology review; verify local emergency pathway and care access | HTML pages not built | Draft |
 | 34 | Evening | Glaucoma — silent vision damage, diagnosis and eye examinations | Bilingual Markdown draft | National Eye Institute Glaucoma; WHO vision impairment (10 Feb 2026) | Pending ophthalmology review; confirm local referral pathway and diagnostic wording | HTML pages not built | Draft |
 | 35 | Morning | Anaphylaxis — severe allergic reaction and emergency action | Bilingual Markdown draft | NHS Anaphylaxis; World Allergy Organization Anaphylaxis Guidance 2020 | Pending emergency/allergy review; verify Bangladesh emergency transport and auto-injector availability | HTML pages not built | Draft |
-| 36–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 36 | Evening | Parkinson’s disease — symptoms, diagnosis and living well | Bilingual Markdown draft | WHO Parkinson disease (9 Aug 2023); NINDS; NHS | Pending neurology review; check Bangladesh rehabilitation/support pathways | HTML pages not built | Draft |
+| 37 | Morning | Rheumatoid arthritis — symptoms, diagnosis and early treatment | Bilingual Markdown draft | NIAMS; NHS | Pending rheumatology review; confirm local diagnostic/referral pathways | HTML pages not built | Draft |
+| 38 | Evening | Hearing loss — warning signs, hearing tests and prevention | Bilingual Markdown draft | WHO Deafness and hearing loss; WHO safe listening and ear-care guidance | Pending ENT/audiology review; confirm local audiometry and urgent referral access | HTML pages not built | Draft |
+| 39 | Morning | COPD — chronic cough, breathlessness and lung health | Bilingual Markdown draft | WHO COPD fact sheet (10 Jun 2026); NHS COPD and spirometry guidance | Pending respiratory physician/pharmacist review; confirm Bangladesh spirometry and rehabilitation access | HTML pages not built | Draft |
+| 40 | Evening | Prostate cancer — symptoms, PSA testing and screening decisions | Bilingual Markdown draft | NHS prostate cancer symptom and overview guidance; WHO cancer information | Pending urology/oncology review; verify local PSA/MRI/biopsy access and screening guidance | HTML pages not built | Draft |
+| 41–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **35/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **34/60** (topics 2–30).
+- Topics with some draft material: **40/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **39/60** (topics 2–30).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -55,7 +60,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all 35 topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 40 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
