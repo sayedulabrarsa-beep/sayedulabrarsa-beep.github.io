@@ -146,3 +146,38 @@ Files:
 Each file includes English and Bangla copy, proposed slug, search intent, keywords, meta description, practical advice, FAQs, source URLs, SEO implementation notes and pre-publication review requirements. No images or image prompts were added.
 
 These are working drafts only. No independent clinical approval, Bangla copy-edit, HTML build or publication is claimed.
+
+
+## Batch 7 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate searches were run for all five subjects before drafting. Five English/Bangla Markdown pairs were prepared:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Breast cancer signs and early assessment | WHO Breast cancer (3 July 2026); Bangladesh Society of Radiology & Imaging mammography guideline notice (22 March 2026) | Oncology/breast-imaging review; inspect the full local guideline before publishing screening age or interval |
+| Colorectal cancer symptoms and screening | WHO Colorectal cancer (13 February 2026) | Gastroenterology/colorectal surgery review; confirm locally available screening and referral pathways |
+| Epilepsy and seizure first aid | WHO Epilepsy (7 February 2024); CDC First Aid for Seizures (15 May 2024) | Neurology review; verify local emergency referral wording and care access |
+| Glaucoma and eye examinations | National Eye Institute Glaucoma; WHO Blindness and vision impairment (10 February 2026) | Ophthalmology review; clarify that eye pressure alone cannot exclude glaucoma |
+| Anaphylaxis and emergency action | NHS Anaphylaxis; World Allergy Organization Anaphylaxis Guidance 2020 | Emergency/allergy review; verify Bangladesh emergency transport and auto-injector availability; no unsupervised dosing instructions |
+
+Files:
+- `_editorial_drafts/breast-cancer-signs-risk-assessment/en-bn-draft.md`
+- `_editorial_drafts/colorectal-cancer-symptoms-screening/en-bn-draft.md`
+- `_editorial_drafts/epilepsy-seizure-first-aid/en-bn-draft.md`
+- `_editorial_drafts/glaucoma-symptoms-eye-exam/en-bn-draft.md`
+- `_editorial_drafts/anaphylaxis-severe-allergic-reaction/en-bn-draft.md`
+
+Each draft includes English and Bangla copy, proposed slug, search intent, meta description, keywords, practical guidance, FAQs, safety notes, source URLs and SEO implementation notes. No images or image prompts were added.
+
+These are working drafts only. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Updated programme status after Batch 7
+
+- Topics with some draft material: **35/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **34/60**.
+- Existing bilingual pages carried from main: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
