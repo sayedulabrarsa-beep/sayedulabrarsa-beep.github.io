@@ -367,5 +367,14 @@
     "desc_en": "A practical WHO-aligned guide to pharmaceutical technology transfer: sending and receiving units, gap assessment, knowledge packages, process and analytical method transfer, validation and handover.",
     "desc_bn": "ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।",
     "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  },
+  "essential-medicines-who-list-bangladesh": {
+    "tag_en": "Regulation & Policy",
+    "tag_bn": "নীতি ও নিয়ন্ত্রণ",
+    "title_en": "Essential Medicines Explained: The WHO List and Bangladesh",
+    "title_bn": "অত্যাবশ্যকীয় ওষুধ (Essential Medicines): WHO তালিকা ও বাংলাদেশ",
+    "desc_en": "What essential medicines are, the WHO 2025 list, and Bangladesh's National Drug Policy 2016.",
+    "desc_bn": "Essential medicine কী, WHO ২০২৫ তালিকা এবং বাংলাদেশের National Drug Policy ২০১৬।",
+    "img": "/assets/img/blog/essential-medicines/em-card-en-w750.webp"
   }
 }

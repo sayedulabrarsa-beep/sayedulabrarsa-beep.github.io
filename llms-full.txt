@@ -180,6 +180,234 @@ Get in touch ↗Find me on LinkedIn
 
 ## Pharma Blog articles (newest first)
 
+### অত্যাবশ্যকীয় ওষুধ (Essential Medicines): WHO তালিকা ও বাংলাদেশ
+URL: https://sayedulabrar.site/blog/essential-medicines-who-list-bangladesh-bangla/ · Language: Bangla · Published: 2026-12-19 · Author: Sayedul Abrar, pharmacist
+Summary: Essential medicine কী, WHO ২০২৫ সালে Model List কীভাবে হালনাগাদ করেছে এবং বাংলাদেশের National Drug Policy ২০১৬ essential drug list নিয়ে কী বলে।
+
+Englishবাংলা
+
+By Sayedul Abrar · Pharmacist · প্রকাশিত ১৯ ডিসেম্বর ২০২৬ · ৬ মিনিট read
+
+“Essential” শুনলে মনে হয় “আমার জন্য সবচেয়ে জরুরি ওষুধ”। জনস্বাস্থ্যে শব্দটির অর্থ আরও নির্দিষ্ট: স্বাস্থ্যব্যবস্থার যে ওষুধগুলোকে অগ্রাধিকার দেওয়া উচিত, যাতে মানুষ সঠিক formulation-এ, ব্যবস্থার সাধ্যের মধ্যে দামে সেগুলো পায়। এই লেখায় WHO-র তালিকা, ২০২৫ সালে তার হালনাগাদ এবং বাংলাদেশের নিজস্ব নীতি কী বলে—তা সহজভাবে দেখা হয়েছে।
+
+সংক্ষেপে: WHO বলে, essential medicines হলো সেই ওষুধ, যা জনগোষ্ঠীর অগ্রাধিকারমূলক স্বাস্থ্যসেবার চাহিদা কার্যকর ও নিরাপদভাবে মেটায়। WHO ১৯৭৭ সাল থেকে প্রতি দুই বছর পরপর Model List প্রকাশ করছে; ২৪তম সংস্করণে (সেপ্টেম্বর ২০২৫) প্রাপ্তবয়স্কদের জন্য ৫২৩টি ও শিশুদের জন্য ৩৭৪টি ওষুধ আছে। বাংলাদেশের National Drug Policy ২০১৬ প্রতিটি চিকিৎসা পদ্ধতির জন্য আলাদা essential drug list তৈরি ও নিয়মিত হালনাগাদের কথা বলে। এটি নীতি-ব্যাখ্যা, ব্যক্তিগত চিকিৎসা পরামর্শ নয়।
+
+### ১. Essential medicine কী?
+
+WHO বলে, essential medicines হলো সেই ওষুধ, যা জনগোষ্ঠীর অগ্রাধিকারমূলক স্বাস্থ্যসেবার চাহিদা কার্যকর ও নিরাপদভাবে মেটায় [1]। এখানে মূল শব্দ “অগ্রাধিকার”। Essential medicines list একটি পরিকল্পনার হাতিয়ার: কোন ওষুধ আগে সহজলভ্য রাখা দরকার, তা ঠিক করতে সরকার, হাসপাতাল ও ক্রেতাদের সাহায্য করে।
+এটি সব উপকারী ওষুধের তালিকা নয়, আবার ব্যক্তিগত রোগীর জন্য prescription-এর গাইডও নয়। কোন রোগীর কী চিকিৎসা হবে, তা ডাক্তার ওই রোগীকে দেখে ঠিক করেন; তালিকা কাজ করে জনগোষ্ঠীর স্তরে।
+
+### ২. WHO Model List কীভাবে কাজ করে
+
+WHO জানায়, তারা ১৯৭৭ সাল থেকে প্রতি দুই বছর পরপর Model List of Essential Medicines প্রকাশ করছে। প্রথম তালিকায় ছিল প্রায় ২০০টি ওষুধ [2]। শিশুদের জন্য আলাদা তালিকাও (EMLc) আছে।
+সেপ্টেম্বর ২০২৫-এ WHO-র তালিকা (WHO news release, ৫ সেপ্টেম্বর ২০২৫) |
+| বিষয় | WHO যা জানিয়েছে
+| সংস্করণ | ২৪তম WHO Model List (EML) ও ১০ম শিশুদের তালিকা (EMLc)
+| আকার | প্রাপ্তবয়স্কদের জন্য ৫২৩টি; শিশুদের জন্য ৩৭৪টি ওষুধ
+| এই সংস্করণে নতুন | EML-এ ২০টি ও EMLc-তে ১৫টি ওষুধ যুক্ত; আগে থেকে তালিকায় থাকা সাতটি ওষুধের নতুন ব্যবহার
+| পর্যালোচিত আবেদন | ৫৯টি, এর মধ্যে ৩১টি নতুন ওষুধ বা ওষুধ-শ্রেণি যুক্ত করার প্রস্তাব
+| ব্যবহার | ১৫০-র বেশি দেশে সরকারি ক্রয়, সরবরাহ এবং স্বাস্থ্যবিমা বা reimbursement ব্যবস্থার ভিত্তি হিসেবে গৃহীত
+WHO যেসব নতুন ওষুধের নাম উল্লেখ করেছে, তার মধ্যে আছে GLP-1 receptor agonist semaglutide, dulaglutide ও liraglutide এবং dual GLP-1/GIP agonist tirzepatide—যাদের টাইপ ২ ডায়াবেটিসের সঙ্গে প্রতিষ্ঠিত হৃদ্‌রোগ বা দীর্ঘমেয়াদি কিডনি রোগ আছে এমন প্রাপ্তবয়স্ক এবং স্থূলতার (BMI ৩০ বা তার বেশি) জন্য তালিকাভুক্ত করা হয়েছে। এ ছাড়া কিছু metastatic cervical, colorectal ও non-small cell lung cancer-এর প্রথম সারির একক চিকিৎসা হিসেবে pembrolizumab যুক্ত হয়েছে [1]।
+চক্র দুই বছরের হওয়ায় পরবর্তী সংস্করণ ২০২৭ সালের কাছাকাছি আশা করা যায়। এটি চক্র থেকে করা অনুমান, কোনো ঘোষণা নয়।
+
+### ৩. তালিকায় ওষুধ কীভাবে আসে?
+
+WHO-র fact sheet তিন ধরনের বিবেচনার কথা বলে: জনস্বাস্থ্যে প্রাসঙ্গিকতা, উপকার ও ক্ষতির প্রমাণ, এবং খরচ, সাধ্যের মধ্যে থাকা ও অন্যান্য প্রাসঙ্গিক বিষয় [2]। ২০২৫-এর release আরও জানায়, ক্যানসারের ওষুধের ক্ষেত্রে WHO এমন ওষুধ খুঁজেছে, যা অন্তত চার থেকে ছয় মাস আয়ু বাড়ানো প্রমাণিত [1]।
+তাই “essential” মানে “সস্তা” নয়, আবার এটি মানের গ্রেডও নয়। এর অর্থ—প্রমাণ ও খরচ বিবেচনায় ওষুধটি স্বাস্থ্যব্যবস্থার জন্য অগ্রাধিকারযোগ্য।
+
+### ৪. বাংলাদেশের নীতি কী বলে?
+
+বাংলাদেশ ১৯৮২ সালে প্রথম National Drug Policy প্রণয়ন করে। নীতিটির ফল নিয়ে এক গবেষণায় Ahmed ও Islam জানান, সরকার-অনুমোদিত একটি essential drugs list শুরুতে দাম নিয়ন্ত্রণসহ ১৫০টি ওষুধ চিহ্নিত করেছিল; নিয়ন্ত্রিত ওষুধের সংখ্যা ১৯৯৩ সালে ১১৭-তে নামে এবং ২০০৭ সালে বেড়ে ২০৯ হয় [4]।
+বর্তমান National Drug Policy ২০১৬-এর লক্ষ্যগুলোর একটি—নিরাপদ, কার্যকর ও মানসম্পন্ন ওষুধে সাধ্যের মধ্যে দামে সহজ প্রবেশাধিকার (ধারা ২.১)। এতে আরও বলা আছে:
+- Allopathic, Unani, Ayurvedic, Herbal ও Homeopathic ওষুধের জন্য আলাদা essential drug list তৈরি হবে (৩.১৩);
+- essential medicine ধারণার ভিত্তিতে Essential Medicine List নিয়মিত হালনাগাদ করা হবে (৪.৩(j)); এবং
+- ফার্মেসি কোর্সে essential drug ধারণা ও তালিকা পড়ানো হবে (৪.১২(b)) [3]।
+এই লেখায় যাচাই করা হয়নি: বাংলাদেশের essential drug list-এর বর্তমান সংস্করণ ও আকার। যে নীতি-পাঠ পড়া হয়েছে, তাতে ওষুধের সংখ্যা উল্লেখ নেই। বর্তমান সরকারি তালিকার জন্য ঔষধ প্রশাসন অধিদপ্তর (DGDA) বা স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় দেখুন।
+
+### ৫. নীতি ও বাস্তবতা এক জিনিস নয়
+
+তালিকা থাকলেই সরবরাহ নিশ্চিত হয় না। Ahmed ও Islam প্রাথমিক স্বাস্থ্যসেবা কেন্দ্রে জরিপ করে দেখেন, গ্রামীণ উপজেলা স্বাস্থ্য কমপ্লেক্সের মাত্র ৬% এবং শহুরে ক্লিনিকের ১৫%-এ ২০টি মূল ওষুধের অন্তত ১৫টি ছিল; আর ৪৪% রোগী-সাক্ষাতে (n=1,496) antibiotic লেখা হয়েছিল। তাঁদের সিদ্ধান্ত: ১৯৮২ সালের নীতির ২৭ বছর পরেও ওষুধের প্রাপ্যতা, যুক্তিসংগত ব্যবহার এবং দরিদ্র মানুষের সাধ্যের মধ্যে থাকা অর্জিত হয়নি [4]।
+এই তথ্য ২০১২ সালে প্রকাশিত গবেষণার, তাই এটি পুরোনো পরিস্থিতির চিত্র। এ থেকে বোঝা যায়, তালিকা শুধু শুরু—সরবরাহ, prescribing ও সাধ্যের মধ্যে থাকা তার সঙ্গে মিলতে হয়। জরিপের সাল এখানে নিশ্চিত করা হয়নি, এবং বর্তমান সংখ্যা ভিন্ন হতে পারে।
+
+### ৬. রোগী ও ফার্মেসির শিক্ষার্থীর জন্য এর অর্থ কী
+
+- তালিকাকে কেনাকাটার তালিকা ভাববেন না। ওষুধ আপনার জন্য উপযুক্ত কি না, তা ডাক্তার বা ফার্মাসিস্টের সিদ্ধান্ত।
+- প্যাকের generic name পড়ুন; দেখুন জেনেরিক নাম বনাম ব্র্যান্ড নাম।
+- prescription ও over-the-counter ওষুধের পার্থক্য জানুন; দেখুন বাংলাদেশে Prescription বনাম OTC ওষুধ।
+- সন্দেহজনক পার্শ্বপ্রতিক্রিয়া সঠিক মাধ্যমে জানান; দেখুন ফার্মাকোভিজিল্যান্স।
+
+### ৭. সাধারণ ভুল ধারণা
+
+- “Essential মানে নিম্নমান।” না। Essential বোঝায় জনস্বাস্থ্যে অগ্রাধিকার; মান আলাদা বিষয়, যা নিয়ন্ত্রণ ও GMP-র মাধ্যমে দেখা হয়।
+- “তালিকায় না থাকলে ওষুধ অনিরাপদ বা অকার্যকর।” শুধু এ কারণে নয়। তালিকা জনগোষ্ঠী-স্তরের পরিকল্পনায় ওষুধকে অগ্রাধিকার দেয়, এবং কোনো দেশের তালিকা WHO Model List থেকে আলাদা হতে পারে।
+- “WHO-র তালিকা বাংলাদেশের জন্য আইনি তালিকা।” WHO একে model বলে, যা দেশগুলো নিজেদের মতো করে নেয়; বাংলাদেশের তালিকা জাতীয় নীতির অধীনে নির্ধারিত হয়।
+
+### মূল কথা
+
+- WHO-র মতে essential medicines হলো সেই ওষুধ, যা জনগোষ্ঠীর অগ্রাধিকারমূলক স্বাস্থ্যসেবার চাহিদা কার্যকর ও নিরাপদভাবে মেটায়।
+- WHO Model List প্রতি দুই বছরে হালনাগাদ হয়; ২৪তম সংস্করণে (২০২৫) প্রাপ্তবয়স্কদের ৫২৩টি ও শিশুদের ৩৭৪টি ওষুধ আছে।
+- বাংলাদেশের National Drug Policy ২০১৬ প্রতিটি চিকিৎসা পদ্ধতির জন্য essential drug list তৈরি ও নিয়মিত হালনাগাদের কথা বলে।
+- তালিকা পরিকল্পনা ও সরবরাহের দিকনির্দেশ দেয়; ডাক্তার বা ফার্মাসিস্টের পরামর্শের বিকল্প নয়, আর সরবরাহ নীতির পেছনে পড়ে থাকতে পারে।
+- বাংলাদেশের বর্তমান সরকারি তালিকা DGDA থেকে দেখে নিন; এই লেখায় তার আকার যাচাই করা হয়নি।
+
+### সচরাচর জিজ্ঞাস্য
+
+#### “Essential medicine” বলতে কী বোঝায়?
+
+WHO-র সংজ্ঞায় essential medicines হলো সেই ওষুধ, যা জনগোষ্ঠীর অগ্রাধিকারমূলক স্বাস্থ্যসেবার চাহিদা কার্যকর ও নিরাপদভাবে মেটায়। এগুলো স্বাস্থ্যব্যবস্থার অগ্রাধিকার; কার্যকর ওষুধ কেবল এগুলোই নয়।
+
+#### WHO কত দিন পরপর তালিকা হালনাগাদ করে?
+
+প্রতি দুই বছর পরপর। ২৪তম সংস্করণ প্রকাশিত হয়েছে ৫ সেপ্টেম্বর ২০২৫-এ, তাই পরবর্তীটি ২০২৭ সালের কাছাকাছি আশা করা যায়।
+
+#### ২০২৫ সালের WHO তালিকায় কতটি ওষুধ আছে?
+
+WHO জানায়, হালনাগাদ তালিকায় প্রাপ্তবয়স্কদের জন্য ৫২৩টি ও শিশুদের জন্য ৩৭৪টি ওষুধ আছে।
+
+#### বাংলাদেশের কি নিজস্ব essential drug list আছে?
+
+হ্যাঁ। National Drug Policy ২০১৬ বলে, Allopathic, Unani, Ayurvedic, Herbal ও Homeopathic ওষুধের জন্য আলাদা essential drug list তৈরি ও নিয়মিত হালনাগাদ হবে। বর্তমান সংস্করণ এই লেখায় যাচাই করা হয়নি; DGDA দেখুন।
+
+#### তালিকায় না থাকলে ওষুধ কি অনিরাপদ?
+
+শুধু এ কারণে নয়। তালিকা জনগোষ্ঠী-স্তরের পরিকল্পনায় ওষুধকে অগ্রাধিকার দেয়। নির্দিষ্ট ওষুধ নিয়ে আপনার ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞাসা করুন।
+
+### তথ্যসূত্র ও আরও পড়ার জন্য
+
+- WHO. WHO updates list of essential medicines to include key cancer, diabetes treatments (news release, 5 September 2025). সূত্র দেখুন.
+- WHO. Essential medicines (fact sheet). সূত্র দেখুন.
+- Government of Bangladesh. National Drug Policy 2016 (clauses 2.1, 3.13, 4.3(j) and 4.12(b)). সূত্র দেখুন.
+- Ahmed SM, Islam QS. Availability and rational use of drugs in primary healthcare facilities following the National Drug Policy of 1982: is Bangladesh on right track? J Health Popul Nutr. 2012;30(1):99–108. doi:10.3329/jhpn.v30i1.11289. সূত্র দেখুন.
+সূত্রগুলো ১৯ ডিসেম্বর ২০২৬ তারিখে দেখা হয়েছে। বাংলাদেশের গবেষণার পরিসংখ্যান ২০১২ সালে প্রকাশিত পত্র থেকে নেওয়া এবং বর্তমান পরিস্থিতি প্রতিফলিত নাও করতে পারে। বাংলা পাঠ লেখকের পুনঃপাঠের অপেক্ষায়।
+শিক্ষামূলক সতর্কবার্তা: এই লেখা শেখার জন্য স্বাস্থ্যনীতি ব্যাখ্যা করে। এটি ব্যক্তিগত চিকিৎসা পরামর্শ নয় এবং কোনো চিকিৎসা শুরু, বন্ধ বা বদলানোর সুপারিশ নয়। বাংলাদেশের নীতির খুঁটিনাটি DGDA বা স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় থেকে নিশ্চিত করুন।
+
+### লেখক পরিচিতি
+
+Sayedul Abrar একজন ফার্মাসিস্ট ও ফার্মাসিউটিক্যাল প্রোডাক্ট প্রফেশনাল। তিনি ওষুধ, ফার্মাকোলজি, ক্লিনিক্যাল গবেষণা ও ফার্মাসিউটিক্যাল শিল্প নিয়ে লেখেন।লেখকের প্রোফাইল দেখুন
+
+### সম্পর্কিত লেখা
+
+- জেনেরিক নাম বনাম ব্র্যান্ড নাম
+- বাংলাদেশে Prescription বনাম OTC ওষুধ
+- বাংলাদেশে নকল ওষুধ চেনার উপায়
+- DGDA-র বায়োইকুইভ্যালেন্স বিজ্ঞপ্তি ২০২৬
+
+---
+
+### Essential Medicines Explained: The WHO List and Bangladesh
+URL: https://sayedulabrar.site/blog/essential-medicines-who-list-bangladesh/ · Language: English · Published: 2026-12-19 · Author: Sayedul Abrar, pharmacist
+Summary: What essential medicines are, how WHO updated its Model List in 2025, and how Bangladesh's National Drug Policy 2016 treats essential drug lists.
+
+Englishবাংলা
+
+By Sayedul Abrar · Pharmacist · Published 19 December 2026 · 6 min read
+
+“Essential” sounds like “the most important medicines for me”. In public health it has a narrower meaning: the medicines a health system should prioritise so that people can get them, in the right form, at a price the system can afford. This article explains the WHO list behind the idea, how it was updated in 2025, and what Bangladesh's own policy says.
+
+In brief: WHO defines essential medicines as those that effectively and safely treat the priority health-care needs of populations. WHO has published its Model List every two years since 1977; the 24th edition (September 2025) lists 523 medicines for adults and 374 for children. Bangladesh's National Drug Policy 2016 asks for essential drug lists to be kept for each system of medicine and updated regularly. This is a policy explainer, not medical advice.
+
+### 1. What is an essential medicine?
+
+WHO describes essential medicines as those that “effectively and safely treat the priority health-care needs of populations” [1]. The word “priority” is the key. An essential medicines list is a planning tool: it helps governments, hospitals and buyers decide which medicines to make sure are available first.
+It is not a list of every useful medicine, and it is not a prescription guide for individual patients. A doctor chooses treatment for a person after assessing that person; a list works at the level of a population.
+
+### 2. The WHO Model List: how it works
+
+WHO says it has published the Model List of Essential Medicines every two years since 1977. The first list included about 200 medicines [2]. WHO also publishes a separate list for children (EMLc).
+The WHO lists in September 2025 (WHO news release, 5 September 2025) |
+| Item | What WHO reports
+| Edition | 24th WHO Model List (EML) and 10th children's list (EMLc)
+| Size | 523 medicines for adults; 374 for children
+| New in this edition | 20 medicines added to the EML and 15 to the EMLc; new uses for seven medicines already listed
+| Applications reviewed | 59, including 31 proposals to add new medicines or classes
+| Use | Adopted in over 150 countries as a basis for public-sector purchasing, supply and health-insurance or reimbursement schemes
+Among the additions WHO named were the GLP-1 receptor agonists semaglutide, dulaglutide and liraglutide, and the dual GLP-1/GIP agonist tirzepatide, for adults with type 2 diabetes who also have established cardiovascular or chronic kidney disease, and for obesity (BMI 30 or above). WHO also added pembrolizumab as a first-line single-agent option for certain metastatic cervical, colorectal and non-small cell lung cancers [1].
+Because the cycle is two years, the next edition would be expected around 2027. That date is an inference from the cycle, not an announcement.
+
+### 3. How does a medicine get on the list?
+
+WHO's fact sheet names three groups of considerations: public health relevance, evidence of benefits and harms, and cost, affordability and other relevant factors [2]. The 2025 release adds that, for cancer medicines, WHO looked for those proven to prolong life by at least four to six months [1].
+So “essential” is not the same as “cheap”, and it is not a quality grade. It means the medicine was judged, on evidence and cost, to be a priority for health systems.
+
+### 4. What does Bangladesh's policy say?
+
+Bangladesh formulated its first National Drug Policy in 1982. In a study of the policy's results, Ahmed and Islam report that an essential drugs list approved by the government initially identified 150 drugs with controlled prices, and that the number of regulated drugs was reduced to 117 in 1993 and increased to 209 in 2007 [4].
+The current National Drug Policy 2016 states, among its objectives, easy access to safe, effective and good-quality drugs at affordable prices (clause 2.1). It also says that:
+- separate essential drug lists will be prepared for Allopathic, Unani, Ayurvedic, Herbal and Homeopathic medicines (3.13);
+- the Essential Medicine List will be updated regularly, based on the essential medicine concept (4.3(j)); and
+- the essential drug concept and list should be taught in pharmacy courses (4.12(b)) [3].
+Not verified for this article: the current edition and size of Bangladesh's essential drug list. The policy text read for this article states no drug counts. Check the Directorate General of Drug Administration (DGDA) or the Ministry of Health and Family Welfare for the current official list.
+
+### 5. Policy and practice are different things
+
+A list does not guarantee supply. Ahmed and Islam surveyed primary healthcare facilities and found that only 6% of rural upazila health complexes and 15% of urban clinics had at least 15 of 20 key drugs available, and that antibiotics were prescribed in 44% of patient encounters (n=1,496). They concluded that availability, rational use and affordability for poor people had still not been achieved 27 years after the 1982 policy [4].
+These findings come from a study published in 2012, so they describe an older situation. They show why a list is a starting point: supply, prescribing and affordability still have to follow. The survey year is not confirmed here, and current figures may differ.
+
+### 6. What this means for patients and pharmacy students
+
+- Do not treat a list as a shopping list. Whether a medicine suits you is a decision for your doctor or pharmacist.
+- Read the generic name on the pack; see Generic Name vs Brand Name.
+- Know the difference between prescription and over-the-counter medicines; see Prescription vs OTC Medicines in Bangladesh.
+- Report suspected side effects through the proper channels; see Pharmacovigilance.
+
+### 7. Common misunderstandings
+
+- “Essential means low quality.” No. Essential describes priority for public health; quality is a separate matter handled through regulation and GMP.
+- “If a medicine is not on the list, it is unsafe or useless.” Not by itself. The list prioritises medicines for population-level planning, and a country's list can differ from the WHO Model List.
+- “The WHO list is a legal list for Bangladesh.” WHO calls it a model that countries adapt; Bangladesh's own lists are set under its national policy.
+
+### Key takeaways
+
+- Essential medicines are those that effectively and safely treat the priority health-care needs of populations (WHO).
+- The WHO Model List is updated every two years; the 24th edition (2025) has 523 adult and 374 children's medicines.
+- Bangladesh's National Drug Policy 2016 asks for essential drug lists for each system of medicine, updated regularly.
+- A list guides planning and supply; it does not replace a doctor's or pharmacist's advice, and supply can lag behind policy.
+- Check DGDA for Bangladesh's current official list; this article did not verify its size.
+
+### Frequently asked questions
+
+#### What does “essential medicine” mean?
+
+WHO defines essential medicines as those that effectively and safely treat the priority health-care needs of populations. They are priorities for health systems, not the only medicines that work.
+
+#### How often does WHO update its list?
+
+Every two years. The 24th edition was published on 5 September 2025, so the next would be expected around 2027.
+
+#### How many medicines are on the 2025 WHO list?
+
+WHO reports 523 medicines for adults and 374 for children in the updated lists.
+
+#### Does Bangladesh have its own essential drug list?
+
+Yes. The National Drug Policy 2016 says separate essential drug lists will be prepared for Allopathic, Unani, Ayurvedic, Herbal and Homeopathic medicines and updated regularly. The current edition was not verified for this article; check DGDA.
+
+#### If a medicine is not on the list, is it unsafe?
+
+Not by itself. The list prioritises medicines for population-level planning. Ask your doctor or pharmacist about a specific medicine.
+
+### References and further reading
+
+- WHO. WHO updates list of essential medicines to include key cancer, diabetes treatments (news release, 5 September 2025). Read source.
+- WHO. Essential medicines (fact sheet). Read source.
+- Government of Bangladesh. National Drug Policy 2016 (clauses 2.1, 3.13, 4.3(j) and 4.12(b)). Read source.
+- Ahmed SM, Islam QS. Availability and rational use of drugs in primary healthcare facilities following the National Drug Policy of 1982: is Bangladesh on right track? J Health Popul Nutr. 2012;30(1):99–108. doi:10.3329/jhpn.v30i1.11289. Read source.
+Sources checked on 19 December 2026. Statistics from the Bangladesh study are from a paper published in 2012 and may not reflect the current situation.
+Educational disclaimer: This article explains health policy for learning. It is not personal medical advice and does not recommend starting, stopping or changing a treatment. Bangladesh policy details should be confirmed with DGDA or the Ministry of Health and Family Welfare.
+
+### About the author
+
+Sayedul Abrar is a pharmacist and pharmaceutical product professional in Bangladesh who writes about medicines, pharmacology, clinical research and the pharmaceutical industry.Read author profile
+
+### Related reading
+
+- Generic Name vs Brand Name
+- Prescription vs OTC Medicines in Bangladesh
+- How to Spot Fake Medicine in Bangladesh
+- DGDA Bioequivalence Notice 2026
+
+---
+
 ### ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?
 URL: https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks-bangla/ · Language: Bangla · Published: 2026-12-19 · Author: Sayedul Abrar, pharmacist
 Summary: বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়, কী হয় না এবং জনস্বাস্থ্যে এর গুরুত্ব।

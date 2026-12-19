@@ -1,5 +1,36 @@
 [
   {
+    "slug": "essential-medicines-who-list-bangladesh",
+    "bn": "essential-medicines-who-list-bangladesh-bangla",
+    "date": "2026-12-19",
+    "kicker": "Regulation & policy",
+    "title": "Essential Medicines Explained: The WHO List and Bangladesh",
+    "image": "/assets/img/blog/essential-medicines/em-social-en.jpg",
+    "alt": "Essential medicines: a teal and coral capsule beside a gold-ringed tablet, with the title Essential Medicines.",
+    "accent": "#174F52",
+    "read": "6 min",
+    "slides": [
+      {
+        "h": "A priority list, not a prescription",
+        "p": [
+          "WHO: medicines that effectively and safely treat priority health-care needs.",
+          "The Model List is updated every two years."
+        ],
+        "img": "/assets/img/blog/essential-medicines/em-cover-en.webp",
+        "alt": "Essential medicines cover: a teal and coral capsule beside a gold-ringed tablet on a cream background.",
+        "r": "",
+        "sub": "",
+        "fit": "cover"
+      }
+    ],
+    "end": {
+      "h": "KEY TAKEAWAY",
+      "t": "The 2025 WHO list has 523 adult and 374 children's medicines. Check DGDA for Bangladesh's current list.",
+      "img": "/assets/img/blog/essential-medicines/em-social-en.jpg",
+      "alt": "Essential Medicines: the WHO List and Bangladesh, title card."
+    }
+  },
+  {
     "slug": "systematic-review-vs-meta-analysis",
     "bn": "systematic-review-vs-meta-analysis-bangla",
     "date": "2026-12-01",
