@@ -1,5 +1,5 @@
 # Sickle Cell Disease: Symptoms, Testing and Long-Term Care
-# সিকল সেল রোগ: লক্ষণ, পরীক্ষা ও দীর্ঘমেয়াদি যত্ন
+## সিকল সেল রোগ: লক্ষণ, পরীক্ষা ও দীর্ঘমেয়াদি যত্ন
 
 **Status:** Working draft for independent clinical, scientific and Bangla-language review. Not medical advice.  
 **Proposed slug:** `sickle-cell-disease-symptoms-testing-care`  
