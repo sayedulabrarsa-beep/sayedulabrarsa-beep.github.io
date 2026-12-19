@@ -22,12 +22,17 @@
 | 13 | Morning | Oral health — preventing tooth decay and gum disease | Bilingual Markdown draft | WHO Oral Health (2025), WHO Sugars and Dental Caries (2025), NHS oral-care guidance | Pending dental professional review; Bangladesh fluoride and child-care guidance needed | HTML pages not built | Draft |
 | 14 | Evening | Healthy sleep for adults — sleep duration and habits | Bilingual Markdown draft | CDC sleep guidance, NHLBI healthy sleep habits | Pending clinical review; local referral context needed | HTML pages not built | Draft |
 | 15 | Morning | Food safety at home — WHO five keys | Bilingual Markdown draft | WHO Five Keys to Safer Food and Food Safety fact sheet (2026) | Pending food-safety specialist review; Bangladesh storage and temperature guidance needed | HTML pages not built | Draft |
-| 16–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 16 | Evening | Cholesterol and lipid profile — understanding LDL, HDL, triglycerides and cardiovascular risk | Bilingual Markdown draft | WHO Dyslipidaemia fact sheet (15 Sep 2026) | Pending clinical/pharmacy review; confirm Bangladesh lipid-testing and risk protocols | HTML pages not built | Draft |
+| 17 | Morning | Migraine — symptoms, aura, triggers and headache warning signs | Bilingual Markdown draft | NHS Migraine and Headaches guidance | Pending clinician review; confirm Bangladesh emergency referral wording | HTML pages not built | Draft |
+| 18 | Evening | Hypothyroidism — symptoms, testing and treatment basics | Bilingual Markdown draft | NIDDK Hypothyroidism guidance | Pending endocrinology/pharmacy review; confirm local testing and pregnancy follow-up | HTML pages not built | Draft |
+| 19 | Morning | Menstrual health — period care, hygiene and when to seek help | Bilingual Markdown draft | UNICEF Menstrual Health and Hygiene guidance; UNICEF Bangladesh 2025 | Pending gynaecology/adolescent-health review; confirm local service pathways | HTML pages not built | Draft |
+| 20 | Evening | Everyday stress — coping habits and when to seek support | Bilingual Markdown draft | WHO Stress Q&A (30 Mar 2026), WHO stress-management guide | Pending mental-health professional review; add verified Bangladesh crisis/referral resources | HTML pages not built | Draft |
+| 21–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **15/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **14/60** (topics 2–15).
+- Topics with some draft material: **20/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **19/60** (topics 2–20).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
