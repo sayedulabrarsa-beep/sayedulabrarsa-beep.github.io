@@ -1,5 +1,5 @@
 # Menopause and Perimenopause: Symptoms, Health and Care
-# মেনোপজ ও পেরিমেনোপজ: লক্ষণ, স্বাস্থ্য ও যত্ন
+## মেনোপজ ও পেরিমেনোপজ: লক্ষণ, স্বাস্থ্য ও যত্ন
 
 **Status:** Working draft for gynaecology and Bangla-language review.  
 **Proposed slug:** `menopause-perimenopause-symptoms-health-care`  
