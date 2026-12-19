@@ -81,7 +81,9 @@ AKI may initially cause few obvious symptoms. Seek urgent assessment if you beco
 
 *Medical note: General education, not a personalised prescription. Do not start, stop or change prescribed medicines based on this article.*
 
-### References
+#**Safety note:** This article is not a personal pain-treatment plan. People with kidney disease, heart failure, high blood pressure, dehydration, pregnancy or a history of stomach ulcer or bleeding should seek professional advice before using an NSAID. Do not combine multiple NSAIDs unless specifically instructed by a clinician.
+
+## References
 1. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease
 2. National Kidney Foundation, *Safe Medicine Use with Chronic Kidney Disease*: https://www.kidney.org/kidney-topics/safe-medicine-use-chronic-kidney-disease
 3. NIDDK, *Keeping Kidneys Safe: Smart Choices about Medicines*: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
@@ -166,7 +168,9 @@ Paracetamol বা acetaminophen NSAID নয় এবং নির্ধার
 
 *স্বাস্থ্য-তথ্য নোট: সাধারণ শিক্ষামূলক তথ্য, ব্যক্তিগত প্রেসক্রিপশন নয়। এর ভিত্তিতে নিজে থেকে নির্ধারিত ওষুধ শুরু, বন্ধ বা পরিবর্তন করবেন না।*
 
-### তথ্যসূত্র
+#**নিরাপত্তা নোট:** এই লেখা ব্যক্তিগত ব্যথা-চিকিৎসার পরিকল্পনা নয়। কিডনি রোগ, হার্ট ফেইলিউর, উচ্চ রক্তচাপ, পানিশূন্যতা, গর্ভাবস্থা অথবা পাকস্থলীর আলসার বা রক্তক্ষরণের ইতিহাস থাকলে NSAID ব্যবহারের আগে পেশাদার পরামর্শ নিন। চিকিৎসক না বললে একাধিক NSAID একসঙ্গে ব্যবহার করবেন না।
+
+## তথ্যসূত্র
 ১. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease  
 ২. National Kidney Foundation, *Safe Medicine Use with CKD*: https://www.kidney.org/kidney-topics/safe-medicine-use-chronic-kidney-disease  
 ৩. NIDDK, *Keeping Kidneys Safe*: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe  
