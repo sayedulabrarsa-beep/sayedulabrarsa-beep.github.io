@@ -116,6 +116,8 @@ Resistant organisms and resistance genes can move among people, animals, food sy
 
 **Educational disclaimer:** This article is for general education and professional awareness. It is not personal medical advice, a diagnosis or a treatment recommendation. Consult a qualified healthcare professional for individual care.
 
+**Educational note:** This article explains surveillance findings for public and professional awareness. It does not identify the right antibiotic for an individual patient. Diagnosis and treatment must be based on clinical assessment and appropriate laboratory results.
+
 ## References
 
 1. IEDCR. *Report on National Antimicrobial Resistance Surveillance, Bangladesh, 2025* (published November 2025). https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-iedcr/2026/3/2ac5e5eb-2d1d-42d8-8cd0-efb569aa441c.pdf
@@ -247,6 +249,8 @@ Antibiogram হলো নির্দিষ্ট সময়ে কোনো �
 প্রতিরোধী জীবাণু ও resistance gene মানুষ, প্রাণী, খাদ্যব্যবস্থা এবং পরিবেশের মধ্যে ছড়াতে পারে। সমন্বিত নজরদারি মানবস্বাস্থ্যকেন্দ্রিক একক পদ্ধতিতে বাদ পড়া ঝুঁকি শনাক্ত করতে পারে।
 
 **শিক্ষামূলক সতর্কতা:** এই লেখা সাধারণ শিক্ষা ও পেশাগত সচেতনতার জন্য। এটি ব্যক্তিগত চিকিৎসা পরামর্শ, রোগ নির্ণয় বা চিকিৎসার নির্দেশনা নয়। ব্যক্তিগত স্বাস্থ্যসেবার জন্য যোগ্য স্বাস্থ্যপেশাজীবীর পরামর্শ নিন।
+
+**শিক্ষামূলক সতর্কতা:** এই লেখা জনসচেতনতা ও পেশাগত ধারণার জন্য নজরদারির তথ্য ব্যাখ্যা করে। কোনো নির্দিষ্ট রোগীর জন্য কোন অ্যান্টিবায়োটিক উপযুক্ত, তা এটি নির্ধারণ করে না। রোগ নির্ণয় ও চিকিৎসা ক্লিনিক্যাল মূল্যায়ন এবং উপযুক্ত পরীক্ষার ফলের ভিত্তিতে করতে হবে।
 
 ## তথ্যসূত্র
 
