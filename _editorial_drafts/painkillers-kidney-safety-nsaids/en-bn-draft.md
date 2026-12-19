@@ -81,7 +81,7 @@ AKI may initially cause few obvious symptoms. Seek urgent assessment if you beco
 
 *Medical note: General education, not a personalised prescription. Do not start, stop or change prescribed medicines based on this article.*
 
-#**Safety note:** This article is not a personal pain-treatment plan. People with kidney disease, heart failure, high blood pressure, dehydration, pregnancy or a history of stomach ulcer or bleeding should seek professional advice before using an NSAID. Do not combine multiple NSAIDs unless specifically instructed by a clinician.
+**Safety note:** This article is not a personal pain-treatment plan. People with kidney disease, heart failure, high blood pressure, dehydration, pregnancy or a history of stomach ulcer or bleeding should seek professional advice before using an NSAID. Do not combine multiple NSAIDs unless specifically instructed by a clinician.
 
 ## References
 1. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease
@@ -168,7 +168,7 @@ Paracetamol বা acetaminophen NSAID নয় এবং নির্ধার
 
 *স্বাস্থ্য-তথ্য নোট: সাধারণ শিক্ষামূলক তথ্য, ব্যক্তিগত প্রেসক্রিপশন নয়। এর ভিত্তিতে নিজে থেকে নির্ধারিত ওষুধ শুরু, বন্ধ বা পরিবর্তন করবেন না।*
 
-#**নিরাপত্তা নোট:** এই লেখা ব্যক্তিগত ব্যথা-চিকিৎসার পরিকল্পনা নয়। কিডনি রোগ, হার্ট ফেইলিউর, উচ্চ রক্তচাপ, পানিশূন্যতা, গর্ভাবস্থা অথবা পাকস্থলীর আলসার বা রক্তক্ষরণের ইতিহাস থাকলে NSAID ব্যবহারের আগে পেশাদার পরামর্শ নিন। চিকিৎসক না বললে একাধিক NSAID একসঙ্গে ব্যবহার করবেন না।
+**নিরাপত্তা নোট:** এই লেখা ব্যক্তিগত ব্যথা-চিকিৎসার পরিকল্পনা নয়। কিডনি রোগ, হার্ট ফেইলিউর, উচ্চ রক্তচাপ, পানিশূন্যতা, গর্ভাবস্থা অথবা পাকস্থলীর আলসার বা রক্তক্ষরণের ইতিহাস থাকলে NSAID ব্যবহারের আগে পেশাদার পরামর্শ নিন। চিকিৎসক না বললে একাধিক NSAID একসঙ্গে ব্যবহার করবেন না।
 
 ## তথ্যসূত্র
 ১. National Kidney Foundation, *Pain Medicines and Kidney Disease*: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease  
