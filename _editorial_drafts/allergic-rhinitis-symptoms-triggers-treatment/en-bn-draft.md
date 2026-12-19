@@ -2,6 +2,10 @@
 **বাংলা শিরোনাম:** অ্যালার্জিক রাইনাইটিস: লক্ষণ, কারণ, পরীক্ষা ও ব্যবস্থাপনা
 
 ## SEO brief
+
+### Existing site page to link contextually
+
+- **Medicine-specific related reading:** [Montelukast: Uses, Side Effects and the Mood Warning](/health-tips/montelukast-uses-side-effects-warning/). Keep the new article focused on allergic rhinitis symptoms, triggers, assessment and general care; use the existing page only when explaining a specific medicine. Do not turn the overview into a second montelukast article.
 - Proposed slug: `allergic-rhinitis-symptoms-triggers-treatment`
 - Search intent: Informational; understand recurrent sneezing, itchy/runny nose and safe symptom management.
 - Primary keyword: allergic rhinitis
