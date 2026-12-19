@@ -149,7 +149,7 @@ No. A clinician may intentionally change treatment. The important step is to ide
 
 ---
 
-# ওষুধের তালিকা কেন গুরুত্বপূর্ণ: চিকিৎসার এক ধাপ থেকে অন্য ধাপে Medication Reconciliation
+## ওষুধের তালিকা কেন গুরুত্বপূর্ণ: চিকিৎসার এক ধাপ থেকে অন্য ধাপে Medication Reconciliation
 
 **বিভাগ:** ফার্মা ব্লগ / ওষুধের নিরাপত্তা  
 **অবস্থা:** গবেষণাভিত্তিক দ্বিভাষিক খসড়া — প্রকাশের আগে স্বাধীন ক্লিনিক্যাল রিভিউ আবশ্যক  
