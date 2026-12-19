@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is fatty liver?
 
@@ -60,7 +60,7 @@ Do not self-prescribe. Some supplements and herbal products can injure the liver
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## ফ্যাটি লিভার কী?
 
