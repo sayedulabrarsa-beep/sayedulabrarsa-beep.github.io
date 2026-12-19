@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What are kidney stones?
 
@@ -56,7 +56,7 @@ Antibiotics do not treat a stone itself. They are used when a bacterial infectio
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## কিডনিতে পাথর কী?
 
