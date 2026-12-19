@@ -41,7 +41,11 @@ Do not start, stop or adjust Parkinson’s medicines without the treating clinic
 - Discuss constipation, sleep, mood and swallowing concerns.
 - Involve family or caregivers with the person’s agreement.
 
-### FAQs
+### Day-to-day care in Bangladesh
+
+At appointments, take the person's current medicine list and note the time each dose is taken. Tell the clinician about falls, freezing while walking, swallowing difficulty, constipation, sleep problems or hallucinations; these details can change the care plan. Ask whether physiotherapy, speech and swallowing assessment, or occupational therapy would help. Availability differs between facilities, so ask the treating team about referral options rather than delaying care while searching for a particular service.
+
+## FAQs
 **Does every hand tremor mean Parkinson’s?** No. Tremor has many possible causes and needs assessment in context.
 
 **Is Parkinson’s only a movement disorder?** No. Sleep, mood, bowel function, pain and thinking can also be affected.
@@ -95,7 +99,11 @@ Do not start, stop or adjust Parkinson’s medicines without the treating clinic
 - কোষ্ঠকাঠিন্য, ঘুম, মেজাজ ও গিলতে সমস্যা নিয়ে আলোচনা করুন।
 - ব্যক্তির সম্মতি নিয়ে পরিবার ও পরিচর্যাকারীদের যুক্ত করুন।
 
-### সাধারণ প্রশ্ন
+### বাংলাদেশে দৈনন্দিন যত্নের ব্যবহারিক দিক
+
+চিকিৎসকের কাছে গেলে রোগীর সব ওষুধের তালিকা এবং কোন সময়ে কোন ডোজ নেওয়া হয় তা লিখে নিন। পড়ে যাওয়া, হাঁটার সময় হঠাৎ পা আটকে যাওয়া, গিলতে সমস্যা, কোষ্ঠকাঠিন্য, ঘুমের সমস্যা বা অস্বাভাবিক কিছু দেখা—এসব তথ্য চিকিৎসককে জানান। ফিজিওথেরাপি, কথা বলা ও গিলতে পারার মূল্যায়ন, অথবা দৈনন্দিন কাজের প্রশিক্ষণ দরকার কি না জিজ্ঞেস করুন। সব প্রতিষ্ঠানে একই সেবা নাও থাকতে পারে; নির্দিষ্ট সেবা খুঁজতে গিয়ে চিকিৎসা বিলম্ব না করে চিকিৎসক দলের কাছে রেফারেলের পথ জেনে নিন।
+
+## সাধারণ প্রশ্ন
 **হাত কাঁপলেই কি পারকিনসন?** না। কাঁপুনির অনেক কারণ থাকতে পারে; সামগ্রিকভাবে মূল্যায়ন প্রয়োজন।
 
 **পারকিনসন কি শুধু চলাফেরার রোগ?** না। ঘুম, মেজাজ, অন্ত্রের কাজ, ব্যথা ও চিন্তাভাবনাও প্রভাবিত হতে পারে।
