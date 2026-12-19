@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is tuberculosis?
 
@@ -61,7 +61,7 @@ No. Complete the regimen exactly as prescribed and attend follow-up.
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## যক্ষ্মা কী?
 
