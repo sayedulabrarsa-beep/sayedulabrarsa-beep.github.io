@@ -9,7 +9,7 @@ Publication timing: assign only after scientific, editorial and technical approv
 
 ---
 
-# ENGLISH VERSION
+## ENGLISH VERSION
 
 ## Bangladesh's Antimicrobial Resistance Surveillance: What IEDCR's 2025 Report and 2026 Update Show
 
@@ -128,7 +128,7 @@ Resistant organisms and resistance genes can move among people, animals, food sy
 
 ---
 
-# বাংলা সংস্করণ
+## বাংলা সংস্করণ
 
 ## বাংলাদেশে অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স: IEDCR-এর ২০২৫ সালের প্রতিবেদন ও ২০২৬ সালের হালনাগাদ তথ্য
 
