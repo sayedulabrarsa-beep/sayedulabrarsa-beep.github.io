@@ -1,11 +1,10 @@
 # Heat Stress in Bangladesh: Warning Signs and Protection for Outdoor and Indoor Workers
 **বাংলাদেশে অতিরিক্ত গরমে অসুস্থতা: বাইরে ও ঘরের ভেতরে কাজ করা মানুষের সতর্কসংকেত ও সুরক্ষা**
 
-> STATUS: RESEARCHED BILINGUAL DRAFT — NOT APPROVED FOR PUBLICATION. Research sources checked 19 December 2026. Independent clinical, Bangla-language, technical and SEO review remains pending.
+> STATUS: RESEARCHED BILINGUAL DRAFT — NOT APPROVED FOR PUBLICATION. Independent clinical, Bangla-language, technical and SEO review remains pending.
 
 Proposed slug: `heat-stress-bangladesh-workers-warning-signs-prevention`
 Section: Health Tips
-Proposed image prompt: `_editorial_drafts/heat-stress-bangladesh/image-prompt.md`
 Editorial scope: public education and occupational heat-health awareness. This is not a clinical protocol or a substitute for workplace risk assessment.
 
 ---
