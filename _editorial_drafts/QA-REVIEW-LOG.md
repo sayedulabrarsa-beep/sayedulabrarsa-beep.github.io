@@ -396,3 +396,12 @@ No production HTML, CSS, JavaScript, image assets, DNS, hosting or publishing wo
 - Added MedlinePlus and NHLBI sources to the cholesterol/lipid-profile article.
 - Ran a limited stock-phrase scan; no common generic AI-writing phrases were found. This does not certify human authorship. Human review and professional Bangla editing remain required.
 - The detailed scope and limitations are recorded in `_editorial_drafts/CONTENT-QUALITY-AUDIT.md`.
+
+
+## Full-file structure verification (19 December 2026)
+
+Fetched the full contents of all 59 new Markdown draft pairs and confirmed that each has one H1 title, English and Bangla section labels, FAQ content and source references. Normalised additional top-level headings to H2; added explicit language labels to LASA and medication reconciliation; corrected the healthy-sleep heading. Added explicit bilingual safety/educational notes to AMR, diabetes foot care, inhaler technique, missed-dose guidance, NSAID/kidney safety and stroke.
+
+The earlier patch-only scan incorrectly flagged TB and UTI as lacking FAQs and sources; complete-file inspection confirmed that both contain bilingual FAQs and three source references each. No FAQ/source repair was required for those two articles.
+
+See `_editorial_drafts/CONTENT-QUALITY-AUDIT.md` for full scope and limitations. This remains a non-clinical structural/editorial pass; qualified clinical and Bangla review are still outstanding.
