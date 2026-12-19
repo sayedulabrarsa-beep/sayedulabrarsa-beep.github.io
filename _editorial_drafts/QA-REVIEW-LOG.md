@@ -67,10 +67,31 @@ Files are stored at:
 
 These are Markdown working drafts, not approved medical guidance or built website pages. No image prompts were added.
 
+## Batch 4 — five new bilingual drafts (19 December 2026)
+
+Repository searches were run before topic selection. Existing dengue coverage, measles/MR vaccination coverage and ORS/food-poisoning content were excluded. The following five topics were prepared as English/Bangla Markdown pairs:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Cholesterol and lipid profile | WHO Dyslipidaemia fact sheet (15 Sep 2026) | Clinical/pharmacy review; local lipid testing and risk protocols |
+| Migraine and headache warning signs | NHS Migraine and Headaches guidance | Clinician review; local emergency referral wording |
+| Hypothyroidism | NIDDK Hypothyroidism guidance | Endocrinology/pharmacy review; local testing and pregnancy follow-up |
+| Menstrual health and hygiene | UNICEF guidance; UNICEF Bangladesh (2025) | Gynaecology/adolescent-health review; local service pathways |
+| Everyday stress and coping | WHO Stress Q&A (2026), WHO stress-management guide | Mental-health review; verify Bangladesh crisis/referral resources |
+
+Files:
+- `_editorial_drafts/cholesterol-lipid-profile-explained/en-bn-draft.md`
+- `_editorial_drafts/migraine-headache-warning-signs/en-bn-draft.md`
+- `_editorial_drafts/hypothyroidism-underactive-thyroid/en-bn-draft.md`
+- `_editorial_drafts/menstrual-health-periods-hygiene/en-bn-draft.md`
+- `_editorial_drafts/stress-management-everyday-mental-wellbeing/en-bn-draft.md`
+
+All five are working drafts. No HTML pages, images or image prompts were created in this batch.
+
 ## Publication status
 
-- Topics with some draft material: **15/60**.
-- Newly prepared bilingual Markdown pairs in this branch: **14/60**.
+- Topics with some draft material: **20/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **19/60**.
 - Existing bilingual pages carried forward: **1/60**.
 - Independent clinical review completed: **0/60**.
 - Technically ready to publish: **0/60**.
