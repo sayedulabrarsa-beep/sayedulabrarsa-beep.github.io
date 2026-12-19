@@ -1,0 +1,9 @@
+# Image prompt — Heat Stress in Bangladesh
+
+**Use for:** Health Tips bilingual article on occupational heat stress.
+**Output:** 3840×2160, 16:9, 4K UHD.
+
+Create a premium editorial hero illustration about workers protecting themselves from extreme heat in Bangladesh. Show a realistic, respectful Bangladeshi outdoor worker (for example, a rickshaw puller or construction worker) taking a safe cooling break in a shaded rest area, with a water container nearby and a subtle Dhaka streetscape in the middle distance. Include a second, smaller visual layer through a factory window or open doorway suggesting that indoor workers can also face heat, but keep the composition uncluttered. The image should communicate prevention, dignity and practical workplace protection—not illness, suffering or a medical diagnosis. Use natural tropical daylight, a visible contrast between hot sun and cool shade, layered foreground/midground/background, refined depth and a calm premium editorial finish. Place the worker and cooling-break story on the RIGHT 55%; reserve the LEFT 45% as completely empty warm-cream/soft-sage negative space for a manually added headline in either English or Bangla. Use deep teal #174F52, charcoal #253238, amber-coral #E98250, warm cream #F7F1E6, soft sage #DCEBE7, muted gold #D8A84E and steel blue #526D82. No text, letters, numbers, labels, logos, watermarks, captions, signs, UI, brand marks or pseudo-writing. No thermometer numbers, no heat-map legends, no medical equipment and no dramatic distress. 4K UHD, 16:9, crisp but warm editorial illustration, high visual clarity at thumbnail size.
+
+## Alternate composition
+For a second editorial option, move the worker and shaded rest scene to the LEFT 55%, leaving the RIGHT 45% entirely blank and quiet. Keep the same palette and visual story but change the camera angle and background arrangement so it is not a mirrored duplicate.
