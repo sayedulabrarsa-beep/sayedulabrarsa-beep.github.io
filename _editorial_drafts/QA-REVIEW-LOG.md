@@ -90,11 +90,35 @@ All five are working drafts. No HTML pages, images or image prompts were created
 
 ## Publication status
 
-- Topics with some draft material: **20/60**.
-- Newly prepared bilingual Markdown pairs in this branch: **19/60**.
+- Topics with some draft material: **25/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **24/60**.
 - Existing bilingual pages carried forward: **1/60**.
 - Independent clinical review completed: **0/60**.
 - Technically ready to publish: **0/60**.
 - Published from this branch: **0/60**.
 
 No content from this branch has been merged or published. No image prompts or image briefs are stored in this workspace.
+
+
+## Batch 5 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate searches were run for fatty liver/MASLD, osteoporosis, hepatitis B, kidney stones and PCOS. Vitamin D deficiency was not selected because the site already has related vitamin-supplement coverage. The five English/Bangla working-draft pairs were created:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Fatty liver (MASLD) | NIDDK, American College of Gastroenterology | Hepatology/clinical review; verify fibrosis assessment and Bangladesh care pathway |
+| Osteoporosis | NIAMS, NIH/NIA | Clinician review; confirm local screening, calcium and vitamin D guidance |
+| Hepatitis B | WHO 2026 fact sheet, WHO Bangladesh 2026 | Public-health/hepatology review; verify Bangladesh EPI birth-dose and adult vaccination schedules |
+| Kidney stones | NIDDK | Urology/clinical review; verify urgent referral advice and fluid guidance for comorbidities |
+| PCOS | WHO 2026 fact sheet, MedlinePlus | Gynaecology/endocrinology review; check adolescent diagnostic criteria and local care pathways |
+
+Files:
+- `_editorial_drafts/fatty-liver-masld-explained/en-bn-draft.md`
+- `_editorial_drafts/osteoporosis-bone-health-fracture-prevention/en-bn-draft.md`
+- `_editorial_drafts/hepatitis-b-testing-vaccination-prevention/en-bn-draft.md`
+- `_editorial_drafts/kidney-stones-symptoms-prevention/en-bn-draft.md`
+- `_editorial_drafts/pcos-symptoms-diagnosis-long-term-health/en-bn-draft.md`
+
+Each file contains English and Bangla copy, proposed slug, search intent, primary/related keywords, meta description, practical guidance, FAQs, source URLs, SEO implementation notes and explicit pre-publication review requirements. No images or image prompts were added.
+
+These are working drafts only. No independent clinical approval, Bangla copy-edit, HTML build or publication is claimed.
