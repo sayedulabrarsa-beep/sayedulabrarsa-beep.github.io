@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is osteoporosis?
 
@@ -60,7 +60,7 @@ No. Food sources are preferred when adequate. Supplements should be considered a
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## অস্টিওপোরোসিস কী?
 
