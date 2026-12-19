@@ -1,0 +1,100 @@
+# Content Quality Audit — 60-Topic Bilingual Programme
+
+**Audit date:** 19 December 2026  
+**Branch:** `editorial-drafts/60-article-programme`  
+**Scope:** 59 newly prepared English–Bangla Markdown draft pairs plus the one existing bilingual wastewater-surveillance article carried forward from `main`.  
+**Status:** Preliminary structural and source-quality audit. This is not a qualified clinical sign-off, professional Bangla copy-edit certificate, or publication approval.
+
+## What was checked
+
+- Confirmed the PR contains 59 newly drafted bilingual Markdown files.
+- Inspected article headings, English/Bangla structure, SEO metadata, FAQ and safety sections, source lists, local-context notes and stale repository references.
+- Reviewed the current site article template and its actual Health Tips generator.
+- Rechecked selected high-risk and Bangladesh-specific claims against current authoritative and local sources.
+- Searched for common stock AI-writing phrases. This is only a style check; no detector can reliably certify that text is or is not AI-generated.
+
+## Corrections already made
+
+### 1. Antimicrobial resistance in Bangladesh
+
+File: `amr-surveillance-bangladesh-iedcr-2025/en-bn-draft.md`
+
+- Updated the title and opening so the 2025 report is no longer incorrectly presented as the latest available surveillance period.
+- Added the November 2026 surveillance summary for July 2025–June 2026: 99,867 samples, 85,520 culture-positive isolates, about 78% Gram-negative organisms, *E. coli* 33%, *K. pneumoniae* 21%, and 795/1,118 bacteria–antibiotic result combinations with susceptibility of 60% or lower.
+- Clearly explained that laboratory combinations are not patient treatment-failure rates and cannot be used to choose an individual antibiotic.
+- Kept the 2025 primary report's detailed data in a separate section.
+- Removed a stale reference to a deleted image-prompt file.
+- Avoided quoting facility counts as interchangeable because the report summary and IEDCR programme page describe active/contributing sites differently.
+- Added BSS and *The Daily Star* references for the newer update. The complete 2026 primary report and its detailed MDR denominators still need direct verification before more detailed 2026 statistics are added.
+
+### 2. Malaria in Bangladesh
+
+File: `malaria-bangladesh-symptoms-testing-prevention/en-bn-draft.md`
+
+- Added DGHS-reported 2025 data: 10,162 cases and 16 deaths.
+- Added the district breakdown reported for Bandarban, Rangamati, Cox's Bazar and Khagrachhari.
+- Added the December 2026 government programme context that direct interventions continue in 13 districts.
+- Clarified that concentration in high-burden districts does not mean malaria occurs only there.
+- Added dated Bangladesh sources alongside WHO and the national strategic plan.
+
+### 3. Stronger authoritative source coverage
+
+Added further authoritative references to:
+- Osteomyelitis: PIDS/IDSA paediatric guideline and IDSA adult vertebral osteomyelitis guideline.
+- Rheumatic heart disease: WHO 2024 prevention and diagnosis guideline.
+- Colorectal cancer: NHS symptoms and referral guidance.
+- Hypothyroidism: NHS diagnosis and treatment guidance.
+- Peripheral artery disease: NHLBI symptoms and CDC overview.
+- Anaemia: NHS iron-deficiency anaemia guidance.
+
+These sources strengthen the research base; they do not replace local clinical review.
+
+## Design and implementation findings
+
+The existing site should remain visually unchanged. The established Health Tips article system is:
+
+- `_src/health_articles.py` builds paired English and Bangla pages.
+- `_src/health_content_*.py` contains article data.
+- The existing `how-do-medicines-work-in-the-body` pages are the generator's layout template.
+- `_src/data/health_tips.json` controls Health Tips listing membership.
+- `_src/health_tips.py` refreshes the Health Tips list and removes those entries from the Pharma Blog list.
+- The generator preserves the established article structure, shared navigation, metadata, canonical/hreflang relationships, structured data, quick answer, story, doctor box, key takeaways, FAQ, references, author card and related links.
+
+**Documentation discrepancy to resolve before implementation:** `_src/README.md` describes blog source files under `_src/content/blog/<slug>.json`, but that directory currently contains only `.gitkeep`. Health Tips pages are actually built by `health_articles.py` from `health_content_*.py`. Do not assume the JSON convention applies to this 60-topic Health Tips programme. The existing generator and template should be followed.
+
+## Programme-wide issues to resolve before HTML build
+
+1. **Claim-level citations:** most drafts currently have source lists, but not every medical claim is mapped to a precise source. Add source notes to the relevant paragraphs/claims during the content-data conversion; do not invent references.
+2. **Bangladesh-specific guidance:** several articles still contain explicit local-review requirements. Confirm local testing access, treatment availability, referral pathways, emergency contacts and national programme guidance before publication.
+3. **Clinical safety:** verify red flags, children/pregnancy advice, medicine warnings, test interpretation and all numerical thresholds with a qualified reviewer.
+4. **Bangla language quality:** a professional Bangla editor should review terminology, natural phrasing, reading level and regional clarity. Avoid translating English sentence structures word-for-word.
+5. **Structure normalisation:** some source files use inconsistent Markdown heading levels or combined-language H1s. The final English and Bangla pages must each have one clear H1 and a logical H2/H3 hierarchy.
+6. **Local examples:** use familiar Bangladeshi food, work, family and healthcare examples only where they improve understanding and are medically appropriate. Avoid invented patient stories presented as real.
+7. **Originality and overlap:** check each topic against existing live URLs immediately before build. Related topics such as anaemia/iron deficiency, eczema/psoriasis, IBD/IBS, thyroid disease, hypertension and kidney disease need clear search intent and distinct value.
+8. **Media assets:** no image prompts or image briefs are stored in this repository. Article-specific cover and takeaway assets remain a separate task. Do not ship broken image paths or reuse an unrelated image just to fill a slot.
+
+## Structural consistency findings
+
+- All 59 draft files were found in PR #128.
+- The paired language sections exist, but the Markdown heading conventions are not identical across all files.
+- Some files use a formal SEO brief; others use a shorter set of metadata fields and implementation notes. Normalise these fields in the final page data without forcing keywords into the reader-facing copy.
+- Some shorter drafts should be expanded only where a genuine Bangladesh-specific explanation, practical example, safety clarification or source-backed detail is missing. Do not add filler to reach a word count.
+- The draft programme is not yet HTML, is not yet visually previewed, and has not been deployed.
+
+## Required gates before any article is marked ready
+
+- [ ] Claim-by-claim source verification for English and Bangla.
+- [ ] Independent clinical/pharmaceutical review by a suitably qualified professional.
+- [ ] Bangladesh-specific pathway and service verification.
+- [ ] Professional Bangla copy-edit.
+- [ ] Live-site duplicate/cannibalisation review.
+- [ ] Convert to the established article data structure and generator.
+- [ ] Supply approved, article-specific media assets; verify all paths and alt text.
+- [ ] Build on the draft branch using the active workflow only; never run retired `_src/build.py`.
+- [ ] Check mobile, dark mode, accessibility, links, schema, canonical, hreflang and page speed.
+- [ ] Author approval before merge/deploy.
+- [ ] Verify both English and Bangla live URLs after deployment.
+
+## Current publication status
+
+**60/60 topics have draft material. 59/60 have new Markdown pairs; topic 1 is an existing bilingual article carried forward. No topic has independent clinical approval from this audit. No draft-branch article has been merged or published.**
