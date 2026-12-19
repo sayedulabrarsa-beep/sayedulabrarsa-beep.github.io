@@ -62,12 +62,16 @@
 | 53 | Morning | Osteomyelitis — bone infection symptoms, diagnosis and treatment | Bilingual Markdown draft | NHS Osteomyelitis | Pending orthopaedic/infectious-disease review; verify diabetic-foot and Bangladesh hospital pathways | HTML pages not built | Draft |
 | 54 | Evening | Celiac disease — testing and lifelong gluten-free diet | Bilingual Markdown draft | NIDDK symptoms, diagnosis, treatment and diet resources | Pending gastroenterology/dietitian review; confirm local test access and Bangladeshi food guidance | HTML pages not built | Draft |
 | 55 | Morning | Obstructive sleep apnoea — symptoms, sleep testing and treatment | Bilingual Markdown draft | NHLBI Sleep Apnea symptoms and treatment | Pending sleep/respiratory review; confirm local sleep-study and CPAP access, driving safety advice | HTML pages not built | Draft |
-| 56–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 56 | Evening | Allergic rhinitis — symptoms, triggers, diagnosis and treatment | Bilingual Markdown draft | NHS; MedlinePlus; AAAAI | Pending ENT/allergy and pharmacy review; verify Bangladesh medicine and referral context | HTML pages not built | Draft |
+| 57 | Morning | Constipation — symptoms, causes, safe self-care and warning signs | Bilingual Markdown draft | NIDDK symptoms, causes, diagnosis and treatment | Pending gastroenterology/primary-care and pharmacy review; validate local diet and referral wording | HTML pages not built | Draft |
+| 58 | Evening | Malaria in Bangladesh — symptoms, testing, prevention and urgent care | Bilingual Markdown draft | WHO Malaria fact sheet (9 Dec 2026); Bangladesh National Strategic Plan 2024–2030; WHO Guidelines for malaria | Pending Bangladesh malaria programme/public-health and infectious-disease review; recheck current endemic areas and national case-management guidance | HTML pages not built | Draft |
+| 59 | Morning | Blood donation in Bangladesh — donor eligibility, safety and what to expect | Bilingual Markdown draft | WHO Bangladesh World Blood Donor Day 2025; WHO Blood Donor Selection guidelines | Pending DGHS/National Safe Blood Transfusion Programme and transfusion-medicine review; confirm current donor criteria and deferral periods | HTML pages not built | Draft |
+| 60 | Evening | Lactose intolerance — symptoms, testing and balanced diet | Bilingual Markdown draft | NIDDK symptoms, diagnosis, treatment and nutrition; NHS | Pending gastroenterology/dietitian review; validate local dairy alternatives and child nutrition wording | HTML pages not built | Draft |
 
 ## Completion accounting
 
-- Topics with some draft material: **55/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **54/60** (topics 2–55).
+- Topics with some draft material: **60/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **59/60** (topics 2–60).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
@@ -75,7 +79,7 @@
 
 ## Pending quality work
 
-1. Independent clinical/pharmaceutical review of all 45 topics; this cannot be represented as complete without a qualified human reviewer.
+1. Independent clinical/pharmaceutical review of all 60 topics; this cannot be represented as complete without a qualified human reviewer.
 2. Verify exact numerical claims and all Bangladesh-specific clinical pathways against primary/local sources.
 3. Complete professional Bangla copy-editing and terminology consistency.
 4. Recheck source URLs and publication dates at implementation time.
