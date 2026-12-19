@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is gout?
 
@@ -55,7 +55,7 @@ Do not stop without medical advice. The medicine is intended to lower urate over
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## গাউট কী?
 
