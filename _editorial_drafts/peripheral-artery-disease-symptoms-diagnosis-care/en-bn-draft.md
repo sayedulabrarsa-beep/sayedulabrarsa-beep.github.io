@@ -111,5 +111,8 @@ General education only. Vascular/cardiology review must verify emergency limb-is
 - CDC. About Peripheral Artery Disease: https://www.cdc.gov/heart-disease/about/peripheral-arterial-disease.html
 - NHLBI. Peripheral Artery Disease — Diagnosis: https://www.nhlbi.nih.gov/health/peripheral-artery-disease/diagnosis
 
+- NHLBI. Peripheral Artery Disease — Symptoms: https://www.nhlbi.nih.gov/health/peripheral-artery-disease/symptoms
+- CDC. About Peripheral Artery Disease (15 May 2024): https://www.cdc.gov/heart-disease/about/peripheral-arterial-disease.html
+
 ## SEO implementation notes
 Link to diabetes foot-care and cardiovascular-risk content after confirming live URLs. Explain PAD at first mention; do not confuse arterial disease with varicose veins or other venous conditions.
