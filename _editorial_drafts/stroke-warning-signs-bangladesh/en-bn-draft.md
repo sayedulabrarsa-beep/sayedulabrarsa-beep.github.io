@@ -12,14 +12,18 @@ A stroke can happen suddenly. A person may be speaking normally and then develop
 
 A stroke occurs when blood flow to part of the brain is blocked or a blood vessel in the brain bleeds. Brain cells can be damaged quickly. Rapid assessment matters because some treatments are time-sensitive.
 
-### Remember FAST
+### Remember B.E. F.A.S.T.
 
+Stroke can affect balance and vision as well as the face, arms and speech. Use **B.E. F.A.S.T.** as a quick reminder:
+
+- **B — Balance:** Is there sudden dizziness, loss of balance or difficulty walking?
+- **E — Eyes:** Is there sudden blurred vision, double vision or loss of sight?
 - **F — Face:** Ask the person to smile. Does one side of the face droop?
 - **A — Arms:** Ask them to raise both arms. Does one arm feel weak or drift down?
 - **S — Speech:** Ask them to repeat a simple sentence. Is speech slurred, strange or difficult to understand?
-- **T — Time:** If any sign is present, seek emergency medical help immediately. Note when symptoms began or when the person was last known to be well.
+- **T — Time:** If any one of these signs appears suddenly, seek emergency medical help immediately. Note when symptoms began or when the person was last known to be well.
 
-A person does not need all three symptoms. One sudden sign can be enough to suspect stroke.
+A person does not need to show every sign. One sudden warning sign can be enough to suspect stroke.
 
 ### Other sudden warning signs
 
@@ -29,7 +33,7 @@ Symptoms vary. Do not dismiss a possible stroke because the person is young, has
 
 ### What to do immediately
 
-1. **Call emergency help.** In Bangladesh, call the national emergency service at **999** and request ambulance assistance.
+1. **Call emergency help.** In Bangladesh, call the national emergency service at **999** and request ambulance assistance. If an ambulance is not available promptly, arrange the fastest safe transport to an emergency department; do not wait at home.
 2. **Record the time.** Note when symptoms started. If unknown, record when the person was last seen well.
 3. **Stay with the person.** Keep them safe and prevent falls.
 4. **Do not give food, water or tablets by mouth.** Stroke can affect swallowing and cause choking or aspiration.
@@ -90,14 +94,18 @@ Work with a healthcare professional to monitor blood pressure, glucose and chole
 
 মস্তিষ্কের কোনো অংশে রক্ত চলাচল বন্ধ হয়ে গেলে অথবা মস্তিষ্কের রক্তনালি ফেটে রক্তক্ষরণ হলে স্ট্রোক হয়। এতে দ্রুত মস্তিষ্কের কোষ ক্ষতিগ্রস্ত হতে পারে। কিছু চিকিৎসা নির্দিষ্ট সময়ের মধ্যে দিতে হয় বলে দ্রুত পরীক্ষা জরুরি।
 
-### FAST মনে রাখুন
+### B.E. F.A.S.T. মনে রাখুন
 
+স্ট্রোকে মুখ, হাত ও কথার পাশাপাশি হঠাৎ ভারসাম্য বা দৃষ্টির সমস্যাও হতে পারে। সহজে মনে রাখতে **B.E. F.A.S.T.** ব্যবহার করুন:
+
+- **B — Balance বা ভারসাম্য:** হঠাৎ মাথা ঘোরা, ভারসাম্য হারানো বা হাঁটতে অসুবিধা হচ্ছে কি?
+- **E — Eyes বা চোখ:** হঠাৎ ঝাপসা দেখা, দুটি দেখা বা দৃষ্টি কমে যাচ্ছে কি?
 - **F — Face বা মুখ:** ব্যক্তিকে হাসতে বলুন। মুখের এক পাশ কি নিচে ঝুলে যাচ্ছে?
 - **A — Arms বা হাত:** দুই হাত তুলতে বলুন। একটি হাত কি দুর্বল বা নিচে নেমে যাচ্ছে?
 - **S — Speech বা কথা:** একটি সহজ বাক্য বলতে বলুন। কথা কি জড়িয়ে যাচ্ছে, অস্বাভাবিক শোনাচ্ছে বা বুঝতে অসুবিধা হচ্ছে?
-- **T — Time বা সময়:** যেকোনো একটি লক্ষণ থাকলেও দ্রুত জরুরি চিকিৎসা নিন। লক্ষণ কখন শুরু হয়েছে অথবা শেষ কখন ব্যক্তিকে স্বাভাবিক দেখা গিয়েছিল, সময়টি লিখে রাখুন।
+- **T — Time বা সময়:** হঠাৎ এসব লক্ষণের যেকোনো একটি দেখা দিলেই জরুরি চিকিৎসা নিন। লক্ষণ কখন শুরু হয়েছে অথবা শেষ কখন ব্যক্তিকে স্বাভাবিক দেখা গিয়েছিল, সময়টি লিখে রাখুন।
 
-তিনটি লক্ষণ একসঙ্গে থাকা জরুরি নয়। হঠাৎ একটি লক্ষণ দেখা দিলেও স্ট্রোকের সন্দেহ হতে পারে।
+সব লক্ষণ একসঙ্গে থাকা জরুরি নয়। হঠাৎ একটি সতর্কসংকেত দেখা দিলেও স্ট্রোকের সন্দেহ হতে পারে।
 
 ### আরও যেসব হঠাৎ লক্ষণ দেখা দিতে পারে
 
@@ -107,7 +115,7 @@ Work with a healthcare professional to monitor blood pressure, glucose and chole
 
 ### সঙ্গে সঙ্গে কী করবেন?
 
-১. **জরুরি সহায়তা ডাকুন।** বাংলাদেশে জাতীয় জরুরি সেবা নম্বর **৯৯৯**-এ ফোন করে অ্যাম্বুলেন্স সহায়তা চান।  
+১. **জরুরি সহায়তা ডাকুন।** বাংলাদেশে জাতীয় জরুরি সেবা নম্বর **৯৯৯**-এ ফোন করে অ্যাম্বুলেন্স সহায়তা চান। দ্রুত অ্যাম্বুলেন্স না পেলে নিরাপদে যত দ্রুত সম্ভব নিকটস্থ জরুরি বিভাগে যাওয়ার ব্যবস্থা করুন; বাসায় অপেক্ষা করবেন না।  
 ২. **সময় লিখে রাখুন।** লক্ষণ কখন শুরু হয়েছে তা লিখুন। জানা না থাকলে শেষ কখন ব্যক্তিকে স্বাভাবিক দেখা গিয়েছিল তা লিখুন।  
 ৩. **ব্যক্তির পাশে থাকুন।** তাঁকে নিরাপদে রাখুন এবং পড়ে যাওয়া ঠেকান।  
 ৪. **মুখে খাবার, পানি বা ট্যাবলেট দেবেন না।** স্ট্রোকে গিলতে সমস্যা হতে পারে; এতে খাবার বা পানি শ্বাসনালিতে ঢুকে যাওয়ার ঝুঁকি থাকে।  
