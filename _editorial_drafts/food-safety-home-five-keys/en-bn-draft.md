@@ -2,6 +2,13 @@
 **বাংলা শিরোনাম:** ঘরে খাবারের নিরাপত্তা: খাদ্যবাহিত অসুস্থতা প্রতিরোধের পাঁচটি উপায়
 
 ## SEO brief
+
+### Existing site pages to link contextually
+
+- [Food Poisoning: What to Do at Home](/health-tips/food-poisoning-what-to-do-at-home/)
+- [খাদ্যে বিষক্রিয়া হলে বাড়িতে কী করবেন](/health-tips/food-poisoning-what-to-do-at-home-bangla/)
+
+Keep this article focused on prevention and safe handling, storage, cooking and cross-contamination. The existing article covers what to do after food poisoning begins, hydration and warning signs. Cross-link rather than repeat treatment advice.
 - **Search intent:** Learn safe food handling, preparation and storage at home.
 - **Primary keyword:** food safety at home
 - **Related keywords:** prevent food poisoning, safe food storage, cross contamination, খাবারের নিরাপত্তা, খাদ্যে জীবাণু প্রতিরোধ
