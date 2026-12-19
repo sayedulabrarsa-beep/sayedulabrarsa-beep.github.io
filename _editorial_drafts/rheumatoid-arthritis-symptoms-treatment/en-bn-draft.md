@@ -40,7 +40,11 @@ Do not use another person’s prescription, start steroids or stop a DMARD witho
 - Avoid smoking and seek support to stop tobacco use.
 - Report new fever, infection symptoms or medicine side effects promptly.
 
-### FAQs
+### Getting assessed in Bangladesh
+
+Persistent joint swelling, morning stiffness or pain affecting both hands or feet deserves a medical assessment; do not assume it is simply age-related pain. If a rheumatologist is not readily available, start with a qualified physician and ask whether specialist referral is needed. Bring previous blood-test and imaging reports and a list of painkillers or steroid medicines you have used. Do not repeatedly take over-the-counter painkillers or steroid tablets/injections without medical supervision.
+
+## FAQs
 **Does morning stiffness always mean RA?** No. Many conditions cause stiffness, but persistent joint swelling needs assessment.
 
 **Can blood tests be normal in RA?** Yes. Normal results do not always rule out the disease.
@@ -93,7 +97,11 @@ RA নিশ্চিত বা সম্পূর্ণ বাদ দেওয়�
 - ধূমপান এড়িয়ে চলুন এবং ছাড়তে সহায়তা নিন।
 - নতুন জ্বর, সংক্রমণের লক্ষণ বা ওষুধের পার্শ্বপ্রতিক্রিয়া হলে দ্রুত জানান।
 
-### সাধারণ প্রশ্ন
+### বাংলাদেশে পরীক্ষা ও চিকিৎসা নেওয়া
+
+জয়েন্ট ফুলে থাকা, সকালে দীর্ঘক্ষণ শক্ত লাগা, অথবা দুই হাত-পায়ে ব্যথা হলে শুধু বয়সজনিত ব্যথা ভেবে বসে থাকবেন না। রিউমাটোলজিস্ট সহজে না পেলে যোগ্য চিকিৎসকের কাছে শুরু করুন এবং বিশেষজ্ঞের কাছে রেফারেল প্রয়োজন কি না জেনে নিন। আগের রক্ত পরীক্ষা, এক্স-রে বা অন্য রিপোর্ট এবং ব্যবহৃত ব্যথার ওষুধ বা স্টেরয়েডের তালিকা সঙ্গে নিন। চিকিৎসকের তত্ত্বাবধান ছাড়া বারবার দোকান থেকে ব্যথার ওষুধ, স্টেরয়েড ট্যাবলেট বা ইনজেকশন ব্যবহার করবেন না।
+
+## সাধারণ প্রশ্ন
 **সকালে জয়েন্ট শক্ত হলেই কি RA?** না। অনেক রোগে শক্তভাব হয়, তবে স্থায়ী ফোলা থাকলে পরীক্ষা জরুরি।
 
 **RA থাকলেও কি রক্ত পরীক্ষা স্বাভাবিক হতে পারে?** হ্যাঁ। স্বাভাবিক ফল সবসময় রোগ বাদ দেয় না।
