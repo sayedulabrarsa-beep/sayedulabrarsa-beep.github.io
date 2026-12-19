@@ -11,11 +11,12 @@
 | 2 | Evening | Bangladesh AMR surveillance — IEDCR 2025 report and latest dashboard context | Bilingual Markdown draft | Primary IEDCR report and official dashboard references included; exact tables need independent recheck | Pending | HTML pages not built | Draft |
 | 3 | Morning | Heat stress in Bangladesh — warning signs and protection for indoor/outdoor workers | Bilingual Markdown draft | WHO/WMO guidance and Bangladesh studies cited | Pending | HTML pages not built | Draft |
 | 4 | Evening | Medication reconciliation — why the medicine list matters at admission, transfer and discharge | Bilingual Markdown draft | WHO transitions-of-care guidance and AHRQ patient-safety review | Pending independent clinical review | HTML pages not built | Draft |
-| 5–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 5 | Morning | Look-alike, sound-alike (LASA) medicines — preventing name and packaging mix-ups | Bilingual Markdown draft | WHO 2023 technical guidance, peer-reviewed review and ISMP/ECRI resource | Pending independent clinical and Bangladesh-practice review | HTML pages not built | Draft |
+| 6–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
-- Topics with some draft material: 4/60.
-- Complete bilingual Markdown pairs newly prepared in this branch: 3/60 (AMR, heat stress and medication reconciliation).
+- Topics with some draft material: 5/60.
+- Complete bilingual Markdown pairs newly prepared in this branch: 4/60 (AMR, heat stress, medication reconciliation and LASA medicines).
 - Existing bilingual pages carried from main: 1/60 (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: 0/60.
 - Ready to publish: 0/60.
