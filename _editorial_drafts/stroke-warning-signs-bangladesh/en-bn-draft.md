@@ -72,7 +72,7 @@ Work with a healthcare professional to monitor blood pressure, glucose and chole
 
 *Medical note: Emergency awareness information, not a diagnostic tool. Suspected stroke requires immediate emergency assessment.*
 
-#**Emergency note:** A suspected stroke is an emergency. Do not wait to see whether symptoms improve, and do not give food, drink or medicines by mouth to someone who may have difficulty swallowing. Arrange emergency transport immediately and note when the person was last known to be well.
+**Emergency note:** A suspected stroke is an emergency. Do not wait to see whether symptoms improve, and do not give food, drink or medicines by mouth to someone who may have difficulty swallowing. Arrange emergency transport immediately and note when the person was last known to be well.
 
 ## References
 1. WHO, *Stroke fact sheet*, 19 Dec 2025: https://www.who.int/news-room/fact-sheets/detail/stroke
@@ -150,7 +150,7 @@ CT বা MRI স্ক্যানের মাধ্যমে চিকিৎ�
 
 *স্বাস্থ্য-তথ্য নোট: এটি জরুরি স্বাস্থ্যসচেতনতার তথ্য, রোগ নির্ণয়ের পদ্ধতি নয়। স্ট্রোকের সন্দেহ হলে অবিলম্বে জরুরি চিকিৎসা প্রয়োজন।*
 
-#**জরুরি সতর্কতা:** স্ট্রোকের সন্দেহ হলে এটি জরুরি অবস্থা। লক্ষণ কমে কি না দেখার জন্য অপেক্ষা করবেন না। গিলতে সমস্যা হতে পারে এমন ব্যক্তিকে মুখে খাবার, পানি বা ওষুধ দেবেন না। দ্রুত জরুরি পরিবহনের ব্যবস্থা করুন এবং ব্যক্তি সর্বশেষ কখন স্বাভাবিক ছিলেন তা লিখে রাখুন।
+**জরুরি সতর্কতা:** স্ট্রোকের সন্দেহ হলে এটি জরুরি অবস্থা। লক্ষণ কমে কি না দেখার জন্য অপেক্ষা করবেন না। গিলতে সমস্যা হতে পারে এমন ব্যক্তিকে মুখে খাবার, পানি বা ওষুধ দেবেন না। দ্রুত জরুরি পরিবহনের ব্যবস্থা করুন এবং ব্যক্তি সর্বশেষ কখন স্বাভাবিক ছিলেন তা লিখে রাখুন।
 
 ## তথ্যসূত্র
 ১. WHO, *Stroke fact sheet*, ১৯ ডিসেম্বর ২০২৫: https://www.who.int/news-room/fact-sheets/detail/stroke  
