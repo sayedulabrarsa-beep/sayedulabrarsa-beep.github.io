@@ -34,7 +34,11 @@ A clinician reviews the timing of symptoms, food history, medical history and po
 ### When to seek medical advice
 Seek assessment if symptoms are persistent, severe, newly developing, associated with weight loss, blood in stool, ongoing diarrhoea, fever, dehydration or poor growth in a child. Do not place an infant or child on a restrictive diet without paediatric and dietetic advice.
 
-### Frequently asked questions
+### Food choices in Bangladesh
+
+Milk in tea, sweets, desserts and milk-based drinks can add up to a sizeable lactose load for some people. You do not need to remove every dairy food automatically. Some people tolerate yoghurt or small portions with meals better than a large glass of milk. If you reduce dairy, plan other sources of calcium and protein rather than relying on an unbalanced diet. Ask a clinician or dietitian for help if symptoms are persistent, weight is falling, or a child is affected.
+
+## Frequently asked questions
 **Must I stop all milk and dairy?** Not necessarily. Many people tolerate some lactose. The appropriate amount varies.
 
 **Is lactose-free milk dairy-free?** No. It is still milk, but the lactose has been broken down or reduced. It is not suitable for someone with a milk-protein allergy.
@@ -71,7 +75,11 @@ Do not confuse lactose intolerance with milk allergy. Avoid blanket dairy elimin
 ### কখন চিকিৎসকের পরামর্শ নেবেন?
 উপসর্গ দীর্ঘস্থায়ী বা তীব্র হলে, নতুন করে শুরু হলে, ওজন কমে গেলে, মলে রক্ত থাকলে, দীর্ঘদিন ডায়রিয়া হলে, জ্বর, পানিশূন্যতা বা শিশুর বৃদ্ধি ব্যাহত হলে চিকিৎসকের পরামর্শ নিন। শিশু বা নবজাতকের খাবার থেকে চিকিৎসক ও ডায়েটিশিয়ানের পরামর্শ ছাড়া কোনো খাদ্যগোষ্ঠী বাদ দেবেন না।
 
-### সাধারণ প্রশ্ন
+### বাংলাদেশের খাবারে কীভাবে সামলাবেন
+
+চায়ের দুধ, মিষ্টি, ডেজার্ট ও দুধের পানীয়—সব মিলিয়ে কারও কারও ক্ষেত্রে ল্যাকটোজের পরিমাণ বেড়ে যেতে পারে। তাই পরীক্ষা বা পরামর্শ ছাড়া সব দুগ্ধজাত খাবার একসঙ্গে বাদ দেওয়ার দরকার নেই। কেউ কেউ এক গ্লাস দুধের তুলনায় অল্প দই বা খাবারের সঙ্গে অল্প পরিমাণ দুগ্ধজাত খাবার ভালোভাবে সহ্য করতে পারেন। দুধ কমালে ক্যালসিয়াম ও প্রোটিনের বিকল্প উৎস রাখুন; একপেশে খাদ্যাভ্যাস করবেন না। উপসর্গ চলতে থাকলে, ওজন কমলে বা শিশুর সমস্যা হলে চিকিৎসক বা পুষ্টিবিদের পরামর্শ নিন।
+
+## সাধারণ প্রশ্ন
 **সব দুধ ও দুগ্ধজাত খাবার বন্ধ করতে হবে?** সবসময় নয়। অনেকেই কিছু পরিমাণ ল্যাকটোজ সহ্য করতে পারেন। পরিমাণ ব্যক্তি ভেদে আলাদা।
 
 **ল্যাকটোজমুক্ত দুধ কি দুগ্ধজাত নয়?** না। এটি দুধই, তবে ল্যাকটোজ ভেঙে দেওয়া বা কমানো হয়েছে। দুধের প্রোটিনে অ্যালার্জি থাকলে এটি নিরাপদ বিকল্প নয়।
