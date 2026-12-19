@@ -6,6 +6,8 @@
 **Primary audience:** Patients, caregivers, pharmacists, nurses, doctors and pharmacy students  
 **Search intent:** Informational; medication reconciliation, medicine list, hospital admission and discharge
 
+## English
+
 ## Quick answer
 
 Medication reconciliation is a structured process in which healthcare professionals and patients compare a person's actual medicine use with the medicines being prescribed at a new point of care. It helps identify unintended omissions, duplications, dose differences and other discrepancies when someone is admitted to hospital, transferred between departments or discharged home. Patients can help by keeping an up-to-date list of every medicine and supplement they use and bringing it to each appointment.
@@ -148,6 +150,8 @@ No. A clinician may intentionally change treatment. The important step is to ide
 
 
 ---
+
+## বাংলা
 
 ## ওষুধের তালিকা কেন গুরুত্বপূর্ণ: চিকিৎসার এক ধাপ থেকে অন্য ধাপে Medication Reconciliation
 
