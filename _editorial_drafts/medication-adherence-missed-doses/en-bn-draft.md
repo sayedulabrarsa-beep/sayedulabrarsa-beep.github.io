@@ -86,7 +86,9 @@ Seek urgent help for suspected overdose, severe allergy, severe bleeding, fainti
 
 *Medical note: General education. Missed-dose instructions are medicine-specific. Follow the patient leaflet or advice from your prescriber/pharmacist.*
 
-### References
+#**Safety note:** Do not double a dose or change the timing of a medicine to make up for a missed dose unless the patient information leaflet or prescriber specifically tells you to. The correct action depends on the medicine and the time since the missed dose.
+
+## References
 1. WHO, *Adherence to Long-term Therapies: Evidence for Action* (2003): https://www.paho.org/sites/default/files/WHO-Adherence-Long-Term-Therapies-Eng-2003.pdf
 2. WHO, *Failure to take prescribed medicine for chronic diseases is a massive, world-wide problem* (1 July 2003): https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem
 3. NHS Specialist Pharmacy Service, *Advising on missed or delayed doses of medicines*, updated 4 March 2025: https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/
@@ -176,7 +178,9 @@ Insulin, খিঁচুনি প্রতিরোধের ওষুধ, anti
 
 *স্বাস্থ্য-তথ্য নোট: সাধারণ শিক্ষামূলক তথ্য। ডোজ বাদ পড়লে করণীয় ওষুধভেদে আলাদা। রোগী-তথ্যপত্র অথবা চিকিৎসক/ফার্মাসিস্টের নির্দেশনা অনুসরণ করুন।*
 
-### তথ্যসূত্র
+#**নিরাপত্তা নোট:** বাদ পড়া ডোজ পুষিয়ে নিতে নিজে থেকে দ্বিগুণ ডোজ খাবেন না বা ওষুধের সময়সূচি বদলাবেন না—যদি না ওষুধের নির্দেশিকা বা চিকিৎসক স্পষ্টভাবে তা বলেন। কী করতে হবে তা ওষুধের ধরন এবং ডোজ বাদ পড়ার পর কত সময় হয়েছে তার ওপর নির্ভর করে।
+
+## তথ্যসূত্র
 ১. WHO, *Adherence to Long-term Therapies: Evidence for Action* (২০০৩): https://www.paho.org/sites/default/files/WHO-Adherence-Long-Term-Therapies-Eng-2003.pdf  
 ২. WHO, *Failure to take prescribed medicine for chronic diseases is a massive, world-wide problem* (১ জুলাই ২০০৩): https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem  
 ৩. NHS Specialist Pharmacy Service, *Advising on missed or delayed doses of medicines*, হালনাগাদ ৪ মার্চ ২০২৫: https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/  
