@@ -443,3 +443,10 @@ Three bilingual emergency-awareness drafts received a targeted source and safety
 - UK Government, Bangladesh emergency services (999 listed for ambulance, fire and police): https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help
 
 This is a focused preliminary editorial/evidence pass, not independent clinical approval. No article was published or merged.
+
+
+### NSAID and kidney-safety article — evidence-source refresh
+- Rechecked the kidney-risk discussion against NIDDK's patient guidance on NSAIDs, dehydration, CKD, diabetes, high blood pressure and interacting blood-pressure medicines.
+- Replaced a less directly relevant reference with NIDDK's kidney-safety page and NHS adult ibuprofen guidance, which also covers pregnancy, kidney/heart conditions, drug interactions and duration of use.
+- Existing draft already avoids telling readers to stop ACE inhibitors, ARBs, diuretics or prescribed aspirin on their own, and does not present paracetamol as universally safe.
+- Bangladesh-specific product-label/OTC status and local clinical review remain pending; this is not clinical sign-off.
