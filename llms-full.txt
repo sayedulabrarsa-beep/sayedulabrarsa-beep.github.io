@@ -22972,7 +22972,7 @@ Product Executive, Product Management Department, Opsonin Pharma Ltd., Dhaka, Ba
 
 ### Pharmaceutical Cold Chain: Storage & Transport Guide
 URL: https://sayedulabrar.site/blog/pharmaceutical-cold-chain-medicines-storage-transport/ · Language: English · Published: 2026-11-27T10:00:00+06:00 · Author: Sayedul Abrar, pharmacist
-Summary: Understand the pharmaceutical cold chain, product-specific storage ranges, temperature monitoring, transport controls and what to do after a temperature excursion.
+Summary: The pharmaceutical cold chain keeps medicines within set temperatures from factory to patient. Storage ranges, monitoring, transport and temperature excursions.
 
 By Sayedul Abrar · A Grade Pharmacist · Published 27 November 2026
 
@@ -24931,7 +24931,7 @@ first-order elimination হওয়া অনেক ওষুধের ক্�
 
 ### Drug Half-Life: How Long Does a Medicine Stay in the Body?
 URL: https://sayedulabrar.site/blog/drug-half-life-explained/ · Language: English · Published: 2026-11-23T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
-Summary: Drug half-life explained: what it means, the 4–5 half-lives rule, steady state and what changes it. A simple pharmacist's guide.
+Summary: Half-life is the time for a medicine's blood level to fall by half. Learn the 4–5 half-lives rule, steady state and what changes it. A pharmacist's guide.
 
 By Sayedul Abrar, pharmacist · 23 November 2026
 In simple terms: Half-life is the time it takes for a medicine's plasma concentration to fall by half. For many drugs with first-order elimination, about 94–97% of a single dose is eliminated after 4–5 half-lives. With regular dosing and linear pharmacokinetics, steady state is usually reached in about 4–5 half-lives.
@@ -33074,9 +33074,9 @@ This article is part of our complete guide: Using Medicines Safely in Bangladesh
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও উৎপাদনের তারিখ (MFG): পার্থক্য কী?
+### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP): কীভাবে পড়বেন?
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের EXP ও MFG-এর পার্থক্য জানুন, 07/2027 লেখা থাকলে শেষ দিন কোনটি বুঝুন, ব্যাচ নম্বর ও খোলার পরের ব্যবহারসীমাও দেখুন—বাংলাদেশের DGDA নির্দেশনাসহ।
+Summary: EXP হলো মেয়াদ শেষের তারিখ, MFG হলো তৈরির তারিখ। প্যাকে ০৭/২০২৭ লেখা থাকলে ওই মাসের শেষ দিন পর্যন্ত ব্যবহারযোগ্য। ব্যাচ নম্বর ও DGDA নির্দেশনাসহ।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
@@ -33319,9 +33319,9 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 
 ---
 
-### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP) ও উৎপাদনের তারিখ (MFG): পার্থক্য কী?
+### ওষুধের মেয়াদ শেষ হওয়ার তারিখ (EXP): কীভাবে পড়বেন?
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ওষুধের EXP ও MFG-এর পার্থক্য জানুন, 07/2027 লেখা থাকলে শেষ দিন কোনটি বুঝুন, ব্যাচ নম্বর ও খোলার পরের ব্যবহারসীমাও দেখুন—বাংলাদেশের DGDA নির্দেশনাসহ।
+Summary: EXP হলো মেয়াদ শেষের তারিখ, MFG হলো তৈরির তারিখ। প্যাকে ০৭/২০২৭ লেখা থাকলে ওই মাসের শেষ দিন পর্যন্ত ব্যবহারযোগ্য। ব্যাচ নম্বর ও DGDA নির্দেশনাসহ।
 
 ### মেয়াদ শেষের তারিখ আর উৎপাদনের তারিখের পার্থক্য কী?
 
@@ -33564,9 +33564,9 @@ MFG বলে ওষুধ কবে তৈরি হয়েছে। EXP ল�
 
 ---
 
-### Expiry Date vs Manufacturing Date: How to Read EXP & MFG
+### Expiry vs Manufacturing Date: How to Read EXP & MFG
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: Confused by EXP and MFG on medicine? Learn what the expiry date means, how to read 07/2027, check batch numbers and store medicines safely.
+Summary: EXP is the last date the maker guarantees a medicine's strength and safety; MFG is when it was made. A pack showing 07/2027 is good to the end of July 2027.
 
 ### What is the difference between expiry date and manufacturing date?
 
@@ -33800,9 +33800,9 @@ Educational content only; it does not replace individual medical advice. Example
 
 ---
 
-### Expiry Date vs Manufacturing Date: How to Read EXP & MFG
+### Expiry vs Manufacturing Date: How to Read EXP & MFG
 URL: https://sayedulabrar.site/health-tips/expiry-date-vs-manufacturing-date-medicine/ · Language: English · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: Confused by EXP and MFG on medicine? Learn what the expiry date means, how to read 07/2027, check batch numbers and store medicines safely.
+Summary: EXP is the last date the maker guarantees a medicine's strength and safety; MFG is when it was made. A pack showing 07/2027 is good to the end of July 2027.
 
 ### What is the difference between expiry date and manufacturing date?
 
@@ -34038,7 +34038,7 @@ Educational content only; it does not replace individual medical advice. Example
 
 ### ড্রাগ ও মেডিসিনের পার্থক্য কী? ওষুধ আর ড্রাগ কি একই?
 URL: https://sayedulabrar.site/health-tips/drug-vs-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? সহজ উদাহরণ, তুলনামূলক ছক, WHO-এর সংজ্ঞা ও বাংলাদেশের আইনের আলোকে ফার্মাসিস্টের ব্যাখ্যা পড়ুন।
+Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? ড্রাগ সাধারণত শরীরে প্রভাব ফেলা পদার্থ, মেডিসিন চিকিৎসার জন্য প্রস্তুত পণ্য। উদাহরণ ও ছকসহ ফার্মাসিস্টের ব্যাখ্যা।
 
 Pharmacology Made Simple
 
@@ -34230,7 +34230,7 @@ Medical Education Disclaimer: এই লেখাটি সাধারণ শ�
 
 ### ড্রাগ ও মেডিসিনের পার্থক্য কী? ওষুধ আর ড্রাগ কি একই?
 URL: https://sayedulabrar.site/health-tips/drug-vs-medicine-bangla/ · Language: Bangla · Published:  · Author: Sayedul Abrar, pharmacist
-Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? সহজ উদাহরণ, তুলনামূলক ছক, WHO-এর সংজ্ঞা ও বাংলাদেশের আইনের আলোকে ফার্মাসিস্টের ব্যাখ্যা পড়ুন।
+Summary: ড্রাগ ও মেডিসিনের পার্থক্য কী? ড্রাগ সাধারণত শরীরে প্রভাব ফেলা পদার্থ, মেডিসিন চিকিৎসার জন্য প্রস্তুত পণ্য। উদাহরণ ও ছকসহ ফার্মাসিস্টের ব্যাখ্যা।
 
 Pharmacology Made Simple
 
