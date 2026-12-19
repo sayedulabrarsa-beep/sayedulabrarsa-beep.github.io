@@ -372,3 +372,18 @@ Repository operating instructions and current publishing workflows were inspecte
 - A 60-topic reviewer handoff matrix was added. All entries remain unreviewed; suggested disciplines are routing guidance only.
 
 No production files, DNS, hosting settings or publishing workflows were changed. No clinical approval, professional Bangla review, HTML implementation, live deployment or live URL verification is claimed.
+
+
+## Content quality audit update (19 December 2026)
+
+A preliminary structural/source-quality sweep was carried out across all 59 new bilingual Markdown draft files. This is not a line-by-line clinical sign-off. A separate report records scope, confirmed corrections, design implementation findings, source gaps and publication gates:
+
+- `_editorial_drafts/CONTENT-QUALITY-AUDIT.md`
+- AMR draft updated for the newer IEDCR 2025–2026 surveillance summary, with explicit denominator and source limitations.
+- Malaria draft updated with DGHS-reported 2025 case distribution and the December 2026 programme context.
+- Additional primary/authoritative references added to osteomyelitis, rheumatic heart disease, colorectal cancer, hypothyroidism, peripheral artery disease and anaemia.
+- Stale AMR reference to the removed image-prompt file deleted.
+
+Design preservation review identified the established Health Tips generator/template and a documentation discrepancy: `_src/README.md` describes a JSON blog-content convention, but `_src/content/blog` currently contains only `.gitkeep`; Health Tips articles are actually built by `_src/health_articles.py` from `_src/health_content_*.py`. Follow the existing generator/template and do not introduce a new layout.
+
+No production HTML, CSS, JavaScript, image assets, DNS, hosting or publishing workflows were changed. No HTML build, clinical approval, professional Bangla sign-off, merge or deployment is claimed.
