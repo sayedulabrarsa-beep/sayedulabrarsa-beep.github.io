@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is a cataract?
 
@@ -55,7 +55,7 @@ No. Other eye conditions can cause blurred vision. An eye examination is importa
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## চোখে ছানি কী?
 
