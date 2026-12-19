@@ -1,0 +1,58 @@
+# Editorial QA Log — 60-Article Programme
+
+**Review date:** 19 December 2026  
+**Branch:** `editorial-drafts/60-article-programme`  
+**Purpose:** Record the work completed so the author and independent reviewer can distinguish a complete working draft from a clinically approved, technically publishable article.
+
+## Checks completed in this work session
+
+- Five new topics were checked against repository search results to reduce duplication and keyword cannibalisation.
+- Five complete English/Bangla Markdown article pairs were created together.
+- Each new pair includes a proposed slug, search intent, meta description, primary/related keywords, section structure, practical guidance, FAQs, safety note and source list.
+- Research was checked against primary or authoritative sources: WHO, CDC, GINA, IWGDF, National Kidney Foundation, NIDDK, NHS Specialist Pharmacy Service and Bangladesh government information.
+- Four old image-prompt files were deleted from the draft branch.
+- The obsolete image-art-direction standards filename was replaced with `EDITORIAL-STANDARDS.md`.
+- A stale image-prompt reference was removed from the heat-stress article.
+- The pull request title and description were changed to describe the bilingual editorial programme only.
+- Draft branch remains separate from `main`; no publication or DNS/hosting change was made.
+
+## New drafts — structural review
+
+| Topic | English | Bangla | Source list | Key safety boundary |
+|---|---|---|---|---|
+| Diabetes foot care | Complete working draft | Complete working draft | CDC, IWGDF, WHO, WHO Bangladesh | New wounds/infection/circulation changes require clinical assessment; no self-treatment of corns |
+| pMDI inhaler with spacer | Complete working draft | Complete working draft | GINA 2026, NHS, MedlinePlus | Instructions apply only to compatible pMDI + spacer; not all inhalers |
+| Stroke warning signs | Complete working draft | Complete working draft | WHO 2025, CDC 2026, NHS, Bangladesh 999 information | Emergency action; no food/drink/aspirin at home; 999 local pathway needs final confirmation |
+| NSAIDs and kidney health | Complete working draft | Complete working draft | NKF, NIDDK | No personalised dosing; do not stop prescribed medicines; product labels/local prescribing require review |
+| Medication adherence and missed doses | Complete working draft | Complete working draft | WHO, NHS SPS 2025, NHS | No universal missed-dose rule; high-risk medicines need medicine-specific advice |
+
+## Existing drafts — status carried forward
+
+| Topic | Existing material | Remaining work |
+|---|---|---|
+| Wastewater surveillance | Existing paired HTML on main | Verify current live URLs, source freshness and claims |
+| AMR surveillance | English/Bangla Markdown | Recheck all IEDCR counts, denominator definitions and dashboard context |
+| Heat stress | English/Bangla Markdown | Recheck Bangladesh study limitations and emergency/workplace advice |
+| Medication reconciliation | English/Bangla Markdown | Review clinical workflow and local practice |
+| LASA medicines | English/Bangla Markdown | Review terminology, local practice and safeguards |
+
+## Work that is still genuinely pending
+
+1. **Independent clinical review:** Required for all health/medicine content. This cannot be self-certified by the writer or by an AI-only review.
+2. **Bangla copy-edit:** A native or professional Bangla editor should review fluency, consistency and medical terminology.
+3. **Source verification at publication:** Re-open each cited source, verify the current version/date and confirm every factual claim against it.
+4. **Local practice review:** Confirm Bangladesh-specific emergency pathways, medicine access/regulatory terminology and local referral wording.
+5. **HTML build:** The five new topics are Markdown drafts, not website pages. Build paired English/Bangla pages only after review.
+6. **Technical SEO:** Add unique titles/descriptions, canonical and reciprocal hreflang, appropriate Article/BlogPosting schema, breadcrumb schema, accessible headings, alt text once images are separately commissioned, internal links and sitemap/feed entries.
+7. **QA and deployment:** Check mobile layout, accessibility, structured data, broken links, language switching and both canonical URLs. Deploy only after the required approval and verify live pages.
+
+## Publication status
+
+- Topics with some draft material: **10/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **9/60**.
+- Existing bilingual pages carried forward: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+No content from this branch has been merged or published. No image prompts or image briefs are stored in this workspace.
