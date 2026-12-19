@@ -9,7 +9,7 @@ Editorial scope: public education and occupational heat-health awareness. This i
 
 ---
 
-# ENGLISH VERSION
+## ENGLISH VERSION
 
 ## Heat Stress in Bangladesh: Warning Signs and Protection for Outdoor and Indoor Workers
 
@@ -124,7 +124,7 @@ A fan may improve comfort in some conditions, but it is not a complete safety pl
 
 ---
 
-# বাংলা সংস্করণ
+## বাংলা সংস্করণ
 
 ## বাংলাদেশে অতিরিক্ত গরমে অসুস্থতা: বাইরে ও ঘরের ভেতরে কাজ করা মানুষের সতর্কসংকেত ও সুরক্ষা
 
