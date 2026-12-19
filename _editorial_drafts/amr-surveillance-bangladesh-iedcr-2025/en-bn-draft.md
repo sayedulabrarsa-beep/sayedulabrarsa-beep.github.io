@@ -86,7 +86,7 @@ If an antibiotic has been prescribed, patients should follow the prescriber's in
 
 ## The key message
 
-IEDCR-এর ২০২৫ সালের প্রতিবেদন এবং ২০২৬ সালের নতুন নজরদারি-তথ্য দেখায়, বাংলাদেশে মানসম্মত AMR নজরদারি, সংক্রমণ প্রতিরোধ এবং antimicrobial stewardship আরও শক্তিশালী করা জরুরি। It documents substantial resistance among organisms recovered by participating sentinel sites and laboratories. But the dataset is not a random sample of the whole population. The responsible interpretation is neither to minimise the findings nor to exaggerate them: use the evidence to improve laboratory quality, facility-level decisions, infection prevention and One Health coordination.
+IEDCR's 2025 report and the newer 2026 surveillance summary show why Bangladesh needs sustained, quality-assured AMR surveillance, stronger infection prevention and responsible antimicrobial stewardship. Both datasets describe organisms recovered from participating facilities and laboratories; neither is a random sample of the whole population. The findings should be used to improve laboratory quality, facility-level decisions, infection prevention and One Health coordination—not to frighten patients or encourage self-selection of antibiotics.
 
 ### Frequently asked questions
 
@@ -254,7 +254,9 @@ Antibiogram হলো নির্দিষ্ট সময়ে কোনো �
 ২. IEDCR. National AMR Surveillance information and report listing. https://iedcr.portal.gov.bd/pages/static-pages/6922dcde933eb65569e1277d  
 ৩. IEDCR. Bangladesh AMR Surveillance Dashboard. https://dashboard.iedcr.gov.bd/amr/  
 ৪. IEDCR. About AMR surveillance. https://iedcr.portal.gov.bd/pages/static-pages/6922df8a933eb65569e22a73  
-৫. WHO. Global Antimicrobial Resistance and Use Surveillance System (GLASS). https://www.who.int/initiatives/glass
+৫. WHO. Global Antimicrobial Resistance and Use Surveillance System (GLASS). https://www.who.int/initiatives/glass  
+৬. বাংলাদেশ সংবাদ সংস্থা (BSS). *Effectiveness of antibiotics declining as multidrug-resistant bacteria increase: Study* (নভেম্বর ২০২৬; ২০২৫–২০২৬ সালের IEDCR নজরদারির সারসংক্ষেপ)। https://www.bssnews.net/news/450099  
+৭. The Daily Star. *More bugs beat antibiotics as resistance rises* (নভেম্বর ২০২৬; IEDCR-এর নতুন নজরদারি-তথ্য প্রকাশের সংবাদ)। https://www.thedailystar.net/news/bangladesh/news/more-bugs-beat-antibiotics-resistance-rises-4333336
 
 ---
 
