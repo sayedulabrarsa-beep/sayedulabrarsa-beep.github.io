@@ -1,5 +1,5 @@
 # Peripheral Artery Disease (PAD): Symptoms, Diagnosis and Care
-# পেরিফেরাল আর্টারি ডিজিজ (PAD): লক্ষণ, রোগ নির্ণয় ও যত্ন
+## পেরিফেরাল আর্টারি ডিজিজ (PAD): লক্ষণ, রোগ নির্ণয় ও যত্ন
 
 **Status:** Working draft for independent vascular/cardiology and Bangla-language review.  
 **Proposed slug:** `peripheral-artery-disease-symptoms-diagnosis-care`  
