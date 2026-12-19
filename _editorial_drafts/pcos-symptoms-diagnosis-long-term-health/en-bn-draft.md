@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is PCOS?
 
@@ -59,7 +59,7 @@ Lifestyle habits can improve health and symptoms, but they are not a guaranteed 
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## PCOS কী?
 
