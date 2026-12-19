@@ -98,3 +98,20 @@ The existing site should remain visually unchanged. The established Health Tips 
 ## Current publication status
 
 **60/60 topics have draft material. 59/60 have new Markdown pairs; topic 1 is an existing bilingual article carried forward. No topic has independent clinical approval from this audit. No draft-branch article has been merged or published.**
+
+
+## Second editorial pass — readability and Bangladesh context (19 December 2026)
+
+Additional edits after the initial audit:
+
+- Added Bangladesh-focused practical sections to allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, lupus and urinary tract infection.
+- Expanded the three shortest initial drafts (allergic rhinitis, constipation and lactose intolerance) with practical, non-filler guidance.
+- Added further cholesterol fact-checking sources from MedlinePlus and NHLBI.
+- Rechecked the article drafts for common stock AI-writing phrases such as “in this comprehensive guide”, “delve into”, “in today's fast-paced world” and “in conclusion”; none were found in the scan. This is not proof of human authorship or a reliable AI-detection result. The editorial goal is original, clear, useful writing rather than trying to evade detectors.
+- Verified that the UTI article now includes a Bangladesh-specific antibiotic-safety section.
+
+The new local sections avoid claiming that a particular test, specialist or medicine is available at every Bangladesh facility. They advise readers to seek qualified assessment and to confirm local service availability.
+
+## Remaining editorial limits
+
+This pass improves readability and local usefulness, but it does not constitute a full paragraph-by-paragraph clinical validation of all 59 drafts. All numerical thresholds, medication instructions, pregnancy/paediatric recommendations, national programme details and emergency/referral statements still require qualified review. Professional Bangla copy-edit remains outstanding.
