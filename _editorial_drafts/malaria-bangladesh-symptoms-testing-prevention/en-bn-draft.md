@@ -15,7 +15,7 @@
 Malaria is a potentially serious infection caused by Plasmodium parasites and transmitted mainly through bites from infected female Anopheles mosquitoes. It is not the same as dengue, and the two illnesses require different clinical assessment and treatment. Malaria is preventable and treatable, but delay can be dangerous.
 
 ### Where is the risk in Bangladesh?
-Malaria transmission in Bangladesh is geographically concentrated, particularly in forested and hilly areas of the Chittagong Hill Tracts—Bandarban, Rangamati and Khagrachhari—and some other eastern and border areas. Risk can vary by location, season and travel exposure. Do not assume that every fever in Bangladesh is malaria, or that malaria risk is equal throughout the country.
+Malaria transmission in Bangladesh is concentrated in specific areas rather than spread evenly across the country. DGHS figures reported in 2026 recorded 10,162 malaria cases and 16 deaths in 2025. Bandarban reported 5,023 cases, Rangamati 3,614, Cox’s Bazar 845 and Khagrachhari 534; together, these four districts accounted for about 98.6% of the reported cases. A separate government project update in December 2026 said direct malaria interventions would continue in 13 districts, with around 90% of 2025 cases concentrated in the Chattogram Hill Tracts. These figures describe reported cases for a specific year; they do not mean that malaria occurs only in these districts. Risk still depends on the exact area, season and travel exposure.
 
 ### Symptoms and danger signs
 Early symptoms can include fever, chills, headache, muscle aches, nausea and marked tiredness. These symptoms overlap with dengue and many other infections. Severe malaria may cause confusion or reduced consciousness, repeated seizures, difficulty breathing, jaundice, dark or bloody urine, abnormal bleeding or extreme weakness. These are emergency warning signs.
@@ -52,7 +52,7 @@ This is not a diagnostic or treatment protocol. Do not publish outdated national
 ম্যালেরিয়া হলো Plasmodium পরজীবী দ্বারা সৃষ্ট একটি সম্ভাব্য গুরুতর সংক্রমণ। সংক্রমিত স্ত্রী Anopheles মশার কামড়ে সাধারণত এটি ছড়ায়। ডেঙ্গু ও ম্যালেরিয়া এক রোগ নয়; দুটির মূল্যায়ন ও চিকিৎসা আলাদা। ম্যালেরিয়া প্রতিরোধ ও চিকিৎসা সম্ভব, তবে চিকিৎসায় দেরি বিপজ্জনক হতে পারে।
 
 ### বাংলাদেশে কোথায় ঝুঁকি বেশি?
-বাংলাদেশে ম্যালেরিয়ার সংক্রমণ সব এলাকায় সমান নয়। বনাঞ্চল ও পাহাড়ি এলাকা—বিশেষ করে পার্বত্য চট্টগ্রামের বান্দরবান, রাঙামাটি ও খাগড়াছড়ি—এবং কিছু পূর্বাঞ্চলীয় ও সীমান্তবর্তী এলাকায় ঝুঁকি বেশি হতে পারে। স্থান, মৌসুম ও ভ্রমণের ওপর ঝুঁকি বদলায়। বাংলাদেশের প্রতিটি জ্বরকে ম্যালেরিয়া ভাবা ঠিক নয়; আবার ঝুঁকিপূর্ণ এলাকায় ভ্রমণের ইতিহাস থাকলে বিষয়টি গুরুত্ব দিতে হবে।
+বাংলাদেশে ম্যালেরিয়ার ঝুঁকি সব এলাকায় সমান নয়। স্বাস্থ্য অধিদপ্তরের তথ্য উদ্ধৃত করে ২০২৬ সালে প্রকাশিত এক প্রতিবেদনে বলা হয়, ২০২৫ সালে দেশে ১০,১৬২টি ম্যালেরিয়ার ঘটনা এবং ১৬টি মৃত্যুর তথ্য নথিভুক্ত হয়েছিল। এর মধ্যে বান্দরবানে ৫,০২৩টি, রাঙামাটিতে ৩,৬১৪টি, কক্সবাজারে ৮৪৫টি এবং খাগড়াছড়িতে ৫৩৪টি ঘটনা ছিল। এই চার জেলায় মোট রিপোর্ট করা ঘটনার প্রায় ৯৮.৬ শতাংশ। ২০২৬ সালের ডিসেম্বরের একটি সরকারি প্রকল্প-সংক্রান্ত প্রতিবেদনে বলা হয়, ১৩টি জেলায় ম্যালেরিয়া নিয়ন্ত্রণ কার্যক্রম চলবে এবং ২০২৫ সালের প্রায় ৯০ শতাংশ ঘটনা পার্বত্য চট্টগ্রাম অঞ্চলে ছিল। এই সংখ্যা নির্দিষ্ট বছরের রিপোর্ট করা ঘটনা; এর অর্থ ম্যালেরিয়া শুধু এই জেলাগুলোতেই হয়—এমন নয়। নির্দিষ্ট এলাকা, মৌসুম ও ভ্রমণের ইতিহাস অনুযায়ী ঝুঁকি বদলায়।
 
 ### লক্ষণ ও বিপদসংকেত
 শুরুর দিকে জ্বর, কাঁপুনি, মাথাব্যথা, শরীর ব্যথা, বমিভাব ও অতিরিক্ত দুর্বলতা হতে পারে। এসব লক্ষণ ডেঙ্গু ও অন্যান্য সংক্রমণের সঙ্গেও মিলে যায়। গুরুতর ম্যালেরিয়ায় বিভ্রান্তি বা চেতনা কমে যাওয়া, বারবার খিঁচুনি, শ্বাসকষ্ট, জন্ডিস, গাঢ় বা রক্তমিশ্রিত প্রস্রাব, অস্বাভাবিক রক্তপাত অথবা চরম দুর্বলতা দেখা দিতে পারে। এগুলো জরুরি চিকিৎসার লক্ষণ।
@@ -86,6 +86,8 @@ This is not a diagnostic or treatment protocol. Do not publish outdated national
 ## Sources
 - WHO, Malaria fact sheet (9 December 2026): https://www.who.int/news-room/fact-sheets/detail/malaria
 - Bangladesh National Strategic Plan for Malaria Elimination 2024–2030: https://mesamalaria.org/wp-content/uploads/2026/07/National-Strategic-Plan-For-Malaria-Elimination-and-Prevention-of-Re-Establishment-of-Malaria-Transmission-in-Bangladesh-2024-2030.pdf
+- The Daily Star. *Zero malaria death by next year a stiff challenge now* (April 2026; DGHS-reported 2025 case and death figures): https://www.thedailystar.net/news/bangladesh/news/zero-malaria-death-next-year-stiff-challenge-now-4154921
+- Bangladesh Sangbad Sangstha (BSS). *Tk 3,363cr project to strengthen fight against TB, HIV, malaria* (December 2026; current 13-district intervention context): https://www.bssnews.net/news-flash/456945
 - WHO Guidelines for malaria (30 November 2024): https://iris.who.int/bitstream/handle/10665/379635/B09146-eng.pdf
 
 ## Pre-publication review
