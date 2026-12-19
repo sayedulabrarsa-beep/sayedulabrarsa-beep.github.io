@@ -107,4 +107,6 @@ Levothyroxine খেলে চিকিৎসক বা ওষুধের ন�
 
 ## Sources
 - NIDDK. Hypothyroidism (Underactive Thyroid): https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
+- NHS. Underactive thyroid (hypothyroidism): symptoms, diagnosis and treatment: https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/
+
 - **Local review required:** Bangladesh thyroid testing availability, pregnancy follow-up and local referral guidance.
