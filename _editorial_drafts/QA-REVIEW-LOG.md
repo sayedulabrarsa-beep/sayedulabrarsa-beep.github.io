@@ -286,3 +286,38 @@ These are working drafts only. Independent clinical approval, professional Bangl
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
+
+
+## Batch 11 — five new bilingual drafts (19 December 2026)
+
+Repository searches were run for all five selected topics before drafting. Five English/Bangla Markdown working-draft pairs were prepared:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Peripheral artery disease (PAD) | CDC PAD information; NHLBI PAD diagnosis | Vascular/cardiology review; verify emergency limb-ischaemia signs, ABI interpretation and Bangladesh referral wording |
+| Rheumatic heart disease | WHO Rheumatic heart disease (24 January 2025) | Cardiology review; validate local secondary antibiotic prophylaxis criteria/duration and pregnancy guidance |
+| Osteomyelitis | NHS Osteomyelitis | Orthopaedic/infectious-disease review; verify paediatric red flags, diabetic-foot pathways and Bangladesh hospital referral |
+| Celiac disease | NIDDK symptoms, diagnosis, treatment and nutrition resources | Gastroenterology/dietitian review; confirm local test access and Bangladeshi food guidance; preserve warning not to stop gluten before testing |
+| Obstructive sleep apnoea | NHLBI Sleep Apnea symptoms and treatment (9 January 2025) | Sleep/respiratory review; confirm local sleep-study and CPAP access, adult/paediatric distinctions and driving safety advice |
+
+Files:
+- `_editorial_drafts/peripheral-artery-disease-symptoms-diagnosis-care/en-bn-draft.md`
+- `_editorial_drafts/rheumatic-heart-disease-symptoms-prevention-care/en-bn-draft.md`
+- `_editorial_drafts/osteomyelitis-bone-infection-symptoms-diagnosis/en-bn-draft.md`
+- `_editorial_drafts/celiac-disease-symptoms-testing-gluten-free-diet/en-bn-draft.md`
+- `_editorial_drafts/obstructive-sleep-apnoea-symptoms-testing-treatment/en-bn-draft.md`
+
+Each file contains English and Bangla copy, proposed slug, search intent, primary/related keywords, meta descriptions, practical guidance, FAQs, safety notes, source URLs and SEO implementation notes. No images or image prompts were added.
+
+These are working drafts only. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Updated programme status after Batch 11
+
+- Topics with some draft material: **55/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **54/60**.
+- Existing bilingual pages carried from main: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
