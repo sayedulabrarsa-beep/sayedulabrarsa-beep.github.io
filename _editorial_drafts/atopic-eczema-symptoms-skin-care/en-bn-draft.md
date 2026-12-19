@@ -119,6 +119,12 @@ Hot weather, sweating, dust, frequent bathing and fragranced soaps or detergents
 - American Academy of Dermatology, Atopic dermatitis diagnosis and treatment: https://www.aad.org/public/diseases/eczema/types/atopic-dermatitis/treatment
 - American Academy of Dermatology, Atopic dermatitis skin care: https://www.aad.org/public/diseases/eczema/types/atopic-dermatitis/atopic-dermatitis-coping
 
+### Existing site page to link contextually
+
+- [Winter Dry Skin, Cracked Lips and Scabies](/health-tips/winter-dry-skin-cracked-lips-scabies/)
+
+This is related skin-health content, not an eczema duplicate. Keep the new article focused on atopic eczema diagnosis and long-term skin-barrier care. Link the existing page only where it helps readers understand that dry skin, scabies and eczema are different conditions.
+
 ## Editorial / SEO implementation notes
 - Do not imply eczema is contagious or that routine food exclusion is appropriate.
 - Avoid unsupervised topical steroid strengths/durations and unsupported cosmetic product claims.
