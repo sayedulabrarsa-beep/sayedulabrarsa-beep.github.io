@@ -19,7 +19,7 @@ One seizure does not automatically mean a person has epilepsy. A healthcare prof
 4. Put something soft and flat under the head.
 5. Loosen tight clothing around the neck and remove glasses if safe.
 6. Time the seizure.
-7. When possible, gently turn the person onto their side, especially after the jerking stops.
+7. If the person is lying down, gently turn them onto their side when you can do so safely. This helps keep the airway clear; do not forcefully restrain them during active movements.
 8. Stay until they are fully awake and recovering. Speak calmly and explain what happened.
 
 ### What should you never do?
@@ -64,7 +64,8 @@ Epilepsy is not contagious and is not a sign of possession, weakness or personal
 
 ### Sources
 - WHO, Epilepsy (7 February 2024): https://www.who.int/news-room/fact-sheets/detail/epilepsy
-- CDC, First Aid for Seizures (15 May 2024): https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html
+- CDC, First Aid for Seizures (15 May 2024; reviewed by subject-matter experts): https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html
+- UK Government, Bangladesh: Emergency services (999 for ambulance, fire and police): https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help
 
 ## বাংলা
 
@@ -80,7 +81,7 @@ Epilepsy is not contagious and is not a sign of possession, weakness or personal
 ৪. মাথার নিচে নরম ও সমতল কিছু রাখুন।
 ৫. গলার আঁটসাঁট পোশাক ঢিলা করুন; নিরাপদ হলে চশমা খুলে দিন।
 ৬. খিঁচুনি কতক্ষণ চলছে সময় দেখুন।
-৭. সম্ভব হলে, বিশেষ করে কাঁপুনি থামার পর, ব্যক্তিকে আলতো করে কাত করে দিন।
+৭. ব্যক্তি মেঝেতে শুয়ে থাকলে নিরাপদে সম্ভব হলে আলতো করে এক পাশে কাত করে দিন। এতে শ্বাসনালি খোলা রাখতে সাহায্য হয়। খিঁচুনি চলার সময় জোর করে হাত-পা চেপে ধরবেন না।
 ৮. পুরোপুরি সজাগ হওয়া পর্যন্ত পাশে থাকুন। শান্তভাবে কথা বলুন এবং কী ঘটেছে বুঝিয়ে দিন।
 
 ### কী করবেন না?
@@ -100,7 +101,7 @@ Epilepsy is not contagious and is not a sign of possession, weakness or personal
 - আঘাত লাগলে, পানিতে খিঁচুনি হলে বা জীবনে প্রথমবার খিঁচুনি হলে।
 - ব্যক্তি গর্ভবতী হলে, অথবা ডায়াবেটিস থাকা অবস্থায় অজ্ঞান হলে।
 
-বাংলাদেশে স্থানীয় জরুরি চিকিৎসা-ব্যবস্থা অনুসরণ করুন। ঘরোয়া পদ্ধতি চেষ্টা করতে গিয়ে চিকিৎসা নিতে দেরি করবেন না।
+বাংলাদেশে জরুরি সহায়তার জন্য ৯৯৯-এ ফোন করে অ্যাম্বুলেন্স চাইতে পারেন। অ্যাম্বুলেন্স দ্রুত না পেলে নিরাপদে নিকটস্থ জরুরি বিভাগে যাওয়ার ব্যবস্থা করুন। ঘরোয়া পদ্ধতি চেষ্টা করতে গিয়ে চিকিৎসা নিতে দেরি করবেন না।
 
 ### রোগ নির্ণয় ও চিকিৎসা
 চিকিৎসক ঘটনার আগে, চলাকালে ও পরে কী হয়েছিল জানতে চাইতে পারেন। ওষুধ ও স্বাস্থ্য-ইতিহাস পর্যালোচনা করে প্রয়োজন অনুযায়ী EEG, রক্ত পরীক্ষা বা মস্তিষ্কের ইমেজিং করতে পারেন। খিঁচুনির ধরন ও কারণ অনুযায়ী চিকিৎসা নির্ধারিত হয়। অনেকের ক্ষেত্রে খিঁচুনিরোধী ওষুধ খিঁচুনি নিয়ন্ত্রণে সাহায্য করে। নির্ধারিত ওষুধ নিয়মিত নিন এবং পার্শ্বপ্রতিক্রিয়া বা ডোজ বাদ পড়লে চিকিৎসকের সঙ্গে কথা বলুন।
