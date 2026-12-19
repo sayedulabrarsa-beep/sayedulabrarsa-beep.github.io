@@ -1,66 +1,102 @@
-/* Health Tips page only: builds the moving article rail and the scroll-driven topic wheel
-   from the article cards already on the page, so every new article appears automatically. */
+/* Health Tips page only. Builds, from the article cards already on the page (kept current by the
+   site's auto-update), the hero article cards, the topic wheel, the 3D ring and the paged article list.
+   A new article appears everywhere by itself. */
 (function () {
   var hero = document.querySelector('.htx-hero');
   var wheel = document.getElementById('htx-wheel');
-  if (!hero || !wheel) return;
-
+  if (!hero) return;
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- read the articles from the cards (kept current by the site's auto-update) ---- */
+  /* ---- read the articles from the cards ---- */
   var arts = [];
   document.querySelectorAll('.pb-featured-grid .pb-feature-card').forEach(function (c) {
     var a = c.querySelector('h3 a'); if (!a) return;
     var img = c.querySelector('.pb-card-image img');
     var bn = c.querySelector('.pb-bangla-link');
-    var meta = (c.querySelector('.pb-card-meta') || {}).textContent || '';
+    var metaFull = ((c.querySelector('.pb-card-meta') || {}).textContent || '').replace(/\s+/g, ' ').trim();
     var href = a.getAttribute('href');
     arts.push({
-      href: href, slug: href.replace(/\/+$/, '').split('/').pop(), title: a.textContent.trim(),
+      el: c, href: href, slug: href.replace(/\/+$/, '').split('/').pop(), title: a.textContent.trim(),
       img: img ? img.getAttribute('src') : '', alt: img ? img.getAttribute('alt') : '',
-      bn: bn ? bn.getAttribute('href') : '', meta: meta.split('·')[0].trim().toUpperCase()
+      bn: bn ? bn.getAttribute('href') : '', meta: metaFull.split('·')[0].trim().toUpperCase(), metaFull: metaFull.toUpperCase()
     });
   });
   if (!arts.length) return;
 
-  /* ---- hero: 3D picture ring that turns slowly (drag to spin) ---- */
-  var ringBox = hero.querySelector('.htx-ring3d'), cyl = hero.querySelector('.htx-cyl');
+  /* ---- 1. hero cards: every article, full thumbnail, Previous / Next ---- */
+  var feat = hero.querySelector('.htx-feat-track');
+  if (feat) {
+    feat.innerHTML = arts.map(function (x, i) {
+      return '<li><a class="htx-fcard" href="' + x.href + '"><span class="im"><img src="' + x.img + '" alt="' + esc(x.alt || x.title) + '" width="1200" height="630" loading="' + (i < 4 ? 'eager' : 'lazy') + '" decoding="async"></span><small>' + esc(x.metaFull) + '</small><b>' + esc(x.title) + '</b></a></li>';
+    }).join('');
+    var prev = hero.querySelector('.htx-prev'), next = hero.querySelector('.htx-next'), cnt = hero.querySelector('.htx-count');
+    var item = function () { var li = feat.firstElementChild; return li ? li.getBoundingClientRect().width + 18 : 1; };
+    var upd = function () {
+      var per = Math.max(1, Math.round(feat.clientWidth / item())), first = Math.round(feat.scrollLeft / item());
+      cnt.textContent = (first + 1) + '–' + Math.min(arts.length, first + per) + ' / ' + arts.length;
+      prev.disabled = feat.scrollLeft < 4; next.disabled = feat.scrollLeft + feat.clientWidth > feat.scrollWidth - 4;
+    };
+    prev.addEventListener('click', function () { feat.scrollBy({ left: -feat.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); });
+    next.addEventListener('click', function () { feat.scrollBy({ left: feat.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); });
+    feat.addEventListener('scroll', function () { requestAnimationFrame(upd); }, { passive: true });
+    window.addEventListener('resize', upd); upd();
+  }
+
+  /* ---- 3. 3D picture ring (drag to spin, tap to read) ---- */
+  var ringBox = document.querySelector('.htx-ring3d'), cyl = ringBox && ringBox.querySelector('.htx-cyl');
   if (ringBox && cyl) {
-    var pics = arts.filter(function (x) { return x.img; });
-    while (pics.length && pics.length < 18) pics = pics.concat(pics);      /* keep the ring full */
-    pics = pics.slice(0, 24);
+    var pics = arts.filter(function (x) { return x.img; }), real = pics.length;
+    while (pics.length && pics.length < 18) pics = pics.concat(pics);      /* keep the ring full when there are few articles */
+    pics = pics.slice(0, 72);
     var N = pics.length;
     cyl.innerHTML = pics.map(function (x, i) {
-      var dup = i >= arts.length;
+      var dup = i >= real;
       return '<a class="htx-card" href="' + x.href + '"' + (dup ? ' aria-hidden="true" tabindex="-1"' : '') + ' title="' + esc(x.title) + '">' +
-        '<img class="f" src="' + x.img + '" alt="' + (dup ? '' : esc(x.alt || x.title)) + '" loading="' + (i < 8 || i > N - 5 ? 'eager' : 'lazy') + '" decoding="async">' +
-        '<img class="b" src="' + x.img + '" alt="" aria-hidden="true" decoding="async"><s></s></a>';
+        '<img class="f" src="' + x.img + '" alt="' + (dup ? '' : esc(x.alt || x.title)) + '" loading="lazy" decoding="async">' +
+        '<img class="b" src="' + x.img + '" alt="" aria-hidden="true" loading="lazy" decoding="async"><s></s></a>';
     }).join('');
-    var cards = [].slice.call(cyl.children), ang = 0, R = 0, drag = null, moved = 0, hover = false, seen = true, vel = 0;
+    var cards = [].slice.call(cyl.children), ang = 0, R = 0, drag = null, moved = 0, hover = false, seen = false, vel = 0;
     var size = function () {
-      var w = ringBox.clientWidth, cw = w < 640 ? w * 0.25 : Math.max(96, Math.min(150, w * 0.105));
+      var w = ringBox.clientWidth, cw = w < 640 ? w * 0.42 : Math.max(150, Math.min(220, w * 0.15));
       ringBox.style.setProperty('--cw', cw + 'px');
-      R = Math.max(w * 0.42, (cw + 10) * N / (2 * Math.PI));
+      R = Math.max(w * 0.42, (cw + 8) * N / (2 * Math.PI));
       ringBox.style.setProperty('--R', R + 'px');
-      ringBox.style.height = Math.round(cw * 1.5 + R * 0.42) + 'px';
+      ringBox.style.height = Math.round(cw * 0.95 + R * 0.2) + 'px';
+      cyl.style.top = '50%';
+      requestAnimationFrame(fitRing);
+    };
+    var fitRing = function () {          /* size the box to the pictures so nothing is cut off */
+      draw();
+      var bx = ringBox.getBoundingClientRect(), lo = 1e9, hi = -1e9;
+      cards.forEach(function (c) { var r = c.getBoundingClientRect(); if (r.width) { lo = Math.min(lo, r.top); hi = Math.max(hi, r.bottom); } });
+      if (hi < lo) return;
+      var pad = 18, h = hi - lo + pad * 2, cy = parseFloat(getComputedStyle(cyl).top);
+      cyl.style.top = (cy - (lo - bx.top) + pad) + 'px';
+      ringBox.style.height = Math.round(h) + 'px';
     };
     size(); window.addEventListener('resize', size);
     ringBox.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
     ringBox.addEventListener('pointerleave', function () { hover = false; });
     ringBox.addEventListener('pointerdown', function (e) { drag = { x: e.clientX, a: ang, t: e.clientX }; moved = 0; ringBox.classList.add('is-drag'); });
-    window.addEventListener('pointermove', function (e) { if (!drag) return; moved = Math.abs(e.clientX - drag.x); vel = (e.clientX - drag.t) * 0.12; drag.t = e.clientX; ang = drag.a + (e.clientX - drag.x) * 0.25; });
+    window.addEventListener('pointermove', function (e) { if (!drag) return; moved = Math.abs(e.clientX - drag.x); vel = (e.clientX - drag.t) * 0.1; drag.t = e.clientX; ang = drag.a + (e.clientX - drag.x) * 0.2; });
     window.addEventListener('pointerup', function () { drag = null; ringBox.classList.remove('is-drag'); });
     ringBox.addEventListener('click', function (e) { if (moved > 6) { e.preventDefault(); moved = 0; } }, true);
     ringBox.addEventListener('dragstart', function (e) { e.preventDefault(); });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; }).observe(ringBox);
-    (function spin() {
-      if (!drag) { ang += vel; vel *= 0.94; if (!hover && seen && !reduce) ang -= 0.06; }   /* front cards travel right to left */
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; }).observe(ringBox); else seen = true;
+    var draw = function () {
       cards.forEach(function (c, i) {
-        var th = i * 360 / N + ang, rad = th * Math.PI / 180, z = Math.cos(rad);
+        var th = i * 360 / N + ang, z = Math.cos(th * Math.PI / 180);
         c.style.transform = 'rotateY(' + th + 'deg) translateZ(' + R + 'px)';
-        c.style.setProperty('--dim', (0.55 - 0.55 * Math.max(0, z)).toFixed(3));
+        c.style.setProperty('--dim', (0.6 - 0.6 * Math.max(0, z)).toFixed(3));
         c.style.zIndex = Math.round(z * 100) + 100;
       });
+    };
+    fitRing();
+    (function spin() {
+      if (seen) {
+        if (!drag) { ang += vel; vel *= 0.94; if (!hover && !reduce) ang -= 0.05; }   /* front cards travel right to left */
+        draw();
+      }
       requestAnimationFrame(spin);
     })();
   }
@@ -83,7 +119,7 @@
   });
   G = G.filter(function (g) { return g.items.length; });
   var n = G.length;
-  var cnt = document.getElementById('htx-topics'); if (cnt) cnt.textContent = n;
+  var tcount = document.getElementById('htx-topics'); if (tcount) tcount.textContent = n;
 
   function listHTML(g) {
     return '<ul class="htx-list">' + g.items.map(function (a) {
@@ -94,6 +130,50 @@
     return '<div class="htx-wrap"><p class="htx-panel-kick">[ Health tips · ' + pad(i + 1) + ' ' + esc(g.kick) + ' ]</p><' + tag + '>' + esc(g.h) + '</' + tag + '><p class="htx-panel-text">' + esc(g.t) + '</p><p class="htx-panel-bn" lang="bn">' + esc(g.bn) + '</p>' + listHTML(g) + '</div>';
   }
 
+
+  /* ---- 4. all articles: topic filter + Previous / Next pages ---- */
+  var grid = document.querySelector('.pb-featured-grid');
+  if (grid) {
+    var box = grid.parentNode, status = document.querySelector('.pb-list-toolbar p');
+    var fil = document.createElement('div'); fil.className = 'htx-filters'; fil.setAttribute('role', 'group'); fil.setAttribute('aria-label', 'Filter articles by topic');
+    fil.innerHTML = '<button type="button" class="htx-chip" data-g="-1" aria-pressed="true">All<span>' + arts.length + '</span></button>' +
+      G.map(function (g, i) { return '<button type="button" class="htx-chip" data-g="' + i + '" aria-pressed="false">' + esc(g.k) + '<span>' + g.items.length + '</span></button>'; }).join('');
+    box.insertBefore(fil, grid);
+    var pg = document.createElement('nav'); pg.className = 'htx-pager'; pg.setAttribute('aria-label', 'Article pages');
+    pg.innerHTML = '<button type="button" class="htx-arrow htx-pprev">← Previous</button><div class="htx-pages"></div><button type="button" class="htx-arrow htx-pnext">Next →</button><p class="htx-showing" role="status"></p>';
+    grid.parentNode.insertBefore(pg, grid.nextSibling);
+    var pages = pg.querySelector('.htx-pages'), showing = pg.querySelector('.htx-showing'), page = 0, gsel = -1;
+    var perPage = function () { return window.innerWidth < 700 ? 4 : 6; };
+    var list = function () { return gsel < 0 ? arts : G[gsel].items; };
+    var show = function (scroll) {
+      var l = list(), per = perPage(), total = Math.max(1, Math.ceil(l.length / per));
+      page = Math.max(0, Math.min(page, total - 1));
+      var on = l.slice(page * per, page * per + per);
+      arts.forEach(function (a) { a.el.classList.toggle('is-off', on.indexOf(a) < 0); });
+      pages.innerHTML = Array.apply(null, { length: total }).map(function (_, i) { return '<button type="button" class="htx-pg" data-p="' + i + '"' + (i === page ? ' aria-current="page"' : '') + ' aria-label="Page ' + (i + 1) + '">' + (i + 1) + '</button>'; }).join('');
+      pg.querySelector('.htx-pprev').disabled = page === 0;
+      pg.querySelector('.htx-pnext').disabled = page >= total - 1;
+      var txt = 'Showing ' + (page * per + 1) + '–' + (page * per + on.length) + ' of ' + l.length + ' articles';
+      showing.textContent = txt; if (status) status.textContent = l.length + ' articles · English + বাংলা';
+      if (scroll) box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    };
+    pg.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('htx-pprev')) page--; else if (b.classList.contains('htx-pnext')) page++; else if (b.dataset.p) page = +b.dataset.p; else return;
+      show(true);
+    });
+    fil.addEventListener('click', function (e) {
+      var b = e.target.closest('.htx-chip'); if (!b) return;
+      gsel = +b.dataset.g; page = 0;
+      fil.querySelectorAll('.htx-chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+      show(false);
+    });
+    var lastPer = perPage();
+    window.addEventListener('resize', function () { if (perPage() !== lastPer) { lastPer = perPage(); show(false); } });
+    show(false);
+  }
+
+  if (!wheel) return;
   var stick = wheel.querySelector('.htx-stick');
   if (reduce) {               /* calm version: topics stacked, no wheel */
     wheel.classList.add('is-static');
