@@ -412,3 +412,34 @@ See `_editorial_drafts/CONTENT-QUALITY-AUDIT.md` for full scope and limitations.
 A first-pass repository search on `main` identified seven related existing pages: montelukast/allergic rhinitis, iron deficiency/anaemia, early diabetes signs/foot checks, food poisoning/food safety, hypertension/stroke signs, air pollution/COPD, and winter dry skin/scabies/eczema. New drafts were retained because they address distinct broader or more focused search intents; contextual internal-link notes and scope boundaries were added to the relevant drafts.
 
 The complete findings and limitations are in `_editorial_drafts/DUPLICATE-CANNIBALISATION-AUDIT.md`. A full sitemap and Google Search Console query-overlap check remains outstanding.
+
+
+## 19 December 2026 — High-priority emergency-content evidence pass
+
+Three bilingual emergency-awareness drafts received a targeted source and safety pass:
+
+### Stroke warning signs
+- Expanded FAST to B.E. F.A.S.T. so sudden balance and vision changes are not omitted from the quick-recognition mnemonic.
+- Retained the instruction that one sudden warning sign is enough to seek emergency assessment; readers should not wait for every sign.
+- Qualified the Bangladesh 999 ambulance instruction: request assistance, but if an ambulance is not promptly available, arrange the fastest safe transport to an emergency department rather than waiting at home.
+- Added CDC's 19 May 2026 updated stroke signs guidance and a Bangladesh emergency-services reference.
+- Still requires local stroke-clinician review, verification of the 999 wording and a professional Bangla copy-edit.
+
+### Seizure first aid
+- Clarified side-positioning when the person is lying down and it is safe to do so; explicitly says not to forcefully restrain active movements.
+- Added Bangladesh emergency access wording with an alternative if ambulance response is delayed.
+- Strengthened source note to identify the CDC first-aid page as reviewed by subject-matter experts.
+- Still requires neurologist/emergency clinician review and professional Bangla copy-edit.
+
+### Sepsis
+- Added repeated vomiting to the young-child warning signs, consistent with WHO's sepsis fact sheet for children under five.
+- Added Bangladesh emergency-access wording as a draft local instruction, with an explicit requirement for local clinical verification.
+- Still requires emergency/critical-care review, local pathway verification and professional Bangla copy-edit.
+
+### Sources checked
+- WHO, Sepsis fact sheet (3 May 2024): https://www.who.int/news-room/fact-sheets/detail/sepsis
+- CDC, Signs and Symptoms of Stroke (updated 19 May 2026): https://www.cdc.gov/stroke/signs-symptoms/index.html
+- CDC, First Aid for Seizures (15 May 2024): https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html
+- UK Government, Bangladesh emergency services (999 listed for ambulance, fire and police): https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help
+
+This is a focused preliminary editorial/evidence pass, not independent clinical approval. No article was published or merged.
