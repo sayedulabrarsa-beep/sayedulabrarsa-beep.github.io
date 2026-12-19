@@ -251,3 +251,38 @@ These are working drafts only. Independent clinical approval, professional Bangl
 - Published from this branch: **0/60**.
 
 The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
+
+
+## Batch 10 — five new bilingual drafts (19 December 2026)
+
+Repository searches were run for all five selected topics before drafting. The programme tracker showed no existing entries for these topics. Five English/Bangla Markdown working-draft pairs were created:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Sickle cell disease | WHO Sickle-cell disease (6 August 2025); CDC About Sickle Cell Disease (7 August 2026) | Haematology review; confirm Bangladesh testing, vaccination, paediatric fever and emergency pathways |
+| Systemic lupus erythematosus | NIAMS lupus overview and diagnosis/treatment; CDC lupus symptoms (15 May 2024) | Rheumatology/nephrology review; validate kidney monitoring, pregnancy and medicine-safety wording |
+| Psoriasis | American Academy of Dermatology overview and treatment guidance; WHO psoriasis information sheet | Dermatology review; validate topical treatment safety, especially children, pregnancy and sensitive sites |
+| Inflammatory bowel disease (Crohn’s disease and ulcerative colitis) | NIDDK Crohn’s disease and ulcerative colitis resources | Gastroenterology review; confirm Bangladesh diagnostic access, medicine availability and emergency pathways |
+| Menopause and perimenopause | WHO Menopause (16 October 2024); NICE NG23; NHS menopause guidance | Gynaecology review; verify postmenopausal bleeding advice, early menopause and hormone-therapy wording |
+
+Files:
+- `_editorial_drafts/sickle-cell-disease-symptoms-testing-care/en-bn-draft.md`
+- `_editorial_drafts/systemic-lupus-erythematosus-symptoms-diagnosis-care/en-bn-draft.md`
+- `_editorial_drafts/psoriasis-symptoms-diagnosis-treatment/en-bn-draft.md`
+- `_editorial_drafts/inflammatory-bowel-disease-crohns-ulcerative-colitis/en-bn-draft.md`
+- `_editorial_drafts/menopause-perimenopause-symptoms-health-care/en-bn-draft.md`
+
+Each file contains English and Bangla copy, proposed slug, search intent, primary and related keywords, meta descriptions, practical guidance, FAQs, safety notes, source URLs and SEO implementation notes. No images or image prompts were added.
+
+These are working drafts only. Independent clinical approval, professional Bangla copy-edit, HTML build and publication are not claimed.
+
+## Updated programme status after Batch 10
+
+- Topics with some draft material: **50/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **49/60**.
+- Existing bilingual pages carried from main: **1/60**.
+- Independent clinical review completed: **0/60**.
+- Technically ready to publish: **0/60**.
+- Published from this branch: **0/60**.
+
+The draft branch remains separate from `main`; no live deployment or DNS/hosting change was made.
