@@ -1,5 +1,5 @@
 # Inflammatory Bowel Disease: Crohn’s Disease, Ulcerative Colitis and Care
-# ইনফ্ল্যামেটরি বাওয়েল ডিজিজ: ক্রোনস ডিজিজ, আলসারেটিভ কোলাইটিস ও যত্ন
+## ইনফ্ল্যামেটরি বাওয়েল ডিজিজ: ক্রোনস ডিজিজ, আলসারেটিভ কোলাইটিস ও যত্ন
 
 **Status:** Working draft for gastroenterology and Bangla-language review.  
 **Proposed slug:** `inflammatory-bowel-disease-crohns-ulcerative-colitis`  
