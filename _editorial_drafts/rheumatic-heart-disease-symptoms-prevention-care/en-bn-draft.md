@@ -106,5 +106,7 @@ RHD সাধারণ গলাব্যথার সমান নয় এবং
 ## Sources
 - WHO. Rheumatic heart disease fact sheet, 24 January 2025: https://www.who.int/en/news-room/fact-sheets/detail/rheumatic-heart-disease
 
+- WHO. Guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease (29 October 2024): https://www.who.int/publications/i/item/9789240100077
+
 ## SEO implementation notes
 Explain the pathway from group A streptococcal infection to rheumatic fever and valve damage without implying every sore throat causes RHD. Link to heart-health content only after checking live URLs.
