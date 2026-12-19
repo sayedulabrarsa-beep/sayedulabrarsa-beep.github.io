@@ -81,7 +81,9 @@ Inhaler devices are not all used in the same way. When you visit a doctor, clini
 
 *Medical note: This guide covers a common pMDI-and-spacer method. Device instructions vary. Follow your own leaflet and prescriber's directions.*
 
-### References
+#**Safety note:** This guide cannot replace a demonstration using the exact inhaler prescribed to you. If breathing becomes severely difficult, you cannot speak normally, or your reliever is not helping as expected, seek emergency medical care and follow your written asthma action plan if you have one.
+
+## References
 1. GINA, *Living Well With Asthma: Patient Information Resource 2026*: https://ginasthma.org/wp-content/uploads/GINA-Patient-Information-Resource-2026-WEB-S.pdf
 2. GINA, *Global Strategy for Asthma Management and Prevention 2026*: https://ginasthma.org/2026-gina-strategy-report/
 3. University Hospitals Sussex NHS, *Inhaler technique with AeroChamber*: https://www.uhsussex.nhs.uk/resources/inhaler-technique-metered-dose-inhalers-with-aerochamber-spacer/
@@ -166,7 +168,9 @@ Inhaler devices are not all used in the same way. When you visit a doctor, clini
 
 *স্বাস্থ্য-তথ্য নোট: এটি স্পেসারসহ pMDI ব্যবহারের প্রচলিত পদ্ধতি। যন্ত্রভেদে নির্দেশনা বদলায়। নিজের লিফলেট ও চিকিৎসকের নির্দেশনা অনুসরণ করুন।*
 
-### তথ্যসূত্র
+#**নিরাপত্তা নোট:** আপনার জন্য নির্ধারিত নির্দিষ্ট ইনহেলার দিয়ে স্বাস্থ্য-পেশাজীবীর হাতে-কলমে দেখানোর বিকল্প এই লেখা নয়। শ্বাস নিতে খুব কষ্ট হলে, স্বাভাবিকভাবে কথা বলতে না পারলে অথবা রিলিভার ইনহেলারে প্রত্যাশিত উপকার না হলে জরুরি চিকিৎসা নিন। লিখিত asthma action plan থাকলে সেটি অনুসরণ করুন।
+
+## তথ্যসূত্র
 ১. GINA, *Living Well With Asthma: Patient Information Resource 2026*: https://ginasthma.org/wp-content/uploads/GINA-Patient-Information-Resource-2026-WEB-S.pdf  
 ২. GINA, *Global Strategy for Asthma Management and Prevention 2026*: https://ginasthma.org/2026-gina-strategy-report/  
 ৩. University Hospitals Sussex NHS: https://www.uhsussex.nhs.uk/resources/inhaler-technique-metered-dose-inhalers-with-aerochamber-spacer/  
