@@ -59,7 +59,11 @@ Ask for a check if you start a new device, symptoms remain uncontrolled, you rec
 
 Severe breathing difficulty, inability to speak in full sentences, drowsiness, blue lips or a prescribed reliever not helping during an acute attack require emergency care. Follow your written action plan if you have one. Do not delay urgent care to troubleshoot an inhaler.
 
-### FAQs
+### Using an inhaler in Bangladesh: a practical check
+
+Inhaler devices are not all used in the same way. When you visit a doctor, clinic or pharmacy, take your own inhaler and spacer and ask the health professional to watch you use them. A spacer must fit the inhaler and should be cleaned according to the manufacturer's instructions. If the device, brand or spacer changes, ask for a fresh demonstration. Do not stop a prescribed preventer inhaler because symptoms have improved unless the prescriber changes the plan.
+
+## FAQs
 
 **Can I use a spacer with every inhaler?** No. Spacers are designed for compatible pMDIs. DPIs and many other inhalers require different techniques.
 
@@ -140,7 +144,11 @@ Severe breathing difficulty, inability to speak in full sentences, drowsiness, b
 
 তীব্র শ্বাসকষ্ট, পুরো বাক্য বলতে না পারা, অতিরিক্ত ঘুমঘুম ভাব, ঠোঁট নীল হয়ে যাওয়া অথবা তীব্র অ্যাটাকে নির্ধারিত রিলিভার কাজ না করলে জরুরি চিকিৎসা নিন। অ্যাকশন প্ল্যান থাকলে অনুসরণ করুন। ইনহেলারের সমস্যা সমাধান করতে গিয়ে চিকিৎসা নিতে দেরি করবেন না।
 
-### সাধারণ প্রশ্ন
+### বাংলাদেশে ইনহেলার ব্যবহারে ব্যবহারিক পরামর্শ
+
+সব ইনহেলার একইভাবে ব্যবহার করতে হয় না। চিকিৎসক, ক্লিনিক বা ফার্মেসিতে গেলে নিজের ইনহেলার ও স্পেসার সঙ্গে নিন এবং স্বাস্থ্য-পেশাজীবীকে ব্যবহার করে দেখান। স্পেসারটি ইনহেলারের সঙ্গে উপযুক্ত হতে হবে এবং প্রস্তুতকারকের নির্দেশনা অনুযায়ী পরিষ্কার করতে হবে। ইনহেলারের ধরন, ব্র্যান্ড বা স্পেসার বদলালে আবার ব্যবহার-পদ্ধতি দেখিয়ে নিতে বলুন। উপসর্গ কমেছে বলে চিকিৎসকের পরামর্শ ছাড়া নিয়মিত preventer ইনহেলার বন্ধ করবেন না।
+
+## সাধারণ প্রশ্ন
 
 **সব ইনহেলারে কি স্পেসার ব্যবহার করা যায়?** না। স্পেসার উপযুক্ত pMDI-এর জন্য। DPI ও অনেক অন্য ইনহেলারের পদ্ধতি আলাদা।
 
