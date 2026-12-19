@@ -119,4 +119,6 @@ Chest pressure, severe breathlessness, sudden weakness on one side or difficulty
 
 ## Sources
 - WHO. Dyslipidaemia fact sheet (15 September 2026): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia
+- MedlinePlus. Cholesterol Levels: Medical Test: https://medlineplus.gov/lab-tests/cholesterol-levels/
+- NHLBI. Blood Cholesterol — Diagnosis: https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis
 - **Local review required:** Bangladesh lipid testing pathways, locally used reference intervals and current national cardiovascular-risk protocols.
