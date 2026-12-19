@@ -405,3 +405,10 @@ Fetched the full contents of all 59 new Markdown draft pairs and confirmed that 
 The earlier patch-only scan incorrectly flagged TB and UTI as lacking FAQs and sources; complete-file inspection confirmed that both contain bilingual FAQs and three source references each. No FAQ/source repair was required for those two articles.
 
 See `_editorial_drafts/CONTENT-QUALITY-AUDIT.md` for full scope and limitations. This remains a non-clinical structural/editorial pass; qualified clinical and Bangla review are still outstanding.
+
+
+## Preliminary duplicate/cannibalisation review (19 December 2026)
+
+A first-pass repository search on `main` identified seven related existing pages: montelukast/allergic rhinitis, iron deficiency/anaemia, early diabetes signs/foot checks, food poisoning/food safety, hypertension/stroke signs, air pollution/COPD, and winter dry skin/scabies/eczema. New drafts were retained because they address distinct broader or more focused search intents; contextual internal-link notes and scope boundaries were added to the relevant drafts.
+
+The complete findings and limitations are in `_editorial_drafts/DUPLICATE-CANNIBALISATION-AUDIT.md`. A full sitemap and Google Search Console query-overlap check remains outstanding.
