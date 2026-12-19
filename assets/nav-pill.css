@@ -115,3 +115,22 @@ html body header .menu>li>a[aria-current="page"]::before{
 
 /* CLS fix: the search and menu buttons are added by JS and are 40px tall. Reserve that row height up front so the header does not grow (and push the page down) when the script runs. */
 html body header .bar>.logo{display:inline-flex!important;align-items:center;min-height:38px}
+
+
+/* 19 Dec 2026: restore the animated, swipeable navigation strip on phones as well as desktop. */
+@media(max-width:700px){
+  html body header .bar>nav{
+    display:block!important;visibility:visible!important;opacity:1!important;
+    width:100%!important;min-width:0!important;max-height:48px!important;
+    overflow:hidden!important;touch-action:pan-y!important;
+  }
+  html body header .menu{
+    display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+    width:max-content!important;min-width:100%!important;white-space:nowrap!important;
+    will-change:transform!important;
+  }
+  html body header .menu>li{flex:0 0 auto!important}
+  html body header .menu>li>a,html body header .menu>li>button{
+    white-space:nowrap!important;min-height:38px!important;
+  }
+}
