@@ -46,10 +46,31 @@
 6. **Technical SEO:** Add unique titles/descriptions, canonical and reciprocal hreflang, appropriate Article/BlogPosting schema, breadcrumb schema, accessible headings, alt text once images are separately commissioned, internal links and sitemap/feed entries.
 7. **QA and deployment:** Check mobile layout, accessibility, structured data, broken links, language switching and both canonical URLs. Deploy only after the required approval and verify live pages.
 
+## Batch 3 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate checks were run before topic selection. Existing coverage was found for hypertension, ORS, common-cold antibiotic use and food poisoning; those topics were excluded. The following five new pairs were prepared:
+
+| Topic | English/Bangla material | Main sources | Key review boundary |
+|---|---|---|---|
+| Sepsis warning signs | Complete working draft in both languages | WHO Sepsis (2024), NHS | Emergency clinician review; confirm Bangladesh emergency access wording |
+| Anaemia | Complete working draft in both languages | WHO Anaemia (2025), WHO diagnostic guidance | Clinical/pharmacy review; confirm local screening/referral guidance |
+| Oral health | Complete working draft in both languages | WHO Oral Health (2025), WHO Sugars and Dental Caries (2025), NHS | Dental professional review; confirm local fluoride and child-care guidance |
+| Adult sleep | Complete working draft in both languages | CDC sleep guidance, NHLBI | Clinical review; local referral context |
+| Food safety | Complete working draft in both languages | WHO Five Keys to Safer Food, WHO Food Safety (2026) | Food-safety specialist review; confirm Bangladesh storage and temperature guidance |
+
+Files are stored at:
+- `_editorial_drafts/sepsis-warning-signs-emergency-action/en-bn-draft.md`
+- `_editorial_drafts/anaemia-symptoms-causes-testing/en-bn-draft.md`
+- `_editorial_drafts/oral-health-teeth-gum-care/en-bn-draft.md`
+- `_editorial_drafts/healthy-sleep-adults-habits/en-bn-draft.md`
+- `_editorial_drafts/food-safety-home-five-keys/en-bn-draft.md`
+
+These are Markdown working drafts, not approved medical guidance or built website pages. No image prompts were added.
+
 ## Publication status
 
-- Topics with some draft material: **10/60**.
-- Newly prepared bilingual Markdown pairs in this branch: **9/60**.
+- Topics with some draft material: **15/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **14/60**.
 - Existing bilingual pages carried forward: **1/60**.
 - Independent clinical review completed: **0/60**.
 - Technically ready to publish: **0/60**.
