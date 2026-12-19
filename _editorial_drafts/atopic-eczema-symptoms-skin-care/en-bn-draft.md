@@ -40,7 +40,11 @@ Do not use potent steroid creams on the face, skin folds or children without spe
 ### When to seek medical help
 Seek prompt assessment if eczema is not improving, is widespread or disrupts sleep and daily life. Urgent assessment is needed for painful, hot, swollen skin, pus, rapidly spreading redness, fever, or clusters of blisters—these may indicate infection or eczema herpeticum.
 
-### FAQs
+### Practical skin-care notes for Bangladesh
+
+Hot weather, sweating, dust, frequent bathing and fragranced soaps or detergents may irritate some people's skin, but triggers differ from person to person. After bathing, gently pat the skin dry and apply a suitable fragrance-free moisturiser while the skin is still slightly damp. Choose a mild cleanser and avoid scrubbing. If a product causes burning or a rash, stop using it and ask a clinician or pharmacist what to use instead. Do not assume every itchy rash is eczema; fungal infection, scabies and contact dermatitis can look similar.
+
+## FAQs
 **Is eczema contagious?** No.
 
 **Can eczema be cured permanently?** There is no guaranteed cure, but treatment can control symptoms and reduce flare-ups.
@@ -93,7 +97,11 @@ Seek prompt assessment if eczema is not improving, is widespread or disrupts sle
 ### কখন চিকিৎসা নেবেন?
 একজিমা না কমলে, অনেক জায়গায় ছড়িয়ে পড়লে বা ঘুম ও দৈনন্দিন কাজে বাধা দিলে চিকিৎসকের পরামর্শ নিন। ত্বক ব্যথাযুক্ত, গরম ও ফুলে গেলে, পুঁজ হলে, দ্রুত লালভাব ছড়ালে, জ্বর হলে বা একসঙ্গে অনেক ফোসকা উঠলে দ্রুত চিকিৎসা নিন—সংক্রমণ বা eczema herpeticum হতে পারে।
 
-### সাধারণ প্রশ্ন
+### বাংলাদেশে ত্বকের যত্নে ব্যবহারিক পরামর্শ
+
+গরম আবহাওয়া, ঘাম, ধুলাবালি, ঘন ঘন গোসল এবং সুগন্ধিযুক্ত সাবান বা ডিটারজেন্ট কারও কারও ত্বকে জ্বালা বাড়াতে পারে। তবে সবার ট্রিগার এক নয়। গোসলের পর তোয়ালে দিয়ে আলতো করে পানি মুছে ত্বক সামান্য ভেজা থাকতেই উপযুক্ত সুগন্ধিবিহীন ময়েশ্চারাইজার লাগান। মৃদু ক্লিনজার ব্যবহার করুন; জোরে ঘষবেন না। কোনো পণ্য লাগালে জ্বালা বা র‍্যাশ বাড়লে সেটি বন্ধ করে চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন। সব চুলকানিই একজিমা নয়—ফাঙ্গাল সংক্রমণ, স্ক্যাবিস বা কন্টাক্ট ডার্মাটাইটিসও দেখতে কাছাকাছি হতে পারে।
+
+## সাধারণ প্রশ্ন
 **একজিমা কি ছোঁয়াচে?** না।
 
 **একজিমা কি স্থায়ীভাবে সারানো যায়?** নিশ্চিত নিরাময় নেই, তবে চিকিৎসায় লক্ষণ নিয়ন্ত্রণ ও flare-up কমানো যায়।
