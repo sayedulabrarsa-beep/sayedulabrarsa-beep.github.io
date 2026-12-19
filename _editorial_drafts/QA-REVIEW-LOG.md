@@ -90,8 +90,8 @@ All five are working drafts. No HTML pages, images or image prompts were created
 
 ## Publication status
 
-- Topics with some draft material: **25/60**.
-- Newly prepared bilingual Markdown pairs in this branch: **24/60**.
+- Topics with some draft material: **30/60**.
+- Newly prepared bilingual Markdown pairs in this branch: **29/60**.
 - Existing bilingual pages carried forward: **1/60**.
 - Independent clinical review completed: **0/60**.
 - Technically ready to publish: **0/60**.
@@ -120,5 +120,29 @@ Files:
 - `_editorial_drafts/pcos-symptoms-diagnosis-long-term-health/en-bn-draft.md`
 
 Each file contains English and Bangla copy, proposed slug, search intent, primary/related keywords, meta description, practical guidance, FAQs, source URLs, SEO implementation notes and explicit pre-publication review requirements. No images or image prompts were added.
+
+These are working drafts only. No independent clinical approval, Bangla copy-edit, HTML build or publication is claimed.
+
+
+## Batch 6 — five new bilingual drafts (19 December 2026)
+
+Repository duplicate searches were run for tuberculosis, urinary tract infection, gout, hyperthyroidism and cataracts. The pneumonia topic was excluded because the site already has child cold/pneumonia danger-sign coverage. Five English/Bangla working-draft pairs were prepared:
+
+| Topic | Main sources | Key review boundary |
+|---|---|---|
+| Tuberculosis | WHO TB fact sheet and Q&A (12 Nov 2026), WHO diagnostic testing | TB clinician/public-health review; confirm Bangladesh National TB Programme pathways |
+| Urinary tract infection | NHS, MedlinePlus, CDC antibiotic-use guidance | Clinical/pharmacy review; verify local antimicrobial resistance and referral guidance |
+| Gout | NHS, NIDDK, American College of Rheumatology | Rheumatology/pharmacy review; validate local medicine and comorbidity advice |
+| Hyperthyroidism | NIDDK, NHS | Endocrinology review; pregnancy and urgent-care wording |
+| Cataracts | National Eye Institute, MedlinePlus | Ophthalmology review; Bangladesh referral and surgery pathway |
+
+Files:
+- `_editorial_drafts/tuberculosis-tb-symptoms-testing-treatment/en-bn-draft.md`
+- `_editorial_drafts/urinary-tract-infection-uti-symptoms-antibiotics/en-bn-draft.md`
+- `_editorial_drafts/gout-uric-acid-joint-pain/en-bn-draft.md`
+- `_editorial_drafts/hyperthyroidism-overactive-thyroid/en-bn-draft.md`
+- `_editorial_drafts/cataracts-symptoms-eye-exam-surgery/en-bn-draft.md`
+
+Each file includes English and Bangla copy, proposed slug, search intent, keywords, meta description, practical advice, FAQs, source URLs, SEO implementation notes and pre-publication review requirements. No images or image prompts were added.
 
 These are working drafts only. No independent clinical approval, Bangla copy-edit, HTML build or publication is claimed.
