@@ -387,3 +387,12 @@ A preliminary structural/source-quality sweep was carried out across all 59 new 
 Design preservation review identified the established Health Tips generator/template and a documentation discrepancy: `_src/README.md` describes a JSON blog-content convention, but `_src/content/blog` currently contains only `.gitkeep`; Health Tips articles are actually built by `_src/health_articles.py` from `_src/health_content_*.py`. Follow the existing generator/template and do not introduce a new layout.
 
 No production HTML, CSS, JavaScript, image assets, DNS, hosting or publishing workflows were changed. No HTML build, clinical approval, professional Bangla sign-off, merge or deployment is claimed.
+
+
+## Second editorial pass (19 December 2026)
+
+- Added Bangladesh-focused practical guidance to 11 topic drafts: allergic rhinitis, constipation, lactose intolerance, atopic eczema, inhaler technique, menopause, Parkinson's disease, rheumatoid arthritis, systemic lupus erythematosus, urinary tract infection and other updated local-context entries.
+- Expanded the three shortest initial drafts with relevant practical information rather than word-count filler.
+- Added MedlinePlus and NHLBI sources to the cholesterol/lipid-profile article.
+- Ran a limited stock-phrase scan; no common generic AI-writing phrases were found. This does not certify human authorship. Human review and professional Bangla editing remain required.
+- The detailed scope and limitations are recorded in `_editorial_drafts/CONTENT-QUALITY-AUDIT.md`.
