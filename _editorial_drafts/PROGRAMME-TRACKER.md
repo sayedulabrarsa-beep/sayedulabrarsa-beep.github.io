@@ -17,12 +17,17 @@
 | 8 | Evening | Stroke warning signs and immediate action in Bangladesh | Bilingual Markdown draft | WHO 2025, CDC 2026, NHS and Bangladesh government 999 information | Pending emergency clinician and local pathway review | HTML pages not built | Draft |
 | 9 | Morning | NSAID painkillers and kidney safety | Bilingual Markdown draft | National Kidney Foundation and NIDDK patient guidance | Pending clinical/pharmacy review and Bangladesh product-label check | HTML pages not built | Draft |
 | 10 | Evening | Medication adherence and missed-dose safety | Bilingual Markdown draft | WHO long-term adherence report and NHS Specialist Pharmacy Service 2025 | Pending clinical review, especially high-risk medicine examples | HTML pages not built | Draft |
-| 11–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
+| 11 | Morning | Sepsis — warning signs and emergency action | Bilingual Markdown draft | WHO Sepsis fact sheet (2024), NHS sepsis guidance | Pending emergency clinician review; Bangladesh emergency pathway must be confirmed | HTML pages not built | Draft |
+| 12 | Evening | Anaemia — symptoms, causes, testing and food choices | Bilingual Markdown draft | WHO Anaemia fact sheet (2025) and diagnostic guidance | Pending clinical/pharmacy review; local screening and referral guidance needed | HTML pages not built | Draft |
+| 13 | Morning | Oral health — preventing tooth decay and gum disease | Bilingual Markdown draft | WHO Oral Health (2025), WHO Sugars and Dental Caries (2025), NHS oral-care guidance | Pending dental professional review; Bangladesh fluoride and child-care guidance needed | HTML pages not built | Draft |
+| 14 | Evening | Healthy sleep for adults — sleep duration and habits | Bilingual Markdown draft | CDC sleep guidance, NHLBI healthy sleep habits | Pending clinical review; local referral context needed | HTML pages not built | Draft |
+| 15 | Morning | Food safety at home — WHO five keys | Bilingual Markdown draft | WHO Five Keys to Safer Food and Food Safety fact sheet (2026) | Pending food-safety specialist review; Bangladesh storage and temperature guidance needed | HTML pages not built | Draft |
+| 16–60 | Alternating | Select only after duplicate and primary-source review | Not yet drafted | Pending | Pending | Pending | Idea queue |
 
 ## Completion accounting
 
-- Topics with some draft material: **10/60**.
-- Complete bilingual Markdown pairs newly prepared in this branch: **9/60** (AMR, heat stress, medication reconciliation, LASA, diabetes foot care, inhaler technique, stroke warning signs, NSAID/kidney safety and medication adherence).
+- Topics with some draft material: **15/60**.
+- Complete bilingual Markdown pairs newly prepared in this branch: **14/60** (topics 2–15).
 - Existing bilingual pages carried from main: **1/60** (wastewater; not newly drafted in this branch).
 - Fully independently reviewed and technically ready: **0/60**.
 - Ready to publish: **0/60**.
