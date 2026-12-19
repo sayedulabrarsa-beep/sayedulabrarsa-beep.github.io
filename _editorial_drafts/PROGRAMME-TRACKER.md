@@ -24,3 +24,7 @@
 
 ## Review protocol
 Do not mark a topic ready until the English and Bangla pages have passed source-level scientific review, local language review, safety review, HTML/SEO/schema/accessibility/link validation, and image approval. Verify both live URLs only after a deliberate publication commit and deployment.
+
+
+## Image work
+Image prompts, image briefs and image-generation instructions are intentionally excluded from this repository. Image work will be handled separately only when the user requests it.
