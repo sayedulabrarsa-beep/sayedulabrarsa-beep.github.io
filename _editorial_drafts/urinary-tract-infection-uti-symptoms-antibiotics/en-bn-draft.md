@@ -41,6 +41,10 @@ Antibiotics can cause side effects and contribute to antimicrobial resistance wh
 - Avoid scented products that irritate the genital area.
 - Cranberry products or supplements do not treat an infection that has already started; discuss prevention products with a clinician, especially during pregnancy or if you take other medicines.
 
+### Practical advice for readers in Bangladesh
+
+Do not start an antibiotic simply because you have burning during urination or because a medicine helped someone else. Similar symptoms can have different causes, and unnecessary antibiotics add to resistance. If a urine test or culture is advised, follow the laboratory's collection instructions and share the result with the treating clinician. Pregnancy, fever, flank pain, vomiting, recurrent symptoms or symptoms in a child need prompt professional assessment.
+
 ## FAQs
 
 ### Does cloudy or smelly urine always mean UTI?
@@ -90,6 +94,10 @@ UTI-এর লক্ষণ থাকলে এবং আপনি গর্ভ�
 - বারবার সংক্রমণ হলে সম্ভাব্য কারণ ও প্রতিরোধের উপায় চিকিৎসকের সঙ্গে পর্যালোচনা করুন।
 - যৌনাঙ্গের আশপাশে জ্বালা সৃষ্টি করে এমন সুগন্ধিযুক্ত পণ্য এড়িয়ে চলুন।
 - ক্র্যানবেরি পণ্য বা সাপ্লিমেন্ট শুরু হয়ে যাওয়া সংক্রমণের চিকিৎসা নয়। গর্ভাবস্থা বা অন্য ওষুধ ব্যবহারের ক্ষেত্রে এসব নিয়ে চিকিৎসকের সঙ্গে কথা বলুন।
+
+### বাংলাদেশে পাঠকদের জন্য ব্যবহারিক পরামর্শ
+
+প্রস্রাবে জ্বালাপোড়া হলেই বা অন্য কারও ওষুধে উপকার হয়েছে বলে নিজে থেকে অ্যান্টিবায়োটিক শুরু করবেন না। একই ধরনের উপসর্গের কারণ আলাদা হতে পারে; অপ্রয়োজনীয় অ্যান্টিবায়োটিক রেজিস্ট্যান্স বাড়ায়। প্রস্রাব পরীক্ষা বা কালচার করতে বললে নমুনা সংগ্রহের নিয়ম মেনে ফল চিকিৎসককে দেখান। গর্ভাবস্থা, জ্বর, কোমর বা পাশের ব্যথা, বমি, বারবার সংক্রমণ অথবা শিশুর উপসর্গ হলে দ্রুত পেশাদার চিকিৎসা নিন।
 
 ## সাধারণ প্রশ্ন
 
