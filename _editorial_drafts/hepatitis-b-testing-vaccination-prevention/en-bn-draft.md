@@ -9,7 +9,7 @@
 
 ---
 
-# English article
+## English article
 
 ## What is hepatitis B?
 
@@ -59,7 +59,7 @@ Testing during pregnancy is important so that prevention measures can be arrange
 
 ---
 
-# বাংলা নিবন্ধ
+## বাংলা নিবন্ধ
 
 ## হেপাটাইটিস বি কী?
 
