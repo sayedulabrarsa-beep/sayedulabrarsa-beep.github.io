@@ -66,6 +66,7 @@ jobs:
             echo "No SEO regression tests are included in this pull request; skipping."
           fi
 
+  # Scoped to the stroke article feature branch; generated output is committed back to that branch.
   stroke-article-build:
     if: github.event_name == 'pull_request' && github.head_ref == 'draft/stroke-warning-signs-2026-12-20'
     name: Build and verify bilingual stroke article
