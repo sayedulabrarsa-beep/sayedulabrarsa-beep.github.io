@@ -1,6 +1,7 @@
 {
   "note": "Articles for general readers. They live at /health-tips/<slug>/ (old /blog/ URLs redirect; generators still write blog/, so wrap them: python3 _src/ht_urls.py restore, then the generators, then python3 _src/ht_urls.py move). They are listed on /health-tips/ and removed from the Pharma Blog lists (grid, ring, board, library, Blog schema, homepage Pharma Blog strip). Run python3 _src/health_tips.py after editing. Articles that are still noindex are skipped until they are released.",
   "slugs": [
+    "stroke-warning-signs-be-fast-bangladesh",
     "mpox-symptoms-transmission-prevention-bangladesh",
     "dengue-danger-signs-when-to-go-to-hospital",
     "child-cold-or-pneumonia-danger-signs",
@@ -36,7 +37,6 @@
     "is-flu-a-winter-disease-in-bangladesh",
     "child-fever-and-rash-measles-or-dengue-when-to-worry",
     "dengue-still-rising-december-bangladesh-children",
-    "dhaka-wastewater-surveillance-disease-outbreaks",
-    "stroke-warning-signs-be-fast-bangladesh"
+    "dhaka-wastewater-surveillance-disease-outbreaks"
   ]
 }
