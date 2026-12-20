@@ -127,7 +127,7 @@ section = f'''<!--stacks:start-->
   <section class="st-section" aria-labelledby="st-title">
     <div class="st-head">
       <div><p class="ed-script">Notes from my learning journey</p><h2 id="st-title">Featured from the Pharma Blog</h2></div>
-      <div class="st-head-side"><p>Quick swipe-through summaries of my articles. Click a stack to flip through it, then read the full article if you want more.</p><a class="ed-arrow-link" href="/blog/">Explore all articles <span>↗</span></a></div>
+      <div class="st-head-side"><p class="rot" data-rot="Quick summaries you can swipe|Flip a stack, then read the full article|Medicines explained simply|English + বাংলা">Quick summaries you can swipe</p><a class="ed-arrow-link" href="/blog/">Explore all articles <span>↗</span></a></div>
     </div>
     <div class="st-line-wrap"><div class="st-line" aria-hidden="true"></div>
       <ul class="st-row" id="st-row">{cards}</ul></div>
