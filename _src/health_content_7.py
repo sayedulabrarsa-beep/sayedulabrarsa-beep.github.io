@@ -69,12 +69,12 @@ ARTICLES = [{
   ("Does B.E. F.A.S.T. confirm a stroke?", "No. It is a recognition aid, not a diagnostic test. Other conditions can cause similar symptoms, and some strokes may not show every listed sign. A clinician must assess the person.")
  ],
  "refs": [
-  "World Health Organization (WHO). Stroke, fact sheet, 19 December 2025.",
-  "US Centers for Disease Control and Prevention (CDC). Signs and Symptoms of Stroke, 19 May 2026.",
-  "Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, published online 13 December 2024; 448 patients at five tertiary hospitals.",
-  "Bangladesh National Portal. জরুরি হটলাইন, updated 28 July 2026; National Emergency Service 999 provides police, fire and ambulance assistance, 24 hours a day. https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
-  "NHS Inform. Stroke first aid, updated 24 July 2026.",
-  "Australian and New Zealand Committee on Resuscitation (ANZCOR). Guideline 9.2.2: Stroke."
+  "<a href='https://www.who.int/news-room/fact-sheets/detail/stroke' target='_blank' rel='noopener'>World Health Organization (WHO). Stroke fact sheet, 19 December 2025.</a>",
+  "<a href='https://www.cdc.gov/stroke/signs-symptoms/' target='_blank' rel='noopener'>US Centers for Disease Control and Prevention (CDC). Signs and Symptoms of Stroke, 19 May 2026.</a>",
+  "<a href='https://emj.bmj.com/content/early/2024/12/13/emermed-2024-214182' target='_blank' rel='noopener'>Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, published online 13 December 2024; 448 patients at five tertiary hospitals.</a>",
+  "<a href='https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89' target='_blank' rel='noopener'>Bangladesh National Portal. Emergency hotline, updated 28 July 2026; 999 provides police, fire and ambulance assistance 24 hours a day.</a>",
+  "<a href='https://www.nhsinform.scot/tests-and-treatments/first-aid/stroke-first-aid/' target='_blank' rel='noopener'>NHS Inform. Stroke first aid, updated 24 July 2026.</a>",
+  "<a href='https://www.anzcor.org/home/first-aid/guideline-9-2-2-stroke/' target='_blank' rel='noopener'>Australian and New Zealand Committee on Resuscitation (ANZCOR). Guideline 9.2.2: Stroke.</a>"
  ]
 },
 "bn": {
@@ -115,12 +115,12 @@ ARTICLES = [{
   ("B.E. F.A.S.T. কি স্ট্রোক নিশ্চিত করে?", "না। এটি লক্ষণ চিনতে সাহায্য করে, রোগ নির্ণয়ের পরীক্ষা নয়। অন্য সমস্যাতেও একই ধরনের লক্ষণ হতে পারে এবং কিছু স্ট্রোকে তালিকার সব লক্ষণ দেখা যায় না। চিকিৎসককে রোগী পরীক্ষা করতে হবে।")
  ],
  "refs": [
-  "বিশ্ব স্বাস্থ্য সংস্থা (WHO)। Stroke, fact sheet, ১৯ ডিসেম্বর ২০২৫।",
-  "যুক্তরাষ্ট্রের রোগ নিয়ন্ত্রণ ও প্রতিরোধ কেন্দ্র (CDC)। Signs and Symptoms of Stroke, ১৯ মে ২০২৬।",
-  "Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, অনলাইনে প্রকাশিত ১৩ ডিসেম্বর ২০২৪; পাঁচটি তৃতীয় স্তরের হাসপাতালের ৪৪৮ জন রোগী।",
-  "বাংলাদেশ জাতীয় তথ্য বাতায়ন। জরুরি হটলাইন, হালনাগাদ ২৮ জুলাই ২০২৬; ৯৯৯ নম্বরে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স সহায়তার তথ্য। https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
-  "NHS Inform। Stroke first aid, হালনাগাদ ২৪ জুলাই ২০২৬।",
-  "Australian and New Zealand Committee on Resuscitation (ANZCOR)। Guideline 9.2.2: Stroke."
+  "<a href='https://www.who.int/news-room/fact-sheets/detail/stroke' target='_blank' rel='noopener'>বিশ্ব স্বাস্থ্য সংস্থা (WHO)। Stroke fact sheet, ১৯ ডিসেম্বর ২০২৫।</a>",
+  "<a href='https://www.cdc.gov/stroke/signs-symptoms/' target='_blank' rel='noopener'>যুক্তরাষ্ট্রের CDC। Signs and Symptoms of Stroke, ১৯ মে ২০২৬।</a>",
+  "<a href='https://emj.bmj.com/content/early/2024/12/13/emermed-2024-214182' target='_blank' rel='noopener'>Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, ১৩ ডিসেম্বর ২০২৪; পাঁচটি তৃতীয় স্তরের হাসপাতালের ৪৪৮ জন রোগী।</a>",
+  "<a href='https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89' target='_blank' rel='noopener'>বাংলাদেশ জাতীয় তথ্য বাতায়ন। জরুরি হটলাইন, হালনাগাদ ২৮ জুলাই ২০২৬; ৯৯৯ নম্বরে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স সহায়তা পাওয়া যায়।</a>",
+  "<a href='https://www.nhsinform.scot/tests-and-treatments/first-aid/stroke-first-aid/' target='_blank' rel='noopener'>NHS Inform। Stroke first aid, হালনাগাদ ২৪ জুলাই ২০২৬।</a>",
+  "<a href='https://www.anzcor.org/home/first-aid/guideline-9-2-2-stroke/' target='_blank' rel='noopener'>Australian and New Zealand Committee on Resuscitation (ANZCOR)। Guideline 9.2.2: Stroke.</a>"
  ]
 }
 }]
