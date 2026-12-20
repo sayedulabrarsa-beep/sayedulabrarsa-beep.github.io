@@ -286,10 +286,10 @@ B.E. F.A.S.T. কি স্ট্রোক নিশ্চিত করে?
 
 ### সূত্র
 
-- বিশ্ব স্বাস্থ্য সংস্থা (WHO)। Stroke, fact sheet, ১৯ ডিসেম্বর ২০২৫।
-- যুক্তরাষ্ট্রের রোগ নিয়ন্ত্রণ ও প্রতিরোধ কেন্দ্র (CDC)। Signs and Symptoms of Stroke, ১৯ মে ২০২৬।
-- Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, অনলাইনে প্রকাশিত ১৩ ডিসেম্বর ২০২৪; পাঁচটি তৃতীয় স্তরের হাসপাতালের ৪৪৮ জন রোগী।
-- বাংলাদেশ জাতীয় তথ্য বাতায়ন। জরুরি হটলাইন, হালনাগাদ ২৮ জুলাই ২০২৬; ৯৯৯ নম্বরে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স সহায়তার তথ্য। https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89
+- বিশ্ব স্বাস্থ্য সংস্থা (WHO)। Stroke fact sheet, ১৯ ডিসেম্বর ২০২৫।
+- যুক্তরাষ্ট্রের CDC। Signs and Symptoms of Stroke, ১৯ মে ২০২৬।
+- Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, ১৩ ডিসেম্বর ২০২৪; পাঁচটি তৃতীয় স্তরের হাসপাতালের ৪৪৮ জন রোগী।
+- বাংলাদেশ জাতীয় তথ্য বাতায়ন। জরুরি হটলাইন, হালনাগাদ ২৮ জুলাই ২০২৬; ৯৯৯ নম্বরে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স সহায়তা পাওয়া যায়।
 - NHS Inform। Stroke first aid, হালনাগাদ ২৪ জুলাই ২০২৬।
 - Australian and New Zealand Committee on Resuscitation (ANZCOR)। Guideline 9.2.2: Stroke.
 সম্পাদকীয় নোট: এই লেখা নিচের সংস্থাগুলোর প্রকাশিত নির্দেশনার ভিত্তিতে সহজ ভাষায় লেখা। নির্দেশনা সময়ের সঙ্গে বদলাতে পারে; সর্বশেষ তথ্যের জন্য সংস্থাগুলোর অফিসিয়াল প্রকাশনা দেখুন।
@@ -536,10 +536,10 @@ No. It is a recognition aid, not a diagnostic test. Other conditions can cause s
 
 ### References
 
-- World Health Organization (WHO). Stroke, fact sheet, 19 December 2025.
+- World Health Organization (WHO). Stroke fact sheet, 19 December 2025.
 - US Centers for Disease Control and Prevention (CDC). Signs and Symptoms of Stroke, 19 May 2026.
 - Factors associated with late hospital arrival in acute stroke patients of Bangladesh. Emergency Medicine Journal, published online 13 December 2024; 448 patients at five tertiary hospitals.
-- Bangladesh National Portal. জরুরি হটলাইন, updated 28 July 2026; National Emergency Service 999 provides police, fire and ambulance assistance, 24 hours a day. https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89
+- Bangladesh National Portal. Emergency hotline, updated 28 July 2026; 999 provides police, fire and ambulance assistance 24 hours a day.
 - NHS Inform. Stroke first aid, updated 24 July 2026.
 - Australian and New Zealand Committee on Resuscitation (ANZCOR). Guideline 9.2.2: Stroke.
 Editorial note: This article explains, in simple words, the published guidance of the organisations below. Guidance can change, so check their official publications for the latest version.
