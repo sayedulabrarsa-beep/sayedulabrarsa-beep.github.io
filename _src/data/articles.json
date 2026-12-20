@@ -285,7 +285,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল ডেভিয়েশন, মূল কারণ বিশ্লেষণ ও CAPA: GMP-এর ব্যবহারিক গাইড",
     "desc_en": "Learn how pharmaceutical deviations are recorded, risk-assessed and investigated, and how root cause analysis and CAPA help prevent recurrence.",
     "desc_bn": "ফার্মাসিউটিক্যাল deviation কীভাবে নথিভুক্ত, ঝুঁকি মূল্যায়ন ও তদন্ত করা হয় এবং root cause analysis ও CAPA কীভাবে পুনরাবৃত্তি প্রতিরোধ করে জানুন।",
-    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+    "img": "/assets/img/blog/gmp/gmp-deviation-root-cause-capa-cover-w750.webp"
   },
   "pharmaceutical-data-integrity-alcoa-plus": {
     "tag_en": "Pharmaceutical Quality",
@@ -294,7 +294,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল ডেটা ইন্টেগ্রিটি: ALCOA+ নীতি, GMP ডকুমেন্টেশন ও কমপ্লায়েন্স",
     "desc_en": "A practical guide to ALCOA+, paper and electronic records, metadata, audit trails, data governance and pharmaceutical GMP data integrity.",
     "desc_bn": "ALCOA+, কাগজ ও electronic record, metadata, audit trail, data governance এবং pharmaceutical GMP data integrity-এর ব্যবহারিক গাইড।",
-    "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+    "img": "/assets/img/blog/gmp/gmp-data-integrity-alcoa-plus-cover-w750.webp"
   },
   "pharmaceutical-equipment-qualification-dq-iq-oq-pq": {
     "tag_en": "Pharmaceutical Quality",
@@ -312,7 +312,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল ক্লিনিং ভ্যালিডেশন: Cleaning Procedure, Residue Limit, Sampling ও GMP",
     "desc_en": "A risk-based guide to cleaning validation, residue limits, worst-case selection, swab and rinse sampling, recovery studies and lifecycle controls.",
     "desc_bn": "Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।",
-    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+    "img": "/assets/img/blog/gmp/gmp-cleaning-validation-cover-w750.webp"
   },
   "pharmaceutical-process-validation-lifecycle-guide": {
     "tag_en": "Pharmaceutical Quality",
@@ -321,7 +321,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল প্রসেস ভ্যালিডেশন: Process Design, Qualification ও Continued Verification",
     "desc_en": "Understand the process-validation lifecycle: process design, process qualification, PPQ, continued process verification, CQAs, CPPs and change control.",
     "desc_bn": "Process validation lifecycle, process design, process qualification, PPQ, continued process verification, CQA, CPP ও change control সহজভাবে জানুন।",
-    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+    "img": "/assets/img/blog/gmp/gmp-process-validation-lifecycle-cover-w750.webp"
   },
   "pharmaceutical-change-control-management-gmp-guide": {
     "tag_en": "Pharmaceutical Quality",
@@ -330,7 +330,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল চেঞ্জ কন্ট্রোল ম্যানেজমেন্ট: GMP-এর ব্যবহারিক গাইড",
     "desc_en": "A practical GMP guide to pharmaceutical change control: risk assessment, cross-functional review, regulatory impact, approval, implementation and effectiveness checks.",
     "desc_bn": "ফার্মাসিউটিক্যাল change control-এর ব্যবহারিক GMP গাইড: risk assessment, cross-functional review, regulatory impact, approval, implementation ও effectiveness check।",
-    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+    "img": "/assets/img/blog/gmp/gmp-change-control-management-cover-w750.webp"
   },
   "pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr": {
     "tag_en": "Pharmaceutical Quality",
@@ -339,7 +339,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল ব্যাচ ম্যানুফ্যাকচারিং ও প্যাকেজিং রেকর্ড: BMR, BPR এবং GMP Documentation",
     "desc_en": "A practical guide to BMR and BPR content, good documentation practices, batch-record review, material reconciliation, deviations and batch disposition.",
     "desc_bn": "BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।",
-    "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+    "img": "/assets/img/blog/gmp/gmp-bmr-bpr-batch-records-cover-w750.webp"
   },
   "pharmaceutical-product-quality-complaints-recalls-management": {
     "tag_en": "Pharmaceutical Quality",
@@ -348,7 +348,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল প্রোডাক্ট কমপ্লেইন্ট ও কোয়ালিটি রিকল: GMP-এর ব্যবহারিক গাইড",
     "desc_en": "A practical guide to pharmaceutical quality complaints, defect investigations, risk assessment, product recalls, recall effectiveness and Bangladesh reporting pathways.",
     "desc_bn": "ফার্মাসিউটিক্যাল quality complaint, defect investigation, risk assessment, product recall, recall effectiveness ও বাংলাদেশের reporting pathway-এর ব্যবহারিক গাইড।",
-    "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+    "img": "/assets/img/blog/gmp/gmp-product-complaints-recalls-cover-w750.webp"
   },
   "pharmaceutical-quality-risk-management-ich-q9-r1-guide": {
     "tag_en": "Pharmaceutical Quality",
@@ -357,7 +357,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল কোয়ালিটি রিস্ক ম্যানেজমেন্ট: ICH Q9(R1), Tool ও ব্যবহারিক প্রয়োগ",
     "desc_en": "A practical guide to ICH Q9(R1) quality risk management: risk assessment, control, communication, review, formality, FMEA and other tools.",
     "desc_bn": "ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।",
-    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+    "img": "/assets/img/blog/gmp/gmp-quality-risk-management-ich-q9-cover-w750.webp"
   },
   "pharmaceutical-technology-transfer-manufacturing-process-guide": {
     "tag_en": "Pharmaceutical Quality",
@@ -366,7 +366,7 @@
     "title_bn": "ফার্মাসিউটিক্যাল টেকনোলজি ট্রান্সফার: Process, Product ও Analytical Method Transfer-এর ব্যবহারিক গাইড",
     "desc_en": "A practical WHO-aligned guide to pharmaceutical technology transfer: sending and receiving units, gap assessment, knowledge packages, process and analytical method transfer, validation and handover.",
     "desc_bn": "ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।",
-    "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+    "img": "/assets/img/blog/gmp/gmp-technology-transfer-cover-w750.webp"
   },
   "essential-medicines-who-list-bangladesh": {
     "tag_en": "Regulation & Policy",
