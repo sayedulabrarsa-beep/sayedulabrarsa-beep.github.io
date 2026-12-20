@@ -99,3 +99,15 @@
   .ed-recognition-photo img{object-position:38% 40%}
   .ed-world-viewport{margin-right:calc(-1 * clamp(16px,2.4vw,56px));padding-right:clamp(16px,2.4vw,56px)}
 }
+
+/* v7: award photo slideshow in "Celebrate progress" */
+.ed-recognition-photo .ed-rp-extra{opacity:0}
+.ed-recognition-photo.ed-rp-js img{opacity:0;transition:opacity .9s ease}
+.ed-recognition-photo.ed-rp-js img.is-on{opacity:1}
+.ed-recognition-photo .ed-rp-extra{object-position:50% 30%}
+.ed-rp-dots{position:absolute;left:18px;bottom:16px;z-index:3;display:flex;gap:4px}
+.ed-rp-dots button{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.ed-rp-dots button::before{content:"";width:9px;height:9px;border-radius:99px;background:rgba(255,255,255,.55);box-shadow:0 0 0 1px rgba(14,26,46,.35);transition:width .3s,background .3s}
+.ed-rp-dots button[aria-current="true"]::before{width:24px;background:#fff}
+.ed-rp-dots button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media (prefers-reduced-motion:reduce){.ed-recognition-photo.ed-rp-js img{transition:none}}

@@ -53,7 +53,7 @@ def main():
     else:
         h = h.replace("<!--stacks:end-->", "<!--stacks:end-->\n\n  " + sec, 1)
     if "home-health.css" not in h:
-        h = h.replace('<link rel="stylesheet" href="/assets/home-theme.css', '<link rel="stylesheet" href="/assets/home-health.css?v=6">\n<link rel="stylesheet" href="/assets/home-theme.css', 1)
+        h = h.replace('<link rel="stylesheet" href="/assets/home-theme.css', '<link rel="stylesheet" href="/assets/home-health.css?v=7">\n<link rel="stylesheet" href="/assets/home-theme.css', 1)
     p.write_text(h, encoding="utf-8")
     print("home health cards:", len(cards))
 main()
