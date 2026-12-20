@@ -14,7 +14,7 @@
 **Proposed canonical pair:**  
 - English: https://sayedulabrar.site/health-tips/stroke-warning-signs-be-fast-bangladesh/  
 - Bangla: https://sayedulabrar.site/health-tips/stroke-warning-signs-be-fast-bangladesh-bangla/  
-**Publication status:** Production pages and assets have been generated from `_src/health_content_7.py`. This file is retained only as an editorial review record. Do not publish or regenerate from this archive copy.
+**Publication status:** Production pages and assets were published on 20 December 2026 from `_src/health_content_7.py`. This file is retained only as an editorial review record. Do not publish or regenerate from this archive copy.
 
 ---
 
