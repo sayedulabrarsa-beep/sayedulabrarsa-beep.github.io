@@ -78,6 +78,8 @@ Clinical-content boundaries:
 ## Pharma Blog articles
 
 Newest first; each article is educational, not medical advice.
+- [ওমেপ্রাজল কিসের ওষুধ? খাওয়ার নিয়ম, পার্শ্বপ্রতিক্রিয়া ও দীর্ঘমেয়াদি ঝুঁকি](https://sayedulabrar.site/health-tips/omeprazole-uses-side-effects-how-to-take-bangla/): বাংলা, 2026-12-19. ওমেপ্রাজল পেটের অ্যাসিড কমানোর পিপিআই ওষুধ। আলসার, গ্যাস্ট্রিক ও রিফ্লাক্সে কখন খাবেন, পার্শ্বপ্রতিক্রিয়া, দীর্ঘমেয়াদি ঝুঁকি ও ওষুধের মিথস্ক্রিয়া জানুন।
+- [Omeprazole: Uses, How to Take It and Long-Term Risks](https://sayedulabrar.site/health-tips/omeprazole-uses-side-effects-how-to-take/): English, 2026-12-19. Omeprazole is a proton pump inhibitor for ulcers, reflux and heartburn. Learn when to take it, side effects, long-term risks and drug interactions.
 - [অত্যাবশ্যকীয় ওষুধ (Essential Medicines): WHO তালিকা ও বাংলাদেশ](https://sayedulabrar.site/blog/essential-medicines-who-list-bangladesh-bangla/): বাংলা, 2026-12-19. Essential medicine কী, WHO ২০২৫ সালে Model List কীভাবে হালনাগাদ করেছে এবং বাংলাদেশের National Drug Policy ২০১৬ essential drug list নিয়ে কী বলে।
 - [Essential Medicines Explained: The WHO List and Bangladesh](https://sayedulabrar.site/blog/essential-medicines-who-list-bangladesh/): English, 2026-12-19. What essential medicines are, how WHO updated its Model List in 2025, and how Bangladesh's National Drug Policy 2016 treats essential drug lists.
 - [ঢাকার বর্জ্যপানি নজরদারি: নর্দমার নমুনা কি রোগের প্রাদুর্ভাব আগে শনাক্ত করতে পারে?](https://sayedulabrar.site/health-tips/dhaka-wastewater-surveillance-disease-outbreaks-bangla/): বাংলা, 2026-12-19. বাংলাদেশের নতুন wastewater surveillance protocol ও ঢাকার ৫১টি নমুনা সংগ্রহস্থল: কী শনাক্ত হয়, কী হয় না এবং জনস্বাস্থ্যে এর গুরুত্ব।
