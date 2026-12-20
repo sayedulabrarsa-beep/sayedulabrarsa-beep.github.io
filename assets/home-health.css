@@ -84,3 +84,18 @@
   .hh-caps{min-height:6.4rem}
 }
 @media(prefers-reduced-motion:reduce){.hh-fan,.hh-slide,.hh-shade,.hh-go,.hh-cap,.hh-nav,.hh-dots i,.rot>span{transition:none;animation:none}}
+
+/* v6: "Small moments" gallery uses the full page width on tablets and desktops; larger, sharper cards */
+@media (min-width:701px){
+  .ed-world-section{padding-left:clamp(16px,2.4vw,56px);padding-right:clamp(16px,2.4vw,56px)}
+  .ed-world-heading,.ed-world-footnote{max-width:none;margin-left:0;margin-right:0}
+  .ed-world-track{gap:clamp(14px,1.3vw,24px);padding-left:0;padding-right:0}
+  .ed-world-card{flex:0 0 clamp(250px,20vw,400px);width:clamp(250px,20vw,400px)}
+  .ed-world-card img{height:clamp(310px,27vw,530px)}
+  .ed-world-card figcaption{font-size:clamp(13px,1vw,15px);padding:14px 16px 16px}
+}
+@media (min-width:701px){
+  .ed-recognition-photo{min-height:clamp(450px,33vw,640px)}
+  .ed-recognition-photo img{object-position:38% 40%}
+  .ed-world-viewport{margin-right:calc(-1 * clamp(16px,2.4vw,56px));padding-right:clamp(16px,2.4vw,56px)}
+}
