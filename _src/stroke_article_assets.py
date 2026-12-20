@@ -145,6 +145,25 @@ def render(svg: str, path: Path, fmt: str):
         image = image.resize((1200, 630), Image.Resampling.LANCZOS)
         image.save(path, "JPEG", quality=88, optimize=True, progressive=True)
 
+def update_sitemap():
+    sitemap = ROOT / "sitemap.xml"
+    source = sitemap.read_text(encoding="utf-8")
+    entries = [
+        (f"{SLUG}", f"{SLUG}-social.jpg", "Stroke warning signs and B.E. F.A.S.T. emergency response in Bangladesh"),
+        (f"{SLUG}-bangla", f"{SLUG}-social-bn.jpg", "স্ট্রোকের লক্ষণ ও বাংলাদেশে জরুরি করণীয়"),
+    ]
+    for suffix, image, title in entries:
+        url = f"https://sayedulabrar.site/health-tips/{suffix}/"
+        if f"<loc>{url}</loc>" in source:
+            continue
+        block = (
+            f"  <url><loc>{url}</loc><lastmod>2026-12-20</lastmod>"
+            f"<image:image><image:loc>https://sayedulabrar.site/assets/img/health/{SLUG}/{image}</image:loc>"
+            f"<image:title>{title}</image:title></image:image></url>"
+        )
+        source = source.replace("</urlset>", block + "\\n</urlset>")
+    sitemap.write_text(source, encoding="utf-8")
+
 def main():
     render(COVER, OUT / "stroke-warning-signs-cover.webp", "webp")
     render(COVER, OUT / "stroke-warning-signs-cover-bn.webp", "webp")
@@ -152,7 +171,8 @@ def main():
     render(TAKEAWAYS, OUT / "stroke-warning-signs-key-takeaways-bn.webp", "webp")
     render(COVER, OUT / f"{SLUG}-social.jpg", "jpg")
     render(COVER, OUT / f"{SLUG}-social-bn.jpg", "jpg")
-    print("Generated six 1600x900 / 1200x630 text-free article image assets.")
+    update_sitemap()
+    print("Generated six 1600x900 / 1200x630 text-free article image assets and reserved both sitemap URLs.")
 
 if __name__ == "__main__":
     main()
