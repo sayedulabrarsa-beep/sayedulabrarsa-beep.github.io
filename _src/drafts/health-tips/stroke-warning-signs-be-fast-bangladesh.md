@@ -1,4 +1,10 @@
-# DRAFT — NOT PUBLISHED
+# EDITORIAL ARCHIVE — DO NOT PUBLISH FROM THIS FILE
+
+**Production source:** `_src/health_content_7.py`  
+**Generated artwork:** `_src/stroke_article_assets.py`  
+**Generated English page:** `/health-tips/stroke-warning-signs-be-fast-bangladesh/`  
+**Generated Bangla page:** `/health-tips/stroke-warning-signs-be-fast-bangladesh-bangla/`  
+
 
 **Editorial slot:** Health Tips · Morning · Asia/Dhaka  
 **Prepared:** 20 December 2026  
@@ -8,7 +14,7 @@
 **Proposed canonical pair:**  
 - English: https://sayedulabrar.site/health-tips/stroke-warning-signs-be-fast-bangladesh/  
 - Bangla: https://sayedulabrar.site/health-tips/stroke-warning-signs-be-fast-bangladesh-bangla/  
-**Publication status:** Draft only. No live page, image asset, sitemap entry or article-index entry has been created.
+**Publication status:** Production pages and assets have been generated from `_src/health_content_7.py`. This file is retained only as an editorial review record. Do not publish or regenerate from this archive copy.
 
 ---
 
