@@ -100,9 +100,10 @@ jobs:
           python3 _src/logo_everywhere.py
           python3 _src/alt_text_tune.py
           python3 _src/image_credits.py
-          python3 _src/sitemap_images.py
       - name: Move pages to the Health Tips URL structure
         run: python3 _src/ht_urls.py move
+      - name: Add image metadata to the completed Health Tips sitemap entries
+        run: python3 _src/sitemap_images.py
       - name: Verify both article pages, images, metadata and shared navigation
         run: |
           python3 - <<'PY'
