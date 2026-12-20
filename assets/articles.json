@@ -66,8 +66,8 @@
   "desc_bn": "ফার্মাসিউটিক্যাল technology transfer-এর ব্যবহারিক WHO-aligned গাইড: sending ও receiving unit, gap assessment, knowledge package, process ও analytical method transfer, validation এবং handover।",
   "url_en": "/blog/pharmaceutical-technology-transfer-manufacturing-process-guide/",
   "url_bn": "/blog/pharmaceutical-technology-transfer-manufacturing-process-guide-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  "img": "/assets/img/blog/gmp/gmp-technology-transfer-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-technology-transfer-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-quality-risk-management-ich-q9-r1-guide",
@@ -80,8 +80,8 @@
   "desc_bn": "ICH Q9(R1) quality risk management-এর ব্যবহারিক গাইড: risk assessment, control, communication, review, formality, FMEA ও অন্যান্য tool।",
   "url_en": "/blog/pharmaceutical-quality-risk-management-ich-q9-r1-guide/",
   "url_bn": "/blog/pharmaceutical-quality-risk-management-ich-q9-r1-guide-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  "img": "/assets/img/blog/gmp/gmp-quality-risk-management-ich-q9-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-quality-risk-management-ich-q9-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-product-quality-complaints-recalls-management",
@@ -94,8 +94,8 @@
   "desc_bn": "ফার্মাসিউটিক্যাল quality complaint, defect investigation, risk assessment, product recall, recall effectiveness ও বাংলাদেশের reporting pathway-এর ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-product-quality-complaints-recalls-management/",
   "url_bn": "/blog/pharmaceutical-product-quality-complaints-recalls-management-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+  "img": "/assets/img/blog/gmp/gmp-product-complaints-recalls-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-product-complaints-recalls-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-process-validation-lifecycle-guide",
@@ -108,8 +108,8 @@
   "desc_bn": "Process validation lifecycle, process design, process qualification, PPQ, continued process verification, CQA, CPP ও change control সহজভাবে জানুন।",
   "url_en": "/blog/pharmaceutical-process-validation-lifecycle-guide/",
   "url_bn": "/blog/pharmaceutical-process-validation-lifecycle-guide-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  "img": "/assets/img/blog/gmp/gmp-process-validation-lifecycle-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-process-validation-lifecycle-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-equipment-qualification-dq-iq-oq-pq",
@@ -136,8 +136,8 @@
   "desc_bn": "ফার্মাসিউটিক্যাল deviation কীভাবে নথিভুক্ত, ঝুঁকি মূল্যায়ন ও তদন্ত করা হয় এবং root cause analysis ও CAPA কীভাবে পুনরাবৃত্তি প্রতিরোধ করে জানুন।",
   "url_en": "/blog/pharmaceutical-deviation-root-cause-analysis-capa/",
   "url_bn": "/blog/pharmaceutical-deviation-root-cause-analysis-capa-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+  "img": "/assets/img/blog/gmp/gmp-deviation-root-cause-capa-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-deviation-root-cause-capa-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-data-integrity-alcoa-plus",
@@ -150,8 +150,8 @@
   "desc_bn": "ALCOA+, কাগজ ও electronic record, metadata, audit trail, data governance এবং pharmaceutical GMP data integrity-এর ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-data-integrity-alcoa-plus/",
   "url_bn": "/blog/pharmaceutical-data-integrity-alcoa-plus-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+  "img": "/assets/img/blog/gmp/gmp-data-integrity-alcoa-plus-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-data-integrity-alcoa-plus-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-cleaning-validation-gmp-guide",
@@ -164,8 +164,8 @@
   "desc_bn": "Cleaning validation, residue limit, worst-case selection, swab ও rinse sampling, recovery study এবং lifecycle control-এর risk-based গাইড।",
   "url_en": "/blog/pharmaceutical-cleaning-validation-gmp-guide/",
   "url_bn": "/blog/pharmaceutical-cleaning-validation-gmp-guide-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-production-control-and-process-validation.webp"
+  "img": "/assets/img/blog/gmp/gmp-cleaning-validation-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-cleaning-validation-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-change-control-management-gmp-guide",
@@ -178,8 +178,8 @@
   "desc_bn": "ফার্মাসিউটিক্যাল change control-এর ব্যবহারিক GMP গাইড: risk assessment, cross-functional review, regulatory impact, approval, implementation ও effectiveness check।",
   "url_en": "/blog/pharmaceutical-change-control-management-gmp-guide/",
   "url_bn": "/blog/pharmaceutical-change-control-management-gmp-guide-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-deviation-capa-and-change-control.webp"
+  "img": "/assets/img/blog/gmp/gmp-change-control-management-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-change-control-management-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr",
@@ -192,8 +192,8 @@
   "desc_bn": "BMR ও BPR-এর তথ্য, good documentation practices, batch-record review, material reconciliation, deviation এবং batch disposition-এর ব্যবহারিক গাইড।",
   "url_en": "/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr/",
   "url_bn": "/blog/pharmaceutical-batch-manufacturing-packaging-records-bmr-bpr-bangla/",
-  "img": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-documentation-and-batch-records.webp"
+  "img": "/assets/img/blog/gmp/gmp-bmr-bpr-batch-records-cover-w750.webp",
+  "img_bn": "/assets/img/blog/gmp/gmp-bmr-bpr-batch-records-social-bn.jpg"
  },
  {
   "slug": "montelukast-uses-side-effects-warning",
