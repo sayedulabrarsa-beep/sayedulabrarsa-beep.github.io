@@ -161,7 +161,7 @@ def update_sitemap():
             f"<image:image><image:loc>https://sayedulabrar.site/assets/img/health/{SLUG}/{image}</image:loc>"
             f"<image:title>{title}</image:title></image:image></url>"
         )
-        source = source.replace("</urlset>", block + "\\n</urlset>")
+        source = source.replace("</urlset>", block + "\n</urlset>")
     sitemap.write_text(source, encoding="utf-8")
 
 def main():
