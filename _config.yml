@@ -10,6 +10,44 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
+# Unreferenced files: stray screenshot, duplicate photos (the pages use /assets/img/mirinja-valley/),
+# the photo zip, and internal asset notes. Hidden from the public site; still in the repository.
+  - dlg.png
+  - mirinja-bamboo-hut-01.jpg
+  - mirinja-blue-sky-portrait.jpg
+  - mirinja-hillside-walk-01.jpg
+  - mirinja-open-arms-01.jpg
+  - mirinja-river-hills-01.jpg
+  - mirinja-river-overlook-01.jpg
+  - mirinja-selfie-01.jpg
+  - mirinja-viewpoint-01.jpg
+  - mirinja-viewpoint-02.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-bamboo-hut-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-blue-sky-portrait.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-hillside-walk-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-open-arms-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-river-hills-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-river-overlook-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-selfie-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-valley-website-photos.zip
+  - vlog/mirinja-valley-december-2024/mirinja-viewpoint-01.jpg
+  - vlog/mirinja-valley-december-2024/mirinja-viewpoint-02.jpg
+  - assets/img/blog/bioequivalence/ASSET-NOTES.md
+  - assets/img/blog/clinical-trial-phases/README.md
+  - assets/img/blog/cold-chain/asset-notes.md
+  - assets/img/blog/expiry/ASSET-NOTES.md
+  - assets/img/blog/oos-investigation/ASSET-NOTES.md
+  - assets/img/blog/pharma-marketing-strategy/README.md
+  - assets/img/blog/pharma-product-management/asset-notes.md
+  - assets/img/blog/pharmacogenetics/README.md
+  - assets/img/blog/pharmacovigilance/asset-notes.md
+  - assets/img/blog/regulatory-inspections/ASSET-NOTES.md
+  - assets/img/chapainawabganj/README.md
+  - assets/img/logos/README.md
+  - assets/img/logos/institutions/README.md
+  - assets/img/logos/universities/README.md
+  - assets/img/opsonin-events/README.md
+  - assets/img/personal-moments/README.md
 # Dot-folders are skipped by Jekyll by default; publish security.txt.
 include:
   - .well-known
