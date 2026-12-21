@@ -192,6 +192,8 @@ jobs:
           python3 _src/image_credits.py
       - name: Move pages to the Health Tips URL structure
         run: python3 _src/ht_urls.py move
+      - name: Add canonical bilingual article URLs to the sitemap
+        run: python3 _src/menstrual_article_sitemap.py
       - name: Add image metadata to the sitemap
         run: python3 _src/sitemap_images.py
       - name: Verify bilingual pages, navigation, schema, artwork and discovery
