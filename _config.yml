@@ -49,5 +49,64 @@ exclude:
   - assets/img/opsonin-events/README.md
   - assets/img/personal-moments/README.md
 # Dot-folders are skipped by Jekyll by default; publish security.txt.
+  # Orphaned image variants: not named anywhere on the site (no page, script, CSS or sitemap uses them or their family). Kept in the repo, hidden from the public site.
+  - assets/img/achievements/trophy-room-1400.webp
+  - assets/img/achievements/trophy-room-2016.webp
+  - assets/img/achievements/trophy-room-900.webp
+  - assets/img/blog/biosimilars/biosimilars-card-w750.webp
+  - assets/img/blog/drug-distribution/distribution-cover-en-2026-w750.webp
+  - assets/img/blog/drug-distribution/drug-distribution-pathway.webp
+  - assets/img/blog/drug-distribution/drug-protein-binding.webp
+  - assets/img/blog/drug-metabolism/metabolism-cover-en-2026-w750.webp
+  - assets/img/blog/drug-vs-medicine/drug-vs-medicine-key-differences-at-a-glance.webp
+  - assets/img/blog/drug-vs-medicine/drug-vs-medicine-key-takeaways.webp
+  - assets/img/blog/drug-vs-medicine/from-drug-to-medicine-the-journey-formulation-manufacturing-quality-check.webp
+  - assets/img/blog/drug-vs-medicine/rabeprazole-finix-finix-mups-real-world-example.webp
+  - assets/img/blog/drug-vs-medicine/remember-drug-vs-medicine-in-10-seconds-substance-prepared-product.webp
+  - assets/img/blog/drug-vs-medicine/what-is-a-drug-active-pharmaceutical-ingredient.webp
+  - assets/img/blog/drug-vs-medicine/what-is-a-medicine-prepared-product-tablet-capsule-syrup.webp
+  - assets/img/blog/drug-vs-medicine/what-is-pharmacology-pharmacokinetics-pharmacodynamics.webp
+  - assets/img/blog/drug-vs-medicine/why-drug-vs-medicine-knowledge-matters-safe-rational-use.webp
+  - assets/img/blog/essential-medicines/em-card-bn-w750.webp
+  - assets/img/blog/generic-brand/generic-vs-brand-name-card-w750.webp
+  - assets/img/blog/generic-brand/secret-code-in-medicine-names-thumbnail.webp
+  - assets/img/blog/iron-deficiency/iron-deficiency-vs-anemia-are-they-the-same-thumbnail-16x9-thumb-bn-w750.webp
+  - assets/img/blog/iron-tablets/how-to-take-iron-tablets-properly-timing-food-interactions-thumbnail-16x9-thumb-bn-w750.webp
+  - assets/img/blog/pharmacogenetics/pharmacogenetics-card-w750.webp
+  - assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-bn-card-w750.webp
+  - assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh-card-w750.webp
+  - assets/img/blog/ppi-market/acid-medicine-spending-1-in-8-taka-bangladesh.webp
+  - assets/img/blog/ppi-market/gastric-medicine-everyday-life-bangladesh-dinner.webp
+  - assets/img/blog/ppi-market/ppi-market-card-w750.webp
+  - assets/img/blog/ppi-market/ppi-market-cover-bn-w750.webp
+  - assets/img/blog/ppi-market/ppi-market-cover-bn.webp
+  - assets/img/blog/ppi-market/ppi-market-cover-w750.webp
+  - assets/img/blog/ppi-market/ppi-market-cover.webp
+  - assets/img/blog/ppi-market/ppi-market-share-by-molecule-bangladesh.webp
+  - assets/img/blog/ppi-market/ppi-sales-growth-vs-medicine-market-bangladesh.webp
+  - assets/img/blog/ppi-market/responsible-ppi-use-doctor-advice.webp
+  - assets/img/blog/square-profile/square-profile-cover-bn.webp
+  - assets/img/health/child-cold-or-pneumonia-danger-signs/breath-count-animation-poster.webp
+  - assets/img/health/child-cold-or-pneumonia-danger-signs/pneumonia-signs-animation-poster.webp
+  - assets/img/portfolio/formal-portrait.webp
+  - assets/img/sayedul-abrar-logo-badge-96.png
+  - assets/img/thumbs/biosimilars-explained-bn.jpg
+  - assets/img/thumbs/clinical-trial-phases-explained-bn.jpg
+  - assets/img/thumbs/different-types-of-medicine-dosage-forms-bn.jpg
+  - assets/img/thumbs/evidence-based-medicine-guide-bn.jpg
+  - assets/img/thumbs/glucosamine-alzheimers-nature-metabolism-study-bn.jpg
+  - assets/img/thumbs/pharmaceutical-marketing-strategy-bangladesh-bn.jpg
+  - assets/img/thumbs/pharmacogenetics-how-genes-affect-medicine-response-bn.jpg
+  - assets/img/thumbs/pharmacovigilance-medicine-safety-monitoring-bn.jpg
+  - assets/img/thumbs/ppi-acid-medicine-market-bangladesh-bn.jpg
+  - assets/img/thumbs/square-pharmaceuticals-company-profile-bangladesh-bn.jpg
+  - assets/img/thumbs/systematic-review-vs-meta-analysis-bn.jpg
+  - assets/img/thumbs/what-is-the-pharmaceutical-industry-bn.jpg
+  - assets/img/training/strategic-ai-pharma-marketing-certificate-handover-sayedul-abrar-w800.webp
+  - assets/img/training/strategic-ai-pharma-marketing-certificate-handover-sayedul-abrar.webp
+  - assets/img/training/strategic-ai-pharma-marketing-strategy-simulation-speaking-sayedul-abrar-w800.webp
+  - assets/img/training/strategic-ai-pharma-marketing-strategy-simulation-speaking-sayedul-abrar.webp
+  - assets/img/training/strategic-ai-pharma-marketing-team-group-photo-sayedul-abrar-w800.webp
+  - assets/img/training/strategic-ai-pharma-marketing-team-group-photo-sayedul-abrar.webp
 include:
   - .well-known
