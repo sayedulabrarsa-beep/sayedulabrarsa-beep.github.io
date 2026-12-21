@@ -3,7 +3,7 @@ The editorial copy is maintained in the reviewable Markdown file under _src/draf
 """
 from pathlib import Path
 import re, html
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path.cwd()
 DRAFT = ROOT / "_src/drafts/health-tips/menstrual-health-reusable-products-hygiene-bangladesh.md"
 SLUG = "menstrual-health-reusable-products-hygiene-bangladesh"
 DATE = "2026-12-21"
