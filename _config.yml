@@ -1,0 +1,15 @@
+# Jekyll build settings for GitHub Pages (branch deploy).
+# Keep internal working files out of the public website. They stay in the repository.
+exclude:
+  - AGENTS.md
+  - SEO-AGENTS
+  - seo
+  - scripts
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+# Dot-folders are skipped by Jekyll by default; publish security.txt.
+include:
+  - .well-known
