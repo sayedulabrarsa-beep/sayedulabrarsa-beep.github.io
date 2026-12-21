@@ -166,7 +166,7 @@ jobs:
       - name: Check out the feature branch
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.head_ref }}
+          ref: ${{ github.head_ref }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -243,7 +243,7 @@ jobs:
           git add assets blog health-tips index.html sitemap.xml llms.txt llms-full.txt
           if ! git diff --cached --quiet; then
             git commit -m "Build bilingual menstrual-health pages and discovery data"
-            git push origin HEAD:"\${GITHUB_HEAD_REF}"
+            git push origin HEAD:"${GITHUB_HEAD_REF}"
           else
             echo "Generated pages are already current; no commit needed."
           fi
