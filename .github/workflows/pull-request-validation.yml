@@ -200,8 +200,8 @@ jobs:
           from pathlib import Path
           slug = "menstrual-health-reusable-products-hygiene-bangladesh"
           pages = {
-              f"health-tips/{slug}/index.html": ("lang=\\"en\\"", "Menstrual Health in Bangladesh", "hreflang=\\"bn\\"", "icddr,b"),
-              f"health-tips/{slug}-bangla/index.html": ("lang=\\"bn\\"", "বাংলাদেশে মাসিক স্বাস্থ্য", "hreflang=\\"en\\"", "icddr,b"),
+              f"health-tips/{slug}/index.html": ('lang="en"', "Menstrual Health in Bangladesh", 'hreflang="bn"', "icddr,b"),
+              f"health-tips/{slug}-bangla/index.html": ('lang="bn"', "বাংলাদেশে মাসিক স্বাস্থ্য", 'hreflang="en"', "icddr,b"),
           }
           for name, checks in pages.items():
               p = Path(name)
