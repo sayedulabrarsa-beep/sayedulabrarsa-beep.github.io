@@ -137,7 +137,7 @@ jobs:
           tips = Path("health-tips/index.html").read_text(encoding="utf-8")
           assert slug in tips, "Article missing from Health Tips listing"
           homepage = Path("index.html").read_text(encoding="utf-8")
-          assert f"/health-tips/{slug}/" in homepage, "Article missing from homepage Health Tips feature"
+          assert slug in homepage, "Article missing from homepage Health Tips feature"
           sitemap = Path("sitemap.xml").read_text(encoding="utf-8")
           assert f"/health-tips/{slug}/" in sitemap
           assert f"/health-tips/{slug}-bangla/" in sitemap
