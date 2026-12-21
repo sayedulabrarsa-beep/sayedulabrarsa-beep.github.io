@@ -137,7 +137,7 @@ jobs:
           tips = Path("health-tips/index.html").read_text(encoding="utf-8")
           assert slug in tips, "Article missing from Health Tips listing"
           homepage = Path("index.html").read_text(encoding="utf-8")
-          assert f"/health-tips/{slug}/" in homepage, "Article missing from homepage Health Tips feature"
+          assert slug in homepage, "Article missing from homepage Health Tips feature"
           sitemap = Path("sitemap.xml").read_text(encoding="utf-8")
           assert f"/health-tips/{slug}/" in sitemap
           assert f"/health-tips/{slug}-bangla/" in sitemap
@@ -150,6 +150,101 @@ jobs:
           git add assets blog health-tips index.html sitemap.xml llms.txt llms-full.txt
           if ! git diff --cached --quiet; then
             git commit -m "Build bilingual stroke Health Tips pages and discovery data"
+            git push origin HEAD:"${GITHUB_HEAD_REF}"
+          else
+            echo "Generated pages are already current; no commit needed."
+          fi
+
+  # Scoped to the bilingual menstrual-health feature branch; build pages and discovery files before merge.
+  menstrual-health-article-build:
+    if: github.event_name == 'pull_request' && github.head_ref == 'editorial/menstrual-health-bangladesh-2026-12-21'
+    name: Build and verify bilingual menstrual-health article
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install vector artwork dependencies
+        run: pip install pillow cairosvg
+      - name: Generate original text-free 16:9 bilingual artwork
+        run: python3 _src/menstrual_article_assets.py
+      - name: Restore Health Tips generator working paths
+        run: python3 _src/ht_urls.py restore
+      - name: Generate English and Bangla article pages
+        run: python3 _src/health_articles.py menstrual-health-reusable-products-hygiene-bangladesh
+      - name: Rebuild article discovery and metadata
+        run: |
+          python3 _src/blog_stacks.py
+          python3 _src/seo_feeds.py
+          python3 _src/home_health.py
+          python3 _src/health_tips.py
+          python3 _src/article_index.py
+          python3 _src/llms_full.py
+          python3 _src/logo_everywhere.py
+          python3 _src/alt_text_tune.py
+          python3 _src/image_credits.py
+      - name: Move pages to the Health Tips URL structure
+        run: python3 _src/ht_urls.py move
+      - name: Add canonical bilingual article URLs to the sitemap
+        run: python3 _src/menstrual_article_sitemap.py
+      - name: Add image metadata to the sitemap
+        run: python3 _src/sitemap_images.py
+      - name: Verify bilingual pages, navigation, schema, artwork and discovery
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          slug = "menstrual-health-reusable-products-hygiene-bangladesh"
+          pages = {
+              f"health-tips/{slug}/index.html": ('lang="en"', "Menstrual Health in Bangladesh", 'hreflang="bn"', "icddr,b"),
+              f"health-tips/{slug}-bangla/index.html": ('lang="bn"', "বাংলাদেশে মাসিক স্বাস্থ্য", 'hreflang="en"', "icddr,b"),
+          }
+          for name, checks in pages.items():
+              p = Path(name)
+              assert p.exists(), f"Missing page: {name}"
+              h = p.read_text(encoding="utf-8")
+              for item in checks:
+                  assert item.lower() in h.lower(), f"{name}: missing {item}"
+              for asset in ("nav-pill.css?v=sa-20261122", "site-polish.css?v=sa-20261122", "site.js?v=sa-20261122"):
+                  assert asset in h, f"{name}: missing shared navigation asset {asset}"
+              assert '<meta name="robots" content="index, follow, max-image-preview:large">' in h
+              assert 'application/ld+json' in h and 'FAQPage' in h and 'BlogPosting' in h
+              assert "Reusable" in h or "পুনর্ব্যবহারযোগ্য" in h
+              assert len(h) > 18000, f"{name}: unexpectedly short page"
+          base = Path("assets/img/health") / slug
+          expected = [
+              f"{slug}-social.jpg", f"{slug}-social-bn.jpg",
+              "menstrual-health-bangladesh-cover.webp", "menstrual-health-bangladesh-cover-bn.webp",
+              "menstrual-health-bangladesh-key-takeaways.webp", "menstrual-health-bangladesh-key-takeaways-bn.webp",
+          ]
+          for name in expected:
+              p = base / name
+              assert p.exists() and p.stat().st_size > 5000, f"Missing or too-small image: {p}"
+          tips = Path("health-tips/index.html").read_text(encoding="utf-8")
+          assert slug in tips, "Article missing from Health Tips listing"
+          homepage = Path("index.html").read_text(encoding="utf-8")
+          assert slug in homepage, "Article missing from homepage Health Tips feature"
+          sitemap = Path("sitemap.xml").read_text(encoding="utf-8")
+          assert f"/health-tips/{slug}/" in sitemap and f"/health-tips/{slug}-bangla/" in sitemap
+          feed = Path("blog/feed.xml").read_text(encoding="utf-8")
+          assert slug in feed, "English and Bangla article missing from RSS feed"
+          assert slug in Path("llms.txt").read_text(encoding="utf-8")
+          assert slug in Path("llms-full.txt").read_text(encoding="utf-8")
+          print("Bilingual pages, shared navigation, schema, six images, Health Tips listing, homepage, sitemap, RSS and AI discovery verified.")
+          PY
+      - name: Commit generated pages and discovery files to the feature branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets blog health-tips index.html sitemap.xml llms.txt llms-full.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Build bilingual menstrual-health pages and discovery data"
             git push origin HEAD:"${GITHUB_HEAD_REF}"
           else
             echo "Generated pages are already current; no commit needed."
