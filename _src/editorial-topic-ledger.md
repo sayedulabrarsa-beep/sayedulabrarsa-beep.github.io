@@ -4,7 +4,7 @@ This ledger records topics selected by the editorial programme. English and Bang
 
 | Selected date (Asia/Dhaka) | Slot | Topic | Slug | Status |
 |---|---|---|---|---|
-| 2026-12-21 | Morning · Health Tips | Menstrual Health in Bangladesh: Safe Reusable Products, Hygiene and What New Research Shows | `menstrual-health-reusable-products-hygiene-bangladesh` | Approved · bilingual editorial draft committed on feature branch; not published |\n| 2026-12-20 | Morning · Health Tips | Stroke Warning Signs: How to Recognise a Stroke and Act Fast in Bangladesh | `stroke-warning-signs-be-fast-bangladesh` | Published · GitHub Pages deployment succeeded 20 December 2026 |
+| 2026-12-21 | Morning · Health Tips | Menstrual Health in Bangladesh: Safe Reusable Products, Hygiene and What New Research Shows | `menstrual-health-reusable-products-hygiene-bangladesh` | Approved · bilingual editorial draft committed on feature branch; not published |\n| 2026-12-21 | Morning · Health Tips | Menstrual Health in Bangladesh: Safe Reusable Products, Hygiene and What New Research Shows | `menstrual-health-reusable-products-hygiene-bangladesh` | Production build in progress · bilingual source, assets and discovery generation added to PR #150 |\n| 2026-12-20 | Morning · Health Tips | Stroke Warning Signs: How to Recognise a Stroke and Act Fast in Bangladesh | `stroke-warning-signs-be-fast-bangladesh` | Published · GitHub Pages deployment succeeded 20 December 2026 |
 
 **Previous exclusions:** GLP-1 eye warning/NAION; orforglipron; Bangladesh medicine pricing/legal notice; packaged milk/High Court order; chikungunya vs dengue; National Drug Control Laboratory. Do not select these topics.
 
