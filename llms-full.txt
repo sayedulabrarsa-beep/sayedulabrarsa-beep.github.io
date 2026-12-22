@@ -17785,10 +17785,18 @@ Summary: ওষুধ কাজ করতে কতক্ষণ লাগে? �
 
 ### Onset, Peak and Duration of Drug Action Explained
 URL: https://sayedulabrar.site/blog/onset-peak-duration-of-drug-action/ · Language: English · Published: 2026-11-28T20:00:00+06:00 · Author: Sayedul Abrar, pharmacist
-Summary: Onset of action, peak effect and duration of action in simple words, with the therapeutic window and why you should not double a slow dose.
+Summary: When does a medicine start, work strongest and stop? Onset, peak and duration with examples, plus why you should not double a slow dose.
 
-By Sayedul Abrar, pharmacist · 28 November 2026
-In simple terms: Onset is when a medicine first starts to produce its intended effect. Peak effect is when that effect is greatest. This is not necessarily the same as the peak blood concentration (Cmax), which is measured at Tmax. Duration is how long the intended effect lasts.
+By Sayedul Abrar, pharmacist · 28 November 2026 · Updated 23 December 2026
+In simple terms: Onset, peak and duration describe the timing of a medicine's effect. Onset is when the intended effect begins. Peak effect is when it is strongest. This is not necessarily the same as the peak blood concentration (Cmax), which is measured at Tmax. Duration is how long the effect lasts. All three depend on the route, the dosage form and how the medicine works.
+
+### Three examples of onset and duration
+
+| Medicine | Starts working | How long
+| Paracetamol (adult, by mouth) | Up to 1 hour | About 5 hours
+| Nitroglycerin under the tongue | About 2 minutes | Short
+| Antidepressants | 1 to 2 weeks; up to 8 weeks for full effect | Varies
+These are general figures (sources: NHS and StatPearls). Your leaflet and prescriber come first.
 
 ### 1. Three simple words
 
@@ -17804,17 +17812,19 @@ Two lines help explain the curve. Below the minimum effective level, the medicin
 ### 3. Narrow and wide windows
 
 Some medicines have a wide gap between the effective level and the toxic level. Others have a narrow gap, so a small change in the level matters. Pharmacists use the therapeutic index to describe this safety margin. StatPearls names warfarin, lithium and theophylline as examples of medicines with a narrow therapeutic index; they need close monitoring by the treating team.
+Where blood levels are monitored, a peak sample is taken when the level is expected to be highest, and a trough sample when it is expected to be lowest, usually just before the next dose.
 
 ### 4. Why some medicines act in minutes and others in weeks
 
 Route matters. A medicine given into a vein is delivered straight into the blood and acts faster than by other routes (MSD Manual). A medicine placed under the tongue can also act quickly; StatPearls describes sublingual nitroglycerin acting in about 2 minutes, with a short duration.
 Form matters. Slow-release (SR, ER or CR) tablets are designed to release the drug over a longer time, reduce how often you take it, and limit ups and downs in the blood level. The trade-off is that they are not meant for a quick effect.
 The medicine's job matters. Some medicines work only after the body slowly adapts. The NHS says antidepressants usually take 1 to 2 weeks to start having an effect and can take up to 8 weeks to work fully. A slow start does not always mean the medicine is not working.
+Repeated doses matter. With regular dosing, the level builds until the amount going in matches the amount leaving. This is called steady state (see Drug Half-Life).
 
 ### 5. Why you should not double a dose when it feels slow
 
 If a medicine seems slow, it is tempting to take another tablet. This can push the level above the window. The NHS Specialist Pharmacy Service advises: never take a double dose to make up for a forgotten dose unless a prescriber has told you to, because doses taken too close together can increase the risk of side effects.
-If a medicine does not seem to work, or wears off too early, talk to your doctor or pharmacist. They may change the timing, the form or the medicine itself.
+If a medicine does not seem to work, or wears off too early, note when you took it and when the effect faded. Take that note to your doctor or pharmacist. They may change the timing, the form or the medicine itself.
 
 ### 6. Key takeaways
 
@@ -17865,6 +17875,7 @@ Do not crush or chew slow-release tablets unless the leaflet or your pharmacist 
 - MSD Manual Professional Edition. Drug Absorption. msdmanuals.com
 - NHS. Antidepressants. nhs.uk
 - NHS Specialist Pharmacy Service. Advising on missed or delayed doses of medicines. sps.nhs.uk
+- NHS. Common questions about paracetamol for adults. nhs.uk
 Educational disclaimer: This article is for general learning and is not personal medical advice. Do not change a medicine or dose without talking to a doctor or pharmacist. In an emergency, get medical help quickly.
 
 
