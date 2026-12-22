@@ -84,3 +84,6 @@ body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-blo
   body.edu-stack-on .band .stack .entry{will-change:auto}
 }
 .edu-credit{margin:22px 0 0;font-size:12px;color:#8a8fa5}.edu-credit a{color:inherit;text-decoration:underline}
+/* details page: the card you came from is highlighted */
+.rf-uni-card[id]{scroll-margin-top:110px}
+.rf-uni-card:target{box-shadow:0 0 0 3px #e0b45f,0 24px 44px -22px rgba(0,0,0,.4)}
