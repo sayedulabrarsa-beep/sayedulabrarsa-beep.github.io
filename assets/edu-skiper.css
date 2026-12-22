@@ -1,0 +1,89 @@
+/* Education page showcases. Layouts inspired by Skiper UI (Skiper 34, 48, 49, 50, 54), rebuilt for this site with Swiper (MIT). */
+:root{--edu-navy:#16294f;--edu-gold:#f0c36b}
+
+/* ---- 1. Education & Academic Journey: stacking cards (Skiper 34) ---- */
+body.edu-stack-on .band{padding-bottom:8vh}
+body.edu-stack-on .band .stack{display:flex;flex-direction:column;gap:12vh;border:0}
+body.edu-stack-on .band .stack .entry{position:sticky;top:calc(92px + var(--i,0) * 12px);height:min(62vh,500px);min-height:330px;box-sizing:border-box;display:grid;grid-template-columns:minmax(210px,.5fr) 1fr;align-items:center;gap:clamp(18px,4vw,60px);padding:clamp(22px,4.4vw,64px);margin:0;border:0;border-radius:32px;color:#f7f1e6;transform-origin:50% 0;will-change:transform;overflow:hidden;
+  background:linear-gradient(135deg,var(--c1,#16294f) 0%,var(--c2,#24447f) 100%);box-shadow:0 34px 60px -30px rgba(16,28,56,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+body.edu-stack-on .band .stack .entry::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,195,107,.22),transparent 68%);pointer-events:none}
+body.edu-stack-on .band .stack .entry:nth-child(4n+1){--c1:#16294f;--c2:#27498a}
+body.edu-stack-on .band .stack .entry:nth-child(4n+2){--c1:#103d41;--c2:#1f6b68}
+body.edu-stack-on .band .stack .entry:nth-child(4n+3){--c1:#2a2a5a;--c2:#46438c}
+body.edu-stack-on .band .stack .entry:nth-child(4n+4){--c1:#47301a;--c2:#7a5524}
+body.edu-stack-on .band .stack .entry time{white-space:nowrap;font:700 clamp(24px,3.6vw,50px)/1.05 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-gold);letter-spacing:-.01em;margin:0}
+body.edu-stack-on .band .stack .entry .org-heading{display:flex;align-items:center;gap:clamp(14px,2vw,24px);flex-wrap:wrap}
+body.edu-stack-on .band .stack .entry .org-logo{width:clamp(74px,9vw,112px);height:clamp(74px,9vw,112px);object-fit:contain;background:#fff;border-radius:22px;padding:10px;box-sizing:border-box;box-shadow:0 12px 26px -14px rgba(0,0,0,.5)}
+body.edu-stack-on .band .stack .entry h2{margin:0;font:700 clamp(22px,3.1vw,40px)/1.18 var(--display,Poppins,system-ui,sans-serif);color:#fff}
+body.edu-stack-on .band .stack .entry .org,body.edu-stack-on .band .stack .entry p{color:#d4dcf0}
+body.edu-stack-on .band .stack .entry .entry-copy{margin-top:14px}
+body.edu-stack-on .band .stack .entry .org{font-size:clamp(14px,1.4vw,17px);margin:0 0 8px}
+body.edu-stack-on .band .stack .entry>div>.org{margin-top:12px}
+body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-block;margin:0;padding:6px 14px;border-radius:99px;background:rgba(240,195,107,.16);color:var(--edu-gold);font-weight:600;font-size:14px}
+
+/* ---- 2. Showcases: full-width swipe carousels with a short caption ---- */
+.rf-learn.edu-on{overflow:hidden}
+.rf-learn.edu-on>.wrap>ul.rf-tiles,.rf-learn.edu-on>.wrap>ul.rf-uni{display:none}
+.edu-all{margin:8px 0 0;font-size:14px;font-weight:600}.edu-all a{color:#995700}
+.edu-show{--edu-ac:#995700;--edu-t1:#fff7e6;--edu-t2:#f1e2c4;--edu-w:320px;--edu-h:420px;margin-top:26px}
+.edu-show--clip{--edu-ac:#126b56;--edu-t1:#e8f4ef;--edu-t2:#cfe5dd;--edu-w:340px;--edu-h:440px}
+.edu-show--cards{--edu-ac:#26407a;--edu-t1:#e9eef9;--edu-t2:#d1dbf0;--edu-w:290px;--edu-h:410px}
+.edu-show--creative{--edu-ac:#8a3f6b;--edu-t1:#f7ebf3;--edu-t2:#e6d0df;--edu-w:320px;--edu-h:440px}
+.edu-stage{position:relative;width:100vw;margin-left:calc(50% - 50vw);padding:50px 0 8px;background:radial-gradient(90% 120% at 50% 0%,var(--edu-t1) 0%,var(--edu-t2) 100%)}
+.edu-stage .swiper{width:100%;max-width:1180px;margin:0 auto;height:calc(var(--edu-h) + 52px);padding-bottom:52px;overflow:hidden}
+.edu-show--clip .edu-stage .swiper{max-width:none}
+.edu-show--cards .edu-stage .swiper{width:var(--edu-w);height:var(--edu-h);padding-bottom:0;overflow:visible;margin:0 auto 38px}
+.edu-show--cards .edu-stage{padding-top:56px;padding-bottom:0}
+.edu-stage .swiper-slide{width:var(--edu-w);height:var(--edu-h);border-radius:28px}
+.edu-face{display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;width:100%;height:100%;padding:30px 26px;background:#fff;border-radius:28px;text-align:center;box-shadow:0 26px 44px -26px rgba(20,30,50,.5),0 0 0 1px rgba(0,0,0,.04);user-select:none;-webkit-user-select:none}
+.edu-logos{width:100%;height:100%;display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;gap:16px 18px}
+.edu-logos img{width:auto;height:auto;max-width:100%;max-height:62%;object-fit:contain;-webkit-user-drag:none}
+.edu-logos img:nth-last-child(n+2),.edu-logos img:nth-last-child(n+2)~img{max-width:46%;max-height:34%}
+/* focus clip (Skiper 54): side cards are cropped, centre card opens fully */
+.edu-show--clip .edu-face{clip-path:inset(15% 0 15% 0 round 2rem);transition:clip-path .5s ease}
+.edu-show--clip .swiper-slide-active .edu-face{clip-path:inset(0 0 0 0 round 2rem)}
+/* cards deck (Skiper 48): cards on the left, a little text on the right */
+.edu-show--split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center}
+.edu-show--split .edu-stage{width:auto;margin-left:0;border-radius:32px;overflow:hidden;padding-bottom:6px}
+.edu-side{padding:6px 4px}
+.edu-side .edu-cap-top{justify-content:flex-start;flex-direction:column;align-items:flex-start;gap:12px}
+.edu-side strong{font-size:clamp(20px,2.3vw,28px)}
+.edu-side .edu-cap-bot{justify-content:flex-start;margin-top:14px}
+.edu-mini{list-style:none;margin:14px 0 0;padding:0}
+.edu-mini li{padding:8px 0;border-top:1px dashed #d8d3c4;font-size:14px;line-height:1.5;color:#3a4054}
+.edu-mini-more{color:var(--edu-ac)!important;font-weight:600;font-size:13px!important}
+/* dots (as in the Skiper designs) */
+.edu-stage .swiper-pagination{bottom:12px}
+.edu-stage .swiper-pagination-bullet{width:8px;height:8px;background:#1c1e2d;opacity:.28;transition:opacity .2s}
+.edu-stage .swiper-pagination-bullet-active{opacity:1;background:var(--edu-ac)}
+/* caption */
+.edu-cap{min-height:92px;padding:18px 8px 6px;text-align:center}
+.edu-cap-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px}
+.edu-pill{display:inline-block;padding:6px 12px;border-radius:99px;font:700 11px/1 var(--display,Poppins,system-ui,sans-serif);letter-spacing:.08em;text-transform:uppercase;color:var(--edu-ac);background:color-mix(in srgb,var(--edu-ac) 12%,#fff)}
+.edu-cap strong{font:700 clamp(17px,2vw,22px)/1.25 var(--display,Poppins,system-ui,sans-serif);color:#1c1e2d}
+.edu-cap-bot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 16px;margin-top:8px}
+.edu-cap small{font-size:14px;color:#4b5068;max-width:560px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.edu-more{font:700 14px/1 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-ac)!important;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px}
+.edu-more:hover{opacity:.8}
+.edu-cap-in{animation:eduIn .45s ease both}
+@keyframes eduIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* ---- small screens ---- */
+@media (max-width:900px){
+  .edu-show--split{grid-template-columns:1fr;gap:14px}
+  .edu-side{text-align:center}.edu-side .edu-cap-top,.edu-side .edu-cap-bot{align-items:center;justify-content:center}
+  .edu-show{--edu-w:250px;--edu-h:340px}
+  .edu-show--clip{--edu-w:260px;--edu-h:350px}
+  .edu-show--cards{--edu-w:235px;--edu-h:330px}
+  .edu-show--creative{--edu-w:250px;--edu-h:350px}
+  .edu-stage{padding-top:38px}
+  body.edu-stack-on .band .stack{gap:9vh}
+  body.edu-stack-on .band .stack .entry{grid-template-columns:1fr;align-content:center;gap:12px;height:min(58vh,430px);min-height:300px;border-radius:26px;top:calc(78px + var(--i,0) * 9px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .edu-cap-in{animation:none}.edu-show--clip .edu-face{transition:none}
+  body.edu-stack-on .band .stack .entry{will-change:auto}
+}
+.edu-credit{margin:22px 0 0;font-size:12px;color:#8a8fa5}.edu-credit a{color:inherit;text-decoration:underline}
+/* details page: the card you came from is highlighted */
+.rf-uni-card[id]{scroll-margin-top:110px}
+.rf-uni-card:target{box-shadow:0 0 0 3px #e0b45f,0 24px 44px -22px rgba(0,0,0,.4)}
