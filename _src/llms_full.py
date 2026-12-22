@@ -26,11 +26,12 @@ about = (R / "about/index.html").read_text(encoding="utf-8")
 m = re.search(r"<main\b.*?</main>", about, re.S)
 out += ["## About Sayedul Abrar", f"URL: {B}/about/", text(m.group(0)) if m else "", ""]
 arts = []
-for section in ("blog", "health-tips"):  # Health Tips articles moved to /health-tips/ on 1 Dec 2026
+for section in ("health-tips", "blog"):  # Health Tips articles moved to /health-tips/ on 1 Dec 2026
     for p in sorted((R / section).glob("*/index.html")):
         s = p.read_text(encoding="utf-8")
         if "<article" not in s or 'content="noindex' in s or "ht-redirect" in s: continue
         d = re.search(r'article:published_time" content="([^"]+)"', s)
+        if any(x[1] == p.parent.name for x in arts): continue  # same article restored under blog/ during the build
         arts.append((d.group(1) if d else "", p.parent.name, s, section))
 arts.sort(key=lambda a: (a[0], a[1]), reverse=True)
 out.append("## Pharma Blog articles (newest first)\n")

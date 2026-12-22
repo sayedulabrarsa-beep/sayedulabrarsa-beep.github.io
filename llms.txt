@@ -44,6 +44,18 @@ Clinical-content boundaries:
 - [Education](https://sayedulabrar.site/education/): academic background
 - [Achievements](https://sayedulabrar.site/achievements/): awards and recognition
 - [Publications](https://sayedulabrar.site/publications/): published work
+- [Community](https://sayedulabrar.site/community/)
+- [Learning: ai emerging technology](https://sayedulabrar.site/learning/ai-emerging-technology/)
+- [Learning: pharmaceutical product management](https://sayedulabrar.site/learning/pharmaceutical-product-management/)
+- [Learning: marketing brand strategy](https://sayedulabrar.site/learning/marketing-brand-strategy/)
+- [Learning: data microsoft office](https://sayedulabrar.site/learning/data-microsoft-office/)
+- [Learning: design content creation](https://sayedulabrar.site/learning/design-content-creation/)
+- [Learning: leadership communication](https://sayedulabrar.site/learning/leadership-communication/)
+- [Learning: project management business](https://sayedulabrar.site/learning/project-management-business/)
+- [Learning: health psychology well being](https://sayedulabrar.site/learning/health-psychology-well-being/)
+- [Learning: sales customer experience](https://sayedulabrar.site/learning/sales-customer-experience/)
+- [Sayedul Abrar logo](https://sayedulabrar.site/sayedul-abrar-logo/)
+- [Image licensing](https://sayedulabrar.site/image-licensing/)
 - [Contact](https://sayedulabrar.site/contact/): contact details and public social profiles
 - [LinkedIn](https://www.linkedin.com/in/sayedulabrar): professional LinkedIn profile
 
