@@ -1,5 +1,4 @@
-/* Education page showcases. Layouts inspired by Skiper UI (https://skiper-ui.com): Skiper 34 stacking cards, 48 cards, 49 coverflow, 50 creative, 54 focus clip.
-   Rebuilt in plain JavaScript with Swiper (MIT, /assets/lib). All text, logos and certificate links come from the page's own markup. */
+/* Education page showcases: stacking journey cards and swipe carousels (Swiper, MIT, /assets/lib). All text, logos and certificate links come from the page's own markup. */
 (function(){
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var ARROW={l:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
@@ -99,7 +98,6 @@
     else{show.appendChild(stage);show.appendChild(cap)}
     if(cfg.premium){show.classList.add('edu-show--premium');sec.classList.add('edu-prem')}
     wrap.appendChild(show);sec.classList.add('edu-on');
-    var cr=wrap.querySelector('.edu-credit');if(cr)wrap.appendChild(cr);
 
     function setCap(i){
       var m=models[i];cap.classList.remove('edu-cap-in');

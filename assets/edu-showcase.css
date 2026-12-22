@@ -1,7 +1,7 @@
-/* Education page showcases. Layouts inspired by Skiper UI (Skiper 34, 48, 49, 50, 54), rebuilt for this site with Swiper (MIT). */
+/* Education page showcases (carousels built with Swiper, MIT). */
 :root{--edu-navy:#16294f;--edu-gold:#f0c36b}
 
-/* ---- 1. Education & Academic Journey: stacking cards (Skiper 34) ---- */
+/* ---- 1. Education & Academic Journey: stacking cards  ---- */
 body.edu-stack-on .band{padding-bottom:8vh}
 body.edu-stack-on .band .stack{display:flex;flex-direction:column;gap:12vh;border:0}
 body.edu-stack-on .band .stack .entry{position:sticky;top:calc(92px + var(--i,0) * 12px);height:min(62vh,500px);min-height:330px;box-sizing:border-box;display:grid;grid-template-columns:minmax(210px,.5fr) 1fr;align-items:center;gap:clamp(18px,4vw,60px);padding:clamp(22px,4.4vw,64px);margin:0;border:0;border-radius:32px;color:#f7f1e6;transform-origin:50% 0;will-change:transform;overflow:hidden;
@@ -39,10 +39,10 @@ body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-blo
 .edu-logos{width:100%;height:100%;display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;gap:16px 18px}
 .edu-logos img{width:auto;height:auto;max-width:100%;max-height:62%;object-fit:contain;-webkit-user-drag:none}
 .edu-logos img:nth-last-child(n+2),.edu-logos img:nth-last-child(n+2)~img{max-width:46%;max-height:34%}
-/* focus clip (Skiper 54): side cards are cropped, centre card opens fully */
+/* focus clip side cards are cropped, centre card opens fully */
 .edu-show--clip .edu-face{clip-path:inset(15% 0 15% 0 round 2rem);transition:clip-path .5s ease}
 .edu-show--clip .swiper-slide-active .edu-face{clip-path:inset(0 0 0 0 round 2rem)}
-/* cards deck (Skiper 48): cards on the left, a little text on the right */
+/* cards deck cards on the left, a little text on the right */
 .edu-show--split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center}
 .edu-show--split .edu-stage{width:auto;margin-left:0;border-radius:32px;overflow:hidden;padding-bottom:6px}
 .edu-side{padding:6px 4px}
@@ -52,7 +52,7 @@ body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-blo
 .edu-mini{list-style:none;margin:14px 0 0;padding:0}
 .edu-mini li{padding:8px 0;border-top:1px dashed #d8d3c4;font-size:14px;line-height:1.5;color:#3a4054}
 .edu-mini-more{color:var(--edu-ac)!important;font-weight:600;font-size:13px!important}
-/* dots (as in the Skiper designs) */
+/* dots */
 .edu-stage .swiper-pagination{bottom:12px}
 .edu-stage .swiper-pagination-bullet{width:8px;height:8px;background:#1c1e2d;opacity:.28;transition:opacity .2s}
 .edu-stage .swiper-pagination-bullet-active{opacity:1;background:var(--edu-ac)}
@@ -83,7 +83,6 @@ body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-blo
   .edu-cap-in{animation:none}.edu-show--clip .edu-face{transition:none}
   body.edu-stack-on .band .stack .entry{will-change:auto}
 }
-.edu-credit{margin:22px 0 0;font-size:12px;color:#8a8fa5}.edu-credit a{color:inherit;text-decoration:underline}
 /* details page: the card you came from is highlighted */
 .rf-uni-card[id]{scroll-margin-top:110px}
 .rf-uni-card:target{box-shadow:0 0 0 3px #e0b45f,0 24px 44px -22px rgba(0,0,0,.4)}
