@@ -6,8 +6,28 @@
     <atom:link href="https://sayedulabrar.site/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Pharmacist-written educational articles in English and Bangla on medicines, pharmacology and the pharmaceutical industry in Bangladesh, by Sayedul Abrar.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:00:00 +0000</lastBuildDate>
     <image><url>https://sayedulabrar.site/assets/img/social/pharma-blog-social-preview.jpg</url><title>Pharma Blog | Sayedul Abrar</title><link>https://sayedulabrar.site/blog/</link></image>
+    <item>
+      <title>বাংলাদেশে ওষুধের দাম কীভাবে ঠিক হয়: ডিসেম্বরের আইনি নোটিশ কী বলছে</title>
+      <link>https://sayedulabrar.site/blog/how-medicine-prices-are-set-in-bangladesh-legal-notice-bangla/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/how-medicine-prices-are-set-in-bangladesh-legal-notice-bangla/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>bn</dc:language>
+      <description>ওষুধের দাম ঠিক করার দায়িত্ব কার, ২০২৬-এর আগস্টে কী বদলাল, আর প্রায় ১,২০০ ওষুধ নিয়ে ১৭ ডিসেম্বরের আইনি নোটিশ কী চায়। এগুলো দাবি, রায় নয়।</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/medicine-prices-dec26/medicine-prices-dec26-social-bn.jpg?v=2" type="image/jpeg" length="88325"/>
+    </item>
+    <item>
+      <title>How Medicine Prices Are Set in Bangladesh and the December 2026 Legal Notice</title>
+      <link>https://sayedulabrar.site/blog/how-medicine-prices-are-set-in-bangladesh-legal-notice/</link>
+      <guid isPermaLink="true">https://sayedulabrar.site/blog/how-medicine-prices-are-set-in-bangladesh-legal-notice/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator>Sayedul Abrar</dc:creator>
+      <dc:language>en</dc:language>
+      <description>Who sets medicine prices in Bangladesh, what changed in August 2026, and what the 17 December legal notice on about 1,200 medicines asks. Claims, not findings.</description>
+      <enclosure url="https://sayedulabrar.site/assets/img/blog/medicine-prices-dec26/medicine-prices-dec26-social.jpg?v=2" type="image/jpeg" length="94152"/>
+    </item>
     <item>
       <title>বাংলাদেশে মাসিক স্বাস্থ্য: নিরাপদ পণ্য ও পরিচ্ছন্নতা</title>
       <link>https://sayedulabrar.site/health-tips/menstrual-health-reusable-products-hygiene-bangladesh-bangla/</link>
