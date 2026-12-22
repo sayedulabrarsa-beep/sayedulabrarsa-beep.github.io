@@ -34,10 +34,11 @@ class RedirectStubTests(unittest.TestCase):
             encoding="utf-8",
         )
 
-    def test_legacy_stub_is_noindex_follow(self):
+    def test_legacy_stub_has_no_noindex(self):
         self.write_target("sample-topic")
         html = ht_urls.stub("sample-topic")
-        self.assertIn('<meta name="robots" content="noindex,follow">', html)
+        # noindex beside a canonical redirect sends Google mixed signals
+        self.assertNotIn("noindex", html)
 
     def test_legacy_stub_canonical_points_to_health_tips_url(self):
         self.write_target("sample-topic")
