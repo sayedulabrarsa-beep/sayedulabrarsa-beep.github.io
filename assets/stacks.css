@@ -84,3 +84,6 @@
 .st-cb{all:unset;box-sizing:border-box;cursor:pointer;width:40px;height:40px;border-radius:50%;border:1px solid #126b5655;color:#126b56;display:grid;place-items:center;font:600 14px var(--display,system-ui);background:#fffaf0}
 .st-cb:hover{background:#126b56;color:#fff}.st-cb:focus-visible{outline:3px solid #e95b4d;outline-offset:3px}
 @media(max-width:600px){.st-ctl{padding:0 18px}}
+
+/* v14: let a vertical swipe on the card row scroll the page (phones). Only sideways swipes move the row. */
+.st-row,.st-row.st-live{overflow-y:hidden!important;overscroll-behavior-y:auto!important}
