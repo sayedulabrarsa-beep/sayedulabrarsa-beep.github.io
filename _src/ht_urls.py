@@ -49,7 +49,6 @@ def stub(page):
 {MARK}
 <html lang="{'bn' if bn else 'en'}"><head><meta charset="utf-8">
 <title>{title}</title>
-<meta name="robots" content="noindex,follow">
 {desc}<link rel="canonical" href="{SITE}{new}">
 <meta http-equiv="refresh" content="0; url={new}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
