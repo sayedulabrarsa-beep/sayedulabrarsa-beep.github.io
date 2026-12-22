@@ -1,0 +1,83 @@
+/* Education page showcases. Layouts inspired by Skiper UI (Skiper 34, 48, 49, 50, 54), rebuilt for this site with Swiper (MIT). */
+:root{--edu-navy:#16294f;--edu-gold:#f0c36b}
+
+/* ---- 1. Education & Academic Journey: stacking cards (Skiper 34) ---- */
+body.edu-stack-on .band{padding-bottom:8vh}
+body.edu-stack-on .band .stack{display:flex;flex-direction:column;gap:12vh;border:0}
+body.edu-stack-on .band .stack .entry{position:sticky;top:calc(92px + var(--i,0) * 12px);height:min(62vh,500px);min-height:330px;box-sizing:border-box;display:grid;grid-template-columns:minmax(210px,.5fr) 1fr;align-items:center;gap:clamp(18px,4vw,60px);padding:clamp(22px,4.4vw,64px);margin:0;border:0;border-radius:32px;color:#f7f1e6;transform-origin:50% 0;will-change:transform;overflow:hidden;
+  background:linear-gradient(135deg,var(--c1,#16294f) 0%,var(--c2,#24447f) 100%);box-shadow:0 34px 60px -30px rgba(16,28,56,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+body.edu-stack-on .band .stack .entry::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,195,107,.22),transparent 68%);pointer-events:none}
+body.edu-stack-on .band .stack .entry:nth-child(4n+1){--c1:#16294f;--c2:#27498a}
+body.edu-stack-on .band .stack .entry:nth-child(4n+2){--c1:#103d41;--c2:#1f6b68}
+body.edu-stack-on .band .stack .entry:nth-child(4n+3){--c1:#2a2a5a;--c2:#46438c}
+body.edu-stack-on .band .stack .entry:nth-child(4n+4){--c1:#47301a;--c2:#7a5524}
+body.edu-stack-on .band .stack .entry time{white-space:nowrap;font:700 clamp(24px,3.6vw,50px)/1.05 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-gold);letter-spacing:-.01em;margin:0}
+body.edu-stack-on .band .stack .entry .org-heading{display:flex;align-items:center;gap:clamp(14px,2vw,24px);flex-wrap:wrap}
+body.edu-stack-on .band .stack .entry .org-logo{width:clamp(74px,9vw,112px);height:clamp(74px,9vw,112px);object-fit:contain;background:#fff;border-radius:22px;padding:10px;box-sizing:border-box;box-shadow:0 12px 26px -14px rgba(0,0,0,.5)}
+body.edu-stack-on .band .stack .entry h2{margin:0;font:700 clamp(22px,3.1vw,40px)/1.18 var(--display,Poppins,system-ui,sans-serif);color:#fff}
+body.edu-stack-on .band .stack .entry .org,body.edu-stack-on .band .stack .entry p{color:#d4dcf0}
+body.edu-stack-on .band .stack .entry .entry-copy{margin-top:14px}
+body.edu-stack-on .band .stack .entry .org{font-size:clamp(14px,1.4vw,17px);margin:0 0 8px}
+body.edu-stack-on .band .stack .entry>div>.org{margin-top:12px}
+body.edu-stack-on .band .stack .entry .entry-copy p:not(.org){display:inline-block;margin:0;padding:6px 14px;border-radius:99px;background:rgba(240,195,107,.16);color:var(--edu-gold);font-weight:600;font-size:14px}
+
+/* ---- 2. Showcases: cards on the left, details on the right ---- */
+.rf-learn.edu-on>.wrap>ul.rf-tiles,.rf-learn.edu-on>.wrap>ul.rf-uni{display:none}
+.edu-show{--edu-ac:#995700;--edu-t1:#fff7e6;--edu-t2:#f1e2c4;--edu-w:280px;--edu-h:380px;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center;margin-top:30px}
+.edu-show--clip{--edu-ac:#126b56;--edu-t1:#e8f4ef;--edu-t2:#cfe5dd;--edu-w:300px}
+.edu-show--cards{--edu-ac:#26407a;--edu-t1:#e9eef9;--edu-t2:#d1dbf0;--edu-w:260px;--edu-h:370px}
+.edu-show--creative{--edu-ac:#8a3f6b;--edu-t1:#f7ebf3;--edu-t2:#e6d0df;--edu-w:290px;--edu-h:400px}
+.edu-stage{position:relative;border-radius:32px;padding:34px 0 18px;overflow:hidden;background:radial-gradient(120% 100% at 50% 0%,var(--edu-t1) 0%,var(--edu-t2) 100%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.edu-stage .swiper{width:100%;height:calc(var(--edu-h) + 46px);padding-bottom:46px;overflow:hidden}
+.edu-show--cards .edu-stage .swiper{width:var(--edu-w);height:var(--edu-h);padding-bottom:0;overflow:visible;margin:0 auto 46px}
+.edu-show--cards .edu-stage{padding-top:44px}
+.edu-stage .swiper-slide{width:var(--edu-w);height:var(--edu-h);border-radius:26px}
+.edu-face{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;width:100%;height:100%;padding:24px 20px;background:#fff;border-radius:26px;text-align:center;box-shadow:0 22px 40px -24px rgba(20,30,50,.45),0 0 0 1px rgba(0,0,0,.04);user-select:none}
+.edu-logos{flex:1;min-height:0;width:100%;display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;gap:12px 16px}
+.edu-logos img{width:auto;height:auto;max-width:100%;max-height:150px;object-fit:contain}
+.edu-logos img:nth-last-child(n+2),.edu-logos img:nth-last-child(n+2)~img{max-width:44%;max-height:84px}
+.edu-face b{display:block;font:700 16px/1.3 var(--display,Poppins,system-ui,sans-serif);color:#1c1e2d}
+.edu-face small{display:inline-block;font:600 12px/1 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-ac);background:color-mix(in srgb,var(--edu-ac) 11%,#fff);padding:6px 12px;border-radius:99px}
+/* clip focus (Skiper 54): side cards are cropped, centre card opens fully */
+.edu-show--clip .edu-face{clip-path:inset(15% 0 15% 0 round 2rem);transition:clip-path .5s ease}
+.edu-show--clip .swiper-slide-active .edu-face{clip-path:inset(0 0 0 0 round 2rem)}
+/* controls */
+.edu-ctl{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:5}
+.edu-ctl button{width:42px;height:42px;display:grid;place-items:center;border:0;border-radius:50%;background:#fff;color:var(--edu-ac);box-shadow:0 8px 18px -8px rgba(0,0,0,.4);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.edu-ctl button:hover,.edu-ctl button:focus-visible{transform:scale(1.08);background:var(--edu-ac);color:#fff;outline:0}
+.edu-ctl button svg{width:20px;height:20px}
+.edu-count{font:600 13px/1 var(--display,Poppins,system-ui,sans-serif);color:#3a4054;min-width:62px;text-align:center;letter-spacing:.04em}
+/* details */
+.edu-detail{position:relative;background:#fff;border:1px solid var(--line,#d3d6e4);border-radius:28px;padding:clamp(22px,2.8vw,38px);box-shadow:0 26px 50px -36px rgba(28,30,45,.4);border-top:5px solid var(--edu-ac)}
+.edu-pane[hidden]{display:none}
+.edu-pane{animation:eduIn .5s ease both}
+@keyframes eduIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.edu-kick{margin:0 0 10px;font:700 11px/1.2 var(--display,Poppins,system-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;color:var(--edu-ac)}
+.edu-pane h3{margin:0 0 10px;font:700 clamp(21px,2.3vw,30px)/1.2 var(--display,Poppins,system-ui,sans-serif);color:#1c1e2d}
+.edu-pane>p{margin:0 0 10px;font-size:15px;line-height:1.6;color:#4b5068}
+.edu-pane ul{list-style:none;margin:14px 0 0;padding:0}
+.edu-pane li{padding:11px 0;border-top:1px dashed #e0dccf;font-size:14px;line-height:1.55;color:#3a4054}
+.edu-pane li em{display:block;margin-top:3px;font-style:normal;font-size:12px;font-weight:600;color:var(--edu-ac)}
+.edu-pane li .cert-link,.edu-pane>.cert-link{display:inline-flex}
+.edu-pane .rf-skills{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 0}
+.edu-pane .rf-skills span{padding:6px 12px;border-radius:99px;font:600 12px/1 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-ac);background:color-mix(in srgb,var(--edu-ac) 10%,#fff)}
+.edu-open{display:inline-flex;align-items:center;gap:6px;margin:8px 14px 0 0;font:700 14px/1 var(--display,Poppins,system-ui,sans-serif);color:var(--edu-ac)!important;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px}
+.edu-open:hover{opacity:.8}
+.edu-detail a.cert-link{margin-top:12px}
+/* keep Swiper's own pagination/buttons out of the way */
+.edu-stage .swiper-pagination{display:none}
+/* ---- small screens ---- */
+@media (max-width:900px){
+  .edu-show{grid-template-columns:1fr;gap:18px}
+  .edu-show{--edu-w:240px;--edu-h:340px}
+  .edu-show--cards{--edu-w:230px;--edu-h:330px}
+  .edu-show--creative{--edu-w:250px;--edu-h:350px}
+  .edu-stage{border-radius:26px}
+  body.edu-stack-on .band .stack{gap:9vh}
+  body.edu-stack-on .band .stack .entry{grid-template-columns:1fr;align-content:center;gap:12px;height:min(58vh,430px);min-height:300px;border-radius:26px;top:calc(78px + var(--i,0) * 9px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .edu-pane{animation:none}.edu-show--clip .edu-face{transition:none}
+  body.edu-stack-on .band .stack .entry{will-change:auto}
+}
+.edu-credit{margin:22px 0 0;font-size:12px;color:#8a8fa5}.edu-credit a{color:inherit;text-decoration:underline}
