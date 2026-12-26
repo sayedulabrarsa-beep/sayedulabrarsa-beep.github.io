@@ -47,7 +47,7 @@ def discover(known):
         f = d/"index.html"
         if not f.is_file() or d.name.endswith("-bangla") or d.name in known: continue
         s = f.read_text(encoding="utf-8")
-        if '<article class="article-content"' not in s or 'name="robots" content="noindex' in s: continue
+        if '<article class="article-content"' not in s or 'name="robots" content="noindex' in s or 'data-home-stack="no"' in s: continue
         m = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', s)
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
         if not (m and h1): continue
