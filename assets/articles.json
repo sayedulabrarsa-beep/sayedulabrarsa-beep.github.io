@@ -62,12 +62,12 @@
   "tag_bn": "স্বাস্থ্য টিপস",
   "title_en": "Stroke Warning Signs: Recognise a Stroke and Act Fast",
   "title_bn": "স্ট্রোকের লক্ষণ চিনুন, দ্রুত ব্যবস্থা নিন",
-  "desc_en": "Sudden stroke warning signs using B.E. F.A.S.T., what families in Bangladesh should do, why…",
+  "desc_en": "Learn the sudden warning signs of stroke using B.E. F.A.S.T., what families in Bangladesh…",
   "desc_bn": "স্ট্রোকের হঠাৎ লক্ষণ, বি.ই. ফাস্ট পদ্ধতি, বাংলাদেশে ৯৯৯-এ ফোনসহ জরুরি করণীয়, সময়ের গুরুত্ব…",
   "url_en": "/health-tips/stroke-warning-signs-be-fast-bangladesh/",
   "url_bn": "/health-tips/stroke-warning-signs-be-fast-bangladesh-bangla/",
-  "img": "/assets/img/health/stroke-warning-signs-be-fast-bangladesh/social.jpg?v=3",
-  "img_bn": "/assets/img/health/stroke-warning-signs-be-fast-bangladesh/social-bn.jpg?v=3"
+  "img": "/assets/img/health/stroke-warning-signs-be-fast-bangladesh/social.jpg",
+  "img_bn": "/assets/img/health/stroke-warning-signs-be-fast-bangladesh/social-bn.jpg"
  },
  {
   "slug": "omeprazole-uses-side-effects-how-to-take",
@@ -179,7 +179,7 @@
   "url_en": "/blog/pharmaceutical-equipment-qualification-dq-iq-oq-pq/",
   "url_bn": "/blog/pharmaceutical-equipment-qualification-dq-iq-oq-pq-bangla/",
   "img": "/assets/img/blog/gmp/gmp-premises-equipment-and-contamination-control.webp",
-  "img_bn": "/assets/img/blog/gmp/gmp-premises-equipment-and-contamination-control.webp"
+  "img_bn": "/assets/img/blog/gmp-equipment-qualification/gmp-equipment-qualification-social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-deviation-root-cause-analysis-capa",
