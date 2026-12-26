@@ -1,5 +1,19 @@
 [
  {
+  "slug": "who-tests-your-medicine-national-drug-control-laboratory-bangladesh",
+  "date": "2026-12-26",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Who Tests Your Medicine? Bangladesh's Drug Control Laboratory and the Sample Backlog",
+  "title_bn": "আপনার ওষুধ কারা পরীক্ষা করে? ড্রাগ কন্ট্রোল ল্যাবরেটরি ও নমুনার জট",
+  "desc_en": "A November 2026 report says about 60 per cent of samples sent to Bangladesh's drug laboratory…",
+  "desc_bn": "২০২৬-এর নভেম্বরের এক প্রতিবেদন বলছে, ওষুধ নিয়ন্ত্রণ ল্যাবে পাঠানো প্রায় ৬০ শতাংশ নমুনা…",
+  "url_en": "/blog/who-tests-your-medicine-national-drug-control-laboratory-bangladesh/",
+  "url_bn": "/blog/who-tests-your-medicine-national-drug-control-laboratory-bangladesh-bangla/",
+  "img": "/assets/img/blog/drug-testing-lab-dec26/drug-testing-lab-dec26-social.jpg",
+  "img_bn": "/assets/img/blog/drug-testing-lab-dec26/drug-testing-lab-dec26-social-bn.jpg"
+ },
+ {
   "slug": "vitamin-d-er-obhab",
   "date": "2026-12-26",
   "tag_en": "Health Tips",
@@ -54,6 +68,20 @@
   "url_bn": "/health-tips/sudden-high-blood-pressure-what-to-do-bangla/",
   "img": "/assets/img/topics/sudden-high-blood-pressure-what-to-do/sudden-high-blood-pressure-what-to-do-cover-en.jpg",
   "img_bn": "/assets/img/topics/sudden-high-blood-pressure-what-to-do/sudden-high-blood-pressure-what-to-do-cover-bn.jpg"
+ },
+ {
+  "slug": "substandard-medicines-bangladesh-how-bad-batches-are-found-and-acted-on",
+  "date": "2026-12-26",
+  "tag_en": "Pharma Blog",
+  "tag_bn": "ফার্মা ব্লগ",
+  "title_en": "Substandard Medicines in Bangladesh: How a Bad Batch Is Handled",
+  "title_bn": "বাংলাদেশে নিম্নমানের ওষুধ: খারাপ ব্যাচ কীভাবে ধরা পড়ে, কারা ব্যবস্থা নেয়",
+  "desc_en": "How a failing medicine batch is found and acted on in Bangladesh, and what a December 2026 High…",
+  "desc_bn": "নিম্নমানের ওষুধ কী, ব্যাচ ধরা পড়লে কী ঘটে, ডিসেম্বর ২০২৬-এর হাইকোর্টের রুল কী বলেছে আর কী…",
+  "url_en": "/blog/substandard-medicines-bangladesh-how-bad-batches-are-found-and-acted-on/",
+  "url_bn": "/blog/substandard-medicines-bangladesh-how-bad-batches-are-found-and-acted-on-bangla/",
+  "img": "/assets/img/blog/substandard-dec26/substandard-dec26-social.jpg",
+  "img_bn": "/assets/img/blog/substandard-dec26/substandard-dec26-social.jpg"
  },
  {
   "slug": "stomach-gas-habits-and-warning-signs",
@@ -362,6 +390,20 @@
   "url_bn": "/blog/mpharm-or-mba-after-bpharm-bangla/",
   "img": "/assets/img/topics/mpharm-or-mba-after-bpharm/mpharm-or-mba-after-bpharm-cover-en.jpg",
   "img_bn": "/assets/img/topics/mpharm-or-mba-after-bpharm/mpharm-or-mba-after-bpharm-cover-bn.jpg"
+ },
+ {
+  "slug": "mers-cases-china-what-who-says-what-it-means-bangladesh",
+  "date": "2026-12-26",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "MERS Cases in China: What WHO Reported and What It Means for You",
+  "title_bn": "চীনে মার্স রোগী: ডব্লিউএইচও কী জানিয়েছে, আপনার জন্য এর মানে কী",
+  "desc_en": "WHO reported three MERS cases in Urumqi, China. What the notice says, what MERS is, what is…",
+  "desc_bn": "চীনের উরুমচিতে তিনজন মার্স রোগীর খবর দিয়েছে ডব্লিউএইচও।",
+  "url_en": "/health-tips/mers-cases-china-what-who-says-what-it-means-bangladesh/",
+  "url_bn": "/health-tips/mers-cases-china-what-who-says-what-it-means-bangladesh-bangla/",
+  "img": "/assets/img/blog/mers-dec26/mers-dec26-social.jpg",
+  "img_bn": "/assets/img/blog/mers-dec26/mers-dec26-social.jpg"
  },
  {
   "slug": "medical-services-department-medical-writing",
@@ -698,6 +740,20 @@
   "url_bn": "/health-tips/colon-cancer-shotorkota-lokkhon-bangla/",
   "img": "/assets/img/topics/colon-cancer-shotorkota-lokkhon/colon-cancer-shotorkota-lokkhon-cover-en.jpg",
   "img_bn": "/assets/img/topics/colon-cancer-shotorkota-lokkhon/colon-cancer-shotorkota-lokkhon-cover-bn.jpg"
+ },
+ {
+  "slug": "cold-wave-health-checklist-adults-older-people-bangladesh",
+  "date": "2026-12-26",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Cold Wave in Bangladesh: A Health Checklist for Adults and Older People",
+  "title_bn": "শৈত্যপ্রবাহে বড়দের ও বয়স্কদের স্বাস্থ্য-চেকলিস্ট",
+  "desc_en": "Warning signs of hypothermia, first-aid steps, carbon monoxide risks from home heating, and a…",
+  "desc_bn": "হাইপোথার্মিয়ার সতর্ক লক্ষণ, প্রাথমিক করণীয়, ঘর গরম রাখার সময় কার্বন মনোক্সাইডের ঝুঁকি এবং…",
+  "url_en": "/health-tips/cold-wave-health-checklist-adults-older-people-bangladesh/",
+  "url_bn": "/health-tips/cold-wave-health-checklist-adults-older-people-bangladesh-bangla/",
+  "img": "/assets/img/blog/coldwave-dec26/coldwave-dec26-social.jpg",
+  "img_bn": "/assets/img/blog/coldwave-dec26/coldwave-dec26-social.jpg"
  },
  {
   "slug": "clinical-research-cro-careers-bangladesh",
