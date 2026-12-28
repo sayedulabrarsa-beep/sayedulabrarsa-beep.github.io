@@ -1,43 +1,60 @@
 # SEO Agent Operations Plan
 
-## Status — 16 December 2026
-- Portable agent definitions exist for Claude Code, Codex and Cursor.
-- GitHub PR #83 contains the agent framework, weekly read-only technical smoke audit and off-page prospect register; it remains unmerged.
-- SMEPost Search Console access for https://sayedulabrar.site/ is limited to finalized recent-three-day data, with no comparison period.
-- SEOcrawl AI requests currently return insufficient_credits; GA4 property access could not be verified.
-- Existing weekly SEO review and daily pharma blog publishing automations are already configured. Do not create duplicate schedules.
+## Status — 28 December 2026
+- The portable SEO agent framework and weekly read-only technical smoke-audit workflow were merged in PR #83 (merge commit `f1ba66d2d429e0d117b39aab1372836a13865189`). The previous statement that PR #83 was unmerged was stale.
+- PR #179, “Fix internal links to the canonical iron-tablet guide”, is open and mergeable. Its pull-request validation workflow completed successfully; no review submissions or inline review threads were returned. It remains unmerged and undeployed.
+- PR #77, “Prevent old Health Tips redirect stubs from being indexed”, remains open but GitHub reports it as not mergeable. Do not merge it as-is. The proposed `noindex,follow` on 64 client-side redirect stubs should not be applied blindly: first validate the migration/Google-selected canonical behaviour and consider the loss of consolidation signals.
+- Connected Google Search Console property: `https://sayedulabrar.site/` (site owner). Current access is limited to the latest three finalized days; comparison data and URL Inspection are not exposed by this connector.
+- SEOcrawl AI currently reports insufficient connector credits; GA4 access, backlink-index metrics, and field Core Web Vitals are not verified.
+- Existing daily publishing and weekly SEO review automations are already configured. Do not create duplicate schedules. Publishing remains approval-controlled.
 
-## Verified GSC opportunities
-Window: 11–13 December 2026 only. This three-day sample is directional, not a 28-day trend.
+## Latest verified Search Console window
+**23–25 December 2026; Bangladesh filter; all devices.** This is a three-day directional sample, not a trend or a reliable basis for causal claims.
 
-### Important URL migration finding
-The GSC opportunity feed identified the old /blog/ URLs for the expiry-date and iron-tablet Bangla articles. Repository inspection shows those old /blog/ paths are redirect stubs with canonical tags pointing to the current /health-tips/ URLs. Do not optimise metadata on the redirect stubs. Analyse and optimise the canonical destination pages instead, and check URL Inspection/canonical selection when full GSC access is available.
+| Page / query | Clicks | Impressions | CTR | Avg. position | Interpretation |
+|---|---:|---:|---:|---:|---|
+| `/brands/malifa/` | 0 | 341 | 0% | 3.50 | 301 impressions came from “malifa 30”; strong branded visibility, no clicks in this short window. |
+| Bangla iron-tablet canonical page | 0 | 52 | 0% | 9.50 | Query “আয়রন ট্যাবলেট খাওয়ার নিয়ম” contributed 34 impressions at position 9.88. |
+| Bangla expiry-date canonical page | 0 | 77 | 0% | 5.00 | “মেয়াদ শেষ হওয়ার তারিখ” contributed 67 impressions at position 4.51. This is now direct canonical-page evidence, distinct from the old redirect URL's earlier data. |
 
-### Priority findings
-1. **Iron-tablet Bangla canonical page:** /health-tips/how-to-take-iron-tablets-properly-bangla/ received 53 impressions, 0 clicks, average position 9.42 in the same three-day window. Page-insights returned query examples including “iron tablet khawar niyom”, “আয়রন ট্যাবলেট কতদিন খেতে হয়”, “আয়রন ট্যাবলেট দিনে কয়টা খাওয়া যায়” and “আয়রন ট্যাবলেট রাতে খাওয়া যায়”. The current title/description already cover timing, food, interactions and missed doses. Next: inspect SERP appearance and query-level relevance before changing snippet; medically review any dosage-related additions.
-2. **Expiry-date Bangla article:** GSC's opportunity feed showed 200 impressions, 1 click, 0.5% CTR and average position 7.07 against the old /blog/ redirect URL. The canonical /health-tips/ page returned no page-insights rows in the available three-day view. Do not infer that the canonical page has 200 impressions or rewrite its metadata based on the redirect URL. Next: inspect URL Inspection, canonical/indexing status and query/page performance for the destination.
-3. **Drug-action onset/peak/duration article:** 51 impressions, 0 clicks, average position 15.96. Existing title and description are present and relevant. Next: inspect query mix and SERP before testing a snippet; this is lower priority than pages nearer page one.
-4. **Bioequivalence Bangla article:** query “bioequivalent meaning in bengali”, 5 impressions, average position 8.8. Very small sample; inspect answer coverage but do not create a duplicate article.
-5. **“sayedul abrar” entity query:** GSC reports the query across About, homepage, Achievements and Education. These pages have distinct purposes; improve consistent identity signals and internal linking rather than consolidating them.
-6. **“drugs vs medicine” URL overlap:** old /blog/drug-vs-medicine/ is a redirect stub pointing to /health-tips/drug-vs-medicine/. Current canonical page insights show 11 impressions and 0 clicks; the query “drugs vs medicine” had 3 impressions at average position 6.33 among returned query rows. Treat this as a URL migration/redirect signal, not confirmed cannibalisation, until URL Inspection and full query-page data verify otherwise.
+No prior-period comparison was available. Do not treat the connector's estimated CTR benchmark as a guaranteed outcome.
 
-## Limitations
-- Three days cannot establish a sustained traffic decline or seasonality.
-- CTR benchmarks are estimates, not guaranteed outcomes.
-- Backlink totals, field Core Web Vitals and AI citation performance were not verified.
-- GA4 property access was unavailable through the connected data tools in this run.
-- SEOcrawl AI data access is blocked by insufficient connector credits.
+## Migration and canonical findings
+- PR #179 updates stale English and Bangla iron-tablet links in the PPI generator, supplement content generator and brand FAQ data to point directly to the canonical `/health-tips/` pages. It also replaces the Bangla `#bn` fragment with the dedicated Bangla URL.
+- Canonical English and Bangla iron pages already have self-referencing canonical URLs and reciprocal `en`, `bn` and `x-default` hreflang annotations.
+- Old `/blog/` iron paths are compatibility stubs with canonical tags and client-side navigation. GitHub Pages ordinary HTML cannot issue a genuine HTTP 301; a true 301 requires an edge/CDN redirect rule.
+- PR #77's noindex proposal is not approved for merge. Noindex is not a substitute for a server-side redirect and should be considered only after validating the migration strategy.
+- Google-selected canonical, indexing verdict and last-crawl timestamps remain unverified because URL Inspection is not available through the connected Search Console actions.
 
-## Weekly operating loop
-1. Run the weekly technical smoke audit and inspect its Markdown/JSON artifact.
-2. Review latest finalized GSC opportunities; compare 28-day periods when full access is restored.
-3. SEO Manager delegates to relevant specialists.
-4. Produce a ranked action list with URL, query, evidence, effort, risk and validation.
-5. Prepare proposed changes on a feature branch; obtain approval before merge/deploy.
-6. Verify off-page prospects manually; draft outreach only.
-7. Measure outcomes after an appropriate observation window.
+## Prioritised backlog
 
-## Technical smoke audit
-The workflow .github/workflows/seo-health-check.yml fetches the public XML sitemap and checks up to 150 pages for HTTP status, title, meta description, H1, canonical, noindex, HTML language, image alt text and JSON-LD parse validity. It uploads Markdown and JSON reports as GitHub Actions artifacts. It is read-only and does not commit to the site or submit URLs to search engines.
+### P1 — Complete the iron-tablet migration
+1. Review and merge PR #179 only after the repository's normal approval process. Its PR validation workflow passed.
+2. After deployment, directly test both canonical English/Bangla pages and both legacy paths, including query strings and fragments.
+3. Request/perform Google URL Inspection for both legacy URLs and both canonical destinations when a suitable Search Console URL Inspection connection is available.
+4. Continue improving the Bangla iron page only after a pharmacist/medical source review. Existing title and description already cover timing, food, tea/coffee/dairy, interactions and missed doses; do not add generic dose advice.
 
-It is not a replacement for Google URL Inspection, a full crawler, field Core Web Vitals, backlink index or medical fact-checking.
+### P2 — Expiry-date page
+- The canonical Bangla page now has 77 impressions at average position 5.00, with 67 impressions for “মেয়াদ শেষ হওয়ার তারিখ”. Its title already closely matches the query and the description explains EXP, MFG, month/year expiry and batch number.
+- Keep the current snippet for now; inspect the live SERP and collect a longer data window before testing a rewrite.
+- Check URL Inspection for the canonical destination and legacy route when available.
+
+### P2 — Malifa product page
+- The page received 341 impressions at average position 3.50; 301 were for “malifa 30”. Queries are predominantly navigational/brand-specific.
+- Existing title and description already identify Malifa 30, ferric maltol, use, dose, interactions and side effects. Do not rewrite the snippet based on a three-day zero-click sample alone.
+- Reassess after a longer window and compare the actual search result appearance with the official Navana insert. Avoid adding unapproved indications, price claims or unsupported efficacy claims.
+
+### P3 — Other content and internal links
+- Review query mix for the onset/peak/duration article and bioequivalence article before editing; the prior evidence was small and no new page-insights evidence is available in this run.
+- Continue the 75-article internal-link audit as a separate deliverable: verify each destination against the live sitemap, preserve language pairing, use relevant contextual anchors and test links. No completed 75-article matrix was located in the repository during this review.
+- Maintain distinct About, homepage, Achievements and Education pages for branded identity queries; improve consistency and relevant cross-linking without merging their separate intents.
+- Recheck Drug vs Medicine after migration validation. The previous apparent overlap involved an old redirect stub and is not proof of true content cannibalisation.
+
+### P4 — Off-page work
+- Verify every prospect in `SEO-AGENTS/OFF-PAGE-PROSPECTS.md` before outreach. No outreach has been sent. Drafting or sending external outreach requires a separate explicit approval.
+
+## Validation and approval rules
+- The merged weekly smoke-audit workflow is read-only and checks up to 150 sitemap pages for HTTP status, title, meta description, H1, canonical, noindex, HTML language, image alt text and JSON-LD parse validity. Inspect its GitHub Actions artifact after each scheduled run.
+- Do not claim Google indexing or selected-canonical status without URL Inspection evidence.
+- Do not publish, merge, deploy, send outreach or purchase links without explicit approval.
+- For health/pharmaceutical pages, require source-level medical review before changing clinical advice or dosage content.
