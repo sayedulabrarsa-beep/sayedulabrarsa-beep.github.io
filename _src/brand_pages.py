@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Rebuilds the 4 brand pages in the cabinet / drawer theme from _src/brand_orig/*.html,
-blending the existing manufacturer-listed data with the pasted monographs (see portfolio_cabinet.py).
-Run: python3 _src/brand_pages.py
+"""LEGACY bootstrap generator for the four brand pages.
+Current /brands/*/ pages contain later design and SEO enhancements that are not fully
+represented by this bootstrap template. Do not run during routine maintenance; use only
+when deliberately rebuilding a page and review the full generated diff.
+FAQ blocks are maintained by _src/brand_faq_inject.py; the portfolio cabinet is built
+by _src/portfolio_cabinet.py.
+Run only intentionally: python3 _src/brand_pages.py --legacy-rebuild [brand-slug]
 """
 import re, sys, pathlib, html
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -164,10 +168,13 @@ def build(key):
     print(key, len(secs), "drawers")
 
 if __name__ == "__main__":
-    selected = set(sys.argv[1:])
-    unknown = selected.difference(PAGES)
+    args = set(sys.argv[1:])
+    if "--legacy-rebuild" not in args:
+        raise SystemExit("Legacy bootstrap only. Pass --legacy-rebuild after reviewing the generated diff.")
+    args.discard("--legacy-rebuild")
+    unknown = args.difference(PAGES)
     if unknown:
         raise SystemExit("Unknown brand slug(s): " + ", ".join(sorted(unknown)))
     for k in PAGES:
-        if not selected or k in selected:
+        if not args or k in args:
             build(k)
