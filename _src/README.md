@@ -54,3 +54,8 @@ Every new English and Bangla article page must use the current site-wide navigat
 ```
 
 Also load `/assets/site.js?v=sa-20261219-nav-restore` so the shared search control, centered logo, animated navigation row, and menu overlay are initialized. Do not create an article-specific navigation bar or override the shared navigation CSS. Before publishing any new article, compare its header and navigation assets with the current homepage and an existing current article (for example, the GMP article). Preserve the current navigation exactly across all new pages.
+
+
+## Legacy brand-page bootstrap
+
+`_src/brand_pages.py` is a legacy one-time bootstrap generator. Current `/brands/*/` pages include later design and SEO enhancements that are not fully represented in its template. Do not run it during routine maintenance; it now requires the explicit `--legacy-rebuild` flag. Maintain the current brand-page HTML together with its source snapshot, use `_src/brand_faq_inject.py <slug>` for FAQ-block generation, and use `_src/portfolio_cabinet.py` for the active portfolio cabinet output.
