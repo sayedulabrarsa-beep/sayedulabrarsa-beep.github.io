@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Rebuilds the 4 brand pages in the cabinet / drawer theme from _src/brand_orig/*.html,
-blending the existing manufacturer-listed data with the pasted monographs (see portfolio_cabinet.py).
-Run: python3 _src/brand_pages.py
+"""LEGACY bootstrap generator for the four brand pages.
+Current /brands/*/ pages contain later design and SEO enhancements that are not fully
+represented by this bootstrap template. Do not run during routine maintenance; use only
+when deliberately rebuilding a page and review the full generated diff.
+FAQ blocks are maintained by _src/brand_faq_inject.py; the portfolio cabinet is built
+by _src/portfolio_cabinet.py.
+Run only intentionally: python3 _src/brand_pages.py --legacy-rebuild [brand-slug]
 """
 import re, sys, pathlib, html
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -135,7 +139,7 @@ def build(key):
         note = note_m.group(1).split("<br>", 1)[1]
     else:
         note = "This page is a summary of public manufacturer information, not medical advice. Consult the current official label and a qualified healthcare professional for clinical decisions."
-    reading = ('<p class="bt-read">Related reading: <a href="/blog/iron-deficiency-vs-anemia/">Iron Deficiency vs Anemia: What Is the Difference?</a></p>'
+    reading = ('<p class="bt-read">Related reading: <a href="/health-tips/iron-deficiency-vs-anemia/">Iron Deficiency vs Anemia: What Is the Difference?</a></p>'
                if key == "malifa" else "")
     off_label = "Official Navana product page" if key == "malifa" else "Official Opsonin product page"
     dock = (f'<div class="bt-dock" style="--ac:{cfg["ac"]}"><div class="bt-note"><span class="bt-tag">Medical information notice</span><p>{e(note)}</p>{reading}</div>'
@@ -164,4 +168,13 @@ def build(key):
     print(key, len(secs), "drawers")
 
 if __name__ == "__main__":
-    for k in PAGES: build(k)
+    args = set(sys.argv[1:])
+    if "--legacy-rebuild" not in args:
+        raise SystemExit("Legacy bootstrap only. Pass --legacy-rebuild after reviewing the generated diff.")
+    args.discard("--legacy-rebuild")
+    unknown = args.difference(PAGES)
+    if unknown:
+        raise SystemExit("Unknown brand slug(s): " + ", ".join(sorted(unknown)))
+    for k in PAGES:
+        if not args or k in args:
+            build(k)

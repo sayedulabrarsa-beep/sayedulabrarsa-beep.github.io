@@ -127,12 +127,27 @@ HP = dict(id="finix-hp", name="Finix HP", short="Rabeprazole 20 mg + Amoxicillin
     lead="Finix HP is a combination pack of rabeprazole, amoxicillin and clarithromycin. The manufacturer lists it for Helicobacter pylori eradication in specified ulcer conditions. It is not for routine acidity, gas or bloating.")
 
 MALIFA = dict(id="malifa-30", name="Malifa 30", short="Ferric maltol 30 mg", form="Capsule (oral)",
-    pack="6 × 10 capsules (6 strips of 10)", img="/assets/img/products/malifa-30-capsule-box.webp",
+    pack="6 × 10 capsules (pack shown; Navana insert also lists 3 × 10)", img="/assets/img/products/malifa-30-capsule-box.webp",
     alt="Malifa 30 (ferric maltol 30 mg) capsule carton and blister strip by Navana Pharmaceuticals", ac="#d3202a",
     co="Navana Pharmaceuticals PLC", brand_page="/brands/malifa/", kind="malifa",
     lead="Malifa 30 is a ferric maltol 30 mg capsule, an oral iron preparation listed by Navana Pharmaceuticals for the treatment of iron deficiency in adults. It is part of my earlier work as a Brand Executive.")
 
 # ---------------------------------------------------------------- HTML helpers
+IMAGE_DIMENSIONS = {
+    "/assets/img/products/finix-10-capsule-box.webp": (689, 320),
+    "/assets/img/products/finix-20-capsule-box.webp": (900, 397),
+    "/assets/img/products/finix-20-tablet-box.webp": (385, 308),
+    "/assets/img/products/finix-mups-20-tablet-box.webp": (804, 673),
+    "/assets/img/products/finix-hp-pack-box.webp": (940, 594),
+    "/assets/img/products/malifa-30-capsule-box.webp": (692, 403),
+}
+
+
+def image_dims(p):
+    size = IMAGE_DIMENSIONS.get(p["img"])
+    return f' width="{size[0]}" height="{size[1]}"' if size else ""
+
+
 def ul(items, raw=False):
     return "<ul>" + "".join(f"<li>{i if raw else e(i)}</li>" for i in items) + "</ul>"
 
@@ -181,36 +196,31 @@ def body_hp(p):
 
 def sec_malifa(p):
     return [
-        ("Indication", "<p>Treatment of iron deficiency in adults (Bangladesh listing).</p><p class='cab-small'>Some other regional labels describe iron-deficiency anaemia and include patients from 10 years of age. Follow the local approved insert.</p>", True),
+        ("Indication", "<p>Treatment of iron deficiency in adults (Bangladesh listing).</p>", True),
         ("Dosage & administration", ul([
-            "30 mg twice daily, preferably on an empty stomach, at least 1 hour before or 2 hours after meals.",
-            "Do not open, break or chew the capsule.",
-            "Treatment is generally at least 12 weeks and continues until ferritin is in the normal range.",
-            "Paediatric: safety and effectiveness are not established in the Bangladesh listing. Some other labels differ, so follow the local insert.",
+            "30 mg twice daily on an empty stomach (morning and evening), as stated in the Navana insert.",
+            "Continue for as long as necessary to replenish body iron stores or as directed by the physician.",
+            "Safety and effectiveness have not been established in paediatric patients.",
         ])),
-        ("How it works", "<p>Ferric maltol delivers iron for uptake across the intestinal wall and transfer to transferrin and ferritin. It has been shown to raise serum iron parameters, including ferritin and transferrin saturation (TSAT). It is described as a ferric–maltol complex that limits free iron in the gut.</p>"),
+        ("How it works", "<p>Ferric maltol delivers iron for uptake across the intestinal wall and transfer to transferrin and ferritin. The Navana insert describes the complex as dissociating after gastrointestinal uptake, allowing iron and maltol to be absorbed separately. Food can decrease iron bioavailability.</p>"),
         ("Interactions", ul([
-            "<b>Dimercaprol:</b> may raise the risk of nephrotoxicity, so avoid the combination.",
-            "<b>Some oral drugs</b> (mycophenolate, ethinyl estradiol, ciprofloxacin, doxycycline): bioavailability may fall. Separate doses by at least 4 hours where it matters.",
-            "<b>Levothyroxine, bisphosphonates, penicillamine:</b> iron may reduce absorption, so separate the doses.",
-            "<b>Antacids and PPIs:</b> may reduce absorption of iron by altering gastric pH. Avoid together where possible.",
-            "<b>Food:</b> reduces iron bioavailability. Dairy, tea and coffee do so too.",
+            "<b>Dimercaprol:</b> concomitant use with iron products may increase the risk of nephrotoxicity; the insert advises avoiding the combination.",
+            "<b>Other oral medicines:</b> iron may reduce absorption of bisphosphonates, levodopa, thyroid medicines and tetracycline antibiotics when taken together. Ask your prescriber or pharmacist about suitable timing; the insert does not specify a universal separation interval.",
+            "<b>Food:</b> food can decrease the bioavailability of iron after ferric maltol; the insert advises taking Malifa on an empty stomach.",
         ], True)),
         ("Contraindications", ul([
             "Known hypersensitivity to ferric maltol or any component.",
             "History of haemochromatosis or other iron-overload syndromes.",
             "Patients receiving repeated blood transfusions.",
-            "Anaemia not caused by iron deficiency (per general reference).",
         ])),
-        ("Side effects", "<p>Most common: flatulence, diarrhoea, constipation, discoloured (dark) faeces, abdominal pain, nausea and vomiting. Dark stools can interfere with occult-blood stool tests.</p>"),
+        ("Side effects", "<p>The manufacturer insert lists flatulence, diarrhoea, constipation, discoloured stools, stomach pain, nausea or vomiting, and stomach-area discomfort or bloating among common side effects.</p>"),
         ("Precautions & warnings", ul([
-            "Avoid during an active inflammatory bowel disease (IBD) flare.",
-            "Do not give with evidence of iron overload or with intravenous iron.",
-            "Assess iron parameters before starting and monitor during therapy.",
-            "Accidental iron overdose is a leading cause of fatal poisoning in children under 6.",
+            "Avoid use during an active inflammatory bowel disease (IBD) flare.",
+            "Excessive iron therapy can lead to iron overload.",
+            "Accidental overdose of iron-containing medicines is a leading cause of fatal poisoning in children under 6.",
         ])),
-        ("Pregnancy, lactation & special populations", "<p>After oral use ferric maltol is not absorbed systemically as an intact complex, so fetal exposure and infant exposure through milk are not expected. There are no data on human milk presence, effects on the breastfed child or on milk production. No well-established dose change is defined for renal or hepatic impairment, so use physician oversight.</p>"),
-        ("Overdose & storage", "<p><b>Overdose.</b> No overdose data are available for Malifa. Early signs of iron overload include nausea, vomiting, abdominal pain and diarrhoea, and serious cases can progress to systemic toxicity. Seek immediate help.</p><p><b>Storage.</b> Cool place below 25 °C (listing), dry and protected from light. Some references quote below 30 °C, so follow the pack. Keep out of reach of children.</p>"),
+        ("Pregnancy, lactation & special populations", "<p>The Navana insert says ferric maltol may be considered during pregnancy if necessary and may be used during breastfeeding if clinically needed. This does not mean it is appropriate for every pregnancy or infant; a clinician should assess the need for treatment and monitoring.</p>"),
+        ("Overdose & storage", "<p><b>Overdose.</b> The Navana insert lists nausea, vomiting, abdominal pain and diarrhoea among early signs of iron overdose. More serious cases may involve hypoperfusion, metabolic acidosis and systemic toxicity. Seek urgent medical help.</p><p><b>Storage.</b> Store below 30 °C, away from light and in a dry place. Keep all medicines out of reach of children.</p>"),
     ]
 
 def body_malifa(p):
@@ -233,9 +243,9 @@ def dialog(p, idx, total):
         body = body_malifa(p)
         rows = [("Brand", "Malifa 30 mg Capsule"), ("Generic", "Ferric maltol 30 mg"), ("Form", p["form"]), ("Pack", p["pack"]),
                 ("Class", "Oral iron preparation"), ("Company", p["co"])]
-        src = "Sources: official Navana Pharmaceuticals product information, plus a general ferric maltol monograph. Not a manufacturer insert."
-        links = ""
-    img = (f'<img src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"'
+        src = "Product-specific source: official Navana Pharmaceuticals Malifa 30 insert (NCLT0766_09-24_01). Research papers are cited separately for general ferric-maltol evidence."
+        links = ('<a class="cab-btn" href="https://navanapharma.com/upload/label_files/164411133.pdf" target="_blank" rel="noopener">Navana Malifa 30 insert ↗</a>')
+    img = (f'<img{image_dims(p)} src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"'
            f'{" class=cab-logo" if p.get("logo") else ""}>')
     return f'''<dialog class="cab-dlg" id="cab-{p["id"]}" aria-labelledby="cab-{p["id"]}-t" style="--ac:{p["ac"]}">
 <div class="cab-dlg-in">
@@ -257,7 +267,7 @@ def bay(p, n):
 <div class="dw-cavity"><i class="dw-led" aria-hidden="true"></i>
 <button type="button" class="dw-x" aria-label="Close the {nm} drawer">✕</button>
 <button type="button" class="dw-view" data-cab-open="cab-{p["id"]}" aria-haspopup="dialog" aria-label="View full details of {nm}" tabindex="-1">
-<span class="dw-shot{logo}"><img src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"><i class="dw-shadow"></i></span>
+<span class="dw-shot{logo}"><img{image_dims(p)} src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"><i class="dw-shadow"></i></span>
 <span class="dw-more">View full details <i>→</i></span></button></div>
 <div class="dw-front"><button type="button" class="dw-toggle" aria-expanded="false" aria-label="Open the {nm} drawer"><span class="dw-handle" aria-hidden="true"></span></button>
 <span class="dw-plate"><b>{nm}</b><small>{e(p["form"])}</small></span>
