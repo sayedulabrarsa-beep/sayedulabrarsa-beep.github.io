@@ -2,7 +2,7 @@
 
 ## Status — 28 December 2026
 - The portable SEO agent framework and weekly read-only technical smoke-audit workflow were merged in PR #83 (merge commit `f1ba66d2d429e0d117b39aab1372836a13865189`). The previous statement that PR #83 was unmerged was stale.
-- PR #179, “Fix internal links to the canonical iron-tablet guide”, is open and mergeable. Its pull-request validation workflow completed successfully; no review submissions or inline review threads were returned. It remains unmerged and undeployed.
+- PR #179, “Fix internal links to the canonical iron-tablet guide”, is open but GitHub currently reports it as not mergeable. Its pull-request validation workflow completed successfully; no review submissions or inline review threads were returned. Re-check and resolve the merge conflict before any merge. It remains unmerged and undeployed.
 - PR #77, “Prevent old Health Tips redirect stubs from being indexed”, remains open but GitHub reports it as not mergeable. Do not merge it as-is. The proposed `noindex,follow` on 64 client-side redirect stubs should not be applied blindly: first validate the migration/Google-selected canonical behaviour and consider the loss of consolidation signals.
 - Connected Google Search Console property: `https://sayedulabrar.site/` (site owner). Current access is limited to the latest three finalized days; comparison data and URL Inspection are not exposed by this connector.
 - SEOcrawl AI currently reports insufficient connector credits; GA4 access, backlink-index metrics, and field Core Web Vitals are not verified.
@@ -46,7 +46,7 @@ No prior-period comparison was available. Do not treat the connector's estimated
 
 ### P3 — Other content and internal links
 - Review query mix for the onset/peak/duration article and bioequivalence article before editing; the prior evidence was small and no new page-insights evidence is available in this run.
-- Continue the 75-article internal-link audit as a separate deliverable: verify each destination against the live sitemap, preserve language pairing, use relevant contextual anchors and test links. No completed 75-article matrix was located in the repository during this review.
+- Continue the 75-article internal-link audit as a separate deliverable: verify each destination against the live sitemap, preserve language pairing, use relevant contextual anchors and test links. No completed 75-article matrix was located in the repository during this review. Latest GSC opportunity output also flags the legacy Bangla iron redirect URL and the canonical destination for the same query (“আয়রন ট্যাবলেট কখন খেতে হয়”): 7 impressions in the three-day window, with the old `/blog/` route appearing as one of two pages. This is consistent with a migration/canonical consolidation issue, not proof of two competing article bodies; prioritize validating the old route's response and Google's selected canonical.
 - Maintain distinct About, homepage, Achievements and Education pages for branded identity queries; improve consistency and relevant cross-linking without merging their separate intents.
 - Recheck Drug vs Medicine after migration validation. The previous apparent overlap involved an old redirect stub and is not proof of true content cannibalisation.
 
