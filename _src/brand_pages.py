@@ -135,7 +135,7 @@ def build(key):
         note = note_m.group(1).split("<br>", 1)[1]
     else:
         note = "This page is a summary of public manufacturer information, not medical advice. Consult the current official label and a qualified healthcare professional for clinical decisions."
-    reading = ('<p class="bt-read">Related reading: <a href="/blog/iron-deficiency-vs-anemia/">Iron Deficiency vs Anemia: What Is the Difference?</a></p>'
+    reading = ('<p class="bt-read">Related reading: <a href="/health-tips/iron-deficiency-vs-anemia/">Iron Deficiency vs Anemia: What Is the Difference?</a></p>'
                if key == "malifa" else "")
     off_label = "Official Navana product page" if key == "malifa" else "Official Opsonin product page"
     dock = (f'<div class="bt-dock" style="--ac:{cfg["ac"]}"><div class="bt-note"><span class="bt-tag">Medical information notice</span><p>{e(note)}</p>{reading}</div>'
@@ -164,4 +164,10 @@ def build(key):
     print(key, len(secs), "drawers")
 
 if __name__ == "__main__":
-    for k in PAGES: build(k)
+    selected = set(sys.argv[1:])
+    unknown = selected.difference(PAGES)
+    if unknown:
+        raise SystemExit("Unknown brand slug(s): " + ", ".join(sorted(unknown)))
+    for k in PAGES:
+        if not selected or k in selected:
+            build(k)
