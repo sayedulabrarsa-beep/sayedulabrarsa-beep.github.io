@@ -133,6 +133,21 @@ MALIFA = dict(id="malifa-30", name="Malifa 30", short="Ferric maltol 30 mg", for
     lead="Malifa 30 is a ferric maltol 30 mg capsule, an oral iron preparation listed by Navana Pharmaceuticals for the treatment of iron deficiency in adults. It is part of my earlier work as a Brand Executive.")
 
 # ---------------------------------------------------------------- HTML helpers
+IMAGE_DIMENSIONS = {
+    "/assets/img/products/finix-10-capsule-box.webp": (689, 320),
+    "/assets/img/products/finix-20-capsule-box.webp": (900, 397),
+    "/assets/img/products/finix-20-tablet-box.webp": (385, 308),
+    "/assets/img/products/finix-mups-20-tablet-box.webp": (804, 673),
+    "/assets/img/products/finix-hp-pack-box.webp": (940, 594),
+    "/assets/img/products/malifa-30-capsule-box.webp": (692, 403),
+}
+
+
+def image_dims(p):
+    size = IMAGE_DIMENSIONS.get(p["img"])
+    return f' width="{size[0]}" height="{size[1]}"' if size else ""
+
+
 def ul(items, raw=False):
     return "<ul>" + "".join(f"<li>{i if raw else e(i)}</li>" for i in items) + "</ul>"
 
@@ -230,7 +245,7 @@ def dialog(p, idx, total):
                 ("Class", "Oral iron preparation"), ("Company", p["co"])]
         src = "Product-specific source: official Navana Pharmaceuticals Malifa 30 insert (NCLT0766_09-24_01). Research papers are cited separately for general ferric-maltol evidence."
         links = ('<a class="cab-btn" href="https://navanapharma.com/upload/label_files/164411133.pdf" target="_blank" rel="noopener">Navana Malifa 30 insert ↗</a>')
-    img = (f'<img src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"'
+    img = (f'<img{image_dims(p)} src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"'
            f'{" class=cab-logo" if p.get("logo") else ""}>')
     return f'''<dialog class="cab-dlg" id="cab-{p["id"]}" aria-labelledby="cab-{p["id"]}-t" style="--ac:{p["ac"]}">
 <div class="cab-dlg-in">
@@ -252,7 +267,7 @@ def bay(p, n):
 <div class="dw-cavity"><i class="dw-led" aria-hidden="true"></i>
 <button type="button" class="dw-x" aria-label="Close the {nm} drawer">✕</button>
 <button type="button" class="dw-view" data-cab-open="cab-{p["id"]}" aria-haspopup="dialog" aria-label="View full details of {nm}" tabindex="-1">
-<span class="dw-shot{logo}"><img src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"><i class="dw-shadow"></i></span>
+<span class="dw-shot{logo}"><img{image_dims(p)} src="{p["img"]}" alt="{e(p["alt"])}" loading="lazy" decoding="async"><i class="dw-shadow"></i></span>
 <span class="dw-more">View full details <i>→</i></span></button></div>
 <div class="dw-front"><button type="button" class="dw-toggle" aria-expanded="false" aria-label="Open the {nm} drawer"><span class="dw-handle" aria-hidden="true"></span></button>
 <span class="dw-plate"><b>{nm}</b><small>{e(p["form"])}</small></span>
