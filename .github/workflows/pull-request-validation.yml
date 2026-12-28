@@ -57,6 +57,30 @@ jobs:
           print("All four bilingual article pages build with the reviewed wording and shared navigation.")
           PY
 
+      - name: Rebuild and verify Malifa product page and portfolio from source
+        run: |
+          python3 _src/brand_pages.py malifa
+          python3 _src/brand_faq_inject.py malifa
+          python3 _src/portfolio_cabinet.py
+          python3 _src/sitemap_images.py --sync-lastmod --lastmod-only https://sayedulabrar.site/brands/malifa/ https://sayedulabrar.site/health-tips/how-to-take-iron-tablets-properly-bangla/
+          git diff --exit-code -- brands/malifa/index.html portfolio/index.html sitemap.xml
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          page = Path("brands/malifa/index.html").read_text(encoding="utf-8")
+          assert "below 30°C" in page or "below 30 °C" in page
+          assert "at least 12 weeks" not in page
+          assert "Separate doses by at least 4 hours" not in page
+          assert "Not a manufacturer insert" not in page
+          assert "/health-tips/how-to-take-iron-tablets-properly/" in page
+          scripts = re.findall(r'<script type="application/ld[+]json">(.*?)</script>', page, re.S)
+          schemas = [json.loads(x) for x in scripts]
+          faq = next(x for x in schemas if x.get("@type") == "FAQPage")
+          visible = re.findall(r'<details class="drug-faq"[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>', page, re.S)
+          assert len(visible) == len(faq["mainEntity"]), (len(visible), len(faq["mainEntity"]))
+          print("Malifa source build, local-label wording, canonical links and FAQ schema verified.")
+          PY
+
       - name: Run SEO regression tests when present
         shell: bash
         run: |
