@@ -4,7 +4,7 @@ Optional --sync-lastmod mode uses article:modified_time first, then Schema.org d
 Pass canonical URLs to scope the update, and add --lastmod-only to skip image changes.
 Default runs preserve the existing image-only workflow behaviour.
 Keeps existing image entries, never removes anything, and skips logos, favicons, the author photo and srcset copies."""
-import re, html, pathlib
+import re, html, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sayedulabrar.site"
 SKIP = re.compile(r"(logo|favicon|icon-|badge|/icons/|-w\d+\.|\.svg$)", re.I)
