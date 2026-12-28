@@ -59,7 +59,6 @@ jobs:
 
       - name: Rebuild and verify Malifa product page and portfolio from source
         run: |
-          python3 _src/brand_pages.py malifa
           python3 _src/brand_faq_inject.py malifa
           python3 _src/portfolio_cabinet.py
           python3 _src/sitemap_images.py --sync-lastmod --lastmod-only https://sayedulabrar.site/brands/malifa/ https://sayedulabrar.site/health-tips/how-to-take-iron-tablets-properly-bangla/
