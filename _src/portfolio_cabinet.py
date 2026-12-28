@@ -127,7 +127,7 @@ HP = dict(id="finix-hp", name="Finix HP", short="Rabeprazole 20 mg + Amoxicillin
     lead="Finix HP is a combination pack of rabeprazole, amoxicillin and clarithromycin. The manufacturer lists it for Helicobacter pylori eradication in specified ulcer conditions. It is not for routine acidity, gas or bloating.")
 
 MALIFA = dict(id="malifa-30", name="Malifa 30", short="Ferric maltol 30 mg", form="Capsule (oral)",
-    pack="6 × 10 capsules (6 strips of 10)", img="/assets/img/products/malifa-30-capsule-box.webp",
+    pack="6 × 10 capsules (pack shown; Navana insert also lists 3 × 10)", img="/assets/img/products/malifa-30-capsule-box.webp",
     alt="Malifa 30 (ferric maltol 30 mg) capsule carton and blister strip by Navana Pharmaceuticals", ac="#d3202a",
     co="Navana Pharmaceuticals PLC", brand_page="/brands/malifa/", kind="malifa",
     lead="Malifa 30 is a ferric maltol 30 mg capsule, an oral iron preparation listed by Navana Pharmaceuticals for the treatment of iron deficiency in adults. It is part of my earlier work as a Brand Executive.")
