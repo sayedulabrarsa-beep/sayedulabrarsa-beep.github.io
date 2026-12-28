@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Keeps sitemap lastmod dates aligned with page modification metadata and adds content images.
-Uses article:modified_time first, then Schema.org dateModified; only moves lastmod forward.
-Keeps existing image entries, never removes anything, and skips logos, favicons, the author photo and srcset copies.
-Safe to re-run; the GitHub workflows run it after article changes."""
+Optional --sync-lastmod mode uses article:modified_time first, then Schema.org dateModified; only moves lastmod forward.
+Pass canonical URLs to scope the update, and add --lastmod-only to skip image changes.
+Default runs preserve the existing image-only workflow behaviour.
+Keeps existing image entries, never removes anything, and skips logos, favicons, the author photo and srcset copies."""
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sayedulabrar.site"
@@ -33,14 +34,20 @@ def fix(m):
     s = f.read_text(encoding="utf-8")
     if 'name="robots" content="noindex' in s or 'http-equiv="refresh"' in s:
         return block
-    modified = page_modified(s)
-    current = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", block)
-    if modified and (not current or modified > current.group(1)):
-        if current:
-            block = block[:current.start(1)] + modified + block[current.end(1):]
-        else:
-            block = block.replace("</loc>", f"</loc><lastmod>{modified}</lastmod>", 1)
-        updated_lastmod += 1
+    sync_lastmod = "--sync-lastmod" in sys.argv
+    lastmod_only = "--lastmod-only" in sys.argv
+    lastmod_urls = {arg for arg in sys.argv[1:] if not arg.startswith("--")}
+    if sync_lastmod and (not lastmod_urls or loc in lastmod_urls):
+        modified = page_modified(s)
+        current = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", block)
+        if modified and (not current or modified > current.group(1)):
+            if current:
+                block = block[:current.start(1)] + modified + block[current.end(1):]
+            else:
+                block = block.replace("</loc>", f"</loc><lastmod>{modified}</lastmod>", 1)
+            updated_lastmod += 1
+    if lastmod_only:
+        return block
     have = set(re.findall(r"<image:loc>([^<]+)</image:loc>", block))
     new = []
     for tag in re.findall(r"<img\b[^>]*>", s):
