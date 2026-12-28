@@ -10,7 +10,7 @@
 
 The strongest verified opportunities are the Malifa product page (341 impressions, average position 3.50), the Bangla expiry-date guide (77 impressions, average position 5.00), and the Bangla iron-tablet guide (52 impressions, average position 9.50). All three show zero clicks in this three-day window. These samples justify monitoring and SERP review, not immediate aggressive metadata changes.
 
-The iron migration cleanup is prepared in PR #179. Its validation workflow passed, but it remains open, unmerged and undeployed. The older noindex proposal in PR #77 is not mergeable and should not be merged as-is.
+The iron migration cleanup is prepared in PR #179. Its validation workflow passed, but GitHub now reports the PR as not mergeable; it remains open, unmerged and undeployed. The older noindex proposal in PR #77 is not mergeable and should not be merged as-is.
 
 ## Evidence
 
@@ -39,7 +39,7 @@ The iron migration cleanup is prepared in PR #179. Its validation workflow passe
 
 ### PR #179 — direct canonical iron links
 - URL: https://github.com/sayedulabrarsa-beep/sayedulabrarsa-beep.github.io/pull/179
-- State: open; mergeable; not merged; not deployed.
+- State: open; GitHub currently reports not mergeable; not merged; not deployed. Re-check and resolve the branch conflict before attempting a merge.
 - Validation: Pull request validation workflow completed successfully.
 - Changes: PPI article generator, supplement content generator and brand FAQ links now target the canonical English/Bangla Health Tips URLs; Bangla legacy fragment link replaced by the dedicated Bangla canonical URL.
 - Next: normal review/approval, merge, deploy, then test canonical and legacy paths in production.
@@ -51,6 +51,10 @@ The iron migration cleanup is prepared in PR #179. Its validation workflow passe
 ### PR #83 — SEO agent framework
 - Merged on 16 December 2026 (merge commit `f1ba66d2d429e0d117b39aab1372836a13865189`).
 - The prior `SEO-AGENTS/OPERATIONS.md` incorrectly stated it was unmerged; this review corrects that status.
+
+## Additional migration signal from the latest GSC opportunity feed
+
+The 23–25 December opportunity feed also flags the query “আয়রন ট্যাবলেট কখন খেতে হয়” against the legacy `/blog/how-to-take-iron-tablets-properly-bangla/` route and the canonical `/health-tips/` route. It returned 7 impressions and two page URLs (5 impressions for the legacy URL and 2 for the canonical URL in the related-page breakdown). Treat this as a migration/canonical consolidation signal, not proof of duplicate article content. PR #179's direct-link changes remain relevant, but the old route's live response and Google's selected canonical need validation before deciding whether to add `noindex` or change redirect behaviour.
 
 ## Remaining blockers
 
