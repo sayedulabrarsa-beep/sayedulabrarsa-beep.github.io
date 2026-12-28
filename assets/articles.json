@@ -980,6 +980,20 @@
   "img_bn": "/assets/img/health/tuberculosis-tb-symptoms-testing-treatment/social-bn.jpg"
  },
  {
+  "slug": "systemic-lupus-erythematosus-symptoms-diagnosis-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Lupus (SLE): Symptoms, Diagnosis and Care",
+  "title_bn": "লুপাস (SLE): লক্ষণ, রোগ নির্ণয় ও যত্ন",
+  "desc_en": "Learn the common symptoms of systemic lupus erythematosus, how it is diagnosed, what treatment…",
+  "desc_bn": "সিস্টেমিক লুপাস এরিথেমাটোসাসের সাধারণ লক্ষণ, কীভাবে রোগ নির্ণয় হয়, চিকিৎসা ও ফলো-আপে কী থাকে…",
+  "url_en": "/health-tips/systemic-lupus-erythematosus-symptoms-diagnosis-care/",
+  "url_bn": "/health-tips/systemic-lupus-erythematosus-symptoms-diagnosis-care-bangla/",
+  "img": "/assets/img/health/systemic-lupus-erythematosus-symptoms-diagnosis-care/social.jpg",
+  "img_bn": "/assets/img/health/systemic-lupus-erythematosus-symptoms-diagnosis-care/social-bn.jpg"
+ },
+ {
   "slug": "stress-management-everyday-mental-wellbeing",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -992,6 +1006,20 @@
   "url_bn": "/health-tips/stress-management-everyday-mental-wellbeing-bangla/",
   "img": "/assets/img/health/stress-management-everyday-mental-wellbeing/social.jpg",
   "img_bn": "/assets/img/health/stress-management-everyday-mental-wellbeing/social-bn.jpg"
+ },
+ {
+  "slug": "sickle-cell-disease-symptoms-testing-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Sickle Cell Disease: Symptoms, Testing and Long-Term Care",
+  "title_bn": "সিকল সেল রোগ: লক্ষণ, পরীক্ষা ও দীর্ঘমেয়াদি যত্ন",
+  "desc_en": "Learn how sickle cell disease is inherited, common symptoms and complications, how it is…",
+  "desc_bn": "সিকল সেল রোগ কীভাবে বংশগতভাবে হয়, সাধারণ লক্ষণ ও জটিলতা, কীভাবে রোগ নির্ণয় হয় এবং…",
+  "url_en": "/health-tips/sickle-cell-disease-symptoms-testing-care/",
+  "url_bn": "/health-tips/sickle-cell-disease-symptoms-testing-care-bangla/",
+  "img": "/assets/img/health/sickle-cell-disease-symptoms-testing-care/social.jpg",
+  "img_bn": "/assets/img/health/sickle-cell-disease-symptoms-testing-care/social-bn.jpg"
  },
  {
   "slug": "sepsis-warning-signs-emergency-action",
@@ -1008,6 +1036,76 @@
   "img_bn": "/assets/img/health/sepsis-warning-signs-emergency-action/social-bn.jpg"
  },
  {
+  "slug": "rheumatoid-arthritis-symptoms-treatment",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Rheumatoid Arthritis: Symptoms, Early Assessment and Treatment",
+  "title_bn": "রিউমাটয়েড আর্থ্রাইটিস: লক্ষণ, দ্রুত মূল্যায়ন ও চিকিৎসা",
+  "desc_en": "Learn the symptoms of rheumatoid arthritis, why early assessment matters, how it is diagnosed…",
+  "desc_bn": "রিউমাটয়েড আর্থ্রাইটিসের লক্ষণ, কেন দ্রুত মূল্যায়ন জরুরি, কীভাবে রোগ নির্ণয় হয় এবং চিকিৎসা ও…",
+  "url_en": "/health-tips/rheumatoid-arthritis-symptoms-treatment/",
+  "url_bn": "/health-tips/rheumatoid-arthritis-symptoms-treatment-bangla/",
+  "img": "/assets/img/health/rheumatoid-arthritis-symptoms-treatment/social.jpg",
+  "img_bn": "/assets/img/health/rheumatoid-arthritis-symptoms-treatment/social-bn.jpg"
+ },
+ {
+  "slug": "rheumatic-heart-disease-symptoms-prevention-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Rheumatic Heart Disease: Causes, Symptoms, Prevention and Care",
+  "title_bn": "রিউম্যাটিক হার্ট ডিজিজ: কারণ, লক্ষণ, প্রতিরোধ ও যত্ন",
+  "desc_en": "Learn how untreated strep throat can lead to rheumatic fever and heart valve damage, the…",
+  "desc_bn": "চিকিৎসাহীন স্ট্রেপ গলাব্যথা কীভাবে রিউম্যাটিক জ্বর ও হৃদ্‌যন্ত্রের ভাল্ভের ক্ষতি করতে পারে, কোন…",
+  "url_en": "/health-tips/rheumatic-heart-disease-symptoms-prevention-care/",
+  "url_bn": "/health-tips/rheumatic-heart-disease-symptoms-prevention-care-bangla/",
+  "img": "/assets/img/health/rheumatic-heart-disease-symptoms-prevention-care/social.jpg",
+  "img_bn": "/assets/img/health/rheumatic-heart-disease-symptoms-prevention-care/social-bn.jpg"
+ },
+ {
+  "slug": "psoriasis-symptoms-diagnosis-treatment",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Psoriasis: Symptoms, Diagnosis and Treatment",
+  "title_bn": "সোরিয়াসিস: লক্ষণ, রোগ নির্ণয় ও চিকিৎসা",
+  "desc_en": "Learn the signs of psoriasis, common triggers, how it is diagnosed and what treatment options a…",
+  "desc_bn": "সোরিয়াসিসের লক্ষণ, সাধারণ ট্রিগার, কীভাবে রোগ নির্ণয় হয় এবং চর্মরোগ বিশেষজ্ঞ কী কী চিকিৎসার…",
+  "url_en": "/health-tips/psoriasis-symptoms-diagnosis-treatment/",
+  "url_bn": "/health-tips/psoriasis-symptoms-diagnosis-treatment-bangla/",
+  "img": "/assets/img/health/psoriasis-symptoms-diagnosis-treatment/social.jpg",
+  "img_bn": "/assets/img/health/psoriasis-symptoms-diagnosis-treatment/social-bn.jpg"
+ },
+ {
+  "slug": "prostate-cancer-symptoms-psa-screening",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Prostate Cancer: Symptoms, PSA Tests and Screening Decisions",
+  "title_bn": "প্রোস্টেট ক্যান্সার: লক্ষণ, পিএসএ পরীক্ষা ও স্ক্রিনিংয়ের সিদ্ধান্ত",
+  "desc_en": "Learn the urinary symptoms to know, what a PSA test can and cannot show, and why screening is a…",
+  "desc_bn": "প্রস্রাবের যেসব লক্ষণ জানা দরকার, পিএসএ পরীক্ষা কী দেখাতে পারে ও পারে না এবং কেন স্ক্রিনিং…",
+  "url_en": "/health-tips/prostate-cancer-symptoms-psa-screening/",
+  "url_bn": "/health-tips/prostate-cancer-symptoms-psa-screening-bangla/",
+  "img": "/assets/img/health/prostate-cancer-symptoms-psa-screening/social.jpg",
+  "img_bn": "/assets/img/health/prostate-cancer-symptoms-psa-screening/social-bn.jpg"
+ },
+ {
+  "slug": "peripheral-artery-disease-symptoms-diagnosis-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Peripheral Artery Disease (PAD): Symptoms, Diagnosis and Care",
+  "title_bn": "পেরিফেরাল আর্টারি ডিজিজ (PAD): লক্ষণ, রোগ নির্ণয় ও যত্ন",
+  "desc_en": "Learn the warning signs of peripheral artery disease, who is at higher risk, how it is…",
+  "desc_bn": "পেরিফেরাল আর্টারি ডিজিজের সতর্কতার লক্ষণ, কার ঝুঁকি বেশি, কীভাবে রোগ নির্ণয় হয় এবং চিকিৎসা ও…",
+  "url_en": "/health-tips/peripheral-artery-disease-symptoms-diagnosis-care/",
+  "url_bn": "/health-tips/peripheral-artery-disease-symptoms-diagnosis-care-bangla/",
+  "img": "/assets/img/health/peripheral-artery-disease-symptoms-diagnosis-care/social.jpg",
+  "img_bn": "/assets/img/health/peripheral-artery-disease-symptoms-diagnosis-care/social-bn.jpg"
+ },
+ {
   "slug": "pcos-symptoms-diagnosis-long-term-health",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1020,6 +1118,20 @@
   "url_bn": "/health-tips/pcos-symptoms-diagnosis-long-term-health-bangla/",
   "img": "/assets/img/health/pcos-symptoms-diagnosis-long-term-health/social.jpg",
   "img_bn": "/assets/img/health/pcos-symptoms-diagnosis-long-term-health/social-bn.jpg"
+ },
+ {
+  "slug": "parkinsons-disease-symptoms-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Parkinson’s Disease: Symptoms, Diagnosis and Living Well",
+  "title_bn": "পারকিনসন রোগ: লক্ষণ, নির্ণয় ও ভালোভাবে বাঁচা",
+  "desc_en": "Learn the movement and non-movement symptoms of Parkinson’s disease, how it is assessed and how…",
+  "desc_bn": "পারকিনসন রোগের নড়াচড়াসংক্রান্ত ও অন্যান্য লক্ষণ, কীভাবে মূল্যায়ন হয় এবং চিকিৎসা দৈনন্দিন…",
+  "url_en": "/health-tips/parkinsons-disease-symptoms-care/",
+  "url_bn": "/health-tips/parkinsons-disease-symptoms-care-bangla/",
+  "img": "/assets/img/health/parkinsons-disease-symptoms-care/social.jpg",
+  "img_bn": "/assets/img/health/parkinsons-disease-symptoms-care/social-bn.jpg"
  },
  {
   "slug": "painkillers-kidney-safety-nsaids",
@@ -1050,6 +1162,20 @@
   "img_bn": "/assets/img/health/osteoporosis-bone-health-fracture-prevention/social-bn.jpg"
  },
  {
+  "slug": "osteomyelitis-bone-infection-symptoms-diagnosis",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Osteomyelitis: Bone Infection Symptoms, Tests and Treatment",
+  "title_bn": "অস্টিওমাইলাইটিস: হাড়ের সংক্রমণের লক্ষণ, পরীক্ষা ও চিকিৎসা",
+  "desc_en": "Learn how bone infection happens, who is at higher risk, the symptoms and tests used, and why…",
+  "desc_bn": "হাড়ের সংক্রমণ কীভাবে হয়, কার ঝুঁকি বেশি, কী কী লক্ষণ ও পরীক্ষা হয় এবং বিশেষ করে ডায়াবেটিস…",
+  "url_en": "/health-tips/osteomyelitis-bone-infection-symptoms-diagnosis/",
+  "url_bn": "/health-tips/osteomyelitis-bone-infection-symptoms-diagnosis-bangla/",
+  "img": "/assets/img/health/osteomyelitis-bone-infection-symptoms-diagnosis/social.jpg",
+  "img_bn": "/assets/img/health/osteomyelitis-bone-infection-symptoms-diagnosis/social-bn.jpg"
+ },
+ {
   "slug": "oral-health-teeth-gum-care",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1076,6 +1202,34 @@
   "url_bn": "/health-tips/omeprazole-uses-side-effects-how-to-take-bangla/",
   "img": "/assets/img/blog/omeprazole/omeprazole-social-en.jpg",
   "img_bn": "/assets/img/blog/omeprazole/omeprazole-social-bn.jpg"
+ },
+ {
+  "slug": "obstructive-sleep-apnoea-symptoms-testing-treatment",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Obstructive Sleep Apnoea: Symptoms, Testing and Treatment",
+  "title_bn": "অবস্ট্রাকটিভ স্লিপ অ্যাপনিয়া: লক্ষণ, পরীক্ষা ও চিকিৎসা",
+  "desc_en": "Learn the signs of obstructive sleep apnoea, who is at risk, how sleep tests work, treatment…",
+  "desc_bn": "অবস্ট্রাকটিভ স্লিপ অ্যাপনিয়ার লক্ষণ, কার ঝুঁকি বেশি, স্লিপ টেস্ট কীভাবে হয়, সিপ্যাপের মতো…",
+  "url_en": "/health-tips/obstructive-sleep-apnoea-symptoms-testing-treatment/",
+  "url_bn": "/health-tips/obstructive-sleep-apnoea-symptoms-testing-treatment-bangla/",
+  "img": "/assets/img/health/obstructive-sleep-apnoea-symptoms-testing-treatment/social.jpg",
+  "img_bn": "/assets/img/health/obstructive-sleep-apnoea-symptoms-testing-treatment/social-bn.jpg"
+ },
+ {
+  "slug": "multiple-sclerosis-symptoms-diagnosis-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Multiple Sclerosis: Symptoms, Diagnosis and Living with MS",
+  "title_bn": "মাল্টিপল স্ক্লেরোসিস: লক্ষণ, রোগ নির্ণয় ও এমএস নিয়ে জীবন",
+  "desc_en": "Learn common symptoms of multiple sclerosis, how it is assessed, what treatment can do and when…",
+  "desc_bn": "মাল্টিপল স্ক্লেরোসিসের সাধারণ লক্ষণ, কীভাবে মূল্যায়ন হয়, চিকিৎসা কী করতে পারে এবং নতুন…",
+  "url_en": "/health-tips/multiple-sclerosis-symptoms-diagnosis-care/",
+  "url_bn": "/health-tips/multiple-sclerosis-symptoms-diagnosis-care-bangla/",
+  "img": "/assets/img/health/multiple-sclerosis-symptoms-diagnosis-care/social.jpg",
+  "img_bn": "/assets/img/health/multiple-sclerosis-symptoms-diagnosis-care/social-bn.jpg"
  },
  {
   "slug": "migraine-headache-warning-signs",
@@ -1106,6 +1260,20 @@
   "img_bn": "/assets/img/health/menstrual-health-periods-hygiene/social-bn.jpg"
  },
  {
+  "slug": "menopause-perimenopause-symptoms-health-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Menopause and Perimenopause: Symptoms, Health and Care",
+  "title_bn": "মেনোপজ ও পেরিমেনোপজ: লক্ষণ, স্বাস্থ্য ও যত্ন",
+  "desc_en": "Learn common perimenopause and menopause symptoms, how they are assessed, support options, bone…",
+  "desc_bn": "পেরিমেনোপজ ও মেনোপজের সাধারণ লক্ষণ, কীভাবে মূল্যায়ন হয়, সহায়তার উপায়, হাড় ও হৃদ্‌যন্ত্রের…",
+  "url_en": "/health-tips/menopause-perimenopause-symptoms-health-care/",
+  "url_bn": "/health-tips/menopause-perimenopause-symptoms-health-care-bangla/",
+  "img": "/assets/img/health/menopause-perimenopause-symptoms-health-care/social.jpg",
+  "img_bn": "/assets/img/health/menopause-perimenopause-symptoms-health-care/social-bn.jpg"
+ },
+ {
   "slug": "medication-reconciliation-why-your-medicine-list-matters",
   "date": "2026-12-19",
   "tag_en": "Pharma Blog",
@@ -1134,6 +1302,20 @@
   "img_bn": "/assets/img/health/medication-adherence-missed-doses/social-bn.jpg"
  },
  {
+  "slug": "malaria-bangladesh-symptoms-testing-prevention",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Malaria in Bangladesh: Symptoms, Testing and Prevention",
+  "title_bn": "বাংলাদেশে ম্যালেরিয়া: লক্ষণ, পরীক্ষা ও প্রতিরোধ",
+  "desc_en": "Learn where malaria risk is higher in Bangladesh, its symptoms and danger signs, why testing…",
+  "desc_bn": "বাংলাদেশে কোথায় ম্যালেরিয়ার ঝুঁকি বেশি, এর লক্ষণ ও বিপদসংকেত, কেন পরীক্ষা জরুরি এবং কীভাবে…",
+  "url_en": "/health-tips/malaria-bangladesh-symptoms-testing-prevention/",
+  "url_bn": "/health-tips/malaria-bangladesh-symptoms-testing-prevention-bangla/",
+  "img": "/assets/img/health/malaria-bangladesh-symptoms-testing-prevention/social.jpg",
+  "img_bn": "/assets/img/health/malaria-bangladesh-symptoms-testing-prevention/social-bn.jpg"
+ },
+ {
   "slug": "look-alike-sound-alike-medicines-medication-safety",
   "date": "2026-12-19",
   "tag_en": "Pharma Blog",
@@ -1146,6 +1328,20 @@
   "url_bn": "/blog/look-alike-sound-alike-medicines-medication-safety-bangla/",
   "img": "/assets/img/blog/look-alike-sound-alike-medicines-medication-safety/social.jpg",
   "img_bn": "/assets/img/blog/look-alike-sound-alike-medicines-medication-safety/social-bn.jpg"
+ },
+ {
+  "slug": "lactose-intolerance-symptoms-testing-diet",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Lactose Intolerance: Symptoms, Testing and Diet",
+  "title_bn": "ল্যাকটোজ ইনটলারেন্স: লক্ষণ, পরীক্ষা ও খাদ্যাভ্যাস",
+  "desc_en": "Learn the symptoms of lactose intolerance, how it differs from milk allergy, how it is…",
+  "desc_bn": "ল্যাকটোজ ইনটলারেন্সের লক্ষণ, দুধের অ্যালার্জির সঙ্গে পার্থক্য, কীভাবে রোগ নির্ণয় হয় এবং…",
+  "url_en": "/health-tips/lactose-intolerance-symptoms-testing-diet/",
+  "url_bn": "/health-tips/lactose-intolerance-symptoms-testing-diet-bangla/",
+  "img": "/assets/img/health/lactose-intolerance-symptoms-testing-diet/social.jpg",
+  "img_bn": "/assets/img/health/lactose-intolerance-symptoms-testing-diet/social-bn.jpg"
  },
  {
   "slug": "kidney-stones-symptoms-prevention",
@@ -1176,6 +1372,20 @@
   "img_bn": "/assets/img/health/inhaler-technique-spacer/social-bn.jpg"
  },
  {
+  "slug": "inflammatory-bowel-disease-crohns-ulcerative-colitis",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Inflammatory Bowel Disease: Crohn’s Disease, Ulcerative Colitis and Care",
+  "title_bn": "ইনফ্ল্যামেটরি বাওয়েল ডিজিজ: ক্রোনস ডিজিজ, আলসারেটিভ কোলাইটিস ও যত্ন",
+  "desc_en": "Learn how Crohn’s disease and ulcerative colitis differ, common symptoms, how they are…",
+  "desc_bn": "ক্রোনস ডিজিজ ও আলসারেটিভ কোলাইটিসের পার্থক্য, সাধারণ লক্ষণ, কীভাবে রোগ নির্ণয় হয় এবং কোন…",
+  "url_en": "/health-tips/inflammatory-bowel-disease-crohns-ulcerative-colitis/",
+  "url_bn": "/health-tips/inflammatory-bowel-disease-crohns-ulcerative-colitis-bangla/",
+  "img": "/assets/img/health/inflammatory-bowel-disease-crohns-ulcerative-colitis/social.jpg",
+  "img_bn": "/assets/img/health/inflammatory-bowel-disease-crohns-ulcerative-colitis/social-bn.jpg"
+ },
+ {
   "slug": "hypothyroidism-underactive-thyroid",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1202,6 +1412,20 @@
   "url_bn": "/health-tips/hyperthyroidism-overactive-thyroid-bangla/",
   "img": "/assets/img/health/hyperthyroidism-overactive-thyroid/social.jpg",
   "img_bn": "/assets/img/health/hyperthyroidism-overactive-thyroid/social-bn.jpg"
+ },
+ {
+  "slug": "hepatitis-c-testing-treatment-cure",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Hepatitis C: Testing, Treatment and Cure",
+  "title_bn": "হেপাটাইটিস সি: পরীক্ষা, চিকিৎসা ও নিরাময়",
+  "desc_en": "Learn how hepatitis C spreads, how it is tested in two steps, and how modern antiviral…",
+  "desc_bn": "হেপাটাইটিস সি কীভাবে ছড়ায়, দুই ধাপে কীভাবে পরীক্ষা হয় এবং আধুনিক অ্যান্টিভাইরাল ওষুধ কীভাবে…",
+  "url_en": "/health-tips/hepatitis-c-testing-treatment-cure/",
+  "url_bn": "/health-tips/hepatitis-c-testing-treatment-cure-bangla/",
+  "img": "/assets/img/health/hepatitis-c-testing-treatment-cure/social.jpg",
+  "img_bn": "/assets/img/health/hepatitis-c-testing-treatment-cure/social-bn.jpg"
  },
  {
   "slug": "hepatitis-b-testing-vaccination-prevention",
@@ -1232,6 +1456,20 @@
   "img_bn": "/assets/img/health/heat-stress-bangladesh-workers-warning-signs-prevention/social-bn.jpg"
  },
  {
+  "slug": "hearing-loss-signs-hearing-tests-prevention",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Hearing Loss: Signs, Hearing Tests and How to Protect Your Hearing",
+  "title_bn": "শ্রবণশক্তি কমে যাওয়া: লক্ষণ, শ্রবণ পরীক্ষা ও কান রক্ষার উপায়",
+  "desc_en": "Learn common signs of hearing loss, why sudden hearing loss is urgent, how hearing is tested…",
+  "desc_bn": "শ্রবণশক্তি কমার সাধারণ লক্ষণ, কেন হঠাৎ শ্রবণশক্তি কমা জরুরি, কীভাবে শ্রবণ পরীক্ষা হয় এবং কান…",
+  "url_en": "/health-tips/hearing-loss-signs-hearing-tests-prevention/",
+  "url_bn": "/health-tips/hearing-loss-signs-hearing-tests-prevention-bangla/",
+  "img": "/assets/img/health/hearing-loss-signs-hearing-tests-prevention/social.jpg",
+  "img_bn": "/assets/img/health/hearing-loss-signs-hearing-tests-prevention/social-bn.jpg"
+ },
+ {
   "slug": "healthy-sleep-adults-habits",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1258,6 +1496,20 @@
   "url_bn": "/health-tips/gout-uric-acid-joint-pain-bangla/",
   "img": "/assets/img/health/gout-uric-acid-joint-pain/social.jpg",
   "img_bn": "/assets/img/health/gout-uric-acid-joint-pain/social-bn.jpg"
+ },
+ {
+  "slug": "glaucoma-symptoms-eye-exam",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Glaucoma: Silent Vision Damage and Why Eye Exams Matter",
+  "title_bn": "গ্লুকোমা: নীরবে দৃষ্টির ক্ষতি, তাই চোখ পরীক্ষা জরুরি",
+  "desc_en": "Learn why glaucoma can damage vision without early symptoms and why a comprehensive eye…",
+  "desc_bn": "গ্লুকোমা কেন শুরুতে লক্ষণ ছাড়াই দৃষ্টির ক্ষতি করতে পারে এবং কেন পূর্ণাঙ্গ চোখ পরীক্ষা জরুরি তা…",
+  "url_en": "/health-tips/glaucoma-symptoms-eye-exam/",
+  "url_bn": "/health-tips/glaucoma-symptoms-eye-exam-bangla/",
+  "img": "/assets/img/health/glaucoma-symptoms-eye-exam/social.jpg",
+  "img_bn": "/assets/img/health/glaucoma-symptoms-eye-exam/social-bn.jpg"
  },
  {
   "slug": "food-safety-home-five-keys",
@@ -1302,6 +1554,34 @@
   "img_bn": "/assets/img/blog/essential-medicines/em-social-bn.jpg"
  },
  {
+  "slug": "epilepsy-seizure-first-aid",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Epilepsy and Seizure First Aid: What to Do and What to Avoid",
+  "title_bn": "মৃগী ও খিঁচুনির প্রাথমিক চিকিৎসা: কী করবেন, কী করবেন না",
+  "desc_en": "Learn common seizure signs, safe first aid, emergency warning signs and epilepsy treatment…",
+  "desc_bn": "খিঁচুনির সাধারণ লক্ষণ, নিরাপদ প্রাথমিক চিকিৎসা, জরুরি সতর্কতা ও মৃগী রোগের চিকিৎসার মূল কথা…",
+  "url_en": "/health-tips/epilepsy-seizure-first-aid/",
+  "url_bn": "/health-tips/epilepsy-seizure-first-aid-bangla/",
+  "img": "/assets/img/health/epilepsy-seizure-first-aid/social.jpg",
+  "img_bn": "/assets/img/health/epilepsy-seizure-first-aid/social-bn.jpg"
+ },
+ {
+  "slug": "endometriosis-symptoms-diagnosis-treatment",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Endometriosis: Symptoms, Diagnosis and Treatment Options",
+  "title_bn": "এন্ডোমেট্রিওসিস: লক্ষণ, রোগ নির্ণয় ও চিকিৎসার বিকল্প",
+  "desc_en": "Learn the symptoms of endometriosis, when severe period pain needs assessment, how it is…",
+  "desc_bn": "এন্ডোমেট্রিওসিসের লক্ষণ, কখন তীব্র মাসিকের ব্যথায় পরীক্ষা দরকার, কীভাবে রোগ নির্ণয় হয় এবং…",
+  "url_en": "/health-tips/endometriosis-symptoms-diagnosis-treatment/",
+  "url_bn": "/health-tips/endometriosis-symptoms-diagnosis-treatment-bangla/",
+  "img": "/assets/img/health/endometriosis-symptoms-diagnosis-treatment/social.jpg",
+  "img_bn": "/assets/img/health/endometriosis-symptoms-diagnosis-treatment/social-bn.jpg"
+ },
+ {
   "slug": "diabetes-foot-care-bangladesh",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1330,6 +1610,20 @@
   "img_bn": "/assets/img/health/wastewater-surveillance-dhaka/social-bn.jpg"
  },
  {
+  "slug": "copd-symptoms-diagnosis-management",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "COPD: Symptoms, Spirometry and Long-Term Care",
+  "title_bn": "সিওপিডি (COPD): লক্ষণ, স্পাইরোমেট্রি ও দীর্ঘমেয়াদি যত্ন",
+  "desc_en": "Learn common COPD symptoms, risk factors beyond smoking, how spirometry confirms the diagnosis…",
+  "desc_bn": "সিওপিডির সাধারণ লক্ষণ, ধূমপানের বাইরের ঝুঁকি, স্পাইরোমেট্রিতে কীভাবে রোগ নিশ্চিত হয় এবং…",
+  "url_en": "/health-tips/copd-symptoms-diagnosis-management/",
+  "url_bn": "/health-tips/copd-symptoms-diagnosis-management-bangla/",
+  "img": "/assets/img/health/copd-symptoms-diagnosis-management/social.jpg",
+  "img_bn": "/assets/img/health/copd-symptoms-diagnosis-management/social-bn.jpg"
+ },
+ {
   "slug": "cholesterol-lipid-profile-explained",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1342,6 +1636,20 @@
   "url_bn": "/health-tips/cholesterol-lipid-profile-explained-bangla/",
   "img": "/assets/img/health/cholesterol-lipid-profile-explained/social.jpg",
   "img_bn": "/assets/img/health/cholesterol-lipid-profile-explained/social-bn.jpg"
+ },
+ {
+  "slug": "celiac-disease-symptoms-testing-gluten-free-diet",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Celiac Disease: Symptoms, Testing and a Gluten-Free Diet",
+  "title_bn": "সিলিয়াক ডিজিজ: লক্ষণ, পরীক্ষা ও গ্লুটেনমুক্ত খাদ্যাভ্যাস",
+  "desc_en": "Learn the symptoms of celiac disease, why testing must be done before stopping gluten, and how…",
+  "desc_bn": "সিলিয়াক ডিজিজের লক্ষণ, কেন গ্লুটেন বন্ধ করার আগে পরীক্ষা করাতে হয় এবং কীভাবে নিরাপদে কঠোর…",
+  "url_en": "/health-tips/celiac-disease-symptoms-testing-gluten-free-diet/",
+  "url_bn": "/health-tips/celiac-disease-symptoms-testing-gluten-free-diet-bangla/",
+  "img": "/assets/img/health/celiac-disease-symptoms-testing-gluten-free-diet/social.jpg",
+  "img_bn": "/assets/img/health/celiac-disease-symptoms-testing-gluten-free-diet/social-bn.jpg"
  },
  {
   "slug": "cataracts-symptoms-eye-exam-surgery",
@@ -1358,6 +1666,20 @@
   "img_bn": "/assets/img/health/cataracts-symptoms-eye-exam-surgery/social-bn.jpg"
  },
  {
+  "slug": "blood-donation-safety-eligibility-bangladesh",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Blood Donation: Safety, Eligibility and What to Expect in Bangladesh",
+  "title_bn": "রক্তদান: বাংলাদেশে নিরাপত্তা, যোগ্যতা ও কী আশা করবেন",
+  "desc_en": "Learn why voluntary blood donation matters, who may donate, how to prepare, what happens at the…",
+  "desc_bn": "স্বেচ্ছায় রক্তদান কেন গুরুত্বপূর্ণ, কারা রক্ত দিতে পারেন, কীভাবে প্রস্তুতি নেবেন, রক্তদান…",
+  "url_en": "/health-tips/blood-donation-safety-eligibility-bangladesh/",
+  "url_bn": "/health-tips/blood-donation-safety-eligibility-bangladesh-bangla/",
+  "img": "/assets/img/health/blood-donation-safety-eligibility-bangladesh/social.jpg",
+  "img_bn": "/assets/img/health/blood-donation-safety-eligibility-bangladesh/social-bn.jpg"
+ },
+ {
   "slug": "bangladesh-antimicrobial-resistance-surveillance-iedcr-report-explained",
   "date": "2026-12-19",
   "tag_en": "Pharma Blog",
@@ -1372,6 +1694,34 @@
   "img_bn": "/assets/img/blog/bangladesh-antimicrobial-resistance-surveillance-iedcr-report-explained/social-bn.jpg"
  },
  {
+  "slug": "atopic-eczema-symptoms-skin-care",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Atopic Eczema: Symptoms, Triggers and Everyday Skin Care",
+  "title_bn": "অ্যাটোপিক একজিমা: লক্ষণ, ট্রিগার ও প্রতিদিনের ত্বকের যত্ন",
+  "desc_en": "Learn the symptoms of atopic eczema, common triggers, everyday moisturising routines and when…",
+  "desc_bn": "অ্যাটোপিক একজিমার লক্ষণ, সাধারণ ট্রিগার, প্রতিদিনের ময়েশ্চারাইজিংয়ের নিয়ম এবং কখন চিকিৎসা বা…",
+  "url_en": "/health-tips/atopic-eczema-symptoms-skin-care/",
+  "url_bn": "/health-tips/atopic-eczema-symptoms-skin-care-bangla/",
+  "img": "/assets/img/health/atopic-eczema-symptoms-skin-care/social.jpg",
+  "img_bn": "/assets/img/health/atopic-eczema-symptoms-skin-care/social-bn.jpg"
+ },
+ {
+  "slug": "anaphylaxis-severe-allergic-reaction",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Anaphylaxis: Recognising a Severe Allergic Reaction and Acting Fast",
+  "title_bn": "অ্যানাফাইল্যাক্সিস: তীব্র অ্যালার্জির প্রতিক্রিয়া চিনুন, দ্রুত ব্যবস্থা নিন",
+  "desc_en": "Learn the warning signs of anaphylaxis, common triggers and why adrenaline and emergency care…",
+  "desc_bn": "অ্যানাফাইল্যাক্সিসের সতর্কতা লক্ষণ, সাধারণ ট্রিগার এবং কেন অ্যাড্রেনালিন ও জরুরি চিকিৎসায় দেরি…",
+  "url_en": "/health-tips/anaphylaxis-severe-allergic-reaction/",
+  "url_bn": "/health-tips/anaphylaxis-severe-allergic-reaction-bangla/",
+  "img": "/assets/img/health/anaphylaxis-severe-allergic-reaction/social.jpg",
+  "img_bn": "/assets/img/health/anaphylaxis-severe-allergic-reaction/social-bn.jpg"
+ },
+ {
   "slug": "anaemia-symptoms-causes-testing",
   "date": "2026-12-19",
   "tag_en": "Health Tips",
@@ -1384,6 +1734,20 @@
   "url_bn": "/health-tips/anaemia-symptoms-causes-testing-bangla/",
   "img": "/assets/img/health/anaemia-symptoms-causes-testing/social.jpg",
   "img_bn": "/assets/img/health/anaemia-symptoms-causes-testing/social-bn.jpg"
+ },
+ {
+  "slug": "allergic-rhinitis-symptoms-triggers-treatment",
+  "date": "2026-12-19",
+  "tag_en": "Health Tips",
+  "tag_bn": "স্বাস্থ্য টিপস",
+  "title_en": "Allergic Rhinitis: Symptoms, Triggers and Treatment",
+  "title_bn": "অ্যালার্জিক রাইনাইটিস: লক্ষণ, ট্রিগার ও চিকিৎসা",
+  "desc_en": "Learn the symptoms and common triggers of allergic rhinitis, how it is assessed, and practical…",
+  "desc_bn": "অ্যালার্জিক রাইনাইটিসের লক্ষণ ও সাধারণ ট্রিগার, কীভাবে মূল্যায়ন হয় এবং বন্ধ বা সর্দি-ঝরা নাক…",
+  "url_en": "/health-tips/allergic-rhinitis-symptoms-triggers-treatment/",
+  "url_bn": "/health-tips/allergic-rhinitis-symptoms-triggers-treatment-bangla/",
+  "img": "/assets/img/health/allergic-rhinitis-symptoms-triggers-treatment/social.jpg",
+  "img_bn": "/assets/img/health/allergic-rhinitis-symptoms-triggers-treatment/social-bn.jpg"
  },
  {
   "slug": "pharmaceutical-technology-transfer-manufacturing-process-guide",
