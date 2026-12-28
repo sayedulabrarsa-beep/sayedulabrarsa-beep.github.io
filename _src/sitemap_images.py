@@ -1,23 +1,30 @@
 #!/usr/bin/env python3
-"""Adds every content image of each indexable page to sitemap.xml as <image:image> entries (with the alt text as title).
-Keeps existing entries, never removes anything, and skips logos, favicons, the author photo and srcset copies (-w750 etc.).
-On the homepage it only adds images that are not article images, so article covers stay listed under their own article.
-Safe to re-run; the GitHub workflows run it after every article change."""
+"""Keeps sitemap lastmod dates aligned with page modification metadata and adds content images.
+Uses article:modified_time first, then Schema.org dateModified; only moves lastmod forward.
+Keeps existing image entries, never removes anything, and skips logos, favicons, the author photo and srcset copies.
+Safe to re-run; the GitHub workflows run it after article changes."""
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sayedulabrar.site"
 SKIP = re.compile(r"(logo|favicon|icon-|badge|/icons/|-w\d+\.|\.svg$)", re.I)
 path = R / "sitemap.xml"
 sm = path.read_text(encoding="utf-8")
-added = pages = 0
+added = pages = updated_lastmod = 0
 
 def page_file(url):
     rel = url[len(SITE):].strip("/")
     f = R / rel / "index.html" if rel else R / "index.html"
     return f if f.exists() else None
 
+def page_modified(s):
+    m = re.search(r'<meta\s+property="article:modified_time"\s+content="(\d{4}-\d{2}-\d{2})"', s)
+    if not m:
+        m = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', s)
+    return m.group(1) if m else None
+
+
 def fix(m):
-    global added, pages
+    global added, pages, updated_lastmod
     block = m.group(0)
     loc = re.search(r"<loc>([^<]+)</loc>", block).group(1)
     f = page_file(loc)
@@ -26,6 +33,14 @@ def fix(m):
     s = f.read_text(encoding="utf-8")
     if 'name="robots" content="noindex' in s or 'http-equiv="refresh"' in s:
         return block
+    modified = page_modified(s)
+    current = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", block)
+    if modified and (not current or modified > current.group(1)):
+        if current:
+            block = block[:current.start(1)] + modified + block[current.end(1):]
+        else:
+            block = block.replace("</loc>", f"</loc><lastmod>{modified}</lastmod>", 1)
+        updated_lastmod += 1
     have = set(re.findall(r"<image:loc>([^<]+)</image:loc>", block))
     new = []
     for tag in re.findall(r"<img\b[^>]*>", s):
@@ -51,4 +66,4 @@ def fix(m):
 
 sm = re.sub(r"<url>.*?</url>", fix, sm, flags=re.S)
 path.write_text(sm, encoding="utf-8")
-print(f"sitemap images: added {added} image entries on {pages} pages")
+print(f"sitemap: updated {updated_lastmod} lastmod dates; added {added} image entries on {pages} pages")
