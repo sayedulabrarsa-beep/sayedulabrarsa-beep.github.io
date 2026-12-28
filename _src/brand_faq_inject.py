@@ -4,7 +4,7 @@ Run from the repository root:  python3 _src/brand_faq_inject.py
 Safe to re-run: the added block sits between <!--faq-plus--> markers and is replaced each time,
 and FAQPage schema questions are de-duplicated by question text.
 """
-import html, json, re, pathlib
+import html, json, re, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "_src/data/brand_faqs.json").read_text(encoding="utf-8"))
@@ -33,7 +33,8 @@ def extra_block(d):
         f'<p style="font-size:14px"><b>Related reading:</b> {rel}</p>'
         f'<p style="font-size:14px;margin-bottom:4px"><b>Sources for these answers</b></p>'
         f'<ol style="font-size:13px;line-height:1.6;padding-left:20px">{refs}</ol>'
-        f'<p style="font-size:13px;color:var(--muted)">Reviewed against the sources above on 13 November 2026. '
+        f'<p style="font-size:13px;color:var(--muted)">Reviewed against the sources above on {esc(d.get("reviewed", "13 November 2026"))}. '
+        f'The manufacturer insert is the product-specific source; research papers are cited for general ferric-maltol evidence. '
         f'This is general education, not medical advice. Follow the current approved insert and your prescriber.</p>{END}'
     )
 
@@ -61,9 +62,11 @@ def add_schema(s, pairs):
         if not found:
             return m.group(0)
         faq = found[0]
-        have = {q.get("name") for q in faq.get("mainEntity", [])}
+        questions = {q.get("name"): q for q in faq.get("mainEntity", [])}
         for q, a in pairs:
-            if q not in have:
+            if q in questions:
+                questions[q].setdefault("acceptedAnswer", {}).update({"@type": "Answer", "text": a})
+            else:
                 faq.setdefault("mainEntity", []).append(
                     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                 )
@@ -79,12 +82,15 @@ def set_meta(s, d):
         s = re.sub(rf'(<meta (?:property|name)="{prop}" content=")[^"]*(")', lambda m: m.group(1) + esc(d["title"]) + m.group(2), s)
     for prop in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
         s = re.sub(rf'(<meta {prop} content=")[^"]*(")', lambda m: m.group(1) + esc(d["description"]) + m.group(2), s)
-    s = re.sub(r'"dateModified":\s*"[^"]*"', f'"dateModified":"{MODIFIED}"', s)
+    modified = d.get("modified")
+    if modified:
+        s = re.sub(r'"dateModified":\s*"[^"]*"', '"dateModified":"' + modified + '"', s)
     return s
 
 
+selected = set(sys.argv[1:])
 for slug, d in DATA.items():
-    if slug.startswith("_"):
+    if slug.startswith("_") or (selected and slug not in selected):
         continue
     p = ROOT / "brands" / slug / "index.html"
     s = p.read_text(encoding="utf-8")
