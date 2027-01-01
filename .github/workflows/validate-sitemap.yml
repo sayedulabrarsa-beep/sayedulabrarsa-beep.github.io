@@ -1,0 +1,37 @@
+name: Validate sitemap
+
+on:
+  pull_request:
+    paths:
+      - 'sitemap.xml'
+      - '_src/data/health_tips.json'
+      - '_src/validate_sitemap.py'
+      - '.github/workflows/validate-sitemap.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - '_src/data/health_tips.json'
+      - '_src/validate_sitemap.py'
+      - '.github/workflows/validate-sitemap.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sitemap-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate sitemap
+        run: python3 _src/validate_sitemap.py
