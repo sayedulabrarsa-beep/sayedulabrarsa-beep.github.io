@@ -41395,7 +41395,7 @@ Educational disclaimer: This article is for general learning and is not personal
 URL: https://sayedulabrar.site/blog/drug-absorption-how-medicine-enters-bloodstream-bangla/ · Language: Bangla · Published: 2026-11-13 · Author: Sayedul Abrar, pharmacist
 Summary: ওষুধ কীভাবে রক্তে প্রবেশ করে? ছবি ও ডায়াগ্রামসহ সহজ বাংলায় ওষুধের শোষণ: দ্রবীভবন, ভিলাই, প্যাসিভ ডিফিউশন, first-pass metabolism ও bioavailability।
 
-লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ১৩ নভেম্বর ২০২৬
+লেখক: Sayedul Abrar, ফার্মাসিস্ট · প্রকাশিত ১৩ নভেম্বর ২০২৬ · হালনাগাদ ১ জানুয়ারি ২০২৭
 
 সহজ উত্তর: Drug absorption বা ওষুধের শোষণ হলো ওষুধ গ্রহণের স্থান থেকে রক্তপ্রবাহে প্রবেশের প্রক্রিয়া। মুখে খাওয়া অনেক ওষুধের ক্ষেত্রে প্রথমে ট্যাবলেট ভাঙে, সক্রিয় উপাদান তরলে দ্রবীভূত হয়, এরপর অন্ত্রের দেয়াল অতিক্রম করে রক্তে প্রবেশ করে।
 
@@ -41505,12 +41505,16 @@ First-pass metabolism বোঝার মূল পথটি এখানে। 
 
 শিরায় (IV) দেওয়া ওষুধ সরাসরি রক্তে যায়, তাই এর bioavailability ১০০% এবং শোষণ বা first-pass metabolism-এর ধাপ নেই। ট্যাবলেটকে আগে দ্রবীভূত হতে হয়, শোষিত হতে হয় এবং যকৃৎ পার হতে হয়।
 
+#### Drug absorption meaning in Bengali: ড্রাগ অ্যাবজর্পশন মানে কী?
+
+Drug absorption (ড্রাগ অ্যাবজর্পশন) মানে ওষুধের শোষণ: ওষুধ যেখানে দেওয়া হয় (যেমন মুখে খাওয়া ট্যাবলেট) সেখান থেকে রক্তপ্রবাহে প্রবেশ করা। এটি pharmacokinetics-এর ADME (শোষণ, বণ্টন, বিপাক, নিষ্কাশন) ধাপগুলোর প্রথমটি।
+
 ADME সিরিজটি চালিয়ে যান: মানবদেহে ওষুধ কীভাবে কাজ করে? লেখার পর ওষুধের বণ্টন পড়ুন—রক্ত থেকে ওষুধ কীভাবে টিস্যুতে পৌঁছায় তা বুঝতে। এরপর ওষুধের বিপাক এবং ওষুধের নিঃসরণ পড়ুন।
 
 ### তথ্যসূত্র ও আরও পড়ুন
 
-- Alagga AA, Pellegrini MV, Gupta V. Drug Absorption. StatPearls (NCBI Bookshelf), updated 27 February 2024. www.ncbi.nlm.nih.gov — mechanisms of absorption, small intestine, bioavailability.
-- First-Pass Effect. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov — first-pass metabolism and routes that bypass it.
+- Alagga AA, Pellegrini MV, Gupta V. Drug Absorption. StatPearls (NCBI Bookshelf), updated 27 February 2024. www.ncbi.nlm.nih.gov · PubMed 32491337 — mechanisms of absorption, small intestine, bioavailability.
+- First-Pass Effect. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov · PubMed 31869143 — first-pass metabolism and routes that bypass it.
 - Pharmacokinetics. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov — absorption within pharmacokinetics.
 - MSD Manual Professional Edition. Drug Absorption (reviewed August 2026). www.msdmanuals.com — drugs must be in solution, passive diffusion, transporters, routes.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. www.merckmanuals.com — general overview.
@@ -41528,11 +41532,11 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Drug Absorption: How Does Medicine Enter the Bloodstream?
+### Drug Absorption: How Medicine Enters the Bloodstream
 URL: https://sayedulabrar.site/blog/drug-absorption-how-medicine-enters-bloodstream/ · Language: English · Published: 2026-11-13 · Author: Sayedul Abrar, pharmacist
 Summary: How does medicine enter the bloodstream? A pharmacist explains drug absorption with diagrams: dissolution, villi, diffusion, first-pass and bioavailability.
 
-By Sayedul Abrar, pharmacist · Published 13 November 2026
+By Sayedul Abrar, pharmacist · Published 13 November 2026 · Updated 1 January 2027
 
 The simple answer: Drug absorption is the movement of a medicine from the place where it is given into the bloodstream. For many swallowed medicines, this involves the medicine being released from its dosage form, dissolving in gastrointestinal fluid and crossing the gut wall.
 
@@ -41642,12 +41646,16 @@ It is the most common way medicines cross cell membranes. Molecules move from an
 
 An intravenous (IV) medicine goes straight into the bloodstream, so its bioavailability is 100% and there is no absorption or first-pass step. A tablet must dissolve, be absorbed and pass the liver first.
 
+#### What factors affect drug absorption?
+
+The main factors are the dosage form, food, gut conditions such as vomiting or diarrhoea, the drug's own properties (solubility, particle size, stability), other medicines and the route of administration. The effect differs from one medicine to another.
+
 Continue the ADME series: after How do medicines work in the body?, read Drug Distribution to see how medicines move from blood into tissues. Then follow the next stages in Drug Metabolism and Drug Excretion.
 
 ### References and further reading
 
-- Alagga AA, Pellegrini MV, Gupta V. Drug Absorption. StatPearls (NCBI Bookshelf), updated 27 February 2024. www.ncbi.nlm.nih.gov — mechanisms of absorption, small intestine, bioavailability.
-- First-Pass Effect. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov — first-pass metabolism and routes that bypass it.
+- Alagga AA, Pellegrini MV, Gupta V. Drug Absorption. StatPearls (NCBI Bookshelf), updated 27 February 2024. www.ncbi.nlm.nih.gov · PubMed 32491337 — mechanisms of absorption, small intestine, bioavailability.
+- First-Pass Effect. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov · PubMed 31869143 — first-pass metabolism and routes that bypass it.
 - Pharmacokinetics. StatPearls (NCBI Bookshelf). www.ncbi.nlm.nih.gov — absorption within pharmacokinetics.
 - MSD Manual Professional Edition. Drug Absorption (reviewed August 2026). www.msdmanuals.com — drugs must be in solution, passive diffusion, transporters, routes.
 - Merck Manual Professional Edition. Overview of Pharmacokinetics. www.merckmanuals.com — general overview.
@@ -42597,7 +42605,7 @@ Educational disclaimer: This article is for general learning. It does not provid
 URL: https://sayedulabrar.site/health-tips/heartburn-vs-acid-reflux-vs-gerd-bangla/ · Language: Bangla · Published: 2026-10-30 · Author: Sayedul Abrar, pharmacist
 Summary: বুক জ্বালাপোড়া, অ্যাসিড রিফ্লাক্স ও GERD-এর পার্থক্য, লক্ষণ, কারণ, ৭টি অভ্যাস, বিপদ-সংকেত এবং কখন ডাক্তার দেখাবেন—ফার্মাসিস্ট সাইয়্যেদুল আবরারের সহজ গাইড।
 
-লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ৩০ অক্টোবর ২০২৬ · হালনাগাদ: ২৩ নভেম্বর ২০২৬
+লেখক: সাইয়্যেদুল আবরার, ফার্মাসিস্ট · প্রকাশ: ৩০ অক্টোবর ২০২৬ · হালনাগাদ: ১ জানুয়ারি ২০২৭
 
 সংক্ষিপ্ত উত্তর
 বুক জ্বালাপোড়া হলো বুকে জ্বালার অনুভূতি। অ্যাসিড রিফ্লাক্স হলো পাকস্থলীর ভেতরের জিনিস খাদ্যনালিতে উঠে আসা। GERD হলো যখন রিফ্লাক্স বারবার ফিরে আসে এবং কষ্টদায়ক উপসর্গ বা সমস্যা তৈরি করে।
@@ -42830,6 +42838,12 @@ GERD-এর পূর্ণরূপ Gastroesophageal Reflux Disease (গ্য�
 আমার অ্যাসিড রিফ্লাক্স না GERD, কীভাবে বুঝব?
 নিজে নিশ্চিত করা কঠিন। রিফ্লাক্স মাঝেমধ্যে হতে পারে, কিন্তু তা বারবার ফিরে এসে কষ্টদায়ক উপসর্গ বা সমস্যা তৈরি করলে তাকে GERD বলা হয়। উপসর্গ বারবার হলে, গিলতে ব্যথা হলে বা বুকে ব্যথা হলে ডাক্তারের পরামর্শ নিন।
 
+Acid reflux meaning in Bengali: অ্যাসিড রিফ্লাক্স মানে কী?
+অ্যাসিড রিফ্লাক্স মানে পাকস্থলীর ভেতরের জিনিস খাদ্যনালিতে (esophagus) উল্টো দিকে উঠে আসা। এতে বুক জ্বালাপোড়া (heartburn) বা মুখে টক স্বাদ হতে পারে। এটি বারবার হলে এবং কষ্টদায়ক উপসর্গ তৈরি করলে তাকে GERD বলা হয়।
+
+এটা বুক জ্বালাপোড়া, না হার্ট অ্যাটাক?
+শুধু অনুভূতি দেখে সবসময় পার্থক্য করা যায় না। বুকে ব্যথার সঙ্গে ঘাম, শ্বাসকষ্ট, বা চোয়াল বা হাতে ব্যথা ছড়িয়ে পড়লে তা হৃদ্‌রোগের লক্ষণ হতে পারে, রিফ্লাক্স নয়। অপেক্ষা না করে এখনই জরুরি চিকিৎসা নিন।
+
 ### নিরাপত্তা পরীক্ষা
 
 ঘাম, শ্বাসকষ্ট বা চোয়াল ও হাতে ছড়িয়ে পড়া ব্যথাসহ বুকে ব্যথা, রক্তবমি এবং কালো পায়খানায় জরুরি সাহায্য নিন। এগুলোকে সাধারণ বুক জ্বালা ভাববেন না। উপসর্গ বারবার ফিরে এলে নিজে নিজে ওষুধ খাওয়ার বদলে ডাক্তার দেখান।
@@ -42866,11 +42880,11 @@ Product Executive, Product Management Department (PMD) · Opsonin Pharma Ltd.
 
 ---
 
-### Heartburn vs Acid Reflux vs GERD: What's the Difference?
+### Heartburn vs Acid Reflux vs GERD: Key Differences
 URL: https://sayedulabrar.site/health-tips/heartburn-vs-acid-reflux-vs-gerd/ · Language: English · Published: 2026-10-30 · Author: Sayedul Abrar, pharmacist
 Summary: Heartburn vs acid reflux vs GERD: understand the differences, symptoms, common triggers, 7 lifestyle tips, warning signs and when to see a doctor.
 
-By Sayedul Abrar, pharmacist · Published 30 October 2026 · Updated 23 November 2026
+By Sayedul Abrar, pharmacist · Published 30 October 2026 · Updated 1 January 2027
 
 Quick answer
 Heartburn is a burning feeling in the chest. Acid reflux is stomach contents flowing back up into the food pipe (esophagus). GERD is reflux that repeatedly causes troublesome symptoms or complications.
@@ -43100,6 +43114,9 @@ GERD stands for gastroesophageal reflux disease. It is reflux that keeps coming 
 
 How do I know if I have acid reflux or GERD?
 You cannot be sure on your own. Reflux can happen occasionally, but when it keeps coming back and causes troublesome symptoms or problems, it is called GERD. See a doctor if symptoms are frequent, if swallowing is painful, or if you have chest pain.
+
+Is it heartburn or a heart attack?
+You cannot always tell them apart by the feeling alone. Chest pain with sweating, shortness of breath, or pain spreading to the jaw or arm can be a sign of a heart problem, not reflux. Get emergency help at once instead of waiting to see if it is heartburn.
 
 ### Safety check
 
